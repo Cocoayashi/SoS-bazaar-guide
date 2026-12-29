@@ -23,6 +23,6 @@ From this folder, run `py -m http.server 8000`, then open http://localhost:8000.
 ## Put it on your phone (GitHub Pages)
 1. On github.com, open the repo → **Settings** → **Pages**.
 2. Under "Branch", choose `main` and `/ (root)`, then **Save**.
-3. After a minute, the app is live at `https://cocoayashi.github.io/Sos-bazaar-guide/`.
+3. After a minute, the app is live at `https://cocoayashi.github.io/SoS-bazaar-guide/`.
 4. On the iPhone, open that link in **Safari** → **Share** → **Add to Home Screen**.
 5. Open it once while online. After that it works offline, including the pictures (they download in the background).
