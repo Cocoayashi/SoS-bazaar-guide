@@ -22,6 +22,7 @@ const ICON = {
   heart: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>',
   heartOutline: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  fish: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12c2.5-4 6-6 10-6 4.5 0 7.5 3 8.5 6-1 3-4 6-8.5 6-4 0-7.5-2-10-6z"/><path d="M2.5 12L1 8.5M2.5 12L1 15.5"/><circle cx="16.5" cy="10.8" r="1" fill="currentColor"/></svg>',
   ings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor"/></svg>',
   calc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 15.5h.01M12 15.5h.01M15 15.5h.01"/></svg>',
 };
@@ -41,13 +42,26 @@ const state = Object.assign({
   calcTrend: false,
   cooked: {},          // recipe id -> true
   favs: {},            // recipe id -> true
+  caught: {},          // fish id -> true
+  fishSeason: "All",
+  fishSpot: "",
+  fishSize: "",
+  fishStatus: "",      // "" | "todo" | "done"
+  fishSort: "name",
   showIng: false,      // show ingredients in recipe rows
   recipeStatus: "",    // "" | "todo" | "done"
   recipeOrigin: "",    // origin tag
 }, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
 const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
 
-const ui = { recipeQuery: "", cropQuery: "", shown: {}, editTrends: false, quickCheck: false };
+const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
+
+const isCaught = f => !!state.caught[f.id];
+function setCaught(id, on) {
+  if (on) state.caught[id] = true; else delete state.caught[id];
+  save();
+}
+const fact = (it, k) => (it.facts || []).find(([key]) => key === k)?.[1];
 
 const isCooked = r => !!state.cooked[r.id];
 const isFav = r => !!state.favs[r.id];
@@ -79,7 +93,8 @@ function originTags(learn) {
 }
 
 /* ---------- data ---------- */
-let D, STARS, R, C, I, T, ORIGINS;
+let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS;
+const FISH_SIZES = ["Small Fish", "Medium Fish", "Large Fish", "Guardian"];
 const BASE = new Map(); // upgraded item -> its normal version
 const MAKES = new Map(); // raw input -> ingredients made from it
 
@@ -158,6 +173,9 @@ function index(data) {
     r._search = norm([r.name, r.category, ...ings, ...r.trends.map(t => T.get(t)?.name || "")].join(" "));
   }
   for (const c of D.crops) c._search = norm(c.name);
+  FISH = D.ingredients.filter(i => i.isFish).sort((a, b) => a.name.localeCompare(b.name));
+  for (const f of FISH) f._search = norm([f.name, fact(f, "Category"), ...(f.spots || [])].join(" "));
+  SPOTS = [...new Set(FISH.flatMap(f => f.spots || []))].sort();
   // upgrades: rare crop -> normal crop, "x-plus" -> "x"
   for (const c of D.crops) if (c.kind === "rare" && c.variantOf) BASE.set(c.id, c.variantOf);
   for (const id of [...C.keys(), ...I.keys()]) if (id.endsWith("-plus") && (C.has(id.slice(0, -5)) || I.has(id.slice(0, -5)))) BASE.set(id, id.slice(0, -5));
@@ -217,6 +235,15 @@ function cropRow(c) {
   return `<a class="row" href="#/crop/${c.id}">${thumb(c.img)}
     <div class="row-main"><div class="row-title">${esc(c.name)}</div><div class="row-sub">${dots(c.seasons)}${hot ? ICON.flame + " " : ""}${bits.join(" · ")}</div></div>
     <div class="row-price${hot ? " hot" : ""}">${fmt(priceAt(c.basePrice, state.star, hot))} G<small>${starLabel(state.star)}</small></div></a>`;
+}
+
+function fishRow(f) {
+  const hot = isHot(f);
+  const done = isCaught(f);
+  const sub = [fact(f, "Category"), fact(f, "Rarity"), (f.spots || []).length === 1 ? f.spots[0] : `${(f.spots || []).length} spots`].filter(Boolean).join(" · ");
+  return `<a class="row${done ? " cooked" : ""}" href="#/item/${f.id}" data-fish="${f.id}"><div class="thumb">${f.img ? `<img src="img/${esc(f.img)}" alt="" loading="lazy">` : ""}${done ? `<span class="tick caught" title="Caught">${ICON.check}</span>` : ""}</div>
+    <div class="row-main"><div class="row-title">${esc(f.name)}</div><div class="row-sub">${dots(f.seasons || [])}${hot ? ICON.flame + " " : ""}${esc(sub)}</div></div>
+    <div class="row-price${hot ? " hot" : ""}">${fmt(priceAt(f.basePrice, state.star, hot))} G<small>${starLabel(state.star)}</small></div></a>`;
 }
 
 function itemRow(it) {

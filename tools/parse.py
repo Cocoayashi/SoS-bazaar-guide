@@ -17,6 +17,7 @@ S = re.S
 
 SEASON_MAP = {"spring": "Spring", "summer": "Summer", "fall": "Autumn",
               "autumn": "Autumn", "winter": "Winter"}
+SEASONS_ALL = ["Spring", "Summer", "Autumn", "Winter"]
 
 # Star multipliers: Reddit "Yellow Brooch" curve, ★5 = 1.65 (decided 2026-12-29)
 STAR_MULTIPLIERS = {
@@ -332,6 +333,19 @@ def main():
         c["usedInVia"] = sorted(via - set(c["usedIn"]))
 
     # ingredients that are not crops or recipes: how to get them (from their own wiki pages)
+    # every fish (from the "All Fish" section of the fishing list page), for catch tracking
+    fish_ids = []
+    fish_list = pages.get("items__fishing-items", "")
+    m = re.search(r"<h2[^>]*>\s*All Fish\s*</h2>(.*?)(?=<h2|$)", content(fish_list), S)
+    if m:
+        fish_ids = sorted(set(re.findall(r"/sos-gb/items/fishing-items/([a-z0-9-]+)/", m.group(1))))
+    else:
+        problems.append("fish: 'All Fish' list not found on the fishing items page")
+    for fid in fish_ids:
+        page = pages.get(f"items__fishing-items__{fid}")
+        items.setdefault(fid, {"id": fid, "name": h1(page) if page else fid, "section": "fishing-items", "img": None})
+        items[fid]["isFish"] = True
+
     # windmill inputs found on these pages (Buckwheat, Honeycomb...) are added and parsed too
     done = set()
     while True:
@@ -348,6 +362,10 @@ def main():
             info = parse_ingredient(page, iid, items, problems)
             info["img"] = info["img"] or it["img"]
             it.update(info)
+            if it.get("isFish"):
+                season_text = dict(info["facts"]).get("Season", "")
+                it["seasons"] = (SEASONS_ALL if re.search(r"\b(all|year)\b", season_text, re.I) else
+                                 [SEASON_MAP[w.lower()] for w in re.findall(r"[A-Za-z]+", season_text) if w.lower() in SEASON_MAP])
 
     # ingredients that are not crops: keep name/icon + used-in
     ingredients = []
@@ -363,7 +381,8 @@ def main():
     for t in trends:
         t["recipes"] = sorted({m["id"] for m in t["members"] if m["section"] == "recipes" and m["id"] in recipe_ids})
         t["crops"] = sorted({m["id"] for m in t["members"] if m["id"] in crop_ids})
-        t["otherCount"] = sum(1 for m in t["members"] if m["section"] != "recipes" and m["id"] not in crop_ids)
+        t["fish"] = sorted({m["id"] for m in t["members"] if m["id"] in fish_ids})
+        t["otherCount"] = sum(1 for m in t["members"] if m["section"] != "recipes" and m["id"] not in crop_ids and m["id"] not in fish_ids)
         missing = [m["id"] for m in t["members"] if m["section"] == "recipes" and m["id"] not in recipe_ids]
         if missing:
             problems.append(f"trend {t['id']}: recipe links not in recipe list: {missing}")
@@ -372,6 +391,14 @@ def main():
         r["trends"] = [t["id"] for t in trends if r["id"] in t["recipes"]]
     for c in crops:
         c["trends"] = [t["id"] for t in trends if c["id"] in t["crops"]]
+    for it in ingredients:
+        if it.get("isFish"):
+            it["trends"] = [t["id"] for t in trends if it["id"] in t["fish"]]
+    if fish_ids and len(fish_ids) != 45:
+        problems.append(f"fish: found {len(fish_ids)}, expected 45")
+    for it in ingredients:
+        if it.get("isFish") and not it.get("seasons"):
+            problems.append(f"fish {it['id']}: no season")
 
     # checks
     expected = {"Salad": 12, "Soup": 10, "Side": 56, "Main Dish": 80, "Dessert": 41}
@@ -426,7 +453,7 @@ def main():
         f"recipes: {len(recipes)} (expected 266)",
         "by category: " + ", ".join(f"{k} {v}" + (f" (expected {expected[k]})" if k in expected else "") for k, v in sorted(cats.items())),
         f"crops: {sum(c['kind']=='crop' for c in crops)}, fruits: {sum(c['kind']=='fruit' for c in crops)}, rare: {sum(c['kind']=='rare' for c in crops)}",
-        f"other ingredients: {len(ingredients)}",
+        f"other ingredients: {len(ingredients)} (fish: {len(fish_ids)})",
         f"trends: {len(trends)}",
         f"images: {len(images)}",
         f"crops used in no recipe: {[c['id'] for c in crops if not c['usedIn'] and not c['usedInOptional'] and not c['usedInVia']]}",

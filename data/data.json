@@ -18067,6 +18067,64 @@
  ],
  "ingredients": [
   {
+   "id": "amur-minnow",
+   "name": "Amur Minnow",
+   "section": "fishing-items",
+   "img": "i-amur-minnow.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring, Fall, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Amur Minnow (アブラハヤ) is a small fish that can be caught in spring, fall, and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns in the Zephyr Town (West) zone, and throughout all bodies of water in the Mountain area. It is notably unavailable to spawn during summer and in cloudy weather."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 40,
+   "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Autumn",
+    "Winter"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish",
+    "small-autumn-fish",
+    "small-winter-fish"
+   ]
+  },
+  {
    "id": "apple-jam",
    "name": "Apple Jam",
    "section": "recipes",
@@ -18278,6 +18336,7 @@
    "name": "Barbel Steed",
    "section": "fishing-items",
    "img": "i-barbel-steed.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -18316,19 +18375,28 @@
    ],
    "basePrice": 258,
    "noQuality": false,
+   "seasons": [
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
     "paella",
     "spaghetti-soup"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-autumn-fish",
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "basa",
    "name": "Basa",
    "section": "fishing-items",
    "img": "i-basa.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -18365,18 +18433,31 @@
    ],
    "basePrice": 250,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "fish-cake",
     "grilled-fish",
     "sashimi"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish",
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "bighead-carp",
    "name": "Bighead Carp",
    "section": "fishing-items",
    "img": "i-bighead-carp.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -18415,19 +18496,32 @@
    ],
    "basePrice": 350,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
     "paella",
     "spaghetti-soup"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish",
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "bitterling",
    "name": "Bitterling",
    "section": "fishing-items",
    "img": "i-bitterling.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -18465,18 +18559,25 @@
    ],
    "basePrice": 54,
    "noQuality": false,
+   "seasons": [
+    "Spring"
+   ],
    "usedIn": [
     "fish-cake",
     "grilled-fish",
     "sashimi"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish"
+   ]
   },
   {
    "id": "black-bass",
    "name": "Black Bass",
    "section": "fishing-items",
    "img": "i-black-bass.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -18520,13 +18621,78 @@
    ],
    "basePrice": 280,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Winter"
+   ],
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
     "paella",
     "spaghetti-soup"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish",
+    "medium-large-winter-fish"
+   ]
+  },
+  {
+   "id": "black-carp",
+   "name": "Black Carp",
+   "section": "fishing-items",
+   "img": "i-black-carp.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Guardian"
+    ],
+    [
+     "Season",
+     "Spring, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Black Carp (アオウオ) is a guardian fish that can be caught during spring and fall in Story of Seasons: Grand Bazaar.",
+    "It only spawns in Zephyr Town at both the West and Central fishing zones.",
+    "As a guardian fish, the Black Carp is one of the rarer and more challenging catches in the game, requiring at least a Golden Fishing Rod to reel one in."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (Central)"
+   ],
+   "basePrice": 1680,
+   "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Autumn"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-autumn-fish"
+   ]
   },
   {
    "id": "black-tea",
@@ -18655,6 +18821,7 @@
    "name": "Bluegill",
    "section": "fishing-items",
    "img": "i-bluegill.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -18692,11 +18859,23 @@
    ],
    "basePrice": 90,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish",
+    "small-summer-fish",
+    "small-autumn-fish",
+    "small-winter-fish"
+   ]
   },
   {
    "id": "boiled-egg",
@@ -18860,6 +19039,7 @@
    "name": "Brown Trout",
    "section": "fishing-items",
    "img": "i-brown-trout.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -18899,6 +19079,11 @@
    ],
    "basePrice": 265,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
    "usedIn": [
     "bouillabaisse",
     "hot-pot",
@@ -18908,7 +19093,12 @@
     "spaghetti-soup",
     "ukha"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish"
+   ]
   },
   {
    "id": "buckwheat",
@@ -19486,6 +19676,60 @@
    "usedInOptional": []
   },
   {
+   "id": "catfish",
+   "name": "Catfish",
+   "section": "fishing-items",
+   "img": "i-catfish.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Guardian"
+    ],
+    [
+     "Season",
+     "Spring, Summer"
+    ],
+    [
+     "Time",
+     "6:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Catfish (ナマズ) is a guardian fish that can be caught during spring and summer in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the Zephyr Town (Central) fishing zone, and it’s one of the few fish that have strict requirements: it can only be caught at night (6:00 PM – 4:59 AM) during rainy weather conditions (Rainy, Stormy, or Hurricanes).",
+    "You will also need at least a Golden Fishing Rod to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (Central)"
+   ],
+   "basePrice": 1600,
+   "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish"
+   ]
+  },
+  {
    "id": "chamomile",
    "name": "Chamomile",
    "section": "forageables",
@@ -19571,6 +19815,7 @@
    "name": "Char",
    "section": "fishing-items",
    "img": "i-char.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -19611,13 +19856,23 @@
    ],
    "basePrice": 330,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
     "paella",
     "spaghetti-soup"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish"
+   ]
   },
   {
    "id": "cheese",
@@ -19779,6 +20034,7 @@
    "name": "Cherry Salmon",
    "section": "fishing-items",
    "img": "i-cherry-salmon.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -19815,6 +20071,10 @@
    ],
    "basePrice": 336,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer"
+   ],
    "usedIn": [
     "carpaccio",
     "fish-and-chips",
@@ -19822,7 +20082,11 @@
     "marinated-fish",
     "ukha"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish"
+   ]
   },
   {
    "id": "cherry-tea-tin",
@@ -20097,6 +20361,7 @@
    "name": "Crucian Carp",
    "section": "fishing-items",
    "img": "i-crucian-carp.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -20133,11 +20398,20 @@
    ],
    "basePrice": 240,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Winter"
+   ],
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "curry-powder",
@@ -20191,10 +20465,177 @@
    "usedInOptional": []
   },
   {
+   "id": "dace",
+   "name": "Dace",
+   "section": "fishing-items",
+   "img": "i-dace.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Dace (ウグイ) is a medium-sized fish that can be caught year-round in Story of Seasons: Grand Bazaar.",
+    "It spawns only in two zones of water around Zephyr Town, and it can be caught with any level of Fishing Rod. Though it does have a rare spawn probability so it might take a little while to hook one."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (Central)"
+   ],
+   "basePrice": 100,
+   "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-winter-fish"
+   ]
+  },
+  {
+   "id": "dark-chub",
+   "name": "Dark Chub",
+   "section": "fishing-items",
+   "img": "i-dark-chub.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Dark Chub (カワムツ) is a small fish that can be caught during spring and summer in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the fishing zones found throughout Zephyr Town. And despite being available in all weather conditions, this fish has a rare probability of spawning, making it less likely to bite compared to other small fish."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 50,
+   "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish",
+    "small-summer-fish"
+   ]
+  },
+  {
+   "id": "dark-sleeper",
+   "name": "Dark Sleeper",
+   "section": "fishing-items",
+   "img": "i-dark-sleeper.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Fall, Winter"
+    ],
+    [
+     "Time",
+     "6:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Dark Sleeper (ドンコ) is a small fish that can be caught during fall and winter in Story of Seasons: Grand Bazaar.",
+    "Unlike most fish, the Dark Sleeper is nocturnal, and can only spawn between 6:00 PM and 4:59 AM. It appears in the waters of Zephyr Town (Central), the Bazaar Area, and the Equestrian Park."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Bazaar Area",
+    "Equestrian Park"
+   ],
+   "basePrice": 70,
+   "noQuality": false,
+   "seasons": [
+    "Autumn",
+    "Winter"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "small-autumn-fish",
+    "small-winter-fish"
+   ]
+  },
+  {
    "id": "eel",
    "name": "Eel",
    "section": "fishing-items",
    "img": "i-eel.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -20233,13 +20674,21 @@
    ],
    "basePrice": 180,
    "noQuality": false,
+   "seasons": [
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "fish-cake",
     "grilled-fish",
     "sashimi",
     "unadon"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-autumn-fish",
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "egg",
@@ -20625,6 +21074,7 @@
    "name": "Goldfish",
    "section": "fishing-items",
    "img": "i-goldfish.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -20663,11 +21113,19 @@
    ],
    "basePrice": 122,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Winter"
+   ],
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish",
+    "small-winter-fish"
+   ]
   },
   {
    "id": "grape-jam",
@@ -20778,10 +21236,65 @@
    ]
   },
   {
+   "id": "grass-carp",
+   "name": "Grass Carp",
+   "section": "fishing-items",
+   "img": "i-grass-carp.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Guardian"
+    ],
+    [
+     "Season",
+     "Summer, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Grass Carp (ソウギョ) is a guardian fish that can be caught during summer and fall in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the waters in Zephyr Town (Central) and Zephyr Town (East). You will also need at least a Golden Fishing Rod or better to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 1720,
+   "noQuality": false,
+   "seasons": [
+    "Summer",
+    "Autumn"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish"
+   ]
+  },
+  {
    "id": "grayling",
    "name": "Grayling",
    "section": "fishing-items",
    "img": "i-grayling.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -20821,13 +21334,21 @@
    ],
    "basePrice": 255,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer"
+   ],
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
     "paella",
     "spaghetti-soup"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish"
+   ]
   },
   {
    "id": "green-grape-tea-tin",
@@ -21446,6 +21967,7 @@
    "name": "Icefish",
    "section": "fishing-items",
    "img": "i-icefish.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -21484,12 +22006,20 @@
    ],
    "basePrice": 180,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Winter"
+   ],
    "usedIn": [
     "carpaccio",
     "fish-and-chips",
     "tempura"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish",
+    "small-winter-fish"
+   ]
   },
   {
    "id": "invigorating-honey",
@@ -21623,6 +22153,7 @@
    "name": "Killifish",
    "section": "fishing-items",
    "img": "i-killifish.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -21662,11 +22193,71 @@
    ],
    "basePrice": 102,
    "noQuality": false,
+   "seasons": [
+    "Summer",
+    "Autumn"
+   ],
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-summer-fish",
+    "small-autumn-fish"
+   ]
+  },
+  {
+   "id": "koi",
+   "name": "Koi",
+   "section": "fishing-items",
+   "img": "i-koi.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Guardian"
+    ],
+    [
+     "Season",
+     "Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Koi (コイ) is a guardian fish that can only be caught during winter in Story of Seasons: Grand Bazaar.",
+    "This fish spawns exclusively at Zephyr Town (West) and it can only appear during Sunny or Snowy weather conditions.",
+    "You will also need at least a Golden Fishing Rod or better to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (West)"
+   ],
+   "basePrice": 1500,
+   "noQuality": false,
+   "seasons": [
+    "Winter"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "lavender",
@@ -21802,6 +22393,62 @@
    "usedInOptional": []
   },
   {
+   "id": "loach",
+   "name": "Loach",
+   "section": "fishing-items",
+   "img": "i-loach.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Loach (ドジョウ) is a small fish that can be caught during spring and summer in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the mountain area fishing zones and at the Equestrian Park. This fish is also a rare bite, making it less likely to hook compared to other small fish."
+   ],
+   "spots": [
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)",
+    "Equestrian Park"
+   ],
+   "basePrice": 66,
+   "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish",
+    "small-summer-fish"
+   ]
+  },
+  {
    "id": "mango-tea-tin",
    "name": "Mango Tea Tin",
    "section": "processed-goods",
@@ -21851,6 +22498,7 @@
    "name": "Marbled Eel",
    "section": "fishing-items",
    "img": "i-marbled-eel.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -21888,19 +22536,28 @@
    ],
    "basePrice": 360,
    "noQuality": false,
+   "seasons": [
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "fish-cake",
     "grilled-fish",
     "sashimi",
     "unadon"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-autumn-fish",
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "masu-trout",
    "name": "Masu Trout",
    "section": "fishing-items",
    "img": "i-masu-trout.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -21938,6 +22595,10 @@
    ],
    "basePrice": 310,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer"
+   ],
    "usedIn": [
     "bouillabaisse",
     "carpaccio",
@@ -21946,7 +22607,11 @@
     "paella",
     "spaghetti-soup"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish"
+   ]
   },
   {
    "id": "matcha-tea",
@@ -22842,6 +23507,7 @@
    "name": "Mugitsuku",
    "section": "fishing-items",
    "img": "i-mugitsuku.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -22879,19 +23545,26 @@
    ],
    "basePrice": 150,
    "noQuality": false,
+   "seasons": [
+    "Spring"
+   ],
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
     "paella",
     "spaghetti-soup"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish"
+   ]
   },
   {
    "id": "nile-perch",
    "name": "Nile Perch",
    "section": "fishing-items",
    "img": "i-nile-perch.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -22930,6 +23603,10 @@
    ],
    "basePrice": 380,
    "noQuality": false,
+   "seasons": [
+    "Summer",
+    "Autumn"
+   ],
    "usedIn": [
     "bouillabaisse",
     "hot-pot",
@@ -22939,7 +23616,62 @@
     "spaghetti-soup",
     "ukha"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish"
+   ]
+  },
+  {
+   "id": "northern-pike",
+   "name": "Northern Pike",
+   "section": "fishing-items",
+   "img": "i-northern-pike.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Guardian"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Orichalcum Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Northern Pike (ノーザンパイク) is a guardian fish that can only be caught during fall in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively at the Zephyr Town (East) fishing zone. It also requires at least an Orichalcum Fishing Rod."
+   ],
+   "spots": [
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 2700,
+   "noQuality": false,
+   "seasons": [
+    "Autumn"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-autumn-fish"
+   ]
   },
   {
    "id": "nut-oil",
@@ -23367,6 +24099,66 @@
    "usedInOptional": []
   },
   {
+   "id": "pale-chub",
+   "name": "Pale Chub",
+   "section": "fishing-items",
+   "img": "i-pale-chub.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Pale Chub (オイカワ) is a small fish that can be caught year-round in Story of Seasons: Grand Bazaar.",
+    "It can spawn in multiple fishing zones across Zephyr Town, the Mountains, and the Equestrian Park. And despite being available in all seasons and weather conditions, the Pale Chub has a rare probability of spawning, making it less likely to bite compared to other small fish."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)",
+    "Mountains (Downstream)",
+    "Equestrian Park"
+   ],
+   "basePrice": 42,
+   "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish",
+    "small-summer-fish",
+    "small-autumn-fish",
+    "small-winter-fish"
+   ]
+  },
+  {
    "id": "pasta",
    "name": "Pasta",
    "section": "recipes",
@@ -23438,6 +24230,57 @@
     "peach-tea"
    ],
    "usedInOptional": []
+  },
+  {
+   "id": "peacock-bass",
+   "name": "Peacock Bass",
+   "section": "fishing-items",
+   "img": "i-peacock-bass.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Guardian"
+    ],
+    [
+     "Season",
+     "Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Orichalcum Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Peacock Bass (ピーコックバス) is a guardian fish that can only be caught during winter in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively at the ponds in the Equestrian Park fishing zone, and it can appear in any weather condition. Though you will need at least an Orichalcum Fishing Rod to hook one."
+   ],
+   "spots": [
+    "Equestrian Park"
+   ],
+   "basePrice": 2200,
+   "noQuality": false,
+   "seasons": [
+    "Winter"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "penne-pasta",
@@ -23640,6 +24483,7 @@
    "name": "Pond Smelt",
    "section": "fishing-items",
    "img": "i-pond-smelt.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -23677,12 +24521,18 @@
    ],
    "basePrice": 110,
    "noQuality": false,
+   "seasons": [
+    "Winter"
+   ],
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish",
     "tempura"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-winter-fish"
+   ]
   },
   {
    "id": "porcini-mushroom",
@@ -23831,6 +24681,7 @@
    "name": "Rainbow Trout",
    "section": "fishing-items",
    "img": "i-rainbow-trout.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -23869,12 +24720,22 @@
    ],
    "basePrice": 120,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
    "usedIn": [
     "fish-cake",
     "grilled-fish",
     "sashimi"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish"
+   ]
   },
   {
    "id": "red-grape-tea-tin",
@@ -24179,6 +25040,7 @@
    "name": "Salmon",
    "section": "fishing-items",
    "img": "i-salmon.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -24215,6 +25077,10 @@
    ],
    "basePrice": 460,
    "noQuality": false,
+   "seasons": [
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "carpaccio",
     "fish-and-chips",
@@ -24225,6 +25091,10 @@
    ],
    "usedInOptional": [
     "onigiri"
+   ],
+   "trends": [
+    "medium-large-autumn-fish",
+    "medium-large-winter-fish"
    ]
   },
   {
@@ -24390,6 +25260,65 @@
     "sushi"
    ],
    "usedInOptional": []
+  },
+  {
+   "id": "sculpin",
+   "name": "Sculpin",
+   "section": "fishing-items",
+   "img": "i-sculpin.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Summer, Fall, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Sculpin (カジカ) is a small fish that can be caught during summer, fall, and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns in multiple fishing zones across Zephyr Town, the Mountains, and the Equestrian Park.",
+    "And despite being available in all weather conditions, this fish only has a rare probability of spawning in the zones where it can appear."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (East)",
+    "Mountains (Upstream)",
+    "Equestrian Park"
+   ],
+   "basePrice": 45,
+   "noQuality": false,
+   "seasons": [
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "small-summer-fish",
+    "small-autumn-fish",
+    "small-winter-fish"
+   ]
   },
   {
    "id": "seaweed",
@@ -24596,6 +25525,56 @@
    ]
   },
   {
+   "id": "shining-fish",
+   "name": "Shining Fish",
+   "section": "fishing-items",
+   "img": "i-shining-fish.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Guardian"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Time",
+     "12:00 PM – 4:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Orichalcum Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Shining Fish (かがやく魚) is a guardian fish in Story of Seasons: Grand Bazaar.",
+    "It can only be caught in the Mountains (Upstream) fishing zone during the fall season.",
+    "This fish also has extremely strict spawn requirements: it only appears on sunny days when there is no wind (Wind Level 0), and only during the afternoon hours between 12:00 PM and 4:59 PM."
+   ],
+   "spots": [
+    "Mountains (Upstream)"
+   ],
+   "basePrice": 3300,
+   "noQuality": false,
+   "seasons": [
+    "Autumn"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": []
+  },
+  {
    "id": "silkie-egg",
    "name": "Silkie Egg",
    "section": "animal-products",
@@ -24791,6 +25770,7 @@
    "name": "Silver Carp",
    "section": "fishing-items",
    "img": "i-silver-carp.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -24830,12 +25810,24 @@
    ],
    "basePrice": 200,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "fish-cake",
     "grilled-fish",
     "sashimi"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish",
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "simmered-seaweed",
@@ -24852,6 +25844,7 @@
    "name": "Snakehead",
    "section": "fishing-items",
    "img": "i-snakehead.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -24888,11 +25881,21 @@
    ],
    "basePrice": 300,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "carpaccio",
     "fish-and-chips"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish",
+    "medium-large-autumn-fish",
+    "medium-large-winter-fish"
+   ]
   },
   {
    "id": "soy-milk",
@@ -25157,6 +26160,7 @@
    "name": "Stone Moroko",
    "section": "fishing-items",
    "img": "i-stone-moroko.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -25195,11 +26199,21 @@
    ],
    "basePrice": 105,
    "noQuality": false,
+   "seasons": [
+    "Spring",
+    "Autumn",
+    "Winter"
+   ],
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish",
+    "small-autumn-fish",
+    "small-winter-fish"
+   ]
   },
   {
    "id": "strawberry-jam",
@@ -25538,6 +26552,7 @@
    "name": "Sweetfish",
    "section": "fishing-items",
    "img": "i-sweetfish.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -25578,6 +26593,10 @@
    ],
    "basePrice": 120,
    "noQuality": false,
+   "seasons": [
+    "Summer",
+    "Autumn"
+   ],
    "usedIn": [
     "carpaccio",
     "fish-and-chips",
@@ -25585,13 +26604,18 @@
     "grilled-fish",
     "sashimi"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-summer-fish",
+    "small-autumn-fish"
+   ]
   },
   {
    "id": "tamoroko",
    "name": "Tamoroko",
    "section": "fishing-items",
    "img": "i-tamoroko.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -25631,12 +26655,18 @@
    ],
    "basePrice": 60,
    "noQuality": false,
+   "seasons": [
+    "Spring"
+   ],
    "usedIn": [
     "fish-cake",
     "grilled-fish",
     "sashimi"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-spring-fish"
+   ]
   },
   {
    "id": "tempura",
@@ -25655,6 +26685,7 @@
    "name": "Three-Lips Carp",
    "section": "fishing-items",
    "img": "i-three-lips-carp.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -25692,13 +26723,19 @@
    ],
    "basePrice": 260,
    "noQuality": false,
+   "seasons": [
+    "Summer"
+   ],
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
     "paella",
     "spaghetti-soup"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-summer-fish"
+   ]
   },
   {
    "id": "toast",
@@ -25904,6 +26941,58 @@
    "usedInOptional": []
   },
   {
+   "id": "wels-catfish",
+   "name": "Wels Catfish",
+   "section": "fishing-items",
+   "img": "i-wels-catfish.png",
+   "isFish": true,
+   "facts": [
+    [
+     "Category",
+     "Guardian"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Orichalcum Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Wels Catfish (ヨーロッパオオナマズ) is a guardian fish that can only be caught during spring in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the waters of the Mountains (Downstream) fishing zone, though it can appear in any weather condition.",
+    "As a guardian fish, the Wels Catfish is one of the more challenging catches in the game, requiring at least an Orichalcum Fishing Rod."
+   ],
+   "spots": [
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 2500,
+   "noQuality": false,
+   "seasons": [
+    "Spring"
+   ],
+   "usedIn": [],
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-spring-fish"
+   ]
+  },
+  {
    "id": "wheat-flour",
    "name": "Wheat Flour",
    "section": "processed-goods",
@@ -26074,6 +27163,7 @@
    "name": "Willow Shiner",
    "section": "fishing-items",
    "img": "i-willow-shiner.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -26111,17 +27201,24 @@
    ],
    "basePrice": 96,
    "noQuality": false,
+   "seasons": [
+    "Winter"
+   ],
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "small-winter-fish"
+   ]
   },
   {
    "id": "yellow-perch",
    "name": "Yellow Perch",
    "section": "fishing-items",
    "img": "i-yellow-perch.png",
+   "isFish": true,
    "facts": [
     [
      "Category",
@@ -26161,6 +27258,10 @@
    ],
    "basePrice": 450,
    "noQuality": false,
+   "seasons": [
+    "Summer",
+    "Autumn"
+   ],
    "usedIn": [
     "bouillabaisse",
     "hot-pot",
@@ -26170,7 +27271,11 @@
     "spaghetti-soup",
     "ukha"
    ],
-   "usedInOptional": []
+   "usedInOptional": [],
+   "trends": [
+    "medium-large-summer-fish",
+    "medium-large-autumn-fish"
+   ]
   },
   {
    "id": "yogurt",
@@ -26300,7 +27405,20 @@
    "group": null,
    "recipes": [],
    "crops": [],
-   "otherCount": 11
+   "fish": [
+    "amur-minnow",
+    "bitterling",
+    "bluegill",
+    "dark-chub",
+    "goldfish",
+    "icefish",
+    "loach",
+    "mugitsuku",
+    "pale-chub",
+    "stone-moroko",
+    "tamoroko"
+   ],
+   "otherCount": 0
   },
   {
    "id": "medium-large-spring-fish",
@@ -26309,7 +27427,25 @@
    "group": null,
    "recipes": [],
    "crops": [],
-   "otherCount": 16
+   "fish": [
+    "basa",
+    "bighead-carp",
+    "black-bass",
+    "black-carp",
+    "brown-trout",
+    "catfish",
+    "char",
+    "cherry-salmon",
+    "crucian-carp",
+    "dace",
+    "grayling",
+    "masu-trout",
+    "rainbow-trout",
+    "silver-carp",
+    "snakehead",
+    "wels-catfish"
+   ],
+   "otherCount": 0
   },
   {
    "id": "ladybugs-butterflies",
@@ -26318,6 +27454,7 @@
    "group": null,
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 9
   },
   {
@@ -26342,6 +27479,7 @@
    "crops": [
     "peach"
    ],
+   "fish": [],
    "otherCount": 10
   },
   {
@@ -26351,7 +27489,16 @@
    "group": null,
    "recipes": [],
    "crops": [],
-   "otherCount": 7
+   "fish": [
+    "bluegill",
+    "dark-chub",
+    "killifish",
+    "loach",
+    "pale-chub",
+    "sculpin",
+    "sweetfish"
+   ],
+   "otherCount": 0
   },
   {
    "id": "medium-large-summer-fish",
@@ -26360,7 +27507,24 @@
    "group": null,
    "recipes": [],
    "crops": [],
-   "otherCount": 15
+   "fish": [
+    "basa",
+    "bighead-carp",
+    "black-bass",
+    "brown-trout",
+    "catfish",
+    "char",
+    "cherry-salmon",
+    "grass-carp",
+    "grayling",
+    "masu-trout",
+    "nile-perch",
+    "rainbow-trout",
+    "silver-carp",
+    "three-lips-carp",
+    "yellow-perch"
+   ],
+   "otherCount": 0
   },
   {
    "id": "tree-bugs-fireflies",
@@ -26369,6 +27533,7 @@
    "group": null,
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 20
   },
   {
@@ -26401,6 +27566,7 @@
     "watermelon-juice"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -26478,6 +27644,7 @@
     "spinach",
     "sweet-potato"
    ],
+   "fish": [],
    "otherCount": 15
   },
   {
@@ -26487,7 +27654,17 @@
    "group": null,
    "recipes": [],
    "crops": [],
-   "otherCount": 8
+   "fish": [
+    "amur-minnow",
+    "bluegill",
+    "dark-sleeper",
+    "killifish",
+    "pale-chub",
+    "sculpin",
+    "stone-moroko",
+    "sweetfish"
+   ],
+   "otherCount": 0
   },
   {
    "id": "medium-large-autumn-fish",
@@ -26496,7 +27673,25 @@
    "group": null,
    "recipes": [],
    "crops": [],
-   "otherCount": 16
+   "fish": [
+    "barbel-steed",
+    "basa",
+    "bighead-carp",
+    "black-carp",
+    "brown-trout",
+    "char",
+    "eel",
+    "grass-carp",
+    "marbled-eel",
+    "nile-perch",
+    "northern-pike",
+    "rainbow-trout",
+    "salmon",
+    "silver-carp",
+    "snakehead",
+    "yellow-perch"
+   ],
+   "otherCount": 0
   },
   {
    "id": "dragonflies-grasshoppers",
@@ -26505,6 +27700,7 @@
    "group": null,
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 8
   },
   {
@@ -26514,7 +27710,19 @@
    "group": null,
    "recipes": [],
    "crops": [],
-   "otherCount": 10
+   "fish": [
+    "amur-minnow",
+    "bluegill",
+    "dark-sleeper",
+    "goldfish",
+    "icefish",
+    "pale-chub",
+    "pond-smelt",
+    "sculpin",
+    "stone-moroko",
+    "willow-shiner"
+   ],
+   "otherCount": 0
   },
   {
    "id": "medium-large-winter-fish",
@@ -26523,7 +27731,22 @@
    "group": null,
    "recipes": [],
    "crops": [],
-   "otherCount": 13
+   "fish": [
+    "barbel-steed",
+    "basa",
+    "bighead-carp",
+    "black-bass",
+    "crucian-carp",
+    "dace",
+    "eel",
+    "koi",
+    "marbled-eel",
+    "peacock-bass",
+    "salmon",
+    "silver-carp",
+    "snakehead"
+   ],
+   "otherCount": 0
   },
   {
    "id": "warm-recipes",
@@ -26589,6 +27812,7 @@
     "watermelon-tea"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -26610,6 +27834,7 @@
     "napa-cabbage",
     "turnip"
    ],
+   "fish": [],
    "otherCount": 2
   },
   {
@@ -26635,6 +27860,7 @@
     "strawberry",
     "tomato"
    ],
+   "fish": [],
    "otherCount": 2
   },
   {
@@ -26672,6 +27898,7 @@
     "watermelon",
     "wavy-cucumber"
    ],
+   "fish": [],
    "otherCount": 1
   },
   {
@@ -26701,6 +27928,7 @@
     "rice",
     "wheat"
    ],
+   "fish": [],
    "otherCount": 3
   },
   {
@@ -26741,6 +27969,7 @@
     "sweet-potato",
     "watermelon"
    ],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -26785,6 +28014,7 @@
     "turnip",
     "watermelon"
    ],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -26794,6 +28024,7 @@
    "group": "Animal Products",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 4
   },
   {
@@ -26803,6 +28034,7 @@
    "group": "Animal Products",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 4
   },
   {
@@ -26812,6 +28044,7 @@
    "group": "Animal Products",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 8
   },
   {
@@ -26821,6 +28054,7 @@
    "group": "Animal Products",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 8
   },
   {
@@ -26830,6 +28064,7 @@
    "group": "Foraged Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 7
   },
   {
@@ -26839,6 +28074,7 @@
    "group": "Foraged Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 4
   },
   {
@@ -26848,6 +28084,7 @@
    "group": "Foraged Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 5
   },
   {
@@ -26857,6 +28094,7 @@
    "group": "Foraged Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 3
   },
   {
@@ -26866,6 +28104,7 @@
    "group": "Mining Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 7
   },
   {
@@ -26875,6 +28114,7 @@
    "group": "Mining Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 11
   },
   {
@@ -26927,6 +28167,7 @@
     "spring-blend-tea"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -26967,6 +28208,7 @@
     "wrapped-rice-cakes"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -27015,6 +28257,7 @@
     "whole-cake"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -27075,6 +28318,7 @@
     "yakisoba"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -27125,6 +28369,7 @@
     "wrapped-rice-cakes"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -27168,6 +28413,7 @@
     "watermelon-tea"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -27209,6 +28455,7 @@
     "watermelon-tea"
    ],
    "crops": [],
+   "fish": [],
    "otherCount": 0
   },
   {
@@ -27218,6 +28465,7 @@
    "group": "Processed Goods",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 3
   },
   {
@@ -27227,6 +28475,7 @@
    "group": "Processed Goods",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 3
   },
   {
@@ -27236,6 +28485,7 @@
    "group": "Processed Goods",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 3
   },
   {
@@ -27245,6 +28495,7 @@
    "group": "Processed Goods",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 3
   },
   {
@@ -27254,6 +28505,7 @@
    "group": "Processed Goods",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 6
   },
   {
@@ -27263,6 +28515,7 @@
    "group": "Processed Goods",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 12
   },
   {
@@ -27272,6 +28525,7 @@
    "group": "Processed Goods",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 24
   },
   {
@@ -27281,6 +28535,7 @@
    "group": "Crafted Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 28
   },
   {
@@ -27290,6 +28545,7 @@
    "group": "Crafted Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 4
   },
   {
@@ -27299,6 +28555,7 @@
    "group": "Crafted Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 12
   },
   {
@@ -27308,6 +28565,7 @@
    "group": "Crafted Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 5
   },
   {
@@ -27317,6 +28575,7 @@
    "group": "Crafted Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 5
   },
   {
@@ -27326,6 +28585,7 @@
    "group": "Crafted Items",
    "recipes": [],
    "crops": [],
+   "fish": [],
    "otherCount": 4
   }
  ]

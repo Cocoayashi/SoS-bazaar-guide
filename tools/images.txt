@@ -358,6 +358,7 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/6807/olive.png	c-olive.pn
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/6810/orange.png	c-orange.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/6813/peach.png	c-peach.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/6816/red-grapes.png	c-red-grapes.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8128/amur-minnow.png	i-amur-minnow.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8529/apple-tea-tin.png	i-apple-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8547/autumn-blend-tea-tin.png	i-autumn-blend-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8495/banana-tea-tin.png	i-banana-tea-tin.png
@@ -366,6 +367,7 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/8122/basa.png	i-basa.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8116/bighead-carp.png	i-bighead-carp.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8113/bitterling.png	i-bitterling.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8110/black-bass.png	i-black-bass.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8107/black-carp.png	i-black-carp.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8626/black-tea-tin.png	i-black-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8498/blueberry-tea-tin.png	i-blueberry-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8104/bluegill.png	i-bluegill.png
@@ -379,6 +381,7 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/7125/buffalo-milk.png	i-b
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7125/buffalo-milk-plus.png	i-buffalo-milk-plus.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8707/butter.png	i-butter.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8710/butter-plus.png	i-butter-plus.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8095/catfish.png	i-catfish.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8349/chamomile.png	i-chamomile.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8535/chamomile-tea-tin.png	i-chamomile-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8092/char.png	i-char.png
@@ -392,6 +395,9 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/8650/coffee-pack.png	i-co
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7893/common-mushroom.png	i-common-mushroom.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8086/crucian-carp.png	i-crucian-carp.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/11594/curry-powder.png	i-curry-powder.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8083/dace.png	i-dace.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8080/dark-chub.png	i-dark-chub.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8077/dark-sleeper.png	i-dark-sleeper.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8074/eel.png	i-eel.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7116/egg.png	i-egg.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7116/egg-plus.png	i-egg-plus.png
@@ -399,6 +405,7 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/8734/fruit-yogurt.png	i-f
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8550/golden-blend-tea-tin.png	i-golden-blend-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8065/goldfish.png	i-goldfish.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8613/grape-oil.png	i-grape-oil.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8071/grass-carp.png	i-grass-carp.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8068/grayling.png	i-grayling.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8526/green-grape-tea-tin.png	i-green-grape-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8472/green-tea-tin.png	i-green-tea-tin.png
@@ -412,9 +419,11 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/8062/icefish.png	i-icefis
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7172/invigorating-honey.png	i-invigorating-honey.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7163/invigorating-honeycomb.png	i-invigorating-honeycomb.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8059/killifish.png	i-killifish.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8131/koi.png	i-koi.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8346/lavender.png	i-lavender.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8538/lavender-tea-tin.png	i-lavender-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8510/lemon-tea-tin.png	i-lemon-tea-tin.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8134/loach.png	i-loach.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8513/mango-tea-tin.png	i-mango-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8140/marbled-eel.png	i-marbled-eel.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8137/masu-trout.png	i-masu-trout.png
@@ -435,13 +444,16 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/7986/monarch-mushroom.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7885/morel-mushroom.png	i-morel-mushroom.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8143/mugitsuku.png	i-mugitsuku.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8146/nile-perch.png	i-nile-perch.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8149/northern-pike.png	i-northern-pike.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8601/nut-oil.png	i-nut-oil.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/11597/oil.png	i-oil.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8607/olive-oil.png	i-olive-oil.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8486/olive-tea-tin.png	i-olive-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8489/oolong-tea-tin.png	i-oolong-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8520/orange-tea-tin.png	i-orange-tea-tin.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8152/pale-chub.png	i-pale-chub.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8501/peach-tea-tin.png	i-peach-tea-tin.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8155/peacock-bass.png	i-peacock-bass.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8689/pepper.png	i-pepper.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/11600/peppercorn.png	i-peppercorn.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8492/pineapple-tea-tin.png	i-pineapple-tea-tin.png
@@ -458,10 +470,12 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/7166/royal-honey.png	i-ro
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7157/royal-honeycomb.png	i-royal-honeycomb.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8170/salmon.png	i-salmon.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8683/salt.png	i-salt.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8167/sculpin.png	i-sculpin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/11610/seaweed.png	i-seaweed.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8475/sencha-tea-tin.png	i-sencha-tea-tin.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7877/shiitake-mushroom.png	i-shiitake-mushroom.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7880/shimeji-mushroom.png	i-shimeji-mushroom.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8164/shining-fish.png	i-shining-fish.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7134/silkie-egg.png	i-silkie-egg.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/7134/silkie-egg-plus.png	i-silkie-egg-plus.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8161/silver-carp.png	i-silver-carp.png
@@ -482,6 +496,7 @@ https://i.stratswiki.com/assets/media/sos-grand-bazaar/11606/urchin.png	i-urchin
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8559/vinegar.png	i-vinegar.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8317/walnut.png	i-walnut.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8504/watermelon-tea-tin.png	i-watermelon-tea-tin.png
+https://i.stratswiki.com/assets/media/sos-grand-bazaar/8191/wels-catfish.png	i-wels-catfish.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8616/wheat-flour.png	i-wheat-flour.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8641/white-breadcrumbs.png	i-white-breadcrumbs.png
 https://i.stratswiki.com/assets/media/sos-grand-bazaar/8194/willow-shiner.png	i-willow-shiner.png
