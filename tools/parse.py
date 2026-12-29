@@ -209,7 +209,9 @@ def parse_ingredient(page: str, iid: str, items: dict, problems: list):
         if k in f:
             v = text(f[k])
             if k == "Weather":
-                v = ", ".join(re.findall(r"[A-Z][a-z]+", re.sub(r"<[^>]+>", " ", f[k]))) or v
+                # the wiki shows every weather icon and greys out ("inactive") the ones that don't apply
+                active = re.findall(r'<span class="iconbox-item(?! inactive)[^"]*">.*?<span class="label">(.*?)</span>', f[k], S)
+                v = ", ".join(text(a) for a in active) if active else v
             if v and v not in ("—", "-", "N/A"):
                 facts.append([k, v])
     # windmill inputs: the "Required Ingredients" slots in the info box

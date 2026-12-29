@@ -97,6 +97,12 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - **Raw inputs are included too:** Buckwheat, Sugarcane, Peppercorn, Rock Salt and the four Honeycombs.
 - **Dishes that are ingredients** (Cooked Rice, Pasta and so on) show "Used in other recipes" on their recipe page.
 
+- **Fish tracking:** a new Fish tab covering all 45 fish (17 small, 13 medium, 7 large, 8 Guardians; bait and junk left out).
+  - Fish tab: a "Caught x of 45" progress bar, Check-off mode, search, and filters for season, spot, weather, size and caught status. Sort by name, price or rarity.
+  - Fish page: "Mark as caught", season tags, trends, how to catch it (season, time, the weather it appears in, rarity, rod, spots) and prices.
+  - The 8 fish trends now list their fish, and the Trends screen shows trending fish.
+  - Caught fish are included in the backup code.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 

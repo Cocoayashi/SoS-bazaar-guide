@@ -46,6 +46,7 @@ const state = Object.assign({
   fishSeason: "All",
   fishSpot: "",
   fishSize: "",
+  fishWeather: "",
   fishStatus: "",      // "" | "todo" | "done"
   fishSort: "name",
   showIng: false,      // show ingredients in recipe rows
@@ -284,19 +285,20 @@ const screens = {};
 
 screens.trends = () => {
   const list = trendsForSeason(state.season);
-  const hasItems = t => t.recipes.length + t.crops.length > 0;
+  const hasItems = t => t.recipes.length + t.crops.length + (t.fish || []).length > 0;
   const seasonal = list.filter(t => t.season !== "Any");
   const anyGroups = {};
   for (const t of list.filter(t => t.season === "Any" && hasItems(t))) (anyGroups[t.group || "Other"] ||= []).push(t);
   const empties = list.filter(t => t.season === "Any" && !hasItems(t));
   const chip = t => {
     const on = state.active.includes(t.id);
-    const n = t.recipes.length + t.crops.length;
+    const n = t.recipes.length + t.crops.length + (t.fish || []).length;
     return `<button class="chip trend${on ? " on" : ""}${n ? "" : " dim"}" data-trend="${t.id}">${on ? ICON.flame + " " : ""}${esc(t.name)}${n ? ` <span class="n">${n}</span>` : ""}</button>`;
   };
 
   const hotRecipes = D.recipes.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
   const hotCrops = D.crops.filter(c => isHot(c) && (state.showRare || c.kind !== "rare")).sort((a, b) => b.basePrice - a.basePrice);
+  const hotFish = FISH.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
   const n = state.active.length;
   // favorites, trending ones first, then by price
   const favs = D.recipes.filter(isFav).sort((a, b) => (isHot(b) - isHot(a)) || b.basePrice - a.basePrice);
@@ -313,9 +315,9 @@ screens.trends = () => {
         <div class="picker-label"><span class="dot s-${state.season}"></span>${state.season} only</div>
         <div class="chips wrap">${seasonal.map(chip).join("")}</div>
         ${Object.entries(anyGroups).map(([g, ts]) => `<div class="picker-label"><span class="dot s-Any"></span>${esc(g)}</div><div class="chips wrap">${ts.map(chip).join("")}</div>`).join("")}
-        <details class="others"${empties.some(t => state.active.includes(t.id)) ? " open" : ""}><summary>Other trends: no recipes or crops (${empties.length})</summary>
+        <details class="others"${empties.some(t => state.active.includes(t.id)) ? " open" : ""}><summary>Other trends: no recipes, crops or fish (${empties.length})</summary>
           <div class="chips wrap" style="margin-top:.4rem">${empties.map(chip).join("")}</div></details>
-        <p class="hint" style="margin:.8rem 0 0">The number shows how many recipes and crops are in each trend.</p>
+        <p class="hint" style="margin:.8rem 0 0">The number shows how many recipes, crops and fish are in each trend.</p>
       </div>`;
 
   return {
@@ -334,10 +336,11 @@ screens.trends = () => {
         ${pagedList("hotR", hotRecipes, recipeRow, "None of the active trends include recipes.")}
         <div class="section-title">Trending crops <span class="count">${hotCrops.length}</span></div>
         ${pagedList("hotC", hotCrops, cropRow, "None of the active trends include crops.")}
+        ${hotFish.length ? `<div class="section-title">Trending fish <span class="count">${hotFish.length}</span></div>${pagedList("hotF", hotFish, fishRow)}` : ""}
       ` : `<div class="empty"><div class="big">🔥</div>Pick this month's trends to see what sells best.</div>`}
       </div></div>
       <div class="section-title">All trends</div>
-      <div class="list">${D.trends.map(t => `<a class="row" href="#/trend/${t.id}"><div class="row-main"><div class="row-title"><span class="dot s-${t.season}" style="display:inline-block;margin-right:.45rem"></span>${esc(t.name)}</div><div class="row-sub">${seasonLabel(t.season)} · ${t.recipes.length} recipes · ${t.crops.length} crops</div></div></a>`).join("")}</div>
+      <div class="list">${D.trends.map(t => `<a class="row" href="#/trend/${t.id}"><div class="row-main"><div class="row-title"><span class="dot s-${t.season}" style="display:inline-block;margin-right:.45rem"></span>${esc(t.name)}</div><div class="row-sub">${[seasonLabel(t.season), t.recipes.length && `${t.recipes.length} recipes`, t.crops.length && `${t.crops.length} crops`, t.fish?.length && `${t.fish.length} fish`, !(t.recipes.length + t.crops.length + (t.fish?.length || 0)) && "nothing in this app"].filter(Boolean).join(" · ")}</div></div></a>`).join("")}</div>
       ${foot()}`,
     bind(main) {
       main.querySelectorAll("[data-season]").forEach(b => b.onclick = () => {
@@ -454,13 +457,99 @@ screens.recipes = () => ({
   },
 });
 
-const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs) });
+function fishProgress() {
+  const done = FISH.filter(isCaught).length, total = FISH.length;
+  const pct = Math.round(done / total * 100);
+  return `<div class="card progress fishy">
+      <div class="counter"><span>Caught <b>${done}</b> of ${total} fish</span><span class="pct">${pct}%</span></div>
+      <div class="bar"><div style="width:${pct}%"></div></div>
+      <div class="progress-actions">
+        <button class="chip${ui.quickFish ? " on" : ""}" id="quick">${ICON.check} ${ui.quickFish ? "Check-off mode on: tap rows to tick" : "Check-off mode"}</button>
+        <a class="link-btn" href="#/backup">Back up</a>
+      </div>
+    </div>`;
+}
+
+screens.fish = () => ({
+  title: "Fish",
+  html: `
+    <div id="progress">${fishProgress()}</div>
+    <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search fish or fishing spots" value="${esc(ui.fishQuery)}" autocomplete="off"></div>
+    <div class="seg">${["All", ...SEASONS].map(s => `<button data-season="${s}" class="${s === state.fishSeason ? "on" : ""}">${s}</button>`).join("")}</div>
+    <div class="toolbar">
+      <div class="select"><select id="spot" aria-label="Fishing spot">
+        <option value="">Any spot</option>
+        ${SPOTS.map(s => `<option${state.fishSpot === s ? " selected" : ""}>${esc(s)}</option>`).join("")}
+      </select></div>
+      <div class="select"><select id="weather" aria-label="Weather">
+        <option value="">Any weather</option>
+        ${["Sunny", "Cloudy", "Rainy", "Stormy", "Snowy", "Hurricane", "Blizzard"].map(w => `<option${state.fishWeather === w ? " selected" : ""}>${w}</option>`).join("")}
+      </select></div>
+      <div class="select"><select id="size" aria-label="Size">
+        <option value="">Any size</option>
+        ${FISH_SIZES.map(s => `<option${state.fishSize === s ? " selected" : ""}>${esc(s)}</option>`).join("")}
+      </select></div>
+      <div class="select"><select id="status" aria-label="Caught">
+        <option value="">Caught or not</option>
+        <option value="todo"${state.fishStatus === "todo" ? " selected" : ""}>Not caught yet</option>
+        <option value="done"${state.fishStatus === "done" ? " selected" : ""}>Caught</option>
+      </select></div>
+      <div class="select"><select id="sort" aria-label="Sort">
+        <option value="name"${state.fishSort === "name" ? " selected" : ""}>Name A–Z</option>
+        <option value="price"${state.fishSort === "price" ? " selected" : ""}>Highest price</option>
+        <option value="rarity"${state.fishSort === "rarity" ? " selected" : ""}>Rarest first</option>
+      </select></div>
+      ${starSelect("star", state.star)}
+    </div>
+    <div id="results"></div>
+    ${foot()}`,
+  bind(main) {
+    const RARITY = { "Very Common": 0, "Common": 1, "Uncommon": 2, "Rare": 3 };
+    const update = () => {
+      const q = norm(ui.fishQuery.trim());
+      const list = FISH.filter(f =>
+        (state.fishSeason === "All" || (f.seasons || []).includes(state.fishSeason)) &&
+        (!state.fishSpot || (f.spots || []).includes(state.fishSpot)) &&
+        (!state.fishSize || fact(f, "Category") === state.fishSize) &&
+        (!state.fishWeather || (fact(f, "Weather") || "").split(", ").includes(state.fishWeather)) &&
+        (!state.fishStatus || (state.fishStatus === "done") === isCaught(f)) &&
+        (!q || q.split(/\s+/).every(w => f._search.includes(w))));
+      if (state.fishSort === "price") list.sort((a, b) => b.basePrice - a.basePrice);
+      else if (state.fishSort === "rarity") list.sort((a, b) => (RARITY[fact(b, "Rarity")] ?? 9) - (RARITY[fact(a, "Rarity")] ?? 9) || a.name.localeCompare(b.name));
+      else list.sort((a, b) => a.name.localeCompare(b.name));
+      $("#results", main).innerHTML = `<div class="section-title">${list.length} fish</div>` +
+        pagedList("fish", list, fishRow, "No fish match. Try a different search or filter.");
+      bindMore(main, update);
+    };
+    const refresh = () => { $("#progress", main).innerHTML = fishProgress(); $("#quick", main).onclick = toggleQuick; update(); };
+    const toggleQuick = () => { ui.quickFish = !ui.quickFish; refresh(); };
+    $("#quick", main).onclick = toggleQuick;
+    $("#q", main).oninput = e => { ui.fishQuery = e.target.value; update(); };
+    main.querySelectorAll("[data-season]").forEach(b => b.onclick = () => {
+      state.fishSeason = b.dataset.season; save();
+      main.querySelectorAll("[data-season]").forEach(x => x.classList.toggle("on", x === b));
+      update();
+    });
+    for (const [sel, key] of [["#spot", "fishSpot"], ["#weather", "fishWeather"], ["#size", "fishSize"], ["#status", "fishStatus"], ["#sort", "fishSort"], ["#star", "star"]])
+      $(sel, main).onchange = e => { state[key] = e.target.value; save(); update(); };
+    $("#results", main).addEventListener("click", e => {
+      const row = e.target.closest("[data-fish]");
+      if (!ui.quickFish || !row) return;
+      e.preventDefault();
+      setCaught(row.dataset.fish, !state.caught[row.dataset.fish]);
+      const y = scrollY; refresh(); scrollTo(0, y);
+    });
+    update();
+  },
+});
+
+const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught) });
 
 screens.backup = () => ({
   title: "Back up progress",
   back: true,
   html: `
-    <p class="hint">Your cooked recipes, favorites and settings are saved on this device only. To keep a copy or move them to another device (for example from your iPhone to your iPad), copy the code below and paste it into <b>Restore</b> on the other device.</p>
+    <p class="hint">Your cooked recipes, favorites, caught fish and settings are saved on this device only. To keep a copy or move them to another device (for example from your iPhone to your iPad), copy the code below and paste it into <b>Restore</b> on the other device.</p>
     <div class="card">
       <div class="field"><label for="code">Your backup code</label>
         <textarea id="code" class="code" readonly>${esc(backupCode())}</textarea></div>
@@ -482,10 +571,12 @@ screens.backup = () => ({
         const data = JSON.parse($("#paste", main).value);
         const cooked = (data.cooked || []).filter(id => R.has(id));
         const favs = (data.favs || []).filter(id => R.has(id));
-        if (!cooked.length && !favs.length) throw new Error("empty");
+        const caught = (data.caught || []).filter(id => I.get(id)?.isFish);
+        if (!cooked.length && !favs.length && !caught.length) throw new Error("empty");
         cooked.forEach(id => setCooked(id, true));
         favs.forEach(id => setFav(id, true));
-        $("#restored", main).textContent = `Restored ${cooked.length} cooked and ${favs.length} favorite recipes.`;
+        caught.forEach(id => setCaught(id, true));
+        $("#restored", main).textContent = `Restored ${cooked.length} cooked, ${favs.length} favorite recipes and ${caught.length} caught fish.`;
         $("#code", main).value = backupCode();
       } catch { $("#restored", main).textContent = "That code doesn't look right."; }
     };
@@ -645,9 +736,11 @@ screens.item = id => {
       <div class="hero">
         <div class="pic">${it.img ? `<img src="img/${esc(it.img)}" alt="">` : ""}</div>
         <h2>${esc(it.name)}</h2>
-        <div class="pills"><span class="pill">${esc(category || "Ingredient")}</span></div>
+        <div class="pills"><span class="pill">${esc(category || "Ingredient")}</span>${(it.isFish ? it.seasons || [] : []).map(s => `<span class="pill season s-${s}">${s}</span>`).join("")}${isHot(it) ? `<span class="pill hot">${ICON.flame} Trending now</span>` : ""}</div>
         ${it.basePrice ? `<div class="base">${it.noQuality ? "Sells for" : "Base price"} <b>${fmt(it.basePrice)} G</b>${it.noQuality ? " (no star quality)" : " at ★0.5"}</div>` : ""}
+        ${it.isFish ? `<div class="hero-actions"><button class="cook-btn caught${isCaught(it) ? " on" : ""}" id="caught">${ICON.check} ${isCaught(it) ? "Caught" : "Mark as caught"}</button></div>` : ""}
       </div>
+      ${it.trends?.length ? `<div class="section-title">Trends</div><div class="chips wrap" style="margin-bottom:.3rem">${it.trends.map(t => trendChip(T.get(t))).join("")}</div>` : ""}
       <div class="cols wide-left"><div class="col">
       <div class="section-title">How to get it</div>
       <div class="card how">
@@ -662,12 +755,15 @@ screens.item = id => {
         <div class="card"><div class="chips wrap">${it.madeFrom.map(m => `${ingChip(m.crop)}<span class="or">${esc(m.windmill)}</span>`).join("")}</div></div>` : ""}
       ${makes.length ? `<div class="section-title">Used to make</div><div class="card"><div class="chips wrap">${makes.map(ingChip).join("")}</div></div>` : ""}
       ${BASE.has(id) ? `<p class="hint" style="text-align:center">Upgraded version of ${ingChip(BASE.get(id))}</p>` : ""}
-      ${hasPrices ? `<div class="section-title">Sell price by quality</div><div class="card">${priceTable(it.basePrice, { trends: [] })}</div>` : ""}
+      ${hasPrices ? `<div class="section-title">Sell price by quality</div><div class="card">${priceTable(it.basePrice, it)}</div>` : ""}
       </div><div class="col">
-      ${makes.length && !it.usedIn.length && !it.usedInOptional.length ? "" : usageSections(id)}
+      ${(makes.length || it.isFish) && !it.usedIn.length && !it.usedInOptional.length ? "" : usageSections(id)}
       </div></div>
       ${foot()}`,
-    bind: main => bindMore(main, () => render(true)),
+    bind(main) {
+      bindMore(main, () => render(true));
+      $("#caught", main)?.addEventListener("click", () => { setCaught(id, !isCaught(it)); render(true); });
+    },
   };
 };
 
@@ -678,6 +774,7 @@ screens.trend = id => {
   const canPick = t.season === "Any" || t.season === state.season;
   const recipes = t.recipes.map(x => R.get(x)).sort((a, b) => b.basePrice - a.basePrice);
   const crops = t.crops.map(x => C.get(x)).sort((a, b) => b.basePrice - a.basePrice);
+  const fish = (t.fish || []).map(x => I.get(x)).filter(Boolean).sort((a, b) => b.basePrice - a.basePrice);
   return {
     title: t.name,
     back: true,
@@ -692,7 +789,8 @@ screens.trend = id => {
       <div class="toolbar">${starSelect("star", state.star)}</div>
       ${recipes.length ? `<div class="section-title">Recipes <span class="count">${recipes.length}</span></div>${pagedList("tr-" + id, recipes, recipeRow)}` : ""}
       ${crops.length ? `<div class="section-title">Crops <span class="count">${crops.length}</span></div>${pagedList("tc-" + id, crops, cropRow)}` : ""}
-      ${t.otherCount ? `<p class="hint" style="text-align:center;margin-top:1rem">Plus ${t.otherCount} other item${t.otherCount === 1 ? "" : "s"} (fish, bugs, goods and so on) that aren't in this app.</p>` : ""}
+      ${fish.length ? `<div class="section-title">Fish <span class="count">${fish.length}</span></div>${pagedList("tf-" + id, fish, fishRow)}` : ""}
+      ${t.otherCount ? `<p class="hint" style="text-align:center;margin-top:1rem">Plus ${t.otherCount} other item${t.otherCount === 1 ? "" : "s"} (bugs, goods and so on) that aren't in this app.</p>` : ""}
       ${foot()}`,
     bind(main) {
       $("#toggle", main)?.addEventListener("click", () => {
@@ -764,7 +862,7 @@ function bindMore(main, rerender) {
 }
 
 /* ---------- router ---------- */
-const TABS = [["trends", "Trends"], ["recipes", "Recipes"], ["crops", "Crops"], ["calc", "Calculator"]];
+const TABS = [["trends", "Trends"], ["recipes", "Recipes"], ["crops", "Crops"], ["fish", "Fish"], ["calc", "Calculator"]];
 const scrollMemory = {};
 let currentHash = "";
 
@@ -772,7 +870,8 @@ function render(keepScroll = false) {
   const hash = location.hash || "#/trends";
   const [, name = "trends", arg] = hash.split("/");
   const screen = screens[name] ? screens[name](decodeURIComponent(arg || "")) : notFound();
-  const tab = { recipe: "recipes", crop: "crops", item: "crops", trend: "trends", credits: null }[name] ?? name;
+  const tab = name === "item" && I.get(decodeURIComponent(arg || ""))?.isFish ? "fish"
+    : { recipe: "recipes", crop: "crops", item: "crops", trend: "trends", credits: null, backup: null }[name] ?? name;
 
   if (!keepScroll && currentHash) scrollMemory[currentHash] = scrollY;
   const y = keepScroll ? scrollY : (scrollMemory[hash] || 0);

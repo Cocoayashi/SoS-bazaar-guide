@@ -304,6 +304,14 @@ textarea.code {
   background: var(--card-2); font: .8rem ui-monospace, Menlo, monospace; resize: vertical; word-break: break-all;
 }
 
+/* ----- fish ----- */
+.tick.caught { background: var(--winter); }
+.cook-btn.caught { border-color: var(--winter); color: var(--winter); }
+.cook-btn.caught.on { background: var(--winter); color: #fff; }
+.progress.fishy .pct { color: var(--winter); }
+.progress.fishy .bar div { background: linear-gradient(90deg, var(--winter), #79b8e8); }
+.progress.fishy .progress-actions .chip.on { background: var(--winter); border-color: var(--winter); }
+
 /* ----- favorites ----- */
 .hero-actions { display: flex; gap: .6rem; align-items: center; justify-content: center; margin-top: .8rem; }
 .hero-actions .cook-btn { margin-top: 0; }
