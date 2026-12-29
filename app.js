@@ -23,6 +23,8 @@ const ICON = {
   heartOutline: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   fish: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12c2.5-4 6-6 10-6 4.5 0 7.5 3 8.5 6-1 3-4 6-8.5 6-4 0-7.5-2-10-6z"/><path d="M2.5 12L1 8.5M2.5 12L1 15.5"/><circle cx="16.5" cy="10.8" r="1" fill="currentColor"/></svg>',
+  share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
+  upload: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7.5 10.5L12 15l4.5-4.5"/><path d="M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg>',
   ings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor"/></svg>',
   calc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 15.5h.01M12 15.5h.01M15 15.5h.01"/></svg>',
 };
@@ -545,11 +547,39 @@ screens.fish = () => ({
 
 const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught) });
 
+/** Merge a backup (code text or file contents) into this device. Returns a message. */
+function restoreBackup(textIn) {
+  const data = JSON.parse(textIn);
+  const cooked = (data.cooked || []).filter(id => R.has(id));
+  const favs = (data.favs || []).filter(id => R.has(id));
+  const caught = (data.caught || []).filter(id => I.get(id)?.isFish);
+  if (!cooked.length && !favs.length && !caught.length) throw new Error("empty");
+  cooked.forEach(id => setCooked(id, true));
+  favs.forEach(id => setFav(id, true));
+  caught.forEach(id => setCaught(id, true));
+  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes and ${caught.length} caught fish.`;
+}
+
+function backupFile() {
+  const day = new Date().toISOString().slice(0, 10);
+  return new File([backupCode()], `grand-bazaar-backup-${day}.json`, { type: "application/json" });
+}
+
 screens.backup = () => ({
   title: "Back up progress",
   back: true,
   html: `
-    <p class="hint">Your cooked recipes, favorites, caught fish and settings are saved on this device only. To keep a copy or move them to another device (for example from your iPhone to your iPad), copy the code below and paste it into <b>Restore</b> on the other device.</p>
+    <p class="hint">Your cooked recipes, favorites and caught fish are saved on this device only. To move them to another device (for example from your iPhone to your iPad), share a backup file and restore it on the other device. Restoring only <b>adds</b> ticks; it never removes any.</p>
+    <div class="section-title">Easiest: backup file</div>
+    <div class="card">
+      <p class="hint" style="margin:0 0 .8rem"><b>On this device:</b> tap Share and choose AirDrop (to your other device) or Save to Files.<br><b>On the other device:</b> open Back up here, tap Restore from file and pick it.</p>
+      <div class="btn-row">
+        <button class="chip on" id="share">${ICON.share} Share backup file</button>
+        <label class="chip file-btn">${ICON.upload} Restore from file<input type="file" id="file" accept=".json,application/json,text/plain"></label>
+      </div>
+      <div class="hint" id="file-msg" style="margin:.7rem 0 0"></div>
+    </div>
+    <div class="section-title">Or: copy and paste a code</div>
     <div class="card">
       <div class="field"><label for="code">Your backup code</label>
         <textarea id="code" class="code" readonly>${esc(backupCode())}</textarea></div>
@@ -558,27 +588,42 @@ screens.backup = () => ({
     <div class="card">
       <div class="field"><label for="paste">Restore from a code</label>
         <textarea id="paste" class="code" placeholder="Paste a backup code here"></textarea></div>
-      <button class="chip" id="restore">Restore (adds to what's already ticked)</button> <span class="hint" id="restored"></span>
+      <button class="chip" id="restore">Restore</button> <span class="hint" id="restored"></span>
     </div>`,
   bind(main) {
+    const done = (el, msg) => { $(el, main).textContent = msg; $("#code", main).value = backupCode(); };
+    $("#share", main).onclick = async () => {
+      const file = backupFile();
+      try {
+        if (navigator.canShare?.({ files: [file] })) {
+          await navigator.share({ files: [file], title: "Grand Bazaar Guide backup" });
+          $("#file-msg", main).textContent = "Shared.";
+        } else {
+          // no share sheet (e.g. a desktop browser): download the file instead
+          const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(file), download: file.name });
+          document.body.append(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+          $("#file-msg", main).textContent = `Saved ${file.name}.`;
+        }
+      } catch (e) {
+        if (e.name !== "AbortError") $("#file-msg", main).textContent = "Couldn't share the file. Try the copy-and-paste code below.";
+      }
+    };
+    $("#file", main).onchange = async e => {
+      const f = e.target.files[0];
+      if (!f) return;
+      try { done("#file-msg", restoreBackup(await f.text())); }
+      catch { $("#file-msg", main).textContent = "That file isn't a Grand Bazaar Guide backup."; }
+      e.target.value = "";
+    };
     $("#copy", main).onclick = async () => {
       const t = $("#code", main);
       try { await navigator.clipboard.writeText(t.value); } catch { t.select(); document.execCommand("copy"); }
       $("#copied", main).textContent = "Copied!";
     };
     $("#restore", main).onclick = () => {
-      try {
-        const data = JSON.parse($("#paste", main).value);
-        const cooked = (data.cooked || []).filter(id => R.has(id));
-        const favs = (data.favs || []).filter(id => R.has(id));
-        const caught = (data.caught || []).filter(id => I.get(id)?.isFish);
-        if (!cooked.length && !favs.length && !caught.length) throw new Error("empty");
-        cooked.forEach(id => setCooked(id, true));
-        favs.forEach(id => setFav(id, true));
-        caught.forEach(id => setCaught(id, true));
-        $("#restored", main).textContent = `Restored ${cooked.length} cooked, ${favs.length} favorite recipes and ${caught.length} caught fish.`;
-        $("#code", main).value = backupCode();
-      } catch { $("#restored", main).textContent = "That code doesn't look right."; }
+      try { done("#restored", restoreBackup($("#paste", main).value)); }
+      catch { $("#restored", main).textContent = "That code doesn't look right."; }
     };
   },
 });

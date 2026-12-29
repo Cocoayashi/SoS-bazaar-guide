@@ -103,6 +103,8 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
   - The 8 fish trends now list their fish, and the Trends screen shows trending fish.
   - Caught fish are included in the backup code.
 
+- **Backup file:** the Back up page has "Share backup file" (iOS share sheet: AirDrop, Save to Files and so on; downloads on desktop) and "Restore from file". Restoring merges and never removes ticks. Copy and paste of the code is still there as a fallback.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 
