@@ -3,6 +3,7 @@
 Usage: py -3.13 -I fetch.py <cache_dir> <url> [<url> ...]
        py -3.13 -I fetch.py <cache_dir> --list <file_with_urls>
        py -3.13 -I fetch.py <cache_dir> --detail   (detail pages linked from cached list pages)
+       py -3.13 -I fetch.py <cache_dir> --ingredients <data.json>   (ingredient pages named in data.json)
        py -3.13 -I fetch.py <image_dir> --images <images.txt>
 Files already downloaded are skipped.
 """
@@ -77,6 +78,15 @@ if __name__ == "__main__":
                 page = p.read_text(encoding="utf-8", errors="replace")
                 urls.update(re.findall(rf"https://stratswiki\.com/sos-gb/items/{sec}/[a-z0-9-]+/", page))
         failed = fetch_all(cache, sorted(urls))
+        print(f"done, {len(failed)} failed")
+        sys.exit()
+    if args and args[0] == "--ingredients":
+        # every non-recipe ingredient page named in data.json (run parse.py first, then again after)
+        import json
+        data = json.loads(Path(args[1]).read_text(encoding="utf-8"))
+        urls = [f"https://stratswiki.com/sos-gb/items/{i['section']}/{i['id']}/"
+                for i in data["ingredients"] if i["section"] != "recipes"]
+        failed = fetch_all(cache, urls)
         print(f"done, {len(failed)} failed")
         sys.exit()
     if args and args[0] == "--list":

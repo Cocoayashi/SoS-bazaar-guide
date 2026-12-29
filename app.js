@@ -19,6 +19,10 @@ const ICON = {
   trends: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.5c1 3.5-1.6 5.3-3 7.4C7.6 12 7 13.4 7 15c0 3.4 2.2 6 5 6s5-2.4 5-5.8c0-2-.9-3.6-1.9-4.8-.3 1.3-1 2.3-2.1 2.8.5-3.6-.2-8-1-10.7z"/></svg>',
   recipes: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M8 7c0-1.5 1-1.5 1-3M12 7c0-1.5 1-1.5 1-3M16 7c0-1.5 1-1.5 1-3"/></svg>',
   crops: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 3 2.5 5.5 7 5.5z"/></svg>',
+  heart: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>',
+  heartOutline: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.6 1.2 5 3 1.4-1.8 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  ings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor"/></svg>',
   calc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 15.5h.01M12 15.5h.01M15 15.5h.01"/></svg>',
 };
 
@@ -35,14 +39,49 @@ const state = Object.assign({
   calcBase: "",
   calcStar: "5",
   calcTrend: false,
+  cooked: {},          // recipe id -> true
+  favs: {},            // recipe id -> true
+  showIng: false,      // show ingredients in recipe rows
+  recipeStatus: "",    // "" | "todo" | "done"
+  recipeOrigin: "",    // origin tag
 }, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
 const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
 
-const ui = { recipeQuery: "", cropQuery: "", shown: {}, editTrends: false };
+const ui = { recipeQuery: "", cropQuery: "", shown: {}, editTrends: false, quickCheck: false };
+
+const isCooked = r => !!state.cooked[r.id];
+const isFav = r => !!state.favs[r.id];
+function setFav(id, on) {
+  if (on) state.favs[id] = true; else delete state.favs[id];
+  save();
+}
+function setCooked(id, on) {
+  if (on) state.cooked[id] = true; else delete state.cooked[id];
+  save();
+}
+
+/** Where a recipe comes from, as short tags, from the wiki's "Where to Learn" text. */
+function originTags(learn) {
+  const tags = new Set();
+  for (const part of (learn || "").split(/\s*\d+\.\s+/).filter(Boolean)) {
+    const shop = part.match(/Purchase from (.+?)(?:\s*\(|$)/);
+    if (shop) tags.add(shop[1].replace(/^Cafe /, "Café ").trim());
+    else if (/request/i.test(part)) tags.add("Villager request");
+    else if (/bookshel/i.test(part)) tags.add("Bookshelf");
+    else if (/Happy Shoppe/i.test(part)) tags.add("Happy Shoppe");
+    else if (/from the start/i.test(part)) tags.add("From the start");
+    else if (/letter|mail/i.test(part)) tags.add("Letter");
+    else if (/festival|cook-off/i.test(part)) tags.add("Festival");
+    else if (/gift/i.test(part)) tags.add("Gift");
+    else tags.add("Other");
+  }
+  return [...tags];
+}
 
 /* ---------- data ---------- */
-let D, STARS, R, C, I, T;
+let D, STARS, R, C, I, T, ORIGINS;
 const BASE = new Map(); // upgraded item -> its normal version
+const MAKES = new Map(); // raw input -> ingredients made from it
 
 /**
  * How recipes use an item, split by how strictly they need it:
@@ -107,8 +146,14 @@ function index(data) {
     const it = p.id && I.get(p.id);
     if (it) (it.madeFrom ||= []).push({ crop: c.id, windmill: p.windmill });
   }
+  // raw inputs -> what they're made into (Buckwheat -> Buckwheat Flour)
+  for (const it of D.ingredients) for (const s of it.inputs || []) for (const o of s.options) {
+    if (!MAKES.has(o)) MAKES.set(o, []);
+    if (!MAKES.get(o).includes(it.id)) MAKES.get(o).push(it.id);
+  }
   // search text for recipes
   for (const r of D.recipes) {
+    r.origins = originTags(r.learn);
     const ings = r.slots.flatMap(s => s.options).concat(r.optional).map(nameOf);
     r._search = norm([r.name, r.category, ...ings, ...r.trends.map(t => T.get(t)?.name || "")].join(" "));
   }
@@ -118,6 +163,8 @@ function index(data) {
   for (const id of [...C.keys(), ...I.keys()]) if (id.endsWith("-plus") && (C.has(id.slice(0, -5)) || I.has(id.slice(0, -5)))) BASE.set(id, id.slice(0, -5));
   // drop saved trend ids that no longer exist
   state.active = state.active.filter(id => T.has(id));
+  ORIGINS = [...new Set(D.recipes.flatMap(r => r.origins))].sort((a, b) =>
+    D.recipes.filter(r => r.origins.includes(b)).length - D.recipes.filter(r => r.origins.includes(a)).length);
 }
 
 const nameOf = id => (C.get(id) || I.get(id) || R.get(id) || { name: id }).name;
@@ -139,11 +186,22 @@ function starSelect(id, value) {
     `<option value="${s}"${s === value ? " selected" : ""}>Price at ★${s}</option>`).join("")}</select></div>`;
 }
 
+/** compact ingredient line: one item per slot, "+n" when the slot takes others too */
+function ingLine(r) {
+  return `<div class="row-ings">${r.slots.map(s => {
+    // show the normal item (not a rare/"+" upgrade) and count the real alternatives
+    const first = s.options.find(o => !BASE.has(o)) || s.options[0];
+    const others = s.options.filter(o => o !== first && BASE.get(o) !== first && !s.options.includes(BASE.get(o))).length;
+    return `<span class="ing-mini">${imgOf(first) ? `<img src="img/${esc(imgOf(first))}" alt="" loading="lazy">` : ""}${s.qty > 1 ? s.qty + "× " : ""}${esc(nameOf(first))}${others ? `<span class="plus">+${others}</span>` : ""}</span>`;
+  }).join("")}</div>`;
+}
+
 function recipeRow(r, note) {
   const hot = isHot(r);
   const sub = [...new Set([r.category, ...r.trends.filter(t => state.active.includes(t)).map(t => T.get(t).name)]), ...(note ? [note] : [])].join(" · ");
-  return `<a class="row" href="#/recipe/${r.id}">${thumb(r.img)}
-    <div class="row-main"><div class="row-title">${esc(r.name)}</div><div class="row-sub">${hot ? ICON.flame + " " : ""}${esc(sub)}</div></div>
+  const done = isCooked(r);
+  return `<a class="row${done ? " cooked" : ""}" href="#/recipe/${r.id}" data-recipe="${r.id}"><div class="thumb">${r.img ? `<img src="img/${esc(r.img)}" alt="" loading="lazy">` : ""}${done ? `<span class="tick" title="Cooked">${ICON.check}</span>` : ""}</div>
+    <div class="row-main"><div class="row-title">${esc(r.name)}${isFav(r) ? `<span class="fav-mark" title="Favorite">${ICON.heart}</span>` : ""}</div><div class="row-sub">${hot ? ICON.flame + " " : ""}${esc(sub)}</div>${state.showIng ? ingLine(r) : ""}</div>
     <div class="row-price${hot ? " hot" : ""}">${fmt(priceAt(r.basePrice, state.star, hot))} G<small>${starLabel(state.star)}</small></div></a>`;
 }
 
@@ -213,6 +271,8 @@ screens.trends = () => {
   const hotRecipes = D.recipes.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
   const hotCrops = D.crops.filter(c => isHot(c) && (state.showRare || c.kind !== "rare")).sort((a, b) => b.basePrice - a.basePrice);
   const n = state.active.length;
+  // favorites, trending ones first, then by price
+  const favs = D.recipes.filter(isFav).sort((a, b) => (isHot(b) - isHot(a)) || b.basePrice - a.basePrice);
   const collapsed = n >= 4 && !ui.editTrends;
 
   const picker = collapsed ? `
@@ -233,16 +293,22 @@ screens.trends = () => {
 
   return {
     title: "This Month's Trends",
+    rows: true,
     html: `
+      <div class="cols wide-left"><div class="col"><div class="${collapsed ? "sticky-col" : ""}">
       <div class="seg">${SEASONS.map(s => `<button data-season="${s}" class="${s === state.season ? "on" : ""}">${s}</button>`).join("")}</div>
       ${picker}
+      </div></div><div class="col">
+      ${n || favs.length ? `<div class="toolbar">${starSelect("star", state.star)}</div>` : ""}
+      ${favs.length ? `<div class="section-title"><span>${ICON.heart.replace("<svg", '<svg class="flame" style="color:var(--hot)"')} Your favorites</span> <span class="count">${favs.length}</span></div>
+        ${pagedList("favs", favs, recipeRow)}` : ""}
       ${n ? `
-        <div class="toolbar">${starSelect("star", state.star)}</div>
         <div class="section-title">Best recipes to sell <span class="count">${hotRecipes.length}</span></div>
         ${pagedList("hotR", hotRecipes, recipeRow, "None of the active trends include recipes.")}
         <div class="section-title">Trending crops <span class="count">${hotCrops.length}</span></div>
         ${pagedList("hotC", hotCrops, cropRow, "None of the active trends include crops.")}
       ` : `<div class="empty"><div class="big">🔥</div>Pick this month's trends to see what sells best.</div>`}
+      </div></div>
       <div class="section-title">All trends</div>
       <div class="list">${D.trends.map(t => `<a class="row" href="#/trend/${t.id}"><div class="row-main"><div class="row-title"><span class="dot s-${t.season}" style="display:inline-block;margin-right:.45rem"></span>${esc(t.name)}</div><div class="row-sub">${seasonLabel(t.season)} · ${t.recipes.length} recipes · ${t.crops.length} crops</div></div></a>`).join("")}</div>
       ${foot()}`,
@@ -266,11 +332,26 @@ screens.trends = () => {
   };
 };
 
+function progressCard() {
+  const done = D.recipes.filter(isCooked).length, total = D.recipes.length;
+  const pct = Math.round(done / total * 100);
+  return `<div class="card progress">
+      <div class="counter"><span>Cooked <b>${done}</b> of ${total}</span><span class="pct">${pct}%</span></div>
+      <div class="bar"><div style="width:${pct}%"></div></div>
+      <div class="progress-actions">
+        <button class="chip${ui.quickCheck ? " on" : ""}" id="quick">${ICON.check} ${ui.quickCheck ? "Check-off mode on: tap rows to tick" : "Check-off mode"}</button>
+        <a class="link-btn" href="#/backup">Back up</a>
+      </div>
+    </div>`;
+}
+
 screens.recipes = () => ({
   title: "Recipes",
+  rows: true,
   html: `
+    <div id="progress">${progressCard()}</div>
     <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search recipes, ingredients, trends" value="${esc(ui.recipeQuery)}" autocomplete="off"></div>
-    <div class="chips">${["All", ...CATEGORIES].map(c => `<button class="chip${c === state.recipeCat ? " on" : ""}" data-cat="${c}">${c}</button>`).join("")}</div>
+    <div class="chips">${["All", "Favorites", ...CATEGORIES].map(c => `<button class="chip${c === state.recipeCat ? " on" : ""}${c === "Favorites" ? " fav" : ""}" data-cat="${c}">${c === "Favorites" ? `${ICON.heart} Favorites <span class="n">${Object.keys(state.favs).length}</span>` : c}</button>`).join("")}</div>
     <div class="toolbar">
       <div class="select"><select id="trend" aria-label="Trend">
         <option value="">Any trend</option>
@@ -279,6 +360,15 @@ screens.recipes = () => ({
           const ts = D.trends.filter(t => t.season === s && t.recipes.length);
           return ts.length ? `<optgroup label="${seasonLabel(s)}">${ts.map(t => `<option value="${t.id}"${state.recipeTrend === t.id ? " selected" : ""}>${esc(t.name)}</option>`).join("")}</optgroup>` : "";
         }).join("")}
+      </select></div>
+      <div class="select"><select id="origin" aria-label="Where to get">
+        <option value="">Anywhere</option>
+        ${ORIGINS.map(o => `<option value="${esc(o)}"${state.recipeOrigin === o ? " selected" : ""}>${esc(o)}</option>`).join("")}
+      </select></div>
+      <div class="select"><select id="status" aria-label="Cooked">
+        <option value="">Cooked or not</option>
+        <option value="todo"${state.recipeStatus === "todo" ? " selected" : ""}>Not cooked yet</option>
+        <option value="done"${state.recipeStatus === "done" ? " selected" : ""}>Cooked</option>
       </select></div>
       <div class="select"><select id="sort" aria-label="Sort">
         <option value="price"${state.recipeSort === "price" ? " selected" : ""}>Highest price</option>
@@ -293,8 +383,10 @@ screens.recipes = () => ({
     const update = () => {
       const q = norm(ui.recipeQuery.trim());
       let list = D.recipes.filter(r =>
-        (state.recipeCat === "All" || r.category === state.recipeCat) &&
+        (state.recipeCat === "All" || (state.recipeCat === "Favorites" ? isFav(r) : r.category === state.recipeCat)) &&
         (!state.recipeTrend || (state.recipeTrend === "active" ? isHot(r) : r.trends.includes(state.recipeTrend))) &&
+        (!state.recipeOrigin || r.origins.includes(state.recipeOrigin)) &&
+        (!state.recipeStatus || (state.recipeStatus === "done") === isCooked(r)) &&
         (!q || q.split(/\s+/).every(w => r._search.includes(w))));
       const p = r => priceAt(r.basePrice, state.star, isHot(r));
       if (state.recipeSort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
@@ -302,7 +394,9 @@ screens.recipes = () => ({
       else list.sort((a, b) => p(b) - p(a));
       $("#results", main).innerHTML =
         `<div class="section-title">${list.length} recipe${list.length === 1 ? "" : "s"}</div>` +
-        pagedList("recipes", list, recipeRow, "No recipes match. Try a different search or filter.");
+        pagedList("recipes", list, recipeRow, state.recipeCat === "Favorites" && !Object.keys(state.favs).length
+          ? "No favorites yet. Tap the heart on a recipe's page to add it here."
+          : "No recipes match. Try a different search or filter.");
       bindMore(main, update);
     };
     $("#q", main).oninput = e => { ui.recipeQuery = e.target.value; ui.shown.recipes = 0; update(); };
@@ -312,9 +406,62 @@ screens.recipes = () => ({
       update();
     });
     $("#trend", main).onchange = e => { state.recipeTrend = e.target.value; save(); ui.shown.recipes = 0; update(); };
+    $("#origin", main).onchange = e => { state.recipeOrigin = e.target.value; save(); ui.shown.recipes = 0; update(); };
+    $("#status", main).onchange = e => { state.recipeStatus = e.target.value; save(); ui.shown.recipes = 0; update(); };
     $("#sort", main).onchange = e => { state.recipeSort = e.target.value; save(); update(); };
     $("#star", main).onchange = e => { state.star = e.target.value; save(); update(); };
+    const bindProgress = () => {
+      $("#quick", main).onclick = () => { ui.quickCheck = !ui.quickCheck; refresh(); };
+    };
+    const refresh = () => { $("#progress", main).innerHTML = progressCard(); bindProgress(); update(); };
+    // check-off mode: tapping a row ticks it instead of opening it
+    $("#results", main).addEventListener("click", e => {
+      const row = e.target.closest("[data-recipe]");
+      if (!ui.quickCheck || !row) return;
+      e.preventDefault();
+      setCooked(row.dataset.recipe, !state.cooked[row.dataset.recipe]);
+      const y = scrollY; refresh(); scrollTo(0, y);
+    });
+    bindProgress();
     update();
+  },
+});
+
+const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs) });
+
+screens.backup = () => ({
+  title: "Back up progress",
+  back: true,
+  html: `
+    <p class="hint">Your cooked recipes, favorites and settings are saved on this device only. To keep a copy or move them to another device (for example from your iPhone to your iPad), copy the code below and paste it into <b>Restore</b> on the other device.</p>
+    <div class="card">
+      <div class="field"><label for="code">Your backup code</label>
+        <textarea id="code" class="code" readonly>${esc(backupCode())}</textarea></div>
+      <button class="chip on" id="copy">Copy code</button> <span class="hint" id="copied"></span>
+    </div>
+    <div class="card">
+      <div class="field"><label for="paste">Restore from a code</label>
+        <textarea id="paste" class="code" placeholder="Paste a backup code here"></textarea></div>
+      <button class="chip" id="restore">Restore (adds to what's already ticked)</button> <span class="hint" id="restored"></span>
+    </div>`,
+  bind(main) {
+    $("#copy", main).onclick = async () => {
+      const t = $("#code", main);
+      try { await navigator.clipboard.writeText(t.value); } catch { t.select(); document.execCommand("copy"); }
+      $("#copied", main).textContent = "Copied!";
+    };
+    $("#restore", main).onclick = () => {
+      try {
+        const data = JSON.parse($("#paste", main).value);
+        const cooked = (data.cooked || []).filter(id => R.has(id));
+        const favs = (data.favs || []).filter(id => R.has(id));
+        if (!cooked.length && !favs.length) throw new Error("empty");
+        cooked.forEach(id => setCooked(id, true));
+        favs.forEach(id => setFav(id, true));
+        $("#restored", main).textContent = `Restored ${cooked.length} cooked and ${favs.length} favorite recipes.`;
+        $("#code", main).value = backupCode();
+      } catch { $("#restored", main).textContent = "That code doesn't look right."; }
+    };
   },
 });
 
@@ -359,8 +506,10 @@ screens.recipe = id => {
   if (!r) return notFound();
   const hot = isHot(r);
   const trends = r.trends.map(t => T.get(t));
+  const usedElsewhere = D.recipes.some(x => x.slots.some(s => s.options.includes(id)) || x.optional.includes(id));
   return {
     title: r.name,
+    rows: usedElsewhere,
     back: true,
     html: `
       <div class="hero">
@@ -368,6 +517,16 @@ screens.recipe = id => {
         <h2>${esc(r.name)}</h2>
         <div class="pills"><span class="pill">${esc(r.category)}</span>${hot ? `<span class="pill hot">${ICON.flame} Trending now</span>` : ""}</div>
         <div class="base">Base price <b>${fmt(r.basePrice)} G</b> at ★0.5</div>
+        <div class="hero-actions">
+          <button class="cook-btn${isCooked(r) ? " on" : ""}" id="cook">${ICON.check} ${isCooked(r) ? "Cooked" : "Mark as cooked"}</button>
+          <button class="fav-btn${isFav(r) ? " on" : ""}" id="fav" aria-pressed="${isFav(r)}" aria-label="Favorite">${isFav(r) ? ICON.heart : ICON.heartOutline}</button>
+        </div>
+      </div>
+      <div class="cols"><div class="col">
+      <div class="section-title">Where to get it</div>
+      <div class="card origin">
+        <div class="chips wrap">${r.origins.map(o => `<a class="chip" href="#/recipes" data-origin="${esc(o)}">${esc(o)}</a>`).join("")}</div>
+        <div class="learn">${(r.learn || "—").split(/\s*(?=\d+\.\s)/).map(p => `<div>${esc(p)}</div>`).join("")}</div>
       </div>
       ${trends.length ? `<div class="section-title">Trends</div><div class="chips wrap" style="margin-bottom:.3rem">${trends.map(t => trendChip(t)).join("")}</div>` : ""}
       <div class="section-title">Ingredients</div>
@@ -376,16 +535,26 @@ screens.recipe = id => {
       </div>
       ${r.optional.length ? `<div class="section-title">Optional <span class="count">adapt recipe for better quality</span></div>
         <div class="card"><div class="chips wrap">${r.optional.map(ingChip).join("")}</div></div>` : ""}
+      </div><div class="col">
       <div class="section-title">Sell price by quality</div>
       <div class="card">${priceTable(r.basePrice, r)}</div>
       <div class="section-title">Details</div>
       <div class="card kv">
         ${r.effect ? `<div class="k">Effect</div><div>${esc(r.effect)}</div>` : ""}
         ${r.stamina ? `<div class="k">Stamina</div><div>+${fmt(r.stamina)} at ★0.5</div>` : ""}
-        <div class="k">How to learn</div><div>${esc(r.learn || "—")}</div>
         ${r.buyPrice ? `<div class="k">Recipe cost</div><div>${fmt(r.buyPrice)} G</div>` : ""}
       </div>
+      ${usedElsewhere ? `<div class="section-title" style="margin-top:1.6rem">Used in other recipes</div>${usageSections(id)}` : ""}
+      </div></div>
       ${foot()}`,
+    bind(main) {
+      $("#cook", main).onclick = () => { setCooked(id, !isCooked(r)); render(true); };
+      $("#fav", main).onclick = () => { setFav(id, !isFav(r)); render(true); };
+      // tapping an origin tag opens Recipes filtered to it
+      main.querySelectorAll("[data-origin]").forEach(a => a.onclick = () => {
+        state.recipeOrigin = a.dataset.origin; state.recipeCat = "All"; state.recipeTrend = ""; ui.recipeQuery = ""; save();
+      });
+    },
   };
 };
 
@@ -402,6 +571,7 @@ screens.crop = id => {
   return {
     title: c.name,
     back: true,
+    rows: true,
     html: `
       <div class="hero">
         <div class="pic">${c.img ? `<img src="img/${esc(c.img)}" alt="">` : ""}</div>
@@ -409,6 +579,7 @@ screens.crop = id => {
         <div class="pills"><span class="pill">${kind}</span>${c.seasons.map(s => `<span class="pill season s-${s}">${s}</span>`).join("")}${hot ? `<span class="pill hot">${ICON.flame} Trending now</span>` : ""}</div>
         <div class="base">Base price <b>${fmt(c.basePrice)} G</b> at ★0.5</div>
       </div>
+      <div class="cols wide-left"><div class="col">
       <div class="card facts">
         ${fact(c.kind === "fruit" ? "Seedling" : "Seeds", c.seedPrice ? `${fmt(c.seedPrice)} G` : "")}
         ${fact("Grow time", esc(c.growText || ""))}
@@ -419,12 +590,14 @@ screens.crop = id => {
         ${c.rareVariant && C.has(c.rareVariant) ? fact("Rare variant", `<a href="#/crop/${c.rareVariant}" style="color:var(--accent)">${esc(nameOf(c.rareVariant))} ›</a>`, true) : ""}
       </div>
       ${trends.length ? `<div class="section-title">Trends</div><div class="chips wrap" style="margin-bottom:.3rem">${trends.map(t => trendChip(t)).join("")}</div>` : ""}
-      ${usageSections(id)}
       ${products.length ? `<div class="section-title">Windmill</div>
-        <div class="card"><div class="chips wrap">${products.map(p => `${ingChip(p.id)}<span class="or">${esc(p.windmill)}</span>`).join("")}</div></div>
-        ${via.length ? `<div class="section-title">Used via windmill <span class="count">${via.length}</span></div>${pagedList("via-" + id, via, recipeRow)}` : ""}` : ""}
+        <div class="card"><div class="chips wrap">${products.map(p => `${ingChip(p.id)}<span class="or">${esc(p.windmill)}</span>`).join("")}</div></div>` : ""}
       <div class="section-title">Sell price by quality</div>
       <div class="card">${priceTable(c.basePrice, c)}</div>
+      </div><div class="col">
+      ${usageSections(id)}
+      ${via.length ? `<div class="section-title">Used via windmill <span class="count">${via.length}</span></div>${pagedList("via-" + id, via, recipeRow)}` : ""}
+      </div></div>
       ${foot()}`,
     bind: main => bindMore(main, () => render(true)),
   };
@@ -433,19 +606,39 @@ screens.crop = id => {
 screens.item = id => {
   const it = I.get(id);
   if (!it) return notFound();
+  const facts = (it.facts || []).filter(([k]) => k !== "Category");
+  const category = (it.facts || []).find(([k]) => k === "Category")?.[1];
+  const makes = MAKES.get(id) || [];
+  const hasPrices = it.basePrice && !it.noQuality;
   return {
     title: it.name,
     back: true,
+    rows: true,
     html: `
       <div class="hero">
         <div class="pic">${it.img ? `<img src="img/${esc(it.img)}" alt="">` : ""}</div>
         <h2>${esc(it.name)}</h2>
-        <div class="pills"><span class="pill">Ingredient</span></div>
+        <div class="pills"><span class="pill">${esc(category || "Ingredient")}</span></div>
+        ${it.basePrice ? `<div class="base">${it.noQuality ? "Sells for" : "Base price"} <b>${fmt(it.basePrice)} G</b>${it.noQuality ? " (no star quality)" : " at ★0.5"}</div>` : ""}
       </div>
-      ${it.madeFrom?.length ? `<div class="section-title">Made at the windmill from</div>
+      <div class="cols wide-left"><div class="col">
+      <div class="section-title">How to get it</div>
+      <div class="card how">
+        ${it.about?.length ? `<div class="prose">${it.about.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
+        ${facts.length ? `<div class="facts">${facts.map(([k, v]) => `<div class="fact${v.length > 24 ? " wide" : ""}"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>`).join("")}</div>` : ""}
+        ${it.spots?.length ? `<div class="facts" style="margin-top:.6rem"><div class="fact wide"><div class="k">Fishing spot${it.spots.length > 1 ? "s" : ""}</div><div class="v">${it.spots.map(esc).join(", ")}</div></div></div>` : ""}
+        ${!it.about?.length && !facts.length ? `<div class="empty">The wiki doesn't say.</div>` : ""}
+      </div>
+      ${it.inputs?.length ? `<div class="section-title">Made from</div>
+        <div class="card">${it.inputs.map((s, i) => `<div class="slot"><div class="num">${i + 1}</div><div class="opts">${s.qty > 1 ? `<b>${s.qty}×</b>` : ""}${s.options.map(ingChip).join(`<span class="or">or</span>`)}</div></div>`).join("")}</div>`
+        : it.madeFrom?.length ? `<div class="section-title">Made at the windmill from</div>
         <div class="card"><div class="chips wrap">${it.madeFrom.map(m => `${ingChip(m.crop)}<span class="or">${esc(m.windmill)}</span>`).join("")}</div></div>` : ""}
+      ${makes.length ? `<div class="section-title">Used to make</div><div class="card"><div class="chips wrap">${makes.map(ingChip).join("")}</div></div>` : ""}
       ${BASE.has(id) ? `<p class="hint" style="text-align:center">Upgraded version of ${ingChip(BASE.get(id))}</p>` : ""}
-      ${usageSections(id)}
+      ${hasPrices ? `<div class="section-title">Sell price by quality</div><div class="card">${priceTable(it.basePrice, { trends: [] })}</div>` : ""}
+      </div><div class="col">
+      ${makes.length && !it.usedIn.length && !it.usedInOptional.length ? "" : usageSections(id)}
+      </div></div>
       ${foot()}`,
     bind: main => bindMore(main, () => render(true)),
   };
@@ -461,6 +654,7 @@ screens.trend = id => {
   return {
     title: t.name,
     back: true,
+    rows: true,
     html: `
       <div class="hero">
         <h2>${esc(t.name)}</h2>
@@ -559,10 +753,12 @@ function render(keepScroll = false) {
 
   document.title = `${screen.title} · Grand Bazaar Guide`;
   $("#app").innerHTML = `
-    <header class="topbar">${screen.back ? `<button class="back" aria-label="Back" onclick="history.length > 1 ? history.back() : location.hash = '#/trends'">${ICON.back}</button>` : ""}<h1>${esc(screen.title)}</h1></header>
+    <header class="topbar">${screen.back ? `<button class="back" aria-label="Back" onclick="history.length > 1 ? history.back() : location.hash = '#/trends'">${ICON.back}</button>` : ""}<h1>${esc(screen.title)}</h1>${
+      screen.rows ? `<button class="topbtn${state.showIng ? " on" : ""}" id="showIng" aria-pressed="${state.showIng}">${ICON.ings}<span>Ingredients</span></button>` : ""}</header>
     <main>${screen.html}</main>
     <nav class="tabbar">${TABS.map(([k, label]) => `<a href="#/${k}" class="${k === tab ? "on" : ""}">${ICON[k]}${label}</a>`).join("")}</nav>`;
   screen.bind?.($("main"));
+  $("#showIng")?.addEventListener("click", () => { state.showIng = !state.showIng; save(); render(true); });
   scrollTo(0, y);
 }
 

@@ -12,6 +12,10 @@ py -3.13 -I tools\fetch.py $cache "$b/items/recipes/" "$b/items/crops/" "$b/item
 py -3.13 -I tools\fetch.py $cache --detail
 # 3. parse -> data/data.json, data/validation.txt, tools/images.txt
 py -3.13 -I tools\parse.py $cache .
+# 3b. ingredient pages (how to get each ingredient), then parse again.
+#     Repeat once more if validation.txt still says "page not downloaded" (raw inputs like Buckwheat).
+py -3.13 -I tools\fetch.py $cache --ingredients data\data.json
+py -3.13 -I tools\parse.py $cache .
 # 4. pictures -> img/
 py -3.13 -I tools\fetch.py img --images tools\images.txt
 ```

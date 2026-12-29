@@ -18094,6 +18094,41 @@
    "name": "Apple Tea Tin",
    "section": "processed-goods",
    "img": "i-apple-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "apple",
+      "golden-apple"
+     ]
+    }
+   ],
+   "about": [
+    "The Apple Tea Tin is a processed item made by combining Autumn Tea Leaves and either an Apple or a Golden Apple at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 528,
+   "noQuality": false,
    "usedIn": [
     "apple-tea"
    ],
@@ -18104,6 +18139,49 @@
    "name": "Autumn Blend Tea Tin",
    "section": "processed-goods",
    "img": "i-autumn-blend-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill (Purple Wonderstone required)"
+    ],
+    [
+     "Processing Time",
+     "16 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 2,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "green-grapes",
+      "finger-green-grapes"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "lavender"
+     ]
+    }
+   ],
+   "about": [
+    "The Autumn Blend Tea Tin is a canned tea made at the Yellow Windmill by combining Autumn Tea Leaves with Green Grapes and Lavender. You’ll also need the Purple Wonderstone active in the windmill to unlock this recipe.",
+    "This grape-infused tea is part of the seasonal blend series and can be used as a submission to the Tea Party .",
+    "It can also be processed further to create a Golden Blend Tea Tin, or it can be used to brew Autumn Blend Tea in your kitchen."
+   ],
+   "spots": [],
+   "basePrice": 968,
+   "noQuality": false,
    "usedIn": [
     "autumn-blend-tea"
    ],
@@ -18155,6 +18233,41 @@
    "name": "Banana Tea Tin",
    "section": "processed-goods",
    "img": "i-banana-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "banana",
+      "golden-banana"
+     ]
+    }
+   ],
+   "about": [
+    "The Banana Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Banana or a Golden Banana at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 594,
+   "noQuality": false,
    "usedIn": [
     "banana-tea"
    ],
@@ -18165,6 +18278,44 @@
    "name": "Barbel Steed",
    "section": "fishing-items",
    "img": "i-barbel-steed.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Fall, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Barbel Steed (ニゴイ) is a medium fish that can be caught during fall and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns in Zephyr Town at both the Central and East fishing zones.",
+    "This fish only appears during these weather conditions: Rainy, Stormy, Snowy, Hurricanes, or Blizzard. Additionally, you will need at least a Silver Fishing Rod or better to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 258,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
@@ -18178,6 +18329,42 @@
    "name": "Basa",
    "section": "fishing-items",
    "img": "i-basa.png",
+   "facts": [
+    [
+     "Category",
+     "Large Fish"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Basa (バサ) is a large fish that can be caught year-round in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively at the Mountains (Downstream) fishing zone with a rare probability of spawning."
+   ],
+   "spots": [
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 250,
+   "noQuality": false,
    "usedIn": [
     "fish-cake",
     "grilled-fish",
@@ -18190,6 +18377,44 @@
    "name": "Bighead Carp",
    "section": "fishing-items",
    "img": "i-bighead-carp.png",
+   "facts": [
+    [
+     "Category",
+     "Large Fish"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Bighead Carp (コクレン) is a large fish that can be caught year-round in Story of Seasons: Grand Bazaar.",
+    "It spawns in Zephyr Town at both the West and Central fishing zones.",
+    "This fish will spawn in all weather conditions, though it requires at least a Silver Fishing Rod or better to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (Central)"
+   ],
+   "basePrice": 350,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
@@ -18203,6 +18428,43 @@
    "name": "Bitterling",
    "section": "fishing-items",
    "img": "i-bitterling.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Bitterling (タナゴ) is a small fish that can only be caught during spring in Story of Seasons: Grand Bazaar.",
+    "It spawns in two fishing zones: Zephyr Town (Central) and Mountains (Upstream). This fish is available in all weather conditions, but has a rare probability of spawning, so it might take a few tries before you get one to bite."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Mountains (Upstream)"
+   ],
+   "basePrice": 54,
+   "noQuality": false,
    "usedIn": [
     "fish-cake",
     "grilled-fish",
@@ -18215,6 +18477,49 @@
    "name": "Black Bass",
    "section": "fishing-items",
    "img": "i-black-bass.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Black Bass (ブラックバス) is a medium fish that can be caught during spring, summer, and winter in Story of Seasons: Grand Bazaar.",
+    "It is one of the most widely-available fish in the game, spawning across all three Zephyr Town fishing zones, all three Mountain zones, and the Equestrian Park. However, the Black Bass does not appear during sunny weather.",
+    "And you will need to have a Silver Fishing Rod or better to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)",
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)",
+    "Equestrian Park"
+   ],
+   "basePrice": 280,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
@@ -18240,6 +18545,34 @@
    "name": "Black Tea Tin",
    "section": "processed-goods",
    "img": "i-black-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 2,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    }
+   ],
+   "about": [
+    "The Black Tea Tin is a processed item made by processing 2 Autumn Tea Leaves at the Yellow Windmill. It takes 3 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 308,
+   "noQuality": false,
    "usedIn": [
     "black-tea",
     "milk-tea",
@@ -18277,6 +18610,41 @@
    "name": "Blueberry Tea Tin",
    "section": "processed-goods",
    "img": "i-blueberry-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "blueberry",
+      "flower-blueberry"
+     ]
+    }
+   ],
+   "about": [
+    "The Blueberry Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Blueberry or a Flower Blueberry at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 429,
+   "noQuality": false,
    "usedIn": [
     "blueberry-tea"
    ],
@@ -18287,6 +18655,43 @@
    "name": "Bluegill",
    "section": "fishing-items",
    "img": "i-bluegill.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Bluegill (ブルーギル) is a small fish that can be caught year-round in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the central and eastern Zephyr Town fishing zones. And unlike most small fish, the Bluegill will not bite during sunny weather. It also requires at least a Copper Rod to catch."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 90,
+   "noQuality": false,
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
@@ -18310,6 +18715,35 @@
    "name": "Bottled Chestnuts",
    "section": "processed-goods",
    "img": "i-bottled-chestnuts.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "30 minutes"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "chestnut"
+     ]
+    }
+   ],
+   "about": [
+    "Bottled Chestnuts are a processed ingredient made by processing a Chestnut at the Red Windmill. It takes only 30 minutes to complete.",
+    "This item is a key ingredient in several autumn-themed recipes, including Chestnut Juice, Chestnut Paste, and Mont Blanc Cake."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": false,
    "usedIn": [
     "chestnut-juice",
     "chestnut-paste",
@@ -18324,6 +18758,35 @@
    "name": "Bottled Walnuts",
    "section": "processed-goods",
    "img": "i-bottled-walnuts.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "30 minutes"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "walnut"
+     ]
+    }
+   ],
+   "about": [
+    "Bottled Walnuts are a processed ingredient made by processing a Walnut at the Red Windmill. It takes only 30 minutes to complete, making it one of the faster windmill items you can make.",
+    "This item is primarily used as a recipe ingredient for making Walnut Juice."
+   ],
+   "spots": [],
+   "basePrice": 200,
+   "noQuality": false,
    "usedIn": [
     "walnut-juice"
    ],
@@ -18354,6 +18817,35 @@
    "name": "Breadcrumbs",
    "section": "processed-goods",
    "img": "i-breadcrumbs.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "bread"
+     ]
+    }
+   ],
+   "about": [
+    "Breadcrumbs are a processed ingredient made by processing Bread at the Red Windmill. It takes 2 hours to complete.",
+    "You can also purchase Breadcrumbs year-round from Felix’s Fixings for 361 G."
+   ],
+   "spots": [],
+   "basePrice": 258,
+   "noQuality": false,
    "usedIn": [
     "cheese-croquettes",
     "cream-croquettes",
@@ -18368,6 +18860,45 @@
    "name": "Brown Trout",
    "section": "fishing-items",
    "img": "i-brown-trout.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Brown Trout (ブラウントラウト) is a medium fish that can be caught during spring, summer, and fall in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in all of the Mountain fishing zones (Upstream, Midstream, and Downstream).",
+    "Catching one requires at least a Silver Fishing Rod or better. Though it has a common probability of biting, making this fish relatively easy to catch compared to other rarer fish in the same zones."
+   ],
+   "spots": [
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 265,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "hot-pot",
@@ -18380,10 +18911,70 @@
    "usedInOptional": []
   },
   {
+   "id": "buckwheat",
+   "name": "Buckwheat",
+   "section": "seasonings",
+   "img": "i-buckwheat.png",
+   "extra": true,
+   "facts": [
+    [
+     "Category",
+     "Seasoning"
+    ],
+    [
+     "Where to Buy",
+     "Miguel’s Mercantile (Year-round)"
+    ],
+    [
+     "Buy Price",
+     "420 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Buckwheat is a seasoning ingredient that can be purchased year-round at Miguel’s Mercantile for 420 G.",
+    "While Buckwheat isn’t used directly in any cooking recipes, it serves as the raw material for making Buckwheat Flour at the Blue Windmill. Buckwheat Flour can then be used in noodle dishes like Soba and Tempura Soba."
+   ],
+   "spots": [],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "buckwheat-flour",
    "name": "Buckwheat Flour",
    "section": "processed-goods",
    "img": "i-buckwheat-flour.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "buckwheat"
+     ]
+    }
+   ],
+   "about": [
+    "Buckwheat Flour is a processed ingredient item made by processing Buckwheat at the Blue Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Felix’s Fixings year-round for 588 G."
+   ],
+   "spots": [],
+   "basePrice": 420,
+   "noQuality": true,
    "usedIn": [
     "galette",
     "pizzoccheri",
@@ -18397,6 +18988,25 @@
    "name": "Buffalo Milk",
    "section": "animal-products",
    "img": "i-buffalo-milk.png",
+   "facts": [
+    [
+     "Category",
+     "Byproducts (Milk)"
+    ],
+    [
+     "Tool Required",
+     "Milker"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Buffalo Milk is an animal product you can obtain by milking a Buffalo . It’s similar to regular Milk but is worth more and restores slightly more stamina.",
+    "Buffalo Milk can be used in many of the same recipes as regular Milk, but it’s also required for several exclusive recipes like Cheesecake, Rice Gratin, and Morel Cream Stew.",
+    "Each milking session yields 1 to 3 Buffalo Milk bottles randomly. There’s also a small chance you will get Buffalo Milk + , which is a premium variant."
+   ],
+   "spots": [],
+   "basePrice": 200,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "baumkuchen",
@@ -18511,6 +19121,28 @@
    "name": "Buffalo Milk +",
    "section": "animal-products",
    "img": "i-buffalo-milk-plus.png",
+   "facts": [
+    [
+     "Category",
+     "Byproducts (Milk)"
+    ],
+    [
+     "Source Animals",
+     "Buffalo"
+    ],
+    [
+     "Tool Required",
+     "Milker"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Buffalo Milk + is the premium variant of Buffalo Milk. There’s a small chance to obtain Buffalo Milk + instead of regular Buffalo Milk when milking your Buffalo. The chance increases as your buffalo’s happiness and comfort levels increase.",
+    "Buffalo Milk + is worth significantly more than regular Buffalo Milk and can be used to create the exclusive Yogurt + at the Yellow Windmill."
+   ],
+   "spots": [],
+   "basePrice": 600,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "baumkuchen",
@@ -18629,6 +19261,38 @@
    "name": "Butter",
    "section": "processed-goods",
    "img": "i-butter.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Butter)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "milk",
+      "milk-plus",
+      "buffalo-milk",
+      "buffalo-milk-plus"
+     ]
+    }
+   ],
+   "about": [
+    "Butter is a processed dairy product made by processing milk at the Red Windmill. It takes 2 hours to produce and can be made from regular Milk, Buffalo Milk, or their premium variants.",
+    "Butter is one of the most versatile cooking ingredients in the game, used in 22 recipes as a required ingredient and many more as an optional addition."
+   ],
+   "spots": [],
+   "basePrice": 400,
+   "noQuality": false,
    "usedIn": [
     "apple-pie",
     "baked-apple",
@@ -18708,6 +19372,34 @@
    "name": "Butter +",
    "section": "processed-goods",
    "img": "i-butter-plus.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Butter)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "4 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "milk-plus"
+     ]
+    }
+   ],
+   "about": [
+    "Butter + is a premium processed dairy product made by processing Milk + at the Yellow Windmill. It takes 4 hours to produce and is the highest quality butter available."
+   ],
+   "spots": [],
+   "basePrice": 1400,
+   "noQuality": false,
    "usedIn": [
     "apple-pie",
     "baked-apple",
@@ -18798,6 +19490,24 @@
    "name": "Chamomile",
    "section": "forageables",
    "img": "i-chamomile.png",
+   "facts": [
+    [
+     "Category",
+     "Herbs"
+    ],
+    [
+     "Location",
+     "Farm area, Zephyr Town, Mountain area"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Chamomile is an herb that can be foraged during Spring and Summer. It grows naturally in various outdoor areas and can be harvested with your Sickle.",
+    "This is one of the most useful forageable items in the game, being used as a main ingredient in 7 recipes, and being able to be processed into 7 windmill products."
+   ],
+   "spots": [],
+   "basePrice": 50,
+   "noQuality": false,
    "usedIn": [
     "herb-cookies",
     "herb-pasta",
@@ -18817,6 +19527,40 @@
    "name": "Chamomile Tea Tin",
    "section": "processed-goods",
    "img": "i-chamomile-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "6 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "chamomile"
+     ]
+    }
+   ],
+   "about": [
+    "The Chamomile Tea Tin is a processed item made by combining Autumn Tea Leaves with Chamomile at the Yellow Windmill. It takes 6 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 264,
+   "noQuality": false,
    "usedIn": [
     "chamomile-tea"
    ],
@@ -18827,6 +19571,46 @@
    "name": "Char",
    "section": "fishing-items",
    "img": "i-char.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Char (イワナ) is a medium fish that can be caught during spring, summer, and fall in Story of Seasons: Grand Bazaar.",
+    "It spawns in Zephyr Town (West) and throughout all waters in the Mountain area (Upstream, Midstream, and Downstream). The Char only appears during overcast or inclement weather conditions though, and will not spawn on sunny days.",
+    "You will also need a Golden Fishing Rod or better to catch it."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 330,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
@@ -18840,6 +19624,38 @@
    "name": "Cheese",
    "section": "processed-goods",
    "img": "i-cheese.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Cheese)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours 30 minutes"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "milk",
+      "milk-plus",
+      "buffalo-milk",
+      "buffalo-milk-plus"
+     ]
+    }
+   ],
+   "about": [
+    "Cheese is a processed dairy product made by processing milk at the Red Windmill. It takes 2 hours and 30 minutes to produce, and it can be made from regular Milk, Buffalo Milk, or their premium variants.",
+    "Cheese is a staple ingredient for many recipes including pizza, gratin, and fondue dishes."
+   ],
+   "spots": [],
+   "basePrice": 500,
+   "noQuality": false,
    "usedIn": [
     "caprese-salad",
     "cheese-bun",
@@ -18881,6 +19697,35 @@
    "name": "Cheese +",
    "section": "processed-goods",
    "img": "i-cheese-plus.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Cheese)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "5 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "milk-plus"
+     ]
+    }
+   ],
+   "about": [
+    "Cheese + is a premium processed dairy product made by processing Milk + at the Yellow Windmill. It takes 5 hours to produce and requires premium milk only.",
+    "This upgraded version of Cheese sells for significantly more than regular Cheese and restores more stamina when eaten. It’s used in all the same recipes as regular Cheese, plus it’s a required ingredient for Farmer’s Breakfast and Khackapuri."
+   ],
+   "spots": [],
+   "basePrice": 1600,
+   "noQuality": false,
    "usedIn": [
     "caprese-salad",
     "cheese-bun",
@@ -18934,6 +19779,42 @@
    "name": "Cherry Salmon",
    "section": "fishing-items",
    "img": "i-cherry-salmon.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Cherry Salmon (ヤマメ) is a medium fish that can be caught during spring and summer in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the Zephyr Town (West) fishing zone, and it requires at least a Golden Fishing Rod or better to catch."
+   ],
+   "spots": [
+    "Zephyr Town (West)"
+   ],
+   "basePrice": 336,
+   "noQuality": false,
    "usedIn": [
     "carpaccio",
     "fish-and-chips",
@@ -18948,6 +19829,41 @@
    "name": "Cherry Tea Tin",
    "section": "processed-goods",
    "img": "i-cherry-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "cherry",
+      "heart-cherry"
+     ]
+    }
+   ],
+   "about": [
+    "The Cherry Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Cherry or a Heart Cherry at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 462,
+   "noQuality": false,
    "usedIn": [
     "cherry-tea"
    ],
@@ -18958,6 +19874,24 @@
    "name": "Chestnut",
    "section": "forageables",
    "img": "i-chestnut.png",
+   "facts": [
+    [
+     "Category",
+     "Nuts"
+    ],
+    [
+     "Location",
+     "Farm area, Mountain area"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Chestnuts are a seasonal nut that can be foraged during Fall. They can be found on the ground in the area around your farm and in the Mountain area.",
+    "Chestnuts are one of the more valuable foraged items in the game, selling for 150G at base quality (★0.5). They can also be used in cooking or they can be processed into Bottled Chestnuts at the Red Windmill."
+   ],
+   "spots": [],
+   "basePrice": 150,
+   "noQuality": false,
    "usedIn": [
     "chestnut-rice"
    ],
@@ -18968,6 +19902,37 @@
    "name": "Chocolate",
    "section": "processed-goods",
    "img": "i-chocolate.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "cacao-bean",
+      "golden-cacao-bean"
+     ]
+    }
+   ],
+   "about": [
+    "Chocolate is a processed ingredient item made by processing a Cacao Bean or its rare crop version at the Blue Windmill. It takes 3 hours to complete.",
+    "It is also available for purchase at Paradise Sundries year-round for 420 G.",
+    "This is an important item for the Pumpkin Festival that takes place each autumn."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": false,
    "usedIn": [
     "chocolate-cake",
     "chocolate-cookies",
@@ -19003,6 +19968,36 @@
    "name": "Coffee Pack",
    "section": "processed-goods",
    "img": "i-coffee-pack.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "coffee-bean",
+      "golden-coffee-bean"
+     ]
+    }
+   ],
+   "about": [
+    "Coffee Pack is a processed ingredient item made by processing a Coffee Bean or its rare crop version at the Blue Windmill. It takes 3 hours to complete.",
+    "It is also available for purchase at Miguel’s Mercantile for 408 G."
+   ],
+   "spots": [],
+   "basePrice": 292,
+   "noQuality": false,
    "usedIn": [
     "hot-coffee"
    ],
@@ -19013,6 +20008,28 @@
    "name": "Common Mushroom",
    "section": "mushrooms",
    "img": "i-common-mushroom.png",
+   "facts": [
+    [
+     "Season",
+     "All Year"
+    ],
+    [
+     "Where to Buy Spores",
+     "Paradise Sundries"
+    ],
+    [
+     "Spore Price",
+     "280 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Common Mushrooms are one of seven mushroom types that can be cultivated on mushroom logs. Unlike Shiitake and Shimeji, this mushroom cannot be foraged and must be grown from spores.",
+    "Common Spores are available for sale at Paradise Sundries year-round."
+   ],
+   "spots": [],
+   "basePrice": 250,
+   "noQuality": false,
    "usedIn": [
     "babaocai",
     "boiled-tofu",
@@ -19080,6 +20097,42 @@
    "name": "Crucian Carp",
    "section": "fishing-items",
    "img": "i-crucian-carp.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Crucian Carp (ギンブナ) is a medium fish that can be caught during spring, summer, and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the ponds at the Equestrian Park, and it requires at least a Copper Fishing Rod to catch one."
+   ],
+   "spots": [
+    "Equestrian Park"
+   ],
+   "basePrice": 240,
+   "noQuality": false,
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
@@ -19091,6 +20144,27 @@
    "name": "Curry Powder",
    "section": "seasonings",
    "img": "i-curry-powder.png",
+   "facts": [
+    [
+     "Category",
+     "Seasoning"
+    ],
+    [
+     "Where to Buy",
+     "Paradise Sundries (Year-round)"
+    ],
+    [
+     "Buy Price",
+     "420 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Curry Powder is a seasoning ingredient used in a variety of curry-based dishes. It can be purchased year-round at Paradise Sundries for 420 G."
+   ],
+   "spots": [],
+   "basePrice": null,
+   "noQuality": false,
    "usedIn": [
     "curry-bread",
     "curry-bun",
@@ -19121,6 +20195,44 @@
    "name": "Eel",
    "section": "fishing-items",
    "img": "i-eel.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Fall, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Eel (ウナギ) is a medium fish that can be caught during fall and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns in Zephyr Town at the Central and East fishing zones.",
+    "Although Eels only appears during rainy or snowy weather conditions, specifically: Rainy, Stormy, Snowy, Hurricane, and Blizzard. So they won’t appear on sunny or cloudy days. Additionally, you will need a Copper Fishing Rod or better to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 180,
+   "noQuality": false,
    "usedIn": [
     "fish-cake",
     "grilled-fish",
@@ -19134,6 +20246,28 @@
    "name": "Egg",
    "section": "animal-products",
    "img": "i-egg.png",
+   "facts": [
+    [
+     "Category",
+     "Byproducts (Egg)"
+    ],
+    [
+     "Source Animals",
+     "Chicken"
+    ],
+    [
+     "Tool Required",
+     "N/A (laid in coop)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Eggs are an animal product obtained from Chickens . Your chickens will lay an egg in the coop each day.",
+    "You can use Eggs as ingredients in many cooking recipes, and they can be processed into Mayonnaise at the Red Windmill. There’s also a small chance each Chicken will produce an Egg + on each day, which is a premium variant worth more."
+   ],
+   "spots": [],
+   "basePrice": 90,
+   "noQuality": false,
    "usedIn": [
     "apple-pie",
     "baumkuchen",
@@ -19202,6 +20336,28 @@
    "name": "Egg +",
    "section": "animal-products",
    "img": "i-egg-plus.png",
+   "facts": [
+    [
+     "Category",
+     "Byproducts (Egg)"
+    ],
+    [
+     "Source Animals",
+     "Chicken"
+    ],
+    [
+     "Tool Required",
+     "N/A (laid in coop)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Egg + is the premium variant of an Egg. There’s a small chance your chickens will lay an Egg + instead of a regular Egg each day. This chance increases as each Chicken’s happiness and comfort levels increase.",
+    "You can sell Eggs + for more than regular Eggs, and the plus variant can be processed into the exclusive Mayonnaise + item at the Yellow Windmill."
+   ],
+   "spots": [],
+   "basePrice": 270,
+   "noQuality": false,
    "usedIn": [
     "apple-pie",
     "baumkuchen",
@@ -19342,6 +20498,47 @@
    "name": "Fruit Yogurt",
    "section": "processed-goods",
    "img": "i-fruit-yogurt.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Yogurt)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "yogurt"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "mint"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "strawberry",
+      "golden-strawberry"
+     ]
+    }
+   ],
+   "about": [
+    "Fruit Yogurt is a processed dairy product made by combining Yogurt , a Mint, and a Strawberry at the Blue Windmill. It takes 3 hours to produce."
+   ],
+   "spots": [],
+   "basePrice": 1200,
+   "noQuality": false,
    "usedIn": [],
    "usedInOptional": [
     "apple-juice",
@@ -19370,6 +20567,54 @@
    "name": "Golden Blend Tea Tin",
    "section": "processed-goods",
    "img": "i-golden-blend-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill (Purple Wonderstone required)"
+    ],
+    [
+     "Processing Time",
+     "3 days 8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "spring-blend-tea-tin"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "summer-blend-tea-tin"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "autumn-blend-tea-tin"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "lavender-tea-tin"
+     ]
+    }
+   ],
+   "about": [
+    "The Golden Blend Tea Tin is a rare tea tin made at the Yellow Windmill by combining all of the seasonal blend tea tins (Spring, Summer, Autumn) with a Lavender Tea Tin.",
+    "You’ll also need the Purple Wonderstone active in the windmill to unlock this recipe.",
+    "This premium tea tin takes over three days to produce, but it is the most valuable tea tin in the game."
+   ],
+   "spots": [],
+   "basePrice": 7665,
+   "noQuality": false,
    "usedIn": [
     "golden-blend-tea"
    ],
@@ -19380,6 +20625,44 @@
    "name": "Goldfish",
    "section": "fishing-items",
    "img": "i-goldfish.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Goldfish (キンブナ) is a small fish that can be caught in spring and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the Zephyr Town area, appearing in both the West (upstream) and East (downstream) fishing zones.",
+    "You can hook a Goldfish in any weather condition but you’ll need at least a Copper Fishing Rod."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 122,
+   "noQuality": false,
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
@@ -19416,6 +20699,41 @@
    "name": "Grape Oil",
    "section": "processed-goods",
    "img": "i-grape-oil.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Oil)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "red-grapes",
+      "finger-red-grapes"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "oil"
+     ]
+    }
+   ],
+   "about": [
+    "Grape Oil is a processed oil you can make by combining Red Grapes and Oil at the Blue Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 495,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "bouillabaisse",
@@ -19464,6 +20782,45 @@
    "name": "Grayling",
    "section": "fishing-items",
    "img": "i-grayling.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Grayling (グレイリング) is a medium fish that can be caught during spring and summer in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the Mountain Area across all three fishing zones (Upstream, Midstream, and Downstream). The Grayling appears in most weather conditions except during storms (Stormy, Hurricane, and Blizzard conditions).",
+    "You will also need a Silver Fishing Rod to catch one."
+   ],
+   "spots": [
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 255,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
@@ -19477,6 +20834,41 @@
    "name": "Green Grape Tea Tin",
    "section": "processed-goods",
    "img": "i-green-grape-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "green-grapes",
+      "finger-green-grapes"
+     ]
+    }
+   ],
+   "about": [
+    "The Green Grape Tea Tin is a processed item made by combining Autumn Tea Leaves and either Green Grapes or Finger Green Grapes at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 555,
+   "noQuality": false,
    "usedIn": [
     "green-grape-tea"
    ],
@@ -19497,6 +20889,34 @@
    "name": "Green Tea Tin",
    "section": "processed-goods",
    "img": "i-green-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "spring-tea-leaves"
+     ]
+    }
+   ],
+   "about": [
+    "The Green Tea Tin is a processed item made by processing Spring Tea Leaves at the Yellow Windmill. It takes 3 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 140,
+   "noQuality": false,
    "usedIn": [
     "green-tea"
    ],
@@ -19507,6 +20927,46 @@
    "name": "Herb Butter",
    "section": "processed-goods",
    "img": "i-herb-butter.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Butter)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "milk",
+      "milk-plus",
+      "buffalo-milk",
+      "buffalo-milk-plus"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "mint",
+      "chamomile",
+      "lavender"
+     ]
+    }
+   ],
+   "about": [
+    "Herb Butter is a processed dairy product made by combining any milk with any herb at the Blue Windmill.",
+    "It takes 2 hours to produce this item and it requires both a milk product and an herb."
+   ],
+   "spots": [],
+   "basePrice": 600,
+   "noQuality": false,
    "usedIn": [
     "apple-pie",
     "baked-apple",
@@ -19586,6 +21046,45 @@
    "name": "Herb Cheese",
    "section": "processed-goods",
    "img": "i-herb-cheese.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Cheese)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours 30 minutes"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "milk",
+      "milk-plus",
+      "buffalo-milk",
+      "buffalo-milk-plus"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "chamomile",
+      "lavender",
+      "mint"
+     ]
+    }
+   ],
+   "about": [
+    "Herb Cheese is a processed dairy product made by combining any milk with any herb at the Blue Windmill. It takes 2 hours and 30 minutes to produce this item."
+   ],
+   "spots": [],
+   "basePrice": 750,
+   "noQuality": false,
    "usedIn": [
     "caprese-salad",
     "cheese-bun",
@@ -19637,6 +21136,43 @@
    "name": "Herb Mayonnaise",
    "section": "processed-goods",
    "img": "i-herb-mayonnaise.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Mayonnaise)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "1 hour"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "mayonnaise"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "chamomile",
+      "lavender",
+      "mint"
+     ]
+    }
+   ],
+   "about": [
+    "Herb Mayonnaise is a processed item made by combining Mayonnaise with any herb at the Blue Windmill.",
+    "It takes 1 hour to produce and requires pre-made Mayonnaise plus an herb."
+   ],
+   "spots": [],
+   "basePrice": 450,
+   "noQuality": false,
    "usedIn": [
     "gratin",
     "herb-sandwich",
@@ -19659,6 +21195,46 @@
    "name": "Herb Oil",
    "section": "processed-goods",
    "img": "i-herb-oil.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Oil)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "5 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "mint"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "chamomile"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "oil"
+     ]
+    }
+   ],
+   "about": [
+    "Herb Oil is a processed oil you can make by combining Mint , Chamomile , and Oil at the Blue Windmill. It takes 5 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 432,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "bouillabaisse",
@@ -19720,6 +21296,35 @@
    "name": "Honey",
    "section": "bee-items",
    "img": "i-honey.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Honey)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "honeycomb"
+     ]
+    }
+   ],
+   "about": [
+    "Honey is a processed item you can make by processing a Honeycomb at the Blue Windmill. It takes 2 hours to complete.",
+    "It is also available for purchase at Café Madeleine during the Honey Day Festival ."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": false,
    "usedIn": [
     "castella",
     "honey-cake",
@@ -19789,6 +21394,30 @@
     "watermelon-tea",
     "whole-cheesecake"
    ]
+  },
+  {
+   "id": "honeycomb",
+   "name": "Honeycomb",
+   "section": "bee-items",
+   "img": "i-honeycomb.png",
+   "extra": true,
+   "facts": [
+    [
+     "Category",
+     "Beekeeping (Honeycomb)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "A Honeycomb is a beekeeping product harvested from a beehive.",
+    "Regular Honeycombs are produced when you plant wildflowers or herbs around the beehive. Field-grown flowers that you grow from flower seeds will produce other different honeycomb varieties.",
+    "You can process a Honeycomb at the Blue Windmill to create Honey."
+   ],
+   "spots": [],
+   "basePrice": 150,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
   },
   {
    "id": "hot-coffee",
@@ -19817,6 +21446,44 @@
    "name": "Icefish",
    "section": "fishing-items",
    "img": "i-icefish.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Icefish (シラウオ) is a small fish that can be caught in spring and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns in Zephyr Town (East) and in the ponds at the Bazaar Area.",
+    "Despite requiring a Golden Fishing Rod to catch, the Icefish has a very common spawn rate, making it a fairly easy fish to hook once you have the proper upgrade."
+   ],
+   "spots": [
+    "Zephyr Town (East)",
+    "Bazaar Area"
+   ],
+   "basePrice": 180,
+   "noQuality": false,
    "usedIn": [
     "carpaccio",
     "fish-and-chips",
@@ -19829,6 +21496,34 @@
    "name": "Invigorating Honey",
    "section": "bee-items",
    "img": "i-invigorating-honey.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Honey)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "invigorating-honeycomb"
+     ]
+    }
+   ],
+   "about": [
+    "Invigorating Honey is a processed item made by processing an Invigorating Honeycomb at the Blue Windmill. It takes 3 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 500,
+   "noQuality": false,
    "usedIn": [
     "castella",
     "honey-cake",
@@ -19900,10 +21595,73 @@
    ]
   },
   {
+   "id": "invigorating-honeycomb",
+   "name": "Invigorating Honeycomb",
+   "section": "bee-items",
+   "img": "i-invigorating-honeycomb.png",
+   "extra": true,
+   "facts": [
+    [
+     "Category",
+     "Beekeeping (Honeycomb)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Invigorating Honeycombs are a beekeeping product harvested from a beehive. To produce it, you must plant field flowers in the beekeeping field surrounding your beehive.",
+    "Unlike regular Honeycombs which come from wildflowers and herbs, Invigorating Honeycomb is produced from the growable flowers that you can buy from Miguel’s Shop .",
+    "You can process Invigorating Honeycombs at the Blue Windmill to create Invigorating Honey."
+   ],
+   "spots": [],
+   "basePrice": 250,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "killifish",
    "name": "Killifish",
    "section": "fishing-items",
    "img": "i-killifish.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Summer, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Killifish (メダカ) is a small fish that can be caught during summer and fall in Story of Seasons: Grand Bazaar.",
+    "It spawns in the western waters of Zephyr Town, in the downstream water in the Mountains, and at the pond in the Bazaar Area.",
+    "Additionally, the Killifish only appears in sunny or cloudy weather. It also requires at least a Copper Fishing Rod to catch."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Mountains (Downstream)",
+    "Bazaar Area"
+   ],
+   "basePrice": 102,
+   "noQuality": false,
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
@@ -19915,6 +21673,24 @@
    "name": "Lavender",
    "section": "forageables",
    "img": "i-lavender.png",
+   "facts": [
+    [
+     "Category",
+     "Herbs"
+    ],
+    [
+     "Location",
+     "Farm area, Zephyr Town, Mountain area"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Lavender is an herb that can be foraged during Fall and Winter. It grows naturally in various outdoor areas and can be harvested with your Sickle.",
+    "This can be used as a main ingredient in 7 recipes, and it can be processed into 6 possible windmill products."
+   ],
+   "spots": [],
+   "basePrice": 50,
+   "noQuality": false,
    "usedIn": [
     "herb-cookies",
     "herb-pasta",
@@ -19931,6 +21707,40 @@
    "name": "Lavender Tea Tin",
    "section": "processed-goods",
    "img": "i-lavender-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "6 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "lavender"
+     ]
+    }
+   ],
+   "about": [
+    "The Lavender Tea Tin is a processed item made by combining Autumn Tea Leaves with Lavender at the Yellow Windmill. It takes 6 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 264,
+   "noQuality": false,
    "usedIn": [
     "lavender-tea"
    ],
@@ -19951,6 +21761,41 @@
    "name": "Lemon Tea Tin",
    "section": "processed-goods",
    "img": "i-lemon-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "lemon",
+      "heart-lemon"
+     ]
+    }
+   ],
+   "about": [
+    "The Lemon Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Lemon or a Heart Lemon at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 451,
+   "noQuality": false,
    "usedIn": [
     "lemon-tea"
    ],
@@ -19961,6 +21806,41 @@
    "name": "Mango Tea Tin",
    "section": "processed-goods",
    "img": "i-mango-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "mango",
+      "chicken-mango"
+     ]
+    }
+   ],
+   "about": [
+    "The Mango Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Mango or a Chicken Mango at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 594,
+   "noQuality": false,
    "usedIn": [
     "mango-tea"
    ],
@@ -19971,6 +21851,43 @@
    "name": "Marbled Eel",
    "section": "fishing-items",
    "img": "i-marbled-eel.png",
+   "facts": [
+    [
+     "Category",
+     "Large Fish"
+    ],
+    [
+     "Season",
+     "Fall, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Marbled Eel (オオウナギ) is a large fish that can be caught during fall and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively at the Zephyr Town (Central) fishing zone, and it only appears during severe weather conditions: Storms, Hurricanes, or Blizzards.",
+    "This makes the Marbled Eel one of the more challenging fish to catch, as you’ll need to wait for bad weather and have at least a Copper Fishing Rod equipped."
+   ],
+   "spots": [
+    "Zephyr Town (Central)"
+   ],
+   "basePrice": 360,
+   "noQuality": false,
    "usedIn": [
     "fish-cake",
     "grilled-fish",
@@ -19984,6 +21901,43 @@
    "name": "Masu Trout",
    "section": "fishing-items",
    "img": "i-masu-trout.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Masu Trout (アマゴ) is a medium fish that can be caught during spring and summer in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the waters at Zephyr Town (West), but it only appears during certain weather conditions (Rainy, Stormy, or Hurricane).",
+    "Despite these limited spawn conditions, the Masu Trout has a very common probability of biting, but you will need a Golden Fishing Rod or better."
+   ],
+   "spots": [
+    "Zephyr Town (West)"
+   ],
+   "basePrice": 310,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "carpaccio",
@@ -20009,6 +21963,35 @@
    "name": "Matcha Tea Tin",
    "section": "processed-goods",
    "img": "i-matcha-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "green-tea-tin"
+     ]
+    }
+   ],
+   "about": [
+    "Matcha Tea Tins are a processed canned tea item made by further processing a Green Tea Tin at the Yellow Windmill. The process takes 3 hours to complete.",
+    "This tin can be used in your kitchen to create Matcha Tea."
+   ],
+   "spots": [],
+   "basePrice": 280,
+   "noQuality": false,
    "usedIn": [
     "matcha-tea"
    ],
@@ -20019,6 +22002,21 @@
    "name": "Matsutake Mushroom",
    "section": "mushrooms",
    "img": "i-matsutake-mushroom.png",
+   "facts": [
+    [
+     "Season",
+     "All Year"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Matsutake Mushrooms are one of the most valuable mushroom types in the game. Unlike other mushrooms, Matsutake Mushrooms cannot be foraged and Matsutake Spores cannot be purchased from any shop.",
+    "The only way to acquire these mushrooms is to win Matsutake Spores as a 2nd place prize when you pull a red ball at the Prize Palooza .",
+    "But after you win the spores at least once, you can create more by processing Matsutake Mushrooms at the Blue Windmill."
+   ],
+   "spots": [],
+   "basePrice": 800,
+   "noQuality": false,
    "usedIn": [
     "babaocai",
     "boiled-tofu",
@@ -20042,6 +22040,38 @@
    "name": "Mayonnaise",
    "section": "processed-goods",
    "img": "i-mayonnaise.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Mayonnaise)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "1 hour"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "egg",
+      "egg-plus",
+      "silkie-egg",
+      "silkie-egg-plus"
+     ]
+    }
+   ],
+   "about": [
+    "Mayonnaise is a processed item made by processing eggs at the Red Windmill. It takes 1 hour to produce and can be made from regular Eggs, Silkie Eggs, or their premium variants.",
+    "Mayonnaise is used in several recipes including salads and gratin dishes."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": false,
    "usedIn": [
     "gratin",
     "herb-sandwich",
@@ -20065,6 +22095,36 @@
    "name": "Mayonnaise +",
    "section": "processed-goods",
    "img": "i-mayonnaise-plus.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Mayonnaise)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "egg-plus",
+      "silkie-egg-plus"
+     ]
+    }
+   ],
+   "about": [
+    "Mayonnaise + is a premium processed item made by processing premium eggs at the Yellow Windmill. It takes 2 hours to produce and requires Egg + or Silkie Egg + only.",
+    "This upgraded version of Mayonnaise sells for significantly more than regular Mayonnaise. It’s used in all the same recipes as regular Mayonnaise, plus it’s a required ingredient for Farmer’s Breakfast."
+   ],
+   "spots": [],
+   "basePrice": 1500,
+   "noQuality": false,
    "usedIn": [
     "farmers-breakfast",
     "gratin",
@@ -20089,6 +22149,34 @@
    "name": "Mellow Honey",
    "section": "bee-items",
    "img": "i-mellow-honey.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Honey)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "6 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "mellow-honeycomb"
+     ]
+    }
+   ],
+   "about": [
+    "Mellow Honey is a processed item you can make by processing a Mellow Honeycomb at the Blue Windmill. It takes 6 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 800,
+   "noQuality": false,
    "usedIn": [
     "castella",
     "honey-cake",
@@ -20160,10 +22248,69 @@
    ]
   },
   {
+   "id": "mellow-honeycomb",
+   "name": "Mellow Honeycomb",
+   "section": "bee-items",
+   "img": "i-mellow-honeycomb.png",
+   "extra": true,
+   "facts": [
+    [
+     "Category",
+     "Beekeeping (Honeycomb)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Mellow Honeycombs are a beekeeping product harvested from a beehive. To produce it, you must plant growable flowers from Paradise Sundries in your beekeeping field.",
+    "Note that there are no flowers that can grow in Spring to create Mellow Honeycombs.",
+    "You can process your Mellow Honeycombs at the Blue Windmill to create Mellow Honey."
+   ],
+   "spots": [],
+   "basePrice": 400,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "melon-tea-tin",
    "name": "Melon Tea Tin",
    "section": "processed-goods",
    "img": "i-melon-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "melon",
+      "jewel-melon"
+     ]
+    }
+   ],
+   "about": [
+    "The Melon Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Melon or a Jewel Melon at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 1188,
+   "noQuality": false,
    "usedIn": [
     "melon-tea"
    ],
@@ -20174,6 +22321,25 @@
    "name": "Milk",
    "section": "animal-products",
    "img": "i-milk.png",
+   "facts": [
+    [
+     "Category",
+     "Byproduct (Milk)"
+    ],
+    [
+     "Tool Required",
+     "Milker"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Milk is an animal product you can obtain by milking your cows . It’s one of the most versatile animal items in the game, being used in numerous cooking recipes ranging from soups and desserts to beverages.",
+    "You can also process milk at the windmills to create dairy products like Cheese , Butter , and Yogurt .",
+    "Each milking session yields 1 to 3 Milk bottles randomly. There’s also a small chance you will get Milk + , which is a premium variant of Milk."
+   ],
+   "spots": [],
+   "basePrice": 150,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "baumkuchen",
@@ -20285,6 +22451,24 @@
    "name": "Milk +",
    "section": "animal-products",
    "img": "i-milk-plus.png",
+   "facts": [
+    [
+     "Category",
+     "Byproducts (Milk)"
+    ],
+    [
+     "Tool Required",
+     "Milker"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Milk + is the premium variant of Milk . There’s a small chance to obtain Milk + instead of regular Milk when milking your cows. The chance increases as your cow’s happiness and comfort levels increase.",
+    "Milk + is worth significantly more than regular Milk and can be used to create exclusive premium dairy products at the Yellow Windmill. It’s also a required ingredient in several high-end recipes that regular Milk cannot be used for."
+   ],
+   "spots": [],
+   "basePrice": 450,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "baumkuchen",
@@ -20404,6 +22588,24 @@
    "name": "Mint",
    "section": "forageables",
    "img": "i-mint.png",
+   "facts": [
+    [
+     "Category",
+     "Herbs"
+    ],
+    [
+     "Location",
+     "Farm area, Zephyr Town, Mountain area"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Mint is a versatile herb that can be foraged all year round. It grows naturally in various outdoor areas and can be harvested with your Sickle.",
+    "This is also one of the most useful forageable items in the game, being used as a main ingredient in 7 recipes, and being able to be processed into 8 windmill products."
+   ],
+   "spots": [],
+   "basePrice": 50,
+   "noQuality": false,
    "usedIn": [
     "herb-cookies",
     "herb-pasta",
@@ -20429,6 +22631,40 @@
    "name": "Mint Tea Tin",
    "section": "processed-goods",
    "img": "i-mint-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "6 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "mint"
+     ]
+    }
+   ],
+   "about": [
+    "The Mint Tea Tin is a processed item made by combining Autumn Tea Leaves with Mint at the Yellow Windmill. It takes 6 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 264,
+   "noQuality": false,
    "usedIn": [
     "mint-tea"
    ],
@@ -20439,6 +22675,35 @@
    "name": "Miso",
    "section": "processed-goods",
    "img": "i-miso.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Seasoning)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "soybean"
+     ]
+    }
+   ],
+   "about": [
+    "Miso is a processed seasoning item made by processing Soybeans at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Felix’s Fixings year-round for 237 G."
+   ],
+   "spots": [],
+   "basePrice": 130,
+   "noQuality": false,
    "usedIn": [
     "miso-glazed-eggplant",
     "miso-soup"
@@ -20463,6 +22728,36 @@
    "name": "Mochi",
    "section": "processed-goods",
    "img": "i-mochi.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "1 hour"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "cooked-rice"
+     ]
+    }
+   ],
+   "about": [
+    "Mochi is a processed windmill item made by processing Cooked Rice at the Blue Windmill. It takes just 1 hour to produce, making it one of the faster windmill products in the game.",
+    "Additionally you can also purchase Mochi year-round from Paradise Sundries for 420 G.",
+    "Both Sonia and Stuart also love receiving Mochi as a gift."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": false,
    "usedIn": [
     "strawberry-mochi",
     "toasted-mochi",
@@ -20477,6 +22772,19 @@
    "name": "Monarch Mushroom",
    "section": "mushrooms",
    "img": "i-monarch-mushroom.png",
+   "facts": [
+    [
+     "Season",
+     "All seasons (mushroom logs) Fall (foraging only)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Monarch Mushrooms are a rare and valuable mushroom that cannot be cultivated directly. There are no spores available for Monarch Mushrooms, so these can only be obtained in two ways:"
+   ],
+   "spots": [],
+   "basePrice": 3000,
+   "noQuality": false,
    "usedIn": [
     "fried-rice-noodles"
    ],
@@ -20487,6 +22795,28 @@
    "name": "Morel Mushroom",
    "section": "mushrooms",
    "img": "i-morel-mushroom.png",
+   "facts": [
+    [
+     "Season",
+     "All Year"
+    ],
+    [
+     "Where to Buy Spores",
+     "Paradise Sundries (Bazaar Rank 6+)"
+    ],
+    [
+     "Spore Price",
+     "336 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Morel Mushrooms are one of seven mushroom types that can be cultivated on mushroom logs. Unlike Shiitake and Shimeji, this mushroom cannot be foraged and must be grown from spores.",
+    "Morel Spores are available for sale at Paradise Sundries year-round, but only after you reach Bazaar Rank 6."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": false,
    "usedIn": [
     "babaocai",
     "boiled-tofu",
@@ -20512,6 +22842,43 @@
    "name": "Mugitsuku",
    "section": "fishing-items",
    "img": "i-mugitsuku.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Mugitsuku (ムギツク) is a small fish that can be caught during spring in Story of Seasons: Grand Bazaar.",
+    "It spawns in the Zephyr Town (Central) zone and at the Bazaar Area pond. The Mugitsuku does require at least a Silver Fishing Rod to catch, but it is a common catch, so it’s relatively easy to hook."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Bazaar Area"
+   ],
+   "basePrice": 150,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
@@ -20525,6 +22892,44 @@
    "name": "Nile Perch",
    "section": "fishing-items",
    "img": "i-nile-perch.png",
+   "facts": [
+    [
+     "Category",
+     "Large Fish"
+    ],
+    [
+     "Season",
+     "Summer, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Nile Perch (ナイルパーチ) is a large fish that can be caught during summer and fall in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the Mountain Area across all three fishing zones (Upstream, Midstream, and Downstream). This fish also appears in all weather conditions, but you will need a Silver Fishing Rod (or better) to catch one."
+   ],
+   "spots": [
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 380,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "hot-pot",
@@ -20541,6 +22946,40 @@
    "name": "Nut Oil",
    "section": "processed-goods",
    "img": "i-nut-oil.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Oil)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "5 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "walnut"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "oil"
+     ]
+    }
+   ],
+   "about": [
+    "Nut Oil is a processed oil you can make by combining a Walnut and Oil at the Blue Windmill. It takes 5 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 396,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "bouillabaisse",
@@ -20592,6 +23031,28 @@
    "name": "Oil",
    "section": "seasonings",
    "img": "i-oil.png",
+   "facts": [
+    [
+     "Category",
+     "Oil"
+    ],
+    [
+     "Where to Buy",
+     "Miguel’s Mercantile, Paradise Sundries (year-round)"
+    ],
+    [
+     "Buy Price",
+     "280 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Oil is a cooking ingredient used in a wide variety of fried and sautéed dishes. It can be purchased year-round at both Miguel’s Mercantile and Paradise Sundries for 280 G.",
+    "Oil is one of the most versatile cooking ingredients in the game, required for 28 different recipes and usable to adapt 20 more recipes."
+   ],
+   "spots": [],
+   "basePrice": null,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "bouillabaisse",
@@ -20650,6 +23111,40 @@
    "name": "Olive Oil",
    "section": "processed-goods",
    "img": "i-olive-oil.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Oil)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "olive"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "oil"
+     ]
+    }
+   ],
+   "about": [
+    "Olive Oil is a processed oil you can make by combining an Olive and Oil at the Blue Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 423,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "bouillabaisse",
@@ -20712,6 +23207,41 @@
    "name": "Olive Tea Tin",
    "section": "processed-goods",
    "img": "i-olive-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "olive",
+      "golden-olive"
+     ]
+    }
+   ],
+   "about": [
+    "The Olive Tea Tin is a processed item made by combining Autumn Tea Leaves and either an Olive or a Golden Olive at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 418,
+   "noQuality": false,
    "usedIn": [
     "olive-tea"
    ],
@@ -20742,6 +23272,40 @@
    "name": "Oolong Tea Tin",
    "section": "processed-goods",
    "img": "i-oolong-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "summer-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    }
+   ],
+   "about": [
+    "The Oolong Tea Tin is a processed item made by combining Summer Tea Leaves and Autumn Tea Leaves at the Yellow Windmill. It takes 3 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 308,
+   "noQuality": false,
    "usedIn": [
     "oolong-tea"
    ],
@@ -20762,6 +23326,41 @@
    "name": "Orange Tea Tin",
    "section": "processed-goods",
    "img": "i-orange-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "orange",
+      "lumpy-orange"
+     ]
+    }
+   ],
+   "about": [
+    "The Orange Tea Tin is a processed item made by combining Autumn Tea Leaves and either an Orange or a Lumpy Orange at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 458,
+   "noQuality": false,
    "usedIn": [
     "orange-tea"
    ],
@@ -20800,6 +23399,41 @@
    "name": "Peach Tea Tin",
    "section": "processed-goods",
    "img": "i-peach-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "peach",
+      "golden-peach"
+     ]
+    }
+   ],
+   "about": [
+    "The Peach Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Peach or a Golden Peach at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 462,
+   "noQuality": false,
    "usedIn": [
     "peach-tea"
    ],
@@ -20821,6 +23455,35 @@
    "name": "Pepper",
    "section": "processed-goods",
    "img": "i-pepper.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Seasoning)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "peppercorn"
+     ]
+    }
+   ],
+   "about": [
+    "Pepper is a processed seasoning item made by processing Peppercorn at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Paradise Sundries year-round for 420 G."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": true,
    "usedIn": [
     "chili-con-carne"
    ],
@@ -20887,10 +23550,76 @@
    ]
   },
   {
+   "id": "peppercorn",
+   "name": "Peppercorn",
+   "section": "seasonings",
+   "img": "i-peppercorn.png",
+   "extra": true,
+   "facts": [
+    [
+     "Category",
+     "Seasoning"
+    ],
+    [
+     "Where to Buy",
+     "Miguel’s Mercantile (Year-round)"
+    ],
+    [
+     "Buy Price",
+     "210 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Peppercorn is a seasoning ingredient that can be purchased year-round at Miguel’s Mercantile for 210 G.",
+    "While Peppercorn isn’t used directly in any cooking recipes, it serves as the raw material for making Pepper at the Red Windmill."
+   ],
+   "spots": [],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "pineapple-tea-tin",
    "name": "Pineapple Tea Tin",
    "section": "processed-goods",
    "img": "i-pineapple-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "pineapple",
+      "jewel-pineapple"
+     ]
+    }
+   ],
+   "about": [
+    "The Pineapple Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Pineapple or a Jewel Pineapple at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 880,
+   "noQuality": false,
    "usedIn": [
     "pineapple-tea"
    ],
@@ -20911,6 +23640,43 @@
    "name": "Pond Smelt",
    "section": "fishing-items",
    "img": "i-pond-smelt.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Pond Smelt (ワカサギ) is a small fish that can be caught during winter in Story of Seasons: Grand Bazaar.",
+    "It spawns in all weather conditions across two of the fishing zones in Zephyr Town, though it requires at least a Copper Fishing Rod to catch."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 110,
+   "noQuality": false,
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish",
@@ -20923,6 +23689,28 @@
    "name": "Porcini Mushroom",
    "section": "mushrooms",
    "img": "i-porcini-mushroom.png",
+   "facts": [
+    [
+     "Season",
+     "All Year"
+    ],
+    [
+     "Where to Buy Spores",
+     "Paradise Sundries (Bazaar Rank 5+)"
+    ],
+    [
+     "Spore Price",
+     "336 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Porcini Mushrooms are one of seven mushroom types that can be cultivated on mushroom logs. However, this particular mushroom cannot be foraged and must be grown from spores.",
+    "Porcini Spores are available for sale at Paradise Sundries year-round, but only after you reach Bazaar Rank 5."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": false,
    "usedIn": [
     "babaocai",
     "boiled-tofu",
@@ -20947,6 +23735,34 @@
    "name": "Pu’er Tea Tin",
    "section": "processed-goods",
    "img": "i-puer-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "6 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 2,
+     "options": [
+      "summer-tea-leaves"
+     ]
+    }
+   ],
+   "about": [
+    "The Pu’er Tea Tin is a processed item made by processing 2 Summer Tea Leaves at the Yellow Windmill. It takes 6 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 308,
+   "noQuality": false,
    "usedIn": [
     "puer-tea"
    ],
@@ -20957,6 +23773,40 @@
    "name": "Pumpkin Oil",
    "section": "processed-goods",
    "img": "i-pumpkin-oil.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Oil)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "pumpkin"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "oil"
+     ]
+    }
+   ],
+   "about": [
+    "Pumpkin Oil is a processed oil you can make by combining Pumpkin Seeds and Oil at the Blue Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 555,
+   "noQuality": false,
    "usedIn": [
     "asparagus-soup",
     "marinated-peppers"
@@ -20981,6 +23831,44 @@
    "name": "Rainbow Trout",
    "section": "fishing-items",
    "img": "i-rainbow-trout.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Rainbow Trout (ニジマス) is a medium fish that can be caught during spring, summer, and fall in Story of Seasons: Grand Bazaar.",
+    "It spawns in two fishing zones: Zephyr Town (East) and the Mountains (Midstream).",
+    "Despite being available in all weather conditions, the Rainbow Trout is actually a rare spawn, so it could take a while to hook one compared to other more common fish."
+   ],
+   "spots": [
+    "Zephyr Town (East)",
+    "Mountains (Midstream)"
+   ],
+   "basePrice": 120,
+   "noQuality": false,
    "usedIn": [
     "fish-cake",
     "grilled-fish",
@@ -20993,6 +23881,41 @@
    "name": "Red Grape Tea Tin",
    "section": "processed-goods",
    "img": "i-red-grape-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "red-grapes",
+      "finger-red-grapes"
+     ]
+    }
+   ],
+   "about": [
+    "The Red Grape Tea Tin is a processed item made by combining Autumn Tea Leaves and either Red Grapes or Finger Red Grapes at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 539,
+   "noQuality": false,
    "usedIn": [
     "red-grape-tea"
    ],
@@ -21003,6 +23926,36 @@
    "name": "Refined Rice Flour",
    "section": "processed-goods",
    "img": "i-refined-rice-flour.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "mochi"
+     ]
+    }
+   ],
+   "about": [
+    "Refined Rice Flour is a processed ingredient made by processing Mochi at the Blue Windmill. It takes 2 hours to produce.",
+    "You can also purchase Refined Rice Flour year-round from Felix’s Fixings for 588 G.",
+    "This item serves as a key ingredient in many desserts like Dango and Fruit Dumplings."
+   ],
+   "spots": [],
+   "basePrice": 420,
+   "noQuality": false,
    "usedIn": [
     "dango",
     "fruit-dumplings"
@@ -21016,6 +23969,35 @@
    "name": "Rice Flour",
    "section": "processed-goods",
    "img": "i-rice-flour.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "rice"
+     ]
+    }
+   ],
+   "about": [
+    "Rice Flour is a processed ingredient item made by processing Rice at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Felix’s Fixings year-round for 196 G."
+   ],
+   "spots": [],
+   "basePrice": 140,
+   "noQuality": false,
    "usedIn": [
     "fish-and-chips",
     "fried-rice-noodles",
@@ -21031,10 +24013,69 @@
    ]
   },
   {
+   "id": "rock-salt",
+   "name": "Rock Salt",
+   "section": "seasonings",
+   "img": "i-rock-salt.png",
+   "extra": true,
+   "facts": [
+    [
+     "Category",
+     "Seasoning"
+    ],
+    [
+     "Where to Buy",
+     "Miguel’s Mercantile (Year-round)"
+    ],
+    [
+     "Buy Price",
+     "210 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Rock Salt is a seasoning ingredient that can be purchased year-round at Miguel’s Mercantile for 210 G.",
+    "While Rock Salt isn’t used directly in any cooking recipes, it serves as the raw material for making Salt at the Red Windmill."
+   ],
+   "spots": [],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "royal-honey",
    "name": "Royal Honey",
    "section": "bee-items",
    "img": "i-royal-honey.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Honey)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "9 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "royal-honeycomb"
+     ]
+    }
+   ],
+   "about": [
+    "Royal Honey is a processed item you can make by processing a Royal Honeycomb at the Blue Windmill. It takes 9 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 1600,
+   "noQuality": false,
    "usedIn": [
     "castella",
     "honey-cake",
@@ -21110,10 +24151,70 @@
    ]
   },
   {
+   "id": "royal-honeycomb",
+   "name": "Royal Honeycomb",
+   "section": "bee-items",
+   "img": "i-royal-honeycomb.png",
+   "extra": true,
+   "facts": [
+    [
+     "Category",
+     "Beekeeping (Honeycomb)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Royal Honeycombs are a rare beekeeping product that can appear when harvesting from your beehive.",
+    "Unlike other honeycomb types which are produced by specific flowers, Royal Honeycombs have a random chance to appear alongside any regular honeycomb harvest.",
+    "The chance of obtaining a Royal Honeycomb increases with the quality of the flowers you have planted around your beehive. Planting high-quality flowers (ideally ★7) significantly improves your odds."
+   ],
+   "spots": [],
+   "basePrice": 800,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "salmon",
    "name": "Salmon",
    "section": "fishing-items",
    "img": "i-salmon.png",
+   "facts": [
+    [
+     "Category",
+     "Large Fish"
+    ],
+    [
+     "Season",
+     "Fall, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Salmon (サケ) is a large fish that can be caught during fall and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively at the Mountains (Upstream) fishing zone. And despite requiring a Golden Fishing Rod, this fish has a very common spawn probability, making it one of the easier large fish to hook once you have the proper equipment."
+   ],
+   "spots": [
+    "Mountains (Upstream)"
+   ],
+   "basePrice": 460,
+   "noQuality": false,
    "usedIn": [
     "carpaccio",
     "fish-and-chips",
@@ -21131,6 +24232,35 @@
    "name": "Salt",
    "section": "processed-goods",
    "img": "i-salt.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Seasoning)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "rock-salt"
+     ]
+    }
+   ],
+   "about": [
+    "Salt is a processed seasoning item made by processing Rock Salt at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Paradise Sundries year-round for 420 G."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": true,
    "usedIn": [
     "baguettes",
     "caprese-salad",
@@ -21266,6 +24396,28 @@
    "name": "Seaweed",
    "section": "seasonings",
    "img": "i-seaweed.png",
+   "facts": [
+    [
+     "Category",
+     "Ingredient"
+    ],
+    [
+     "Where to Buy",
+     "Paradise Sundries (Year-round)"
+    ],
+    [
+     "Buy Price",
+     "252 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Seaweed is a seasoning ingredient that can be purchased year-round at Paradise Sundries for 252 G.",
+    "Seaweed is a key ingredient in Japanese-style dishes like Onigiri and Simmered Seaweed, and is essential for making Seaweed Curry."
+   ],
+   "spots": [],
+   "basePrice": null,
+   "noQuality": false,
    "usedIn": [
     "onigiri",
     "seaweed-curry",
@@ -21303,6 +24455,40 @@
    "name": "Sencha Tea Tin",
    "section": "processed-goods",
    "img": "i-sencha-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "6 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "spring-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "summer-tea-leaves"
+     ]
+    }
+   ],
+   "about": [
+    "The Sencha Tea Tin is a processed item made by combining Spring Tea Leaves and Summer Tea Leaves at the Yellow Windmill. It takes 6 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 308,
+   "noQuality": false,
    "usedIn": [
     "sencha-tea"
    ],
@@ -21313,6 +24499,28 @@
    "name": "Shiitake Mushroom",
    "section": "mushrooms",
    "img": "i-shiitake-mushroom.png",
+   "facts": [
+    [
+     "Season",
+     "All Year"
+    ],
+    [
+     "Where to Buy Spores",
+     "Paradise Sundries"
+    ],
+    [
+     "Spore Price",
+     "224 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Shiitake Mushrooms are one of seven mushroom types that can be cultivated on mushroom logs. This mushroom can also be foraged in the mountain area.",
+    "You can purchase Shiitake Spores at the Paradise Sundries bazaar stall year-round."
+   ],
+   "spots": [],
+   "basePrice": 200,
+   "noQuality": false,
    "usedIn": [
     "spring-rolls",
     "steamed-bun",
@@ -21339,6 +24547,28 @@
    "name": "Shimeji Mushroom",
    "section": "mushrooms",
    "img": "i-shimeji-mushroom.png",
+   "facts": [
+    [
+     "Season",
+     "All Year"
+    ],
+    [
+     "Where to Buy Spores",
+     "Miguel’s Mercantile, Paradise Sundries"
+    ],
+    [
+     "Spore Price",
+     "168 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Shimeji Mushrooms are one of seven mushroom types that can be cultivated on mushroom logs. This mushroom can also be foraged in the mountain area during any season.",
+    "You can purchase Shimeji Spores at Paradise Sundries or at Miguel’s Mercantile . Both shops will sell Shimeji Spores year-round."
+   ],
+   "spots": [],
+   "basePrice": 150,
+   "noQuality": false,
    "usedIn": [
     "babaocai",
     "boiled-tofu",
@@ -21370,6 +24600,29 @@
    "name": "Silkie Egg",
    "section": "animal-products",
    "img": "i-silkie-egg.png",
+   "facts": [
+    [
+     "Category",
+     "Byproducts (Egg)"
+    ],
+    [
+     "Source Animals",
+     "Silkie Chicken"
+    ],
+    [
+     "Tool Required",
+     "N/A (laid in coop)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Silkie Eggs are an animal product obtained from Silkie Chickens .",
+    "These eggs can be used in many of the same recipes as regular Eggs. They are also required for several exclusive recipes: Castella, Engadiner Nusstorte, and Rüeblitorte.",
+    "There’s also a small chance your Silkie Chicken will produce Silkie Egg + each day, which is a premium variant worth more."
+   ],
+   "spots": [],
+   "basePrice": 120,
+   "noQuality": false,
    "usedIn": [
     "apple-pie",
     "baumkuchen",
@@ -21441,6 +24694,28 @@
    "name": "Silkie Egg +",
    "section": "animal-products",
    "img": "i-silkie-egg-plus.png",
+   "facts": [
+    [
+     "Category",
+     "Byproducts (Egg)"
+    ],
+    [
+     "Source Animals",
+     "Silkie Chicken"
+    ],
+    [
+     "Tool Required",
+     "N/A (laid in coop)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Silkie Egg + is the premium variant of a Silkie Egg. There’s a small chance you will obtain a Silkie Egg + instead of a regular Silkie Egg when collecting eggs each day. This chance increases as your Silkie Chicken’s happiness and comfort levels increase.",
+    "You can sell a Silkie Egg + for more than regular Silkie Eggs, and the plus variant can be processed into the exclusive Mayonnaise + at the Yellow Windmill."
+   ],
+   "spots": [],
+   "basePrice": 360,
+   "noQuality": false,
    "usedIn": [
     "apple-pie",
     "baumkuchen",
@@ -21516,6 +24791,45 @@
    "name": "Silver Carp",
    "section": "fishing-items",
    "img": "i-silver-carp.png",
+   "facts": [
+    [
+     "Category",
+     "Large Fish"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Silver Carp (ハクレン) is a large fish that can be caught year-round in Story of Seasons: Grand Bazaar.",
+    "It spawns in Zephyr Town (West and Central zones) as well as the Mountain area (Midstream).",
+    "Despite being available in all seasons and weather conditions, the Silver Carp has a rare probability of spawning, so it might take a little while before you reel one in. But no special fishing rod is required to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (Central)",
+    "Mountains (Midstream)"
+   ],
+   "basePrice": 200,
+   "noQuality": false,
    "usedIn": [
     "fish-cake",
     "grilled-fish",
@@ -21538,6 +24852,42 @@
    "name": "Snakehead",
    "section": "fishing-items",
    "img": "i-snakehead.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Spring, Fall, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Snakehead (ライギョ) is a medium fish that can be caught during spring, fall, and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the waters around the center of Zephyr Town, and it only appears in sunny or cloudy weather. Additionally, it also requires a Golden Fishing Rod (or better) to catch."
+   ],
+   "spots": [
+    "Zephyr Town (Central)"
+   ],
+   "basePrice": 300,
+   "noQuality": false,
    "usedIn": [
     "carpaccio",
     "fish-and-chips"
@@ -21566,6 +24916,35 @@
    "name": "Soy Sauce",
    "section": "processed-goods",
    "img": "i-soy-sauce.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Seasoning)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "soybean"
+     ]
+    }
+   ],
+   "about": [
+    "Soy Sauce is a processed seasoning item made by processing Soybeans at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Felix’s Fixings year-round for 237 G."
+   ],
+   "spots": [],
+   "basePrice": 130,
+   "noQuality": false,
    "usedIn": [
     "chilled-tofu",
     "freeze-dried-tofu",
@@ -21631,6 +25010,35 @@
    "name": "Soybean Flour",
    "section": "processed-goods",
    "img": "i-soybean-flour.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "soybean"
+     ]
+    }
+   ],
+   "about": [
+    "Soybean Flour is a processed ingredient item made by processing Soybeans at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Felix’s Fixings year-round for 182 G."
+   ],
+   "spots": [],
+   "basePrice": 130,
+   "noQuality": false,
    "usedIn": [],
    "usedInOptional": [
     "chestnut-juice",
@@ -21645,6 +25053,36 @@
    "name": "Spice",
    "section": "processed-goods",
    "img": "i-spice.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Seasoning)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "chili-pepper",
+      "curled-chili-pepper"
+     ]
+    }
+   ],
+   "about": [
+    "Spice is a processed seasoning item made by processing a Chili Pepper or its rare crop version at the Blue Windmill. It takes 3 hours to produce.",
+    "It is also available for purchase at Paradise Sundries year-round for 280 G."
+   ],
+   "spots": [],
+   "basePrice": 200,
+   "noQuality": false,
    "usedIn": [
     "paella",
     "spicy-curry"
@@ -21656,6 +25094,49 @@
    "name": "Spring Blend Tea Tin",
    "section": "processed-goods",
    "img": "i-spring-blend-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill (Purple Wonderstone required)"
+    ],
+    [
+     "Processing Time",
+     "16 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 2,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "cherry",
+      "heart-cherry"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "mint"
+     ]
+    }
+   ],
+   "about": [
+    "The Spring Blend Tea Tin is a canned tea made at the Yellow Windmill by combining Autumn Tea Leaves with cherries and mint.",
+    "You’ll also need the Purple Wonderstone active in the windmill to unlock this recipe.",
+    "This cherry-flavored tea is part of the seasonal blend series and it can be a strong submission to the Tea Party ."
+   ],
+   "spots": [],
+   "basePrice": 858,
+   "noQuality": false,
    "usedIn": [
     "spring-blend-tea"
    ],
@@ -21676,6 +25157,44 @@
    "name": "Stone Moroko",
    "section": "fishing-items",
    "img": "i-stone-moroko.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring, Fall, Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Stone Moroko (モツゴ) is a small fish that can be caught in spring, fall, and winter in Story of Seasons: Grand Bazaar.",
+    "It spawns in Zephyr Town (Central), the Bazaar Area, and the Equestrian Park. You can catch this fish in all weather conditions, though it requires at least a Copper Fishing Rod to catch."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Bazaar Area",
+    "Equestrian Park"
+   ],
+   "basePrice": 105,
+   "noQuality": false,
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
@@ -21710,6 +25229,41 @@
    "name": "Strawberry Tea Tin",
    "section": "processed-goods",
    "img": "i-strawberry-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "strawberry",
+      "golden-strawberry"
+     ]
+    }
+   ],
+   "about": [
+    "The Strawberry Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Strawberry or a Golden Strawberry at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 418,
+   "noQuality": false,
    "usedIn": [
     "strawberry-tea"
    ],
@@ -21720,6 +25274,35 @@
    "name": "Sugar",
    "section": "processed-goods",
    "img": "i-sugar.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Seasoning)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "sugarcane"
+     ]
+    }
+   ],
+   "about": [
+    "Sugar is a processed seasoning item made by processing Sugarcane at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Paradise Sundries year-round for 420 G."
+   ],
+   "spots": [],
+   "basePrice": 300,
+   "noQuality": true,
    "usedIn": [
     "apple-jam",
     "baumkuchen",
@@ -21847,10 +25430,84 @@
    ]
   },
   {
+   "id": "sugarcane",
+   "name": "Sugarcane",
+   "section": "seasonings",
+   "img": "i-sugarcane.png",
+   "extra": true,
+   "facts": [
+    [
+     "Category",
+     "Seasoning"
+    ],
+    [
+     "Where to Buy",
+     "Miguel’s Mercantile (Year-round)"
+    ],
+    [
+     "Buy Price",
+     "210 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Sugarcane is a seasoning ingredient that can be purchased year-round at Miguel’s Mercantile for 210 G.",
+    "While Sugarcane isn’t used directly in any cooking recipes, it serves as the raw material for making Sugar at the Red Windmill. Sugar is a versatile seasoning used in many dessert and beverage recipes."
+   ],
+   "spots": [],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "summer-blend-tea-tin",
    "name": "Summer Blend Tea Tin",
    "section": "processed-goods",
    "img": "i-summer-blend-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill (Purple Wonderstone required)"
+    ],
+    [
+     "Processing Time",
+     "16 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 2,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "peach",
+      "golden-peach"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "chamomile"
+     ]
+    }
+   ],
+   "about": [
+    "The Summer Blend Tea Tin is a canned tea made at the Yellow Windmill by combining Autumn Tea Leaves with peaches and chamomile.",
+    "You’ll also need the Purple Wonderstone active in the windmill to unlock this recipe.",
+    "This tea is part of the seasonal blend series and it can be used as a submission to the Tea Party . It can also be processed further to create Golden Blend Tea Tin, or it can be used to brew Summer Blend Tea in your kitchen."
+   ],
+   "spots": [],
+   "basePrice": 858,
+   "noQuality": false,
    "usedIn": [
     "summer-blend-tea"
    ],
@@ -21881,6 +25538,46 @@
    "name": "Sweetfish",
    "section": "fishing-items",
    "img": "i-sweetfish.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Summer, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Sweetfish (アユ) is a small fish that can be caught during summer and fall in Story of Seasons: Grand Bazaar.",
+    "It spawns in multiple fishing zones across Zephyr Town and the Mountains. It also requires having at least a Copper Fishing Rod to catch one."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (Central)",
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 120,
+   "noQuality": false,
    "usedIn": [
     "carpaccio",
     "fish-and-chips",
@@ -21895,6 +25592,45 @@
    "name": "Tamoroko",
    "section": "fishing-items",
    "img": "i-tamoroko.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Tamoroko (タモロコ) is a small fish that can be caught during spring in Story of Seasons: Grand Bazaar.",
+    "It spawns in all three Zephyr Town fishing zones, and in the Bazaar Area pond. You can hook a Tamoroko in all weather conditions but it has a rare probability of spawning."
+   ],
+   "spots": [
+    "Zephyr Town (West)",
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)",
+    "Bazaar Area"
+   ],
+   "basePrice": 60,
+   "noQuality": false,
    "usedIn": [
     "fish-cake",
     "grilled-fish",
@@ -21919,6 +25655,43 @@
    "name": "Three-Lips Carp",
    "section": "fishing-items",
    "img": "i-three-lips-carp.png",
+   "facts": [
+    [
+     "Category",
+     "Medium Fish"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Three-Lips Carp (ハス) is a medium fish that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It spawns in the waters of two fishing zones: Zephyr Town Central and Zephyr Town East. This fish can appear in all weather conditions, but you will need a Silver Fishing Rod or better to catch it."
+   ],
+   "spots": [
+    "Zephyr Town (Central)",
+    "Zephyr Town (East)"
+   ],
+   "basePrice": 260,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "meuniere-fish",
@@ -21961,6 +25734,27 @@
    "name": "Urchin",
    "section": "seasonings",
    "img": "i-urchin.png",
+   "facts": [
+    [
+     "Category",
+     "Ingredient"
+    ],
+    [
+     "Where to Buy",
+     "Paradise Sundries (Year-round)"
+    ],
+    [
+     "Buy Price",
+     "700 G"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Urchin is an ingredient that can be purchased year-round at Paradise Sundries for 700 G."
+   ],
+   "spots": [],
+   "basePrice": null,
+   "noQuality": false,
    "usedIn": [
     "morel-cream-stew"
    ],
@@ -21975,6 +25769,35 @@
    "name": "Vinegar",
    "section": "processed-goods",
    "img": "i-vinegar.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Seasoning)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "rice"
+     ]
+    }
+   ],
+   "about": [
+    "Vinegar is a processed seasoning item made by processing Rice at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Felix’s Fixings year-round for 255 G."
+   ],
+   "spots": [],
+   "basePrice": 140,
+   "noQuality": false,
    "usedIn": [
     "carpaccio",
     "chirashi-sushi",
@@ -21995,6 +25818,24 @@
    "name": "Walnut",
    "section": "forageables",
    "img": "i-walnut.png",
+   "facts": [
+    [
+     "Category",
+     "Nuts"
+    ],
+    [
+     "Location",
+     "Farm area"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Walnuts are a nut that can be foraged during Spring, Summer, and Winter. They can be found on the ground in the area around your farm.",
+    "Walnuts can be used as a primary ingredient in 3 recipes and they can be processed into 2 different windmill products."
+   ],
+   "spots": [],
+   "basePrice": 100,
+   "noQuality": false,
    "usedIn": [
     "engadiner-nusstorte",
     "happy-forest-mix",
@@ -22022,6 +25863,41 @@
    "name": "Watermelon Tea Tin",
    "section": "processed-goods",
    "img": "i-watermelon-tea-tin.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Tea Tins)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "8 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "autumn-tea-leaves"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "watermelon",
+      "heart-watermelon"
+     ]
+    }
+   ],
+   "about": [
+    "The Watermelon Tea Tin is a processed item made by combining Autumn Tea Leaves and either a Watermelon or a Heart Watermelon at the Yellow Windmill. It takes 8 hours to complete."
+   ],
+   "spots": [],
+   "basePrice": 1342,
+   "noQuality": false,
    "usedIn": [
     "watermelon-tea"
    ],
@@ -22032,6 +25908,35 @@
    "name": "Wheat Flour",
    "section": "processed-goods",
    "img": "i-wheat-flour.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "wheat"
+     ]
+    }
+   ],
+   "about": [
+    "Wheat Flour is a processed ingredient item made by processing Wheat at the Red Windmill. It takes 2 hours to produce.",
+    "It is also available for purchase at Miguel’s Mercantile and Felix’s Fixings for 210 G."
+   ],
+   "spots": [],
+   "basePrice": 150,
+   "noQuality": false,
    "usedIn": [
     "apple-pie",
     "baguettes",
@@ -22127,6 +26032,36 @@
    "name": "White Breadcrumbs",
    "section": "processed-goods",
    "img": "i-white-breadcrumbs.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Ingredient)"
+    ],
+    [
+     "Made At",
+     "Blue Windmill"
+    ],
+    [
+     "Processing Time",
+     "2 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "white-bread"
+     ]
+    }
+   ],
+   "about": [
+    "White Breadcrumbs are a processed ingredient made by processing White Bread at the Blue Windmill. This item takes 2 hours to complete.",
+    "You can also purchase White Breadcrumbs year-round from Felix’s Fixings for 383 G.",
+    "This ingredient can be used as an alternative to regular Breadcrumbs in various recipes."
+   ],
+   "spots": [],
+   "basePrice": 274,
+   "noQuality": false,
    "usedIn": [
     "cheese-croquettes",
     "cream-croquettes",
@@ -22139,6 +26074,43 @@
    "name": "Willow Shiner",
    "section": "fishing-items",
    "img": "i-willow-shiner.png",
+   "facts": [
+    [
+     "Category",
+     "Small Fish"
+    ],
+    [
+     "Season",
+     "Winter"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ],
+    [
+     "Min. Rod Level",
+     "Copper Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Willow Shiner (ホンモロコ) is a small fish that can be caught only during winter in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the Mountains (Upstream) area, and it requires at least a Copper Fishing Rod to catch.",
+    "Unlike most fish, the Willow Shiner also cannot be caught during sunny weather. But it can spawn during all other weather conditions besides sunny."
+   ],
+   "spots": [
+    "Mountains (Upstream)"
+   ],
+   "basePrice": 96,
+   "noQuality": false,
    "usedIn": [
     "shumai-dumplings",
     "simmered-fish"
@@ -22150,6 +26122,45 @@
    "name": "Yellow Perch",
    "section": "fishing-items",
    "img": "i-yellow-perch.png",
+   "facts": [
+    [
+     "Category",
+     "Large Fish"
+    ],
+    [
+     "Season",
+     "Summer, Fall"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Yellow Perch (イエローパーチ) is a large fish that can be caught during summer and fall in Story of Seasons: Grand Bazaar.",
+    "It spawns exclusively in the Mountain Area across all three fishing zones (Upstream, Midstream, and Downstream).",
+    "This fish has a very common probability of spawning, making it one of the easier large fish to catch. But you will need at least a Golden Fishing Rod or better to reel one in."
+   ],
+   "spots": [
+    "Mountains (Upstream)",
+    "Mountains (Midstream)",
+    "Mountains (Downstream)"
+   ],
+   "basePrice": 450,
+   "noQuality": false,
    "usedIn": [
     "bouillabaisse",
     "hot-pot",
@@ -22166,6 +26177,38 @@
    "name": "Yogurt",
    "section": "processed-goods",
    "img": "i-yogurt.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Yogurt)"
+    ],
+    [
+     "Made At",
+     "Red Windmill"
+    ],
+    [
+     "Processing Time",
+     "3 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "milk",
+      "milk-plus",
+      "buffalo-milk",
+      "buffalo-milk-plus"
+     ]
+    }
+   ],
+   "about": [
+    "Yogurt is a processed dairy product made by processing milk at the Red Windmill. It takes 3 hours to produce and can be made from regular Milk, Buffalo Milk, or their premium variants.",
+    "You can also process Yogurt further at the Blue Windmill to create Fruit Yogurt."
+   ],
+   "spots": [],
+   "basePrice": 600,
+   "noQuality": false,
    "usedIn": [],
    "usedInOptional": [
     "apple-juice",
@@ -22193,6 +26236,35 @@
    "name": "Yogurt +",
    "section": "processed-goods",
    "img": "i-yogurt-plus.png",
+   "facts": [
+    [
+     "Category",
+     "Processed Goods (Yogurt)"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill"
+    ],
+    [
+     "Processing Time",
+     "6 hours"
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "buffalo-milk-plus"
+     ]
+    }
+   ],
+   "about": [
+    "Yogurt + is a premium processed dairy product made by processing Buffalo Milk + at the Yellow Windmill. It takes 6 hours to produce and requires the premium buffalo milk variant as its sole ingredient.",
+    "This is an upgraded premium form of Yogurt . It is a required ingredient in 3 cooking recipes: Khackapuri, Trifle, and Ultimate Curry. Laurie also loves receiving Yogurt + as a gift."
+   ],
+   "spots": [],
+   "basePrice": 1800,
+   "noQuality": false,
    "usedIn": [
     "khachapuri",
     "trifle",

@@ -194,6 +194,57 @@ def parse_crop(page: str, cid: str, kind: str, problems: list):
     return crop
 
 
+INGREDIENT_FACTS = [  # info-box fields worth showing, in display order
+    "Category", "Made At", "Processing Time", "Source Animals", "Tool Required", "Season", "Time", "Weather",
+    "Rarity", "Min. Rod Level", "Where to Buy", "Where to Buy Spores", "Spore Price", "Buy Price", "Location",
+]
+
+
+def parse_ingredient(page: str, iid: str, items: dict, problems: list):
+    """How to get a non-crop ingredient: info-box facts, windmill inputs, intro text, fishing spots."""
+    f, img, table = info_table(page)
+    facts = []
+    for k in INGREDIENT_FACTS:
+        if k in f:
+            v = text(f[k])
+            if k == "Weather":
+                v = ", ".join(re.findall(r"[A-Z][a-z]+", re.sub(r"<[^>]+>", " ", f[k]))) or v
+            if v and v not in ("—", "-", "N/A"):
+                facts.append([k, v])
+    # windmill inputs: the "Required Ingredients" slots in the info box
+    inputs = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", table, S):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, S)
+        if len(cells) == 3 and re.match(r"#\d+", text(cells[0])):
+            opts = []
+            for sec, oid, name, oimg in links(cells[2]):
+                items.setdefault(oid, {"id": oid, "name": name, "section": sec, "img": oimg, "extra": True})
+                opts.append(oid)
+            if opts:
+                inputs.append({"qty": num(text(cells[1])) or 1, "options": opts})
+    # intro paragraphs (between the info box and the first heading): the wiki's "how to get it" text
+    c = content(page)
+    end_table = c.find("</table>")
+    first_h2 = c.find("<h2", end_table)
+    intro = c[end_table:first_h2 if first_h2 > 0 else None]
+    about = [text(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", intro, S)]
+    about = [a for a in about if a][:3]
+    # fishing spots
+    spots = []
+    sm = re.search(r'<h2[^>]*>\s*Spawn Locations.*?<tbody>(.*?)</tbody>', page, S)
+    if sm:
+        spots = [text(td) for td in re.findall(r"<tr[^>]*>\s*<td[^>]*>(.*?)</td>", sm.group(1), S)]
+        spots = [s for s in spots if s]
+    no_quality = "does not have star quality" in page
+    if not about and not facts:
+        problems.append(f"ingredient {iid}: no how-to-get info found")
+    return {
+        "facts": facts, "inputs": inputs, "about": about, "spots": spots,
+        "basePrice": num(text(f.get("Base Sell Price", ""))), "noQuality": no_quality,
+        "img": img,
+    }
+
+
 def slugify(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -279,6 +330,24 @@ def main():
                 u = used.get(pid, {"required": []})
                 via.update(u["required"])
         c["usedInVia"] = sorted(via - set(c["usedIn"]))
+
+    # ingredients that are not crops or recipes: how to get them (from their own wiki pages)
+    # windmill inputs found on these pages (Buckwheat, Honeycomb...) are added and parsed too
+    done = set()
+    while True:
+        todo = [i for i in items if i not in done and i not in crop_ids and i not in recipe_ids]
+        if not todo:
+            break
+        for iid in todo:
+            done.add(iid)
+            it = items[iid]
+            page = pages.get(f"items__{it['section']}__{iid}")
+            if page is None:
+                problems.append(f"ingredient {iid}: page not downloaded (run fetch.py --ingredients, then parse again)")
+                continue
+            info = parse_ingredient(page, iid, items, problems)
+            info["img"] = info["img"] or it["img"]
+            it.update(info)
 
     # ingredients that are not crops: keep name/icon + used-in
     ingredients = []

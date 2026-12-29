@@ -278,4 +278,120 @@ details.others[open] summary::before { content: "▾ "; }
 .foot { text-align: center; font-size: .75rem; color: var(--muted); margin: 2rem 0 .5rem; }
 .foot a { text-decoration: underline; text-underline-offset: 2px; }
 .prose p { margin: 0 0 .7rem; }
+
+/* ----- cooked progress ----- */
+.thumb { position: relative; overflow: visible; }
+.tick {
+  position: absolute; right: -5px; bottom: -5px; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--summer); color: #fff; display: grid; place-items: center; border: 2px solid var(--card);
+}
+.tick svg { width: 12px; height: 12px; }
+.chip svg { width: 1rem; height: 1rem; }
+.progress .pct { font-weight: 800; color: var(--summer); }
+.bar { height: 10px; border-radius: 999px; background: var(--card-2); overflow: hidden; margin: .1rem 0 .75rem; }
+.bar div { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--summer), #7cc576); transition: width .3s; }
+.progress-actions { display: flex; align-items: center; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+.progress-actions .chip.on { background: var(--summer); border-color: var(--summer); }
+.cook-btn {
+  margin-top: .8rem; display: inline-flex; align-items: center; gap: .45rem; cursor: pointer;
+  padding: .6rem 1.2rem; border-radius: 999px; border: 2px solid var(--summer); background: transparent;
+  color: var(--summer); font-weight: 750; font-size: .95rem;
+}
+.cook-btn svg { width: 1.05rem; height: 1.05rem; }
+.cook-btn.on { background: var(--summer); color: #fff; }
+textarea.code {
+  width: 100%; min-height: 5.5rem; padding: .6rem .8rem; border-radius: 12px; border: 1px solid var(--line);
+  background: var(--card-2); font: .8rem ui-monospace, Menlo, monospace; resize: vertical; word-break: break-all;
+}
+
+/* ----- favorites ----- */
+.hero-actions { display: flex; gap: .6rem; align-items: center; justify-content: center; margin-top: .8rem; }
+.hero-actions .cook-btn { margin-top: 0; }
+.fav-btn {
+  width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 2px solid var(--hot); background: transparent;
+  color: var(--hot); display: grid; place-items: center; cursor: pointer;
+}
+.fav-btn svg { width: 1.25rem; height: 1.25rem; }
+.fav-btn.on { background: var(--hot); color: #fff; }
+.fav-mark { display: inline-flex; color: var(--hot); margin-left: .35rem; vertical-align: -1px; }
+.fav-mark svg { width: .85rem; height: .85rem; }
+.chip.fav svg { color: var(--hot); }
+.chip.fav.on { background: var(--hot); border-color: var(--hot); }
+.chip.fav.on svg { color: #fff; }
+
+/* ----- ingredient "how to get it" ----- */
+.how .prose { font-size: .93rem; }
+.how .prose p:last-child { margin-bottom: 0; }
+.how .prose + .facts { margin-top: .8rem; }
+
+/* ----- origin ----- */
+.origin .learn { margin-top: .6rem; color: var(--muted); font-size: .88rem; display: grid; gap: .2rem; }
+
+/* ----- ingredients in rows ----- */
+.row-ings { display: flex; flex-wrap: wrap; gap: .25rem .35rem; margin-top: .35rem; }
+.ing-mini {
+  display: inline-flex; align-items: center; gap: .2rem; padding: .1rem .45rem .1rem .15rem; border-radius: 999px;
+  background: var(--card-2); font-size: .74rem; font-weight: 600; white-space: nowrap;
+}
+.ing-mini img { width: 18px; height: 18px; }
+.ing-mini .plus { color: var(--muted); font-weight: 700; margin-left: .1rem; }
+.row:has(.row-ings) { align-items: flex-start; }
+.row:has(.row-ings) .row-price { padding-top: .1rem; }
+.topbtn {
+  display: inline-flex; align-items: center; gap: .35rem; flex: none; cursor: pointer;
+  border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: .35rem .75rem;
+  font-size: .82rem; font-weight: 700; color: var(--muted);
+}
+.topbtn svg { width: 1rem; height: 1rem; }
+.topbtn.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* ===== tablets (iPad) ===== */
+main, .col { container-type: inline-size; }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 1.4rem; }
+.col { min-width: 0; }
+
+/* lists go two-across whenever there's room for it */
+@container (min-width: 620px) {
+  .list { display: grid; grid-template-columns: 1fr 1fr; }
+  .list .row { border-bottom: 0; box-shadow: 1px 0 0 var(--line), 0 1px 0 var(--line); }
+  .list .more, .list .empty { grid-column: 1 / -1; box-shadow: 0 -1px 0 var(--line); }
+}
+/* detail pages and the trends screen go two-column on wide screens */
+@container (min-width: 900px) {
+  .cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+  .cols.wide-left { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .cols > .col > .section-title:first-child { margin-top: .2rem; }
+  .sticky-col { position: sticky; top: 5rem; }
+}
+
+@media (min-width: 768px) {
+  :root { --tabbar: 70px; }
+  body { font-size: 17px; }
+  main { max-width: 1120px; padding: 1.4rem 2rem 0; }
+  .topbar { padding-inline: max(2rem, calc((100% - 1120px) / 2 + 2rem)); }
+  .topbar h1 { font-size: 1.3rem; }
+  .tabbar {
+    left: 50%; right: auto; bottom: calc(env(safe-area-inset-bottom) + 14px);
+    width: min(560px, calc(100% - 4rem)); transform: translateX(-50%);
+    border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 8px 30px rgba(60, 35, 10, .16);
+    padding: .35rem .6rem;
+  }
+  body { padding-bottom: calc(var(--tabbar) + env(safe-area-inset-bottom) + 36px); }
+  .chips { flex-wrap: wrap; overflow: visible; margin: 0; padding-inline: 0; }
+  .hero { padding: 1rem 0 1.4rem; }
+  .hero .pic { width: 140px; height: 140px; border-radius: 36px; }
+  .hero .pic img { width: 116px; height: 116px; }
+  .hero h2 { font-size: 1.85rem; }
+  .thumb { width: 52px; height: 52px; }
+  .thumb img { width: 46px; height: 46px; }
+  .row { padding: .7rem 1rem; }
+  .search, .toolbar { max-width: none; }
+  .facts { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+}
+@media (hover: hover) {
+  .row:hover, .chip:hover { background: var(--card-2); }
+  .chip.on:hover { background: var(--accent); }
+  .chip.trend.on:hover, .chip.fav.on:hover { background: var(--hot); }
+  .progress-actions .chip.on:hover { background: var(--summer); }
+}
 .prose a { color: var(--accent); text-decoration: underline; }

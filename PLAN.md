@@ -75,6 +75,28 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - **Offline:** `sw.js` caches the app files and data, then all pictures in the background. The home-screen icon is in `icons/`.
 - The old calculator's `data.js` has been removed. Its star values are in `data/data.json`.
 
+## Added 2026-12-29 (round 2)
+- **iPad layout:** lists show two columns. Detail pages and the trends screen split into two columns when the iPad is sideways, and the tab bar floats.
+- **Ingredients switch** in the top bar: every recipe row on every screen shows one ingredient per slot, with "+n" when other items also work. Your choice is remembered.
+- **Cooked tracking** for the "cook everything once" achievement:
+  - a "Mark as cooked" button on recipe pages and green checks in all lists
+  - a progress bar, a "Not cooked yet / Cooked" filter, and Check-off mode (tap rows to tick)
+  - Back up: a copy-and-paste code to save progress or move it between devices. Progress is stored per device.
+- **Origin:** a "Where to get it" card on recipe pages with tags (shop name, Villager request, Bookshelf, Festival, Letter, Happy Shoppe, From the start), and a "Where to get" filter in Recipes. Tapping a tag opens that filter.
+
+- **Favorites:**
+  - a heart button on recipe pages and a small heart in lists
+  - a "♥ Favorites" filter at the front of the Recipes category row
+  - a "Your favorites" section at the top of the Trends results, trending favorites first
+  - favorites are included in the backup code
+
+- **How to get each ingredient:** I scraped the 130 ingredient pages (windmill and shop goods, animal products, mushrooms, forageables, seasonings, bee items, fish). Each ingredient page now has:
+  - a "How to get it" card with the wiki's text and key facts: windmill and time, shop and price, animal and tool, and for fish the season, time, weather, rarity, rod and spot
+  - "Made from" (the windmill inputs) and "Used to make" (for raw inputs like Buckwheat)
+  - prices by star level
+- **Raw inputs are included too:** Buckwheat, Sugarcane, Peppercorn, Rock Salt and the four Honeycombs.
+- **Dishes that are ingredients** (Cooked Rice, Pasta and so on) show "Used in other recipes" on their recipe page.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 
