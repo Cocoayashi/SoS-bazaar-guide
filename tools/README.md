@@ -1,0 +1,19 @@
+# Data tools
+
+These rebuild `data/data.json` and `img/` from StratsWiki. You only need them if the wiki changes. They need Python 3 (`py -3.13`); the commands below are for PowerShell.
+
+```powershell
+$cache = "$env:TEMP\sos-wiki-cache"   # downloaded pages (not committed)
+$b = "https://stratswiki.com/sos-gb"
+
+# 1. list pages
+py -3.13 -I tools\fetch.py $cache "$b/items/recipes/" "$b/items/crops/" "$b/items/trees-fruits/" "$b/items/rare-crops/" "$b/guides/trends/"
+# 2. every recipe/crop/fruit/rare-crop page linked from those list pages (about 6 minutes)
+py -3.13 -I tools\fetch.py $cache --detail
+# 3. parse -> data/data.json, data/validation.txt, tools/images.txt
+py -3.13 -I tools\parse.py $cache .
+# 4. pictures -> img/
+py -3.13 -I tools\fetch.py img --images tools\images.txt
+```
+
+`fetch.py` waits 1 second between pages (0.5 s between images) and skips files it already has. Check `data/validation.txt` after parsing: it should say `problems: 0`.

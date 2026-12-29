@@ -1,0 +1,9 @@
+recipes: 266 (expected 266)
+by category: Dessert 41 (expected 41), Juice 22, Main Dish 80 (expected 80), Other 15, Salad 12 (expected 12), Side 56 (expected 56), Soup 10 (expected 10), Tea 30
+crops: 35, fruits: 15, rare: 44
+other ingredients: 174
+trends: 51
+images: 482
+crops used in no recipe: []
+
+problems (0):

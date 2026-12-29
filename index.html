@@ -2,86 +2,22 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sell Price Calculator</title>
-<style>
-  :root { color-scheme: light dark; --accent: #c99a1e; }
-  body { font-family: -apple-system, system-ui, sans-serif; margin: 0; padding: 1.25rem; max-width: 32rem; margin-inline: auto; line-height: 1.4; }
-  h1 { font-size: 1.4rem; margin: 0 0 1rem; }
-  label { display: block; font-weight: 600; margin: 1rem 0 .35rem; }
-  input[type=number], select { width: 100%; box-sizing: border-box; font-size: 1.1rem; padding: .6rem; border-radius: .5rem; border: 1px solid #8888; background: transparent; color: inherit; }
-  .trend { display: flex; align-items: center; gap: .6rem; font-weight: 400; margin: .4rem 0; }
-  .trend input { width: 1.3rem; height: 1.3rem; }
-  .result { margin-top: 1.5rem; padding: 1rem; border-radius: .75rem; border: 2px solid var(--accent); }
-  .price { font-size: 2rem; font-weight: 700; }
-  .detail { opacity: .75; font-size: .9rem; }
-  .warn { color: #d9534f; font-weight: 600; }
-  table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; font-size: .95rem; }
-  th, td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid #8884; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f8f1e4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1712" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Bazaar Guide">
+<title>Grand Bazaar Guide</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
 </head>
 <body>
-<h1>Sell Price Calculator</h1>
-
-<label for="base">Base price <span class="detail">(the item's 0.5-star price)</span></label>
-<input id="base" type="number" inputmode="decimal" min="0" placeholder="e.g. 100">
-
-<label for="stars">Quality (stars)</label>
-<select id="stars"></select>
-
-<label>Active trends <span class="detail">(they don't stack; the biggest bonus applies)</span></label>
-<div id="trends"></div>
-
-<div class="result">
-  <div class="price" id="price">–</div>
-  <div class="detail" id="breakdown"></div>
-</div>
-
-<table id="table"><thead><tr><th>Stars</th><th>Multiplier</th><th>Price</th></tr></thead><tbody></tbody></table>
-
-<script src="data.js"></script>
-<script>
-  const $ = id => document.getElementById(id);
-  const levels = Object.keys(QUALITY_MULTIPLIERS);
-
-  for (const lv of levels) $("stars").add(new Option(lv + " ★", lv));
-  TRENDS.forEach((t, i) => {
-    $("trends").insertAdjacentHTML("beforeend",
-      `<label class="trend"><input type="checkbox" data-i="${i}"> ${t.name} (×${t.bonus})</label>`);
-  });
-
-  function trendBonus() {
-    let best = 1;
-    document.querySelectorAll("#trends input:checked")
-      .forEach(cb => { best = Math.max(best, TRENDS[cb.dataset.i].bonus); });
-    return best;
-  }
-
-  function update() {
-    const base = parseFloat($("base").value);
-    const q = QUALITY_MULTIPLIERS[$("stars").value];
-    const t = trendBonus();
-
-    if (q == null) {
-      $("price").innerHTML = '<span class="warn">No multiplier yet</span>';
-      $("breakdown").textContent = "Fill in this star level in data.js.";
-    } else if (isNaN(base)) {
-      $("price").textContent = "–";
-      $("breakdown").textContent = "Enter a base price.";
-    } else {
-      $("price").textContent = Math.floor(base * q * t).toLocaleString() + " G";
-      $("breakdown").textContent = `${base} × ${q} (quality) × ${t} (trend)`;
-    }
-
-    $("table").tBodies[0].innerHTML = levels.map(lv => {
-      const m = QUALITY_MULTIPLIERS[lv];
-      const p = (m == null || isNaN(base)) ? "–" : Math.floor(base * m * t).toLocaleString();
-      return `<tr><td>${lv} ★</td><td>${m ?? "?"}</td><td>${p}</td></tr>`;
-    }).join("");
-  }
-
-  document.addEventListener("input", update);
-  update();
-</script>
+<div id="app"><main><div class="empty">Loading…</div></main></div>
+<script src="app.js"></script>
 </body>
 </html>

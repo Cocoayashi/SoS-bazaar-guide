@@ -1,0 +1,82 @@
+# Grand Bazaar Cookbook — Plan (updated 2026-12-29)
+
+An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake): crops, recipes, star-level sell prices and bazaar trends, with all data inside the app.
+
+## What's new in this update
+- **Star multipliers are now complete.** The Reddit Yellow Brooch post gives the value at every half star. Multipliers (value ÷ ★0.5 value):
+  - ★0.5 1.0 · ★1 1.0339 · ★1.5 1.0678 · ★2 1.1162 · ★2.5 1.1647 · ★3 1.2337 · ★3.5 1.3028
+  - ★4 1.4014 · ★4.5 1.5001 · ★5 1.6501 · ★5.5 1.8002 · ★6 2.15 · ★6.5 2.4998 · ★7 2.9999
+- **Conflict at ★5:** the wiki's recipe prices give 1.6×, but the Brooch gives 1.65×. ★7 (3.0×) agrees. Settled on the brooch amount of 1.65
+- **Rounding:** prices round down to whole G (the Reddit poster says so, and the numbers match).
+- **Trends checked online:**
+  - StratsWiki says 4 new trends become active each month, and any item in at least one of them sells for 1.3× at the bazaar.
+- **Stacking is settled:** you confirmed overlapping trends don't stack, so the bonus is a flat 1.3×.
+- **More trend groups found:** StratsWiki also lists Bouquets, Accessories, Perfumes, Dyes, Medals and Tea Tins. Their seasons still need checking.
+- **Winter trend names** (Small/Medium-Large Winter Fish, Warm Recipes) could only be partly read. Check them on the StratsWiki trends page during the scrape.
+
+## Decisions now made
+- **Phone:** iPhone. Install from Safari → Share → Add to Home Screen.
+- **Hosting:** your GitHub account plus GitHub Pages. You do the git steps in GitHub Desktop.
+- **Existing calculator:** the `sos-price-calculator` folder in Documents\GitHub becomes the Prices screen of this app. Its `data.js` multipliers move into `data.json`, and that separate folder is then retired.
+
+## Data pipeline (unchanged except prices)
+1. Scrape StratsWiki once (about 1 request per second): 266 recipes, about 35 crops plus variants, and the full trends page.
+2. Normalize into `data.json`, with all 14 `starMultipliers` instead of 3.
+3. Validate the counts, flag unknown ingredients and trend names, and spot-check about 10 recipes against the game.
+4. Prices are worked out for every star: floor(base × star multiplier × 1.3 if trending).
+
+## Features (unchanged)
+- Home/Trends: tick this month's 4 trends and see the best-paying recipes.
+- Recipes, recipe page, crops, crop page, trends pages, and one search box.
+- Each recipe page shows a price table for all 14 star levels, with a trend toggle.
+
+## Build phases
+1. Data: scraper, `data.json` and a validation report.
+2. Skeleton app with navigation between recipes, crops and trends.
+3. Prices and trends, reusing the calculator logic.
+4. Search and filters.
+5. PWA offline cache and iPhone home-screen icon.
+6. Create the GitHub repo (you), enable Pages, install on the iPhone.
+
+## Decided 2026-12-29
+- **★5 uses 1.65×** (the Reddit Brooch curve) for every item. Prices are worked out from the base price and that curve, not copied from the wiki's ★5 and ★7 prices. The wiki's ★0.5 price is the base.
+- **Scope: recipes and crops only.** Trend pages list only the recipes and crops in each trend. Fish, bugs, flowers, ore and crafted-only trends still appear in the trend picker, but they show no items.
+
+- **Repo: public**, with free GitHub Pages.
+- **Credits:** a small "Credits" link at the bottom of the app (a quiet footer, out of the way) opens a page naming StratsWiki, the Reddit star-curve post and the game's owner. The same text is in `CREDITS.md`.
+- **Pictures:** the app includes the wiki's dish, crop and ingredient pictures, stored in `img/` so they work offline.
+
+## Phase 1 status: data done (2026-12-29)
+- `data/data.json` (about 470 KB): **266 recipes**, 35 crops, 15 tree fruits, 44 rare variants, 174 other ingredients and 51 trends. `data/validation.txt` reports 0 problems.
+- **Recipe categories:** Salad 12, Soup 10, Side 56, Main Dish 80, Dessert 41, Juice 22, Tea 30, Other 15. The wiki's "Other Recipes" group is split into Juice, Tea and Other.
+- **Prices:** for all 266 recipes, the wiki's ★7 price equals 3× its base price, which matches the star curve.
+- **Crops** include tree fruits and rare variants (Giant Tomato and so on, linked to their normal crop). Each crop has:
+  - `usedIn`: recipes that need it
+  - `usedInOptional`: recipes where it's an optional "Adapt Recipe" ingredient
+  - `usedInVia`: recipes it reaches through a windmill product (Wheat → Wheat Flour → 64 recipes)
+- **Trend membership comes from the wiki's trends page**, which is the official list. The recipe pages' own short tags ("Yellow Dish") were cross-checked against it and agree.
+- **Trends with no recipes or crops** (fish, bugs, ore and so on) still appear in the trend picker but list no items.
+- **Utensils left out:** you already own the Frying Pan, Cooking Pot and Oven, so the app doesn't show or filter by them (decided 2026-12-29).
+- `tools/`: `fetch.py` (polite downloader) and `parse.py` (pages → JSON). See `tools/README.md`.
+
+## Phases 2–5 status: app built (2026-12-29)
+- **Screens:**
+  - Trends: season, a picker that collapses once 4 are picked, and best recipes and crops to sell
+  - Recipes: search, category, trend filter, sort and star level
+  - Recipe page: ingredients with pictures, optional ingredients, prices at all 14 stars (normal and trending), effect and how to learn
+  - Crops: season filter and rare-variant toggle
+  - Crop and ingredient pages, trend pages, the calculator, and Credits (linked from a small footer)
+- **"Used in" is split by how strictly a recipe needs the item** (computed in `app.js`):
+  - **Needs it:** the only choice for a slot, apart from the item's own upgrades
+  - **One of a few choices:** the row shows the alternatives
+  - **Can stand in for X:** an upgrade, meaning a rare crop or a "+" item, used where X works
+  - **Optional extra** and **used via windmill** are listed separately
+- **Look:** warm cream and brown theme, rounded cards, season colors and automatic dark mode.
+- **Offline:** `sw.js` caches the app files and data, then all pictures in the background. The home-screen icon is in `icons/`.
+- The old calculator's `data.js` has been removed. Its star values are in `data/data.json`.
+
+## Next
+- Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
+
+## Remaining open questions
+- None right now.

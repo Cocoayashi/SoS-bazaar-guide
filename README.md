@@ -1,21 +1,29 @@
-# Sell Price Calculator
+# Grand Bazaar Guide
 
-A small phone-friendly page that works out an item's sell price from its base price, quality (half stars) and active trends.
+An offline phone app for **Story of Seasons: Grand Bazaar** (2025 remake). It covers all 266 recipes, the crops, fruits and rare variants, sell prices at every star level, and this month's bazaar trends.
 
-- **Price** = base price × quality multiplier × trend bonus
-- Overlapping trends don't stack: only the largest bonus applies.
-- The rounding is assumed to be down to a whole number. Change `Math.floor` in `index.html` if the game rounds a different way.
+- **Trends:** pick the 4 trends shown in-game and see the best-paying recipes and crops right now (×1.3, no stacking).
+- **Recipes:** search by name, ingredient or trend; filter by category or trend; sort by price at any star level.
+- **Crops:** filter by season, with seed price, grow time, regrowth, and every recipe a crop is used in (directly, optionally, or through a windmill product).
+- **Calculator:** the price of any item from its ★0.5 base price.
 
-## Editing the data
+Price = floor(base × star multiplier × 1.3 if trending). The star multipliers are in `data/data.json` (`starMultipliers`).
 
-All game numbers are in `data.js`:
+## Files
+- `index.html`, `app.css`, `app.js`: the app
+- `data/data.json`: all game data. `data/validation.txt` is the last data check.
+- `img/`: pictures. `icons/`: home-screen icons.
+- `sw.js`, `manifest.webmanifest`: offline support and installing
+- `tools/`: scripts that rebuild the data from StratsWiki (see `tools/README.md`)
+- `CREDITS.md`: where the data comes from
 
-- `QUALITY_MULTIPLIERS`: one number per half star, 0.5 to 7.0.
-- `TRENDS`: a name and a bonus multiplier for each trend.
+## Try it on your PC
+From this folder, run `py -m http.server 8000`, then open http://localhost:8000.
 
-## Hosting it free with GitHub Pages
-
-1. Publish this repository with GitHub Desktop.
+## Put it on your iPhone (GitHub Pages)
+1. Publish this folder as a repository with GitHub Desktop (public).
 2. On github.com, open the repo → **Settings** → **Pages**.
 3. Under "Branch", choose `main` and `/ (root)`, then **Save**.
-4. After a minute the page is live at `https://<your-username>.github.io/sos-price-calculator/`.
+4. After a minute, the app is live at `https://<your-username>.github.io/<repo-name>/`.
+5. On the iPhone, open that link in **Safari** → **Share** → **Add to Home Screen**.
+6. Open it once while online. After that it works offline, including the pictures (they download in the background).
