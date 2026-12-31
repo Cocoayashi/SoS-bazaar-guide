@@ -11,9 +11,6 @@ export const state = Object.assign({
   recipeTrend: "",     // "" | "active" | trend id
   cropSeason: "All",
   showRare: false,
-  calcBase: "",
-  calcStar: "5",
-  calcTrend: false,
   cooked: {},          // recipe id -> true
   favs: {},            // recipe id -> true
   caught: {},          // fish or bug id -> true
@@ -32,7 +29,9 @@ export const state = Object.assign({
   bugSort: "name",
   millColor: "All",    // "All" | "Red" | "Blue" | "Yellow"
   millKind: "",
-  millSort: "name",    // "name" | "price" | "time"
+  millOrder: "game",   // "game" | "name" | "price" | "time"
+  millStatus: "",      // "" | "todo" | "done"
+  crafted: {},         // windmill item key ("red:alpaca-yarn") -> true
   branded: {},         // crop or animal product id (the normal version) -> true: sells for 3x
   titles: {},          // title id -> true: earned
   titleGroup: "",
@@ -62,7 +61,7 @@ export function syncState() {
   Object.assign(state, JSON.parse(saved), { sub: state.sub });
   return true;
 }
-export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", bugQuery: "", millQuery: "", titleQuery: "", searchQuery: "", searchOpen: {}, ingQuery: "", cookQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, fishQuick: false, bugQuick: false };
+export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", bugQuery: "", millQuery: "", titleQuery: "", searchQuery: "", searchOpen: {}, ingQuery: "", cookQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, fishQuick: false, bugQuick: false };
 export const isCaught = f => !!state.caught[f.id];
 
 export function setCaught(id, on) {

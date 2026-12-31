@@ -4,6 +4,7 @@ import { state } from "./state.js";
 
 export let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS, BUGS, INGS;
 export let TITLES = [];        // the game's achievements
+export let RANKS = [];         // the 99 bazaar ranks
 export let MILLED = [];        // everything the windmills make, one entry per windmill
 export let V = new Map();       // villager id -> villager
 export let GIFTS = {};          // gift item id -> { name, group, img }
@@ -30,7 +31,8 @@ function originTags(learn) {
   return [...tags];
 }
 
-export function index(data, people, bugs, goods, titles) {
+export function index(data, people, bugs, goods, titles, ranks) {
+  RANKS = ranks.ranks.map(r => ({ ...r, name: `Rank ${r.rank}: ${r.title}` }));
   TITLES = titles.titles.map(t => ({ ...t, _search: searchText([t.name, t.group, t.how, t.reward].join(" ")) }));
   D = data;
   BUGS = bugs.critters;
@@ -50,7 +52,7 @@ export function index(data, people, bugs, goods, titles) {
   T = new Map(D.trends.map(x => [x.id, x]));
   for (const t of D.trends) for (const id of t.goods) (I.get(id).trends ||= []).push(t.id);
   // windmill products get their trend and quality from their own item, when they have one
-  MILLED = goods.windmill.map(x => ({ ...x, trends: I.get(x.id)?.trends || [], noQuality: I.get(x.id)?.noQuality ?? true,
+  MILLED = goods.windmill.map(x => ({ ...x, key: `${x.windmill.split(" ")[0]}:${norm(x.name).replace("+", "plus").replace(/[^a-z0-9]+/g, "-")}`.toLowerCase(), trends: I.get(x.id)?.trends || [], noQuality: I.get(x.id)?.noQuality ?? true,
     _search: searchText([x.name, x.kind, ...x.inputs.map(i => i.text)].join(" ")) }));
   const idByName = new Map(goods.goods.map(x => [x.name, x.id]));
   for (const c of D.crops) for (const p of c.processedInto || []) p.id ||= idByName.get(p.name);

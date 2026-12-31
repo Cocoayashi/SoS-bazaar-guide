@@ -2,13 +2,12 @@
 import { $, esc } from "./util.js";
 import { syncState } from "./state.js";
 import { index } from "./data.js";
-import { screens, render, openAtTop } from "./router.js";
+import { screens, render, openAtTop, leaveSearch } from "./router.js";
 import { onStorageClick } from "./ui/storage-button.js";
 import { onPricesClick, onBrandChange } from "./ui/price-card.js";
 import { trendsScreen } from "./screens/trends.js";
 import { allTrendsScreen } from "./screens/all-trends.js";
 import { trendScreen } from "./screens/trend.js";
-import { calcScreen } from "./screens/calculator.js";
 import { recipesScreen } from "./screens/recipes.js";
 import { recipeScreen } from "./screens/recipe.js";
 import { windmillScreen } from "./screens/windmill.js";
@@ -19,8 +18,8 @@ import { cropsScreen } from "./screens/crops.js";
 import { cropScreen } from "./screens/crop.js";
 import { fishScreen } from "./screens/fish.js";
 import { bugsScreen } from "./screens/bugs.js";
+import { ranksScreen } from "./screens/ranks.js";
 import { titlesScreen } from "./screens/titles.js";
-import { searchScreen } from "./screens/search.js";
 import { charactersScreen } from "./screens/characters.js";
 import { characterScreen } from "./screens/character.js";
 import { backupScreen } from "./screens/backup.js";
@@ -30,7 +29,6 @@ Object.assign(screens, {
   trends: trendsScreen,
   alltrends: allTrendsScreen,
   trend: trendScreen,
-  calc: calcScreen,
   recipes: recipesScreen,
   recipe: recipeScreen,
   cook: cookScreen,
@@ -42,7 +40,7 @@ Object.assign(screens, {
   fish: fishScreen,
   bugs: bugsScreen,
   titles: titlesScreen,
-  search: searchScreen,
+  ranks: ranksScreen,
   characters: charactersScreen,
   character: characterScreen,
   backup: backupScreen,
@@ -54,6 +52,7 @@ document.addEventListener("click", onStorageClick);
 document.addEventListener("click", onPricesClick);
 document.addEventListener("change", onBrandChange);
 document.addEventListener("click", openAtTop);
+document.addEventListener("click", leaveSearch);
 
 Promise.all([
   fetch("data/data.json").then(r => r.json()),
@@ -62,9 +61,10 @@ Promise.all([
   fetch("data/critters.json").then(r => r.json()).catch(() => ({ critters: [] })),
   fetch("data/goods.json").then(r => r.json()).catch(() => ({ goods: [], windmill: [], trends: {} })),
   fetch("data/titles.json").then(r => r.json()).catch(() => ({ titles: [] })),
+  fetch("data/ranks.json").then(r => r.json()).catch(() => ({ ranks: [] })),
 ])
-  .then(([data, people, bugs, goods, titles]) => {
-    index(data, people, bugs, goods, titles); render();
+  .then(([data, people, bugs, goods, titles, ranks]) => {
+    index(data, people, bugs, goods, titles, ranks); render();
     // the app can be open twice (two tabs, or two windows on iPad): pick up what the other one saved
     const sync = () => { if (syncState()) render(true); };
     addEventListener("storage", sync);

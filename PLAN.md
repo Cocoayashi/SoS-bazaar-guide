@@ -149,6 +149,14 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 
 - **Search** is the sixth tab: one box for recipes, crops, ingredients and goods, fish, bugs, windmill items, characters, trends and titles, grouped, with the closest name first. Titles can be ticked right there.
 
+- **Crafted ticks** on windmill items, counted per windmill (Fertilizer counts at each), with how many more the next crafting title needs and a filter. In the backup too.
+
+- **Menus tidied:** search is a bar at the top of every main page instead of a sixth tab, and its results have storage buttons. Lookup is now called Pantry. Characters has no search box of its own. The calculator is gone, and so is the color dot on the Characters list.
+
+- **Windmill lists are in game order** by default (tools, fertilizer, dairy, ...). It's the order of the wiki's tables, which looks like the in-game menu; no source confirms it. A–Z, price and time are still in the sort menu.
+
+- **Bazaar ranks** is a sub-tab in Collection. Ranks 1-7 list the requests, stalls, windmills, people, upgrades and ores they open (put together from several wiki pages); 8-99 list the donation, gift and upgrades. The donations add up to the wiki's own total.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 

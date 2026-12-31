@@ -1,4 +1,4 @@
-// Ingredient lookup.
+// All ingredients: what each one is used in, and which are in your storage.
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, ui } from "../state.js";
@@ -10,7 +10,7 @@ const FILTERS = ["All", "+ & rare", "Tea", ...ING_KINDS.filter(k => k !== "Tea")
 const passes = (x, filter) => filter === "All" || (filter === "+ & rare" ? x.plus : inKind(x, filter));
 
 export const ingredientsScreen = () => ({
-  title: "Ingredients",
+  title: "Pantry",
   html: `
     <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search ingredients, like butter +" value="${esc(ui.ingQuery)}" autocomplete="off"></div>
     <div class="chips">${FILTERS.map(k => `<button class="chip${k === state.ingKind ? " on" : ""}" data-kind="${esc(k)}">${esc(k)}</button>`).join("")}</div>

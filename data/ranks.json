@@ -1,0 +1,1541 @@
+{
+ "scraped": "2026-12-31",
+ "donations": 239570000,
+ "ranks": [
+  {
+   "rank": 1,
+   "title": "Local Bazaar",
+   "cost": 0,
+   "unlocks": [
+    {
+     "kind": "other",
+     "name": "Red Windmill",
+     "note": "Isaac’s request “Windmill Materials”, from Spring 6 of year 1",
+     "price": null,
+     "villager": "isaac",
+     "item": null,
+     "task": ""
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "title": "Village Bazaar",
+   "cost": 1000,
+   "unlocks": [
+    {
+     "kind": "stall",
+     "name": "Rebecca’s Decor",
+     "note": "Rebecca’s request “Bazaar Décor for Sale?”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Give the décor materials to Rebecca: Iron ×10, Stone ×10, Lumber ×10"
+    },
+    {
+     "kind": "stall",
+     "name": "Ailes D’ange Boutique",
+     "note": "Karina’s request “Bringing Fashion to the Bazaar”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Give the clothing materials to Karina: Any accessory (Necklace, Brooch, Bracelet), Any Dye ×15"
+    },
+    {
+     "kind": "stall",
+     "name": "Fuzzy Friends Shelter",
+     "note": "Kat’s request “SOS! Runaway Birds!”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Find the escaped animals: Catch the 3 escaped chickens, Behind the waterfall right outside the farm, In front of Mayor’s House, South of Gabriel’s House near the wooden bridge"
+    },
+    {
+     "kind": "other",
+     "name": "The Mountain Area",
+     "note": "A new area with lots of ore",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "other",
+     "name": "Arata arrives",
+     "note": "Helps open the path to the mountains",
+     "price": null,
+     "villager": "arata",
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "other",
+     "name": "Diana arrives",
+     "note": "Oversees the bazaar’s growth",
+     "price": null,
+     "villager": "diana",
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "other",
+     "name": "The Happy Shoppe",
+     "note": "The Nature Sprites’ shop, after a story event",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "buy",
+     "name": "Field Expansion",
+     "note": "Adds a 2nd field to your farm. Wilbur’s Workshop",
+     "price": 20000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "title": "Town Bazaar",
+   "cost": 50000,
+   "unlocks": [
+    {
+     "kind": "request",
+     "name": "Blue Windmill",
+     "note": "Isaac’s request “Seen Anything Lying Around?”",
+     "price": null,
+     "villager": "isaac",
+     "item": null,
+     "task": "Find and return Isaac’s lost item: Southwest of the Bazaar area, beside the bench"
+    },
+    {
+     "kind": "stall",
+     "name": "That’s a Wrap",
+     "note": "Joy’s request “A Giftwrap Stall at the Bazaar”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Give a total of 20 presents to residents"
+    },
+    {
+     "kind": "stall",
+     "name": "Emp-ore-ium",
+     "note": "Lloyd’s request “Ore You Ready to Sell?”",
+     "price": null,
+     "villager": "lloyd",
+     "item": null,
+     "task": "Give ore and gemstones to Lloyd: Copper ×3, Silver ×1, Any Gemstone ×1"
+    },
+    {
+     "kind": "stall",
+     "name": "Heavy Lifters",
+     "note": "Arata’s request “Prepping for Some Heavy Lifting”",
+     "price": null,
+     "villager": "arata",
+     "item": null,
+     "task": "Give Arata a high-quality meal: 1★ Egg Over Rice, 1★ Grilled Fish"
+    },
+    {
+     "kind": "stall",
+     "name": "Garon’s Construction",
+     "note": "Garon’s request “Garon Aims to Set Up Shop”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Own a total of 4 animals"
+    },
+    {
+     "kind": "other",
+     "name": "Meet Kagetsu",
+     "note": "Lives at a hidden shrine in the mountains",
+     "price": null,
+     "villager": "kagetsu",
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "other",
+     "name": "Beekeeping",
+     "note": "Sold at Heavy Lifters, once Arata’s stall is open",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "other",
+     "name": "Mushroom logs",
+     "note": "Once Arata’s stall is open",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "buy",
+     "name": "Good-Quality Soil",
+     "note": "Results in higher quality crops. Garon’s Construction",
+     "price": 50000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "buy",
+     "name": "Pasture Expansion",
+     "note": "Expands the pasture, unlocking the ability to build a second barn. Wilbur’s Workshop",
+     "price": 50000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "title": "City Bazaar",
+   "cost": 200000,
+   "unlocks": [
+    {
+     "kind": "request",
+     "name": "Yellow Windmill",
+     "note": "Isaac’s request “Working Windmills”",
+     "price": null,
+     "villager": "isaac",
+     "item": null,
+     "task": "Craft items in the Windmills 100 times"
+    },
+    {
+     "kind": "stall",
+     "name": "Mini Madeleine’s",
+     "note": "Madeleine’s request “Café Madeleine’s Expanding”",
+     "price": null,
+     "villager": "madeleine",
+     "item": null,
+     "task": "Give the ingredients to Madeleine: Any 2★ Field Crops ×10, Any 2★ Medium Fish ×5"
+    },
+    {
+     "kind": "stall",
+     "name": "Paradise Sundries",
+     "note": "Ronaldo’s request “Ronaldo Wants to Open a Stall”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Harvest crops 200 times"
+    },
+    {
+     "kind": "stall",
+     "name": "Treasureland",
+     "note": "Charles’s request “Charles Has Plans”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Give the materials to Charles: 2★ Iron ×99, Sturdy Stone ×5, Sturdy Lumber ×5"
+    },
+    {
+     "kind": "stall",
+     "name": "Fruitopia",
+     "note": "Sophie’s request “Sophie’s Choice”",
+     "price": null,
+     "villager": "sophie",
+     "item": null,
+     "task": "Any 3★ Cookies (Cookies, Herb Cookies, Walnut Cookies, or Chocolate Cookies)"
+    },
+    {
+     "kind": "other",
+     "name": "Samir arrives",
+     "note": "Stays at the Sunnywood Hotel",
+     "price": null,
+     "villager": "samir",
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "buy",
+     "name": "Extra Field Expansion",
+     "note": "Adds a 3rd field to your farm. Wilbur’s Workshop",
+     "price": 100000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "buy",
+     "name": "High-Quality Soil",
+     "note": "Results in higher quality crops. Garon’s Construction",
+     "price": 100000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "buy",
+     "name": "Extra Barn",
+     "note": "Builds an additional barn, holding up to six large animals and six chickens. Garon’s Construction",
+     "price": 100000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "stock",
+     "name": "Amethyst",
+     "note": "",
+     "price": 2800,
+     "villager": null,
+     "item": "amethyst",
+     "task": ""
+    },
+    {
+     "kind": "stock",
+     "name": "Gold",
+     "note": "",
+     "price": 2800,
+     "villager": null,
+     "item": "gold",
+     "task": ""
+    },
+    {
+     "kind": "stock",
+     "name": "Topaz",
+     "note": "",
+     "price": 3500,
+     "villager": null,
+     "item": "topaz",
+     "task": ""
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "title": "Regional Bazaar",
+   "cost": 500000,
+   "unlocks": [
+    {
+     "kind": "request",
+     "name": "Blue Wonderstone",
+     "note": "Isaac’s request “Accessory to Love”",
+     "price": null,
+     "villager": "isaac",
+     "item": null,
+     "task": "4★ Gem ×5"
+    },
+    {
+     "kind": "stall",
+     "name": "Clara’s Diner",
+     "note": "Clara’s request “Clara’s Got a Dream”",
+     "price": null,
+     "villager": "clara",
+     "item": null,
+     "task": "Cook a total of 100 food"
+    },
+    {
+     "kind": "stall",
+     "name": "Felipe’s Fineries",
+     "note": "Felipe’s request “Felipe Issues a Challenge”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Earn a total of 200,000 G in a single bazaar day"
+    },
+    {
+     "kind": "stall",
+     "name": "Prize Palooza",
+     "note": "Rich’s request “A Prize Stall at the Bazaar”",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Give the materials to Rich: Medal ×50, Ultimate Stone ×5, Ultimate Lumber ×5"
+    },
+    {
+     "kind": "other",
+     "name": "Sherene arrives",
+     "note": "Stays at the Sunnywood Hotel",
+     "price": null,
+     "villager": "sherene",
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "other",
+     "name": "Purple Wonderstone",
+     "note": "Unlocks special windmill recipes. Sold at Felipe’s Fineries",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "stock",
+     "name": "Emerald",
+     "note": "",
+     "price": 4200,
+     "villager": null,
+     "item": "emerald",
+     "task": ""
+    },
+    {
+     "kind": "stock",
+     "name": "Ruby",
+     "note": "",
+     "price": 5600,
+     "villager": null,
+     "item": "ruby",
+     "task": ""
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "title": "National Bazaar",
+   "cost": 1000000,
+   "unlocks": [
+    {
+     "kind": "stall",
+     "name": "Nadine’s Bistro",
+     "note": "Nadine’s request “Sharing Nadine’s Cooking”, after you choose to progress the story",
+     "price": null,
+     "villager": "nadine",
+     "item": null,
+     "task": "Give high-quality ingredients to Nadine: Any 3★ Large Fish ×5, Any 3★ Mushroom ×20, Any 3★ Honey ×20"
+    },
+    {
+     "kind": "stall",
+     "name": "Fortune’s Favors",
+     "note": "Destiny’s request “Telling Fortunes at the Bazaar”, after you choose to progress the story",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": "Earn a total of 1,000,000 G at the bazaar"
+    },
+    {
+     "kind": "buy",
+     "name": "Cellar Construction",
+     "note": "Adds a cellar to your home with a field for growing out-of-season crops. Wilbur’s Workshop",
+     "price": 1000000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "buy",
+     "name": "Horseback Foraging Technique",
+     "note": "Forage while riding your horse",
+     "price": 500000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    },
+    {
+     "kind": "stock",
+     "name": "Adamantite",
+     "note": "",
+     "price": 280000,
+     "villager": null,
+     "item": "adamantite",
+     "task": ""
+    },
+    {
+     "kind": "stock",
+     "name": "Orichalcum",
+     "note": "",
+     "price": 7000,
+     "villager": null,
+     "item": "orichalcum",
+     "task": ""
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "title": "World Bazaar",
+   "cost": 2000000,
+   "unlocks": [
+    {
+     "kind": "other",
+     "name": "The ending, then the Support Fund",
+     "note": "From here you raise the rank by donating at the Town Bulletin Board",
+     "price": null,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "title": "Innovative Bazaar",
+   "cost": 20000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Pink Diamond",
+    "id": "pink-diamond",
+    "img": null
+   }
+  },
+  {
+   "rank": 9,
+   "title": "Innovative Bazaar",
+   "cost": 40000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Ultimate Lumber ×10",
+    "id": "ultimate-lumber",
+    "img": null
+   }
+  },
+  {
+   "rank": 10,
+   "title": "Innovative Bazaar",
+   "cost": 60000,
+   "unlocks": [
+    {
+     "kind": "buy",
+     "name": "Gigantic Storage Expansion",
+     "note": "Wilbur’s Workshop",
+     "price": 1000000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ],
+   "reward": {
+    "text": "★5 Spring Bouquet ×20",
+    "id": "spring-bouquet",
+    "img": null
+   }
+  },
+  {
+   "rank": 11,
+   "title": "Innovative Bazaar",
+   "cost": 90000,
+   "unlocks": [],
+   "reward": {
+    "text": "Power Berry",
+    "id": null,
+    "img": null
+   }
+  },
+  {
+   "rank": 12,
+   "title": "Innovative Bazaar",
+   "cost": 120000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Cheese + ×20",
+    "id": "cheese-plus",
+    "img": null
+   }
+  },
+  {
+   "rank": 13,
+   "title": "Innovative Bazaar",
+   "cost": 150000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Orichalcum ×3",
+    "id": "orichalcum",
+    "img": null
+   }
+  },
+  {
+   "rank": 14,
+   "title": "Innovative Bazaar",
+   "cost": 180000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Matsutake Rice ×10",
+    "id": "matsutake-rice",
+    "img": null
+   }
+  },
+  {
+   "rank": 15,
+   "title": "Innovative Bazaar",
+   "cost": 210000,
+   "unlocks": [],
+   "reward": {
+    "text": "Elegant Dye ×10",
+    "id": "elegant-dye",
+    "img": null
+   }
+  },
+  {
+   "rank": 16,
+   "title": "Innovative Bazaar",
+   "cost": 240000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Fruit Yogurt ×20",
+    "id": "fruit-yogurt",
+    "img": null
+   }
+  },
+  {
+   "rank": 17,
+   "title": "Innovative Bazaar",
+   "cost": 270000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Herbal Perfume ×10",
+    "id": "herbal-perfume",
+    "img": null
+   }
+  },
+  {
+   "rank": 18,
+   "title": "Innovative Bazaar",
+   "cost": 300000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Woolen Yarn + ×3",
+    "id": "woolen-yarn-plus",
+    "img": null
+   }
+  },
+  {
+   "rank": 19,
+   "title": "Innovative Bazaar",
+   "cost": 330000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Spring Juice ×10",
+    "id": "spring-juice",
+    "img": null
+   }
+  },
+  {
+   "rank": 20,
+   "title": "Trailblazing Bazaar",
+   "cost": 360000,
+   "unlocks": [
+    {
+     "kind": "buy",
+     "name": "Top-Quality Soil",
+     "note": "Garon’s Construction",
+     "price": 1000000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ],
+   "reward": {
+    "text": "★5 Summer Bouquet ×20",
+    "id": "summer-bouquet",
+    "img": null
+   }
+  },
+  {
+   "rank": 21,
+   "title": "Trailblazing Bazaar",
+   "cost": 400000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Ultimate Stone ×10",
+    "id": "ultimate-stone",
+    "img": null
+   }
+  },
+  {
+   "rank": 22,
+   "title": "Trailblazing Bazaar",
+   "cost": 440000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Mayonnaise + ×20",
+    "id": "mayonnaise-plus",
+    "img": null
+   }
+  },
+  {
+   "rank": 23,
+   "title": "Trailblazing Bazaar",
+   "cost": 480000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Orichalcum ×3",
+    "id": "orichalcum",
+    "img": null
+   }
+  },
+  {
+   "rank": 24,
+   "title": "Trailblazing Bazaar",
+   "cost": 520000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Purple Necklace ×3",
+    "id": "purple-necklace",
+    "img": null
+   }
+  },
+  {
+   "rank": 25,
+   "title": "Trailblazing Bazaar",
+   "cost": 560000,
+   "unlocks": [],
+   "reward": {
+    "text": "Noble Dye ×10",
+    "id": "noble-dye",
+    "img": null
+   }
+  },
+  {
+   "rank": 26,
+   "title": "Trailblazing Bazaar",
+   "cost": 600000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Copper ×99",
+    "id": "copper",
+    "img": null
+   }
+  },
+  {
+   "rank": 27,
+   "title": "Trailblazing Bazaar",
+   "cost": 640000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Ultimate Lumber ×10",
+    "id": "ultimate-lumber",
+    "img": null
+   }
+  },
+  {
+   "rank": 28,
+   "title": "Trailblazing Bazaar",
+   "cost": 680000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Suffolk Yarn + ×3",
+    "id": "suffolk-yarn-plus",
+    "img": null
+   }
+  },
+  {
+   "rank": 29,
+   "title": "Trailblazing Bazaar",
+   "cost": 720000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Summer Juice ×10",
+    "id": "summer-juice",
+    "img": null
+   }
+  },
+  {
+   "rank": 30,
+   "title": "Trailblazing Bazaar",
+   "cost": 760000,
+   "unlocks": [
+    {
+     "kind": "buy",
+     "name": "Extreme Storage Expansion",
+     "note": "Wilbur’s Workshop",
+     "price": 2000000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ],
+   "reward": {
+    "text": "★5 Autumn Bouquet ×20",
+    "id": "autumn-bouquet",
+    "img": null
+   }
+  },
+  {
+   "rank": 31,
+   "title": "Trailblazing Bazaar",
+   "cost": 800000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Pickled Cabbage ×20",
+    "id": "pickled-cabbage",
+    "img": null
+   }
+  },
+  {
+   "rank": 32,
+   "title": "Trailblazing Bazaar",
+   "cost": 840000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Butter + ×20",
+    "id": "butter-plus",
+    "img": null
+   }
+  },
+  {
+   "rank": 33,
+   "title": "Trailblazing Bazaar",
+   "cost": 880000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Ultimate Stone ×10",
+    "id": "ultimate-stone",
+    "img": null
+   }
+  },
+  {
+   "rank": 34,
+   "title": "Trailblazing Bazaar",
+   "cost": 920000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Red Necklace ×3",
+    "id": "red-necklace",
+    "img": null
+   }
+  },
+  {
+   "rank": 35,
+   "title": "Trailblazing Bazaar",
+   "cost": 960000,
+   "unlocks": [],
+   "reward": {
+    "text": "Natural Dye ×10",
+    "id": "natural-dye",
+    "img": null
+   }
+  },
+  {
+   "rank": 36,
+   "title": "Trailblazing Bazaar",
+   "cost": 1000000,
+   "unlocks": [],
+   "reward": {
+    "text": "Soothing Fodder Seeds ×20",
+    "id": null,
+    "img": null
+   }
+  },
+  {
+   "rank": 37,
+   "title": "Trailblazing Bazaar",
+   "cost": 1050000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Citrus Perfume ×20",
+    "id": "citrus-perfume",
+    "img": null
+   }
+  },
+  {
+   "rank": 38,
+   "title": "Trailblazing Bazaar",
+   "cost": 1100000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Alpaca Yarn + ×3",
+    "id": "alpaca-yarn-plus",
+    "img": null
+   }
+  },
+  {
+   "rank": 39,
+   "title": "Trailblazing Bazaar",
+   "cost": 1150000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Autumn Juice ×10",
+    "id": "autumn-juice",
+    "img": null
+   }
+  },
+  {
+   "rank": 40,
+   "title": "Humanitarian Bazaar",
+   "cost": 1200000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Winter Bouquet ×20",
+    "id": "winter-bouquet",
+    "img": null
+   }
+  },
+  {
+   "rank": 41,
+   "title": "Humanitarian Bazaar",
+   "cost": 1250000,
+   "unlocks": [],
+   "reward": {
+    "text": "Guardian Bait ×10",
+    "id": null,
+    "img": "w-guardian-bait.png"
+   }
+  },
+  {
+   "rank": 42,
+   "title": "Humanitarian Bazaar",
+   "cost": 1300000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Yogurt + ×20",
+    "id": "yogurt-plus",
+    "img": null
+   }
+  },
+  {
+   "rank": 43,
+   "title": "Humanitarian Bazaar",
+   "cost": 1350000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Ultimate Lumber ×10",
+    "id": "ultimate-lumber",
+    "img": null
+   }
+  },
+  {
+   "rank": 44,
+   "title": "Humanitarian Bazaar",
+   "cost": 1400000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Purple Bracelet ×3",
+    "id": "purple-bracelet",
+    "img": null
+   }
+  },
+  {
+   "rank": 45,
+   "title": "Humanitarian Bazaar",
+   "cost": 1450000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Silver ×99",
+    "id": "silver",
+    "img": null
+   }
+  },
+  {
+   "rank": 46,
+   "title": "Humanitarian Bazaar",
+   "cost": 1500000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Hot Pot ×10",
+    "id": "hot-pot",
+    "img": null
+   }
+  },
+  {
+   "rank": 47,
+   "title": "Humanitarian Bazaar",
+   "cost": 1550000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Tea Perfume ×20",
+    "id": "tea-perfume",
+    "img": null
+   }
+  },
+  {
+   "rank": 48,
+   "title": "Humanitarian Bazaar",
+   "cost": 1600000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Brown Alpaca Yarn + ×3",
+    "id": "brown-alpaca-yarn-plus",
+    "img": null
+   }
+  },
+  {
+   "rank": 49,
+   "title": "Humanitarian Bazaar",
+   "cost": 1650000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Grape Oil ×20",
+    "id": "grape-oil",
+    "img": null
+   }
+  },
+  {
+   "rank": 50,
+   "title": "Humanitarian Bazaar",
+   "cost": 1700000,
+   "unlocks": [
+    {
+     "kind": "buy",
+     "name": "Max Storage Expansion",
+     "note": "Wilbur’s Workshop",
+     "price": 3000000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ],
+   "reward": {
+    "text": "★6 Pink Diamond ×3",
+    "id": "pink-diamond",
+    "img": null
+   }
+  },
+  {
+   "rank": 51,
+   "title": "Humanitarian Bazaar",
+   "cost": 1750000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Pickled Veggie Mix ×20",
+    "id": "pickled-veggie-mix",
+    "img": null
+   }
+  },
+  {
+   "rank": 52,
+   "title": "Humanitarian Bazaar",
+   "cost": 1800000,
+   "unlocks": [],
+   "reward": {
+    "text": "Power Berry",
+    "id": null,
+    "img": null
+   }
+  },
+  {
+   "rank": 53,
+   "title": "Humanitarian Bazaar",
+   "cost": 1850000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Ukha ×10",
+    "id": "ukha",
+    "img": null
+   }
+  },
+  {
+   "rank": 54,
+   "title": "Humanitarian Bazaar",
+   "cost": 1900000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Green Bracelet ×3",
+    "id": "green-bracelet",
+    "img": null
+   }
+  },
+  {
+   "rank": 55,
+   "title": "Humanitarian Bazaar",
+   "cost": 1950000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Gold ×99",
+    "id": "gold",
+    "img": null
+   }
+  },
+  {
+   "rank": 56,
+   "title": "Humanitarian Bazaar",
+   "cost": 2000000,
+   "unlocks": [],
+   "reward": {
+    "text": "Soothing Fodder Seeds ×20",
+    "id": null,
+    "img": null
+   }
+  },
+  {
+   "rank": 57,
+   "title": "Humanitarian Bazaar",
+   "cost": 2100000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Blended Perfume ×20",
+    "id": "blended-perfume",
+    "img": null
+   }
+  },
+  {
+   "rank": 58,
+   "title": "Humanitarian Bazaar",
+   "cost": 2200000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Diamond ×3",
+    "id": "diamond",
+    "img": null
+   }
+  },
+  {
+   "rank": 59,
+   "title": "Humanitarian Bazaar",
+   "cost": 2300000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Pumpkin Oil ×20",
+    "id": "pumpkin-oil",
+    "img": null
+   }
+  },
+  {
+   "rank": 60,
+   "title": "Exemplary Bazaar",
+   "cost": 2400000,
+   "unlocks": [
+    {
+     "kind": "buy",
+     "name": "Max Storage Power-Up",
+     "note": "Garon’s Construction",
+     "price": 5000000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ],
+   "reward": {
+    "text": "★6 Spring Blend Tea Tin ×20",
+    "id": "spring-blend-tea-tin",
+    "img": null
+   }
+  },
+  {
+   "rank": 61,
+   "title": "Exemplary Bazaar",
+   "cost": 2500000,
+   "unlocks": [],
+   "reward": {
+    "text": "Guardian Bait ×20",
+    "id": null,
+    "img": "w-guardian-bait.png"
+   }
+  },
+  {
+   "rank": 62,
+   "title": "Exemplary Bazaar",
+   "cost": 2600000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Cheese Croquettes ×10",
+    "id": "cheese-croquettes",
+    "img": null
+   }
+  },
+  {
+   "rank": 63,
+   "title": "Exemplary Bazaar",
+   "cost": 2700000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Nut Oil ×30",
+    "id": "nut-oil",
+    "img": null
+   }
+  },
+  {
+   "rank": 64,
+   "title": "Exemplary Bazaar",
+   "cost": 2800000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Sparkly Bracelet ×3",
+    "id": "sparkly-bracelet",
+    "img": null
+   }
+  },
+  {
+   "rank": 65,
+   "title": "Exemplary Bazaar",
+   "cost": 2900000,
+   "unlocks": [],
+   "reward": {
+    "text": "Elegant Dye ×30",
+    "id": "elegant-dye",
+    "img": null
+   }
+  },
+  {
+   "rank": 66,
+   "title": "Exemplary Bazaar",
+   "cost": 3000000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Macaroni Salad ×10",
+    "id": "macaroni-salad",
+    "img": null
+   }
+  },
+  {
+   "rank": 67,
+   "title": "Exemplary Bazaar",
+   "cost": 3100000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Pickled Cauliflower ×30",
+    "id": "pickled-cauliflower",
+    "img": null
+   }
+  },
+  {
+   "rank": 68,
+   "title": "Exemplary Bazaar",
+   "cost": 3200000,
+   "unlocks": [],
+   "reward": {
+    "text": "★5 Avocado Seedling",
+    "id": null,
+    "img": "w-avocado-seedling.png"
+   }
+  },
+  {
+   "rank": 69,
+   "title": "Exemplary Bazaar",
+   "cost": 3300000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Raclette Cheese ×10",
+    "id": "raclette-cheese",
+    "img": null
+   }
+  },
+  {
+   "rank": 70,
+   "title": "Exemplary Bazaar",
+   "cost": 3400000,
+   "unlocks": [
+    {
+     "kind": "buy",
+     "name": "Horseback Foraging Advanced",
+     "note": "Felix’s Fixings",
+     "price": 12000000,
+     "villager": null,
+     "item": null,
+     "task": ""
+    }
+   ],
+   "reward": {
+    "text": "★6 Summer Blend Tea Tin ×30",
+    "id": "summer-blend-tea-tin",
+    "img": null
+   }
+  },
+  {
+   "rank": 71,
+   "title": "Exemplary Bazaar",
+   "cost": 3500000,
+   "unlocks": [],
+   "reward": {
+    "text": "Gold Medal ×30",
+    "id": "gold-medal",
+    "img": null
+   }
+  },
+  {
+   "rank": 72,
+   "title": "Exemplary Bazaar",
+   "cost": 3600000,
+   "unlocks": [],
+   "reward": {
+    "text": "★6 Watermelon Tea Tin ×10",
+    "id": "watermelon-tea-tin",
+    "img": null
+   }
+  },
+  {
+   "rank": 73,
+   "title": "Exemplary Bazaar",
+   "cost": 3700000,
+   "unlocks": [],
+   "reward": {
+    "text": "Windscreen ×99",
+    "id": "windscreen-kit",
+    "img": null
+   }
+  },
+  {
+   "rank": 74,
+   "title": "Exemplary Bazaar",
+   "cost": 3800000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Green Brooch ×3",
+    "id": "green-brooch",
+    "img": null
+   }
+  },
+  {
+   "rank": 75,
+   "title": "Exemplary Bazaar",
+   "cost": 3900000,
+   "unlocks": [],
+   "reward": {
+    "text": "Noble Dye ×30",
+    "id": "noble-dye",
+    "img": null
+   }
+  },
+  {
+   "rank": 76,
+   "title": "Exemplary Bazaar",
+   "cost": 4000000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Corn Soup ×10",
+    "id": "corn-soup",
+    "img": null
+   }
+  },
+  {
+   "rank": 77,
+   "title": "Exemplary Bazaar",
+   "cost": 4100000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Autumn Blend Tea Tin ×30",
+    "id": "autumn-blend-tea-tin",
+    "img": null
+   }
+  },
+  {
+   "rank": 78,
+   "title": "Exemplary Bazaar",
+   "cost": 4200000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Monarch Mushroom ×10",
+    "id": "monarch-mushroom",
+    "img": null
+   }
+  },
+  {
+   "rank": 79,
+   "title": "Exemplary Bazaar",
+   "cost": 4300000,
+   "unlocks": [],
+   "reward": {
+    "text": "Gold Medal ×30",
+    "id": "gold-medal",
+    "img": null
+   }
+  },
+  {
+   "rank": 80,
+   "title": "Visionary Bazaar",
+   "cost": 4400000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Curry Bun ×10",
+    "id": "curry-bun",
+    "img": null
+   }
+  },
+  {
+   "rank": 81,
+   "title": "Visionary Bazaar",
+   "cost": 4500000,
+   "unlocks": [],
+   "reward": {
+    "text": "Bottle of Starry Sand ×99",
+    "id": null,
+    "img": null
+   }
+  },
+  {
+   "rank": 82,
+   "title": "Visionary Bazaar",
+   "cost": 4600000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Orichalcum ×10",
+    "id": "orichalcum",
+    "img": null
+   }
+  },
+  {
+   "rank": 83,
+   "title": "Visionary Bazaar",
+   "cost": 4700000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Chocolate ×99",
+    "id": "chocolate",
+    "img": null
+   }
+  },
+  {
+   "rank": 84,
+   "title": "Visionary Bazaar",
+   "cost": 4800000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Red Brooch ×3",
+    "id": "red-brooch",
+    "img": null
+   }
+  },
+  {
+   "rank": 85,
+   "title": "Visionary Bazaar",
+   "cost": 4900000,
+   "unlocks": [],
+   "reward": {
+    "text": "Natural Dye ×30",
+    "id": "natural-dye",
+    "img": null
+   }
+  },
+  {
+   "rank": 86,
+   "title": "Visionary Bazaar",
+   "cost": 5000000,
+   "unlocks": [],
+   "reward": {
+    "text": "Guardian Bait ×30",
+    "id": null,
+    "img": "w-guardian-bait.png"
+   }
+  },
+  {
+   "rank": 87,
+   "title": "Visionary Bazaar",
+   "cost": 5100000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Matsutake Spores ×3",
+    "id": null,
+    "img": "w-matsutake-spores.png"
+   }
+  },
+  {
+   "rank": 88,
+   "title": "Visionary Bazaar",
+   "cost": 5200000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Melon Tea ×10",
+    "id": "melon-tea",
+    "img": null
+   }
+  },
+  {
+   "rank": 89,
+   "title": "Visionary Bazaar",
+   "cost": 5300000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Rainbow Curry ×10",
+    "id": "rainbow-curry",
+    "img": null
+   }
+  },
+  {
+   "rank": 90,
+   "title": "Visionary Bazaar",
+   "cost": 5400000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Royal Honey ×30",
+    "id": "royal-honey",
+    "img": null
+   }
+  },
+  {
+   "rank": 91,
+   "title": "Visionary Bazaar",
+   "cost": 5500000,
+   "unlocks": [],
+   "reward": {
+    "text": "Orange Bottle ×10",
+    "id": null,
+    "img": null
+   }
+  },
+  {
+   "rank": 92,
+   "title": "Visionary Bazaar",
+   "cost": 6000000,
+   "unlocks": [],
+   "reward": {
+    "text": "Gold Medal ×30",
+    "id": "gold-medal",
+    "img": null
+   }
+  },
+  {
+   "rank": 93,
+   "title": "Visionary Bazaar",
+   "cost": 6500000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Mushroom Polenta ×10",
+    "id": "mushroom-polenta",
+    "img": null
+   }
+  },
+  {
+   "rank": 94,
+   "title": "Visionary Bazaar",
+   "cost": 7000000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Pink Brooch ×3",
+    "id": "pink-brooch",
+    "img": null
+   }
+  },
+  {
+   "rank": 95,
+   "title": "Visionary Bazaar",
+   "cost": 7500000,
+   "unlocks": [],
+   "reward": {
+    "text": "Cool Dye ×30",
+    "id": "cool-dye",
+    "img": null
+   }
+  },
+  {
+   "rank": 96,
+   "title": "Visionary Bazaar",
+   "cost": 8000000,
+   "unlocks": [],
+   "reward": {
+    "text": "Power Berry",
+    "id": null,
+    "img": null
+   }
+  },
+  {
+   "rank": 97,
+   "title": "Visionary Bazaar",
+   "cost": 8500000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Mithril ×10",
+    "id": "mithril",
+    "img": null
+   }
+  },
+  {
+   "rank": 98,
+   "title": "Visionary Bazaar",
+   "cost": 9000000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Ultimate Curry ×10",
+    "id": "ultimate-curry",
+    "img": null
+   }
+  },
+  {
+   "rank": 99,
+   "title": "Legendary Bazaar",
+   "cost": 10000000,
+   "unlocks": [],
+   "reward": {
+    "text": "★7 Pink Diamond ×10",
+    "id": "pink-diamond",
+    "img": null
+   }
+  }
+ ]
+}

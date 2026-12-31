@@ -5,6 +5,7 @@ import { state, isCaught, isCooked, isFav } from "../state.js";
 import { T, BASE, MAKES, fact, nameOf, imgOf, hrefOf, isHot, isBranded, priceAt, sellPrice } from "../data.js";
 import { thumb, dots, starLabel } from "./parts.js";
 import { storeButton } from "./storage-button.js";
+import { craftButton } from "./craft-button.js";
 
 /** compact ingredient line: one item per slot, "+n" when the slot takes others too */
 function ingLine(r) {
@@ -67,7 +68,7 @@ export function milledRow(x) {
   const needs = x.inputs.map(i => `${esc(i.text)}${i.qty > 1 ? ` ×${i.qty}` : ""}`).join(", ");
   return `<${tag} class="row"${x.id ? ` href="${hrefOf(x.id)}"` : ""} data-milled="${esc(x.name)}">${thumb(x.img)}
     <div class="row-main"><div class="row-title">${esc(x.name)}</div><div class="needs">${needs}</div>
-    <div class="row-sub">${hot ? ICON.flame + " " : ""}${esc(x.time)}${x.wonderstone ? " · needs Purple Wonderstone" : ""}</div></div>${rowPrice(x, hot)}</${tag}>`;
+    <div class="row-sub">${hot ? ICON.flame + " " : ""}${esc(x.time)}${x.wonderstone ? " · needs Purple Wonderstone" : ""}</div></div>${rowPrice(x, hot)}${craftButton(x)}</${tag}>`;
 }
 
 export function ingRow(x) {

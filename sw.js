@@ -1,17 +1,17 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v8";
+const VERSION = "v13";
 const APP = `app-${VERSION}`;
 const IMG = "img-v1";
-const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "data/critters.json", "data/goods.json", "data/titles.json", "manifest.webmanifest",
+const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "data/critters.json", "data/goods.json", "data/titles.json", "data/ranks.json", "manifest.webmanifest",
                "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
   // every file in js/ must be listed here to work offline
   "js/cooking.js", "js/data.js", "js/icons.js", "js/main.js",
-  "js/router.js", "js/screens/all-trends.js", "js/screens/backup.js", "js/screens/bugs.js", "js/screens/calculator.js", "js/screens/character.js",
+  "js/router.js", "js/screens/all-trends.js", "js/screens/backup.js", "js/screens/bugs.js", "js/screens/character.js",
   "js/screens/characters.js", "js/screens/cook.js", "js/screens/credits.js", "js/screens/crop.js",
   "js/screens/crops.js", "js/screens/fish.js", "js/screens/ingredient.js", "js/screens/ingredients.js",
-  "js/screens/recipe.js", "js/screens/search.js", "js/screens/titles.js", "js/screens/recipes.js", "js/screens/trend.js", "js/screens/trends.js", "js/screens/windmill.js",
-  "js/state.js", "js/ui/catch-list.js", "js/ui/parts.js", "js/ui/price-card.js", "js/ui/rows.js", "js/ui/storage-button.js",
+  "js/screens/ranks.js", "js/screens/recipe.js", "js/screens/search.js", "js/screens/titles.js", "js/screens/recipes.js", "js/screens/trend.js", "js/screens/trends.js", "js/screens/windmill.js",
+  "js/state.js", "js/ui/catch-list.js", "js/ui/craft-button.js", "js/ui/parts.js", "js/ui/price-card.js", "js/ui/rows.js", "js/ui/storage-button.js",
   "js/ui/usage-list.js", "js/ui/windmill-groups.js", "js/util.js"];
 
 self.addEventListener("install", e => {

@@ -6,12 +6,11 @@ An offline phone app for **Story of Seasons: Grand Bazaar** (2025 remake). It co
 - **Recipes:** search by name, ingredient or trend; filter by category or trend; sort by price at any star level.
 - **Crops:** filter by season, with seed price, grow time, regrowth, and every recipe a crop is used in (directly, optionally, or through a windmill product).
 - **What can I cook?** (inside the Recipes tab): tick the ingredients you have to see what you can make, what you could make after using the windmill, and what you're one ingredient away from. Teas are included.
-- **Windmill** (inside the Recipes tab): everything the three windmills make, with ingredients, price and time.
-- **Ingredient lookup** (inside the Recipes tab): look up any ingredient, like Butter +, and see every recipe that uses it.
-- **Collection:** fish, bugs and titles (the game's achievements). Tick off what you've caught, and see when, where and in what weather to find each one. Bugs have maps, and titles show how to earn them and their rewards.
+- **Windmill** (inside the Recipes tab): everything the three windmills make, with ingredients, price and time. Tick off what you've crafted, with progress toward the crafting titles.
+- **Pantry** (inside the Recipes tab): look up any ingredient, like Butter +, and see every recipe that uses it.
+- **Collection:** fish, bugs, titles (the game's achievements) and bazaar ranks (what each of the 99 costs and unlocks). Tick off what you've caught, and see when, where and in what weather to find each one. Bugs have maps, and titles show how to earn them and their rewards.
 - **Characters:** heart requests and rewards, favorite gift and color, and what each villager likes and dislikes.
-- **Search:** one box for everything in the app. Best matches come first, then things that only mention the word (recipes using an ingredient, a title's reward, a character's request).
-- **Calculator:** the price of any item from its ★0.5 base price.
+- **Search:** a bar at the top of every main page that looks through everything in the app. You can add ingredients to your storage from the results. Best matches come first, then things that only mention the word (recipes using an ingredient, a title's reward, a character's request).
 
 Price = floor(base × star multiplier × 1.3 if trending). The star multipliers are in `data/data.json` (`starMultipliers`).
 
@@ -27,6 +26,7 @@ Price = floor(base × star multiplier × 1.3 if trending). The star multipliers 
 - `data/villagers.json`: characters, requests and gift preferences. `data/villagers-validation.txt` is its last check.
 - `data/critters.json`: bugs and critters. `data/critters-validation.txt` is its last check.
 - `data/goods.json`: windmill products, and the goods in trends like Wool, Ore and Bouquets. `data/goods-validation.txt` is its last check.
+- `data/ranks.json`: the bazaar ranks.
 - `data/titles.json`: every title, how to earn it and its reward.
 - `img/`: pictures. `icons/`: home-screen icons.
 - `sw.js`, `manifest.webmanifest`: offline support and installing

@@ -3,7 +3,7 @@ import { FISH, SPOTS, fact } from "../data.js";
 import { catchScreen, WEATHER } from "../ui/catch-list.js";
 
 export const fishScreen = () => catchScreen({
-  key: "fish", title: "Fish", items: FISH, word: "fish", placeholder: "Search fish or fishing spots",
+  key: "fish", title: "Fish", items: FISH, word: "fish", placeholder: "Search fish",
   filters: [
     { key: "Spot", label: "Fishing spot", any: "Any spot", options: SPOTS, values: f => f.spots || [] },
     WEATHER,
