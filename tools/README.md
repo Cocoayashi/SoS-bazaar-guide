@@ -53,4 +53,11 @@ py -3.13 -I tools\fetch.py $cache --list tools\goods-missing.txt
 py -3.13 -I tools\fetch.py img --images tools\goods-images.txt
 ```
 
+Titles:
+
+```powershell
+py -3.13 -I tools\fetch.py $cache "$b/guides/titles/"
+py -3.13 -I -X utf8 tools\parse_titles.py $cache .
+```
+
 `fetch.py` waits 1 second between pages (0.5 s between images) and skips files it already has. Check `data/validation.txt` after parsing: it should say `problems: 0`.

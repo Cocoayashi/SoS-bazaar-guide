@@ -143,7 +143,9 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 ## Windmill tab, goods trends, branding (2026-12-31)
 - **Every trend now lists its items:** wool, yarn, ore, gemstones, dairy, oils, pickles, tea tins, bouquets, accessories, perfumes, dyes, medals and so on. Ingredients like milk and mushrooms now show their trending price too.
 - **Windmill** is a sub-tab in Recipes: all 269 products (tool upgrades, seeds and decor included), split by windmill, with ingredients, time and price.
-- **Branded** tick in the price card of raw crops and animal products: ×3, remembered per item, and used in lists as well. The ×3 comes from you, not the wiki. It's assumed to multiply with star quality and the trend bonus.
+- **Branded** tick in the price card of raw crops and animal products: ×3, remembered per item, and used in lists as well. The wiki's branding page confirms the ×3 and that it stacks with trends. One tick covers the normal and the rare or + version, because that's how brands work in the game.
+
+- **Collection** (was Fish & Bugs) now holds Fish, Bugs & critters and **Titles**: all 208 achievements in 22 categories, with how to earn them, rewards, ticks and progress. Titles and brands are in the backup.
 
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).

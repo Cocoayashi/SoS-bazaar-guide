@@ -19,6 +19,7 @@ import { cropsScreen } from "./screens/crops.js";
 import { cropScreen } from "./screens/crop.js";
 import { fishScreen } from "./screens/fish.js";
 import { bugsScreen } from "./screens/bugs.js";
+import { titlesScreen } from "./screens/titles.js";
 import { charactersScreen } from "./screens/characters.js";
 import { characterScreen } from "./screens/character.js";
 import { backupScreen } from "./screens/backup.js";
@@ -39,6 +40,7 @@ Object.assign(screens, {
   crop: cropScreen,
   fish: fishScreen,
   bugs: bugsScreen,
+  titles: titlesScreen,
   characters: charactersScreen,
   character: characterScreen,
   backup: backupScreen,
@@ -57,9 +59,10 @@ Promise.all([
   fetch("data/villagers.json").then(r => r.json()).catch(() => ({ villagers: [], items: {} })),
   fetch("data/critters.json").then(r => r.json()).catch(() => ({ critters: [] })),
   fetch("data/goods.json").then(r => r.json()).catch(() => ({ goods: [], windmill: [], trends: {} })),
+  fetch("data/titles.json").then(r => r.json()).catch(() => ({ titles: [] })),
 ])
-  .then(([data, people, bugs, goods]) => {
-    index(data, people, bugs, goods); render();
+  .then(([data, people, bugs, goods, titles]) => {
+    index(data, people, bugs, goods, titles); render();
     // the app can be open twice (two tabs, or two windows on iPad): pick up what the other one saved
     const sync = () => { if (syncState()) render(true); };
     addEventListener("storage", sync);

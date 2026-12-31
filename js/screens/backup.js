@@ -2,9 +2,9 @@
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, setCaught, setFav, setCooked } from "../state.js";
-import { R, C, I, isCatch, canBrand } from "../data.js";
+import { R, C, I, TITLES, isCatch, canBrand } from "../data.js";
 
-const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught), branded: Object.keys(state.branded) });
+const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught), branded: Object.keys(state.branded), titles: Object.keys(state.titles) });
 
 /** Merge a backup (code text or file contents) into this device. Returns a message. */
 function restoreBackup(textIn) {
@@ -13,12 +13,15 @@ function restoreBackup(textIn) {
   const favs = (data.favs || []).filter(id => R.has(id));
   const caught = (data.caught || []).filter(id => isCatch(I.get(id)));
   const branded = (data.branded || []).filter(id => canBrand(C.get(id) || I.get(id) || {}));
-  if (!cooked.length && !favs.length && !caught.length && !branded.length) throw new Error("empty");
+  const titles = (data.titles || []).filter(id => TITLES.some(t => t.id === id));
+  if (!cooked.length && !favs.length && !caught.length && !branded.length && !titles.length) throw new Error("empty");
   cooked.forEach(id => setCooked(id, true));
   favs.forEach(id => setFav(id, true));
   caught.forEach(id => setCaught(id, true));
-  branded.forEach(id => { state.branded[id] = true; }); save();
-  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes, ${caught.length} caught fish and bugs${branded.length ? `, and ${branded.length} branded` : ""}.`;
+  branded.forEach(id => { state.branded[id] = true; });
+  titles.forEach(id => { state.titles[id] = true; });
+  save();
+  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes, ${caught.length} caught fish and bugs, ${titles.length} titles and ${branded.length} brands.`;
 }
 
 function backupFile() {
@@ -30,7 +33,7 @@ export const backupScreen = () => ({
   title: "Back up progress",
   back: true,
   html: `
-    <p class="hint">Your cooked recipes, favorites, and caught fish and bugs are saved on this device only. To move them to another device (for example from your iPhone to your iPad), share a backup file and restore it on the other device. Restoring only <b>adds</b> ticks; it never removes any.</p>
+    <p class="hint">Your cooked recipes, favorites, caught fish and bugs, titles and brands are saved on this device only. To move them to another device (for example from your iPhone to your iPad), share a backup file and restore it on the other device. Restoring only <b>adds</b> ticks; it never removes any.</p>
     <div class="section-title">Easiest: backup file</div>
     <div class="card">
       <p class="hint" style="margin:0 0 .8rem"><b>On this device:</b> tap Share and choose AirDrop (to your other device) or Save to Files.<br><b>On the other device:</b> open Back up here, tap Restore from file and pick it.</p>

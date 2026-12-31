@@ -6,12 +6,12 @@ import { I, isCatch } from "./data.js";
 
 export const screens = {};
 
-// bottom tabs, each with the screens inside it (shown as sub-tabs under the title)
+// bottom tabs, each with the screens inside it (shown as sub-tabs under the title), and its icon if it isn't named after the tab
 const TABS = [
   ["trends", "Trends", [["trends", "This month"], ["alltrends", "All trends"], ["calc", "Calculator"]]],
   ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["windmill", "Windmill"], ["ingredients", "Lookup"]]],
   ["crops", "Crops", [["crops", "Crops"]]],
-  ["fish", "Fish & Bugs", [["fish", "Fish"], ["bugs", "Bugs & critters"]]],
+  ["fish", "Collection", [["fish", "Fish"], ["bugs", "Bugs & critters"], ["titles", "Titles"]], "collection"],
   ["characters", "Characters", [["characters", "Characters"]]],
 ];
 
@@ -49,7 +49,7 @@ export function render(keepScroll = false) {
       screen.rows ? `<button class="topbtn${state.showIng ? " on" : ""}" id="showIng" aria-pressed="${state.showIng}">${ICON.ings}<span>Ingredients</span></button>` : ""}${
       isSub ? `<nav class="subtabs">${subs.map(([k, label]) => `<a href="#/${k}" class="${k === name ? "on" : ""}">${label}</a>`).join("")}</nav>` : ""}</header>
     <main>${screen.html}</main>
-    <nav class="tabbar">${TABS.map(([k, label]) => `<a href="#/${state.sub[k] || k}" class="${k === tab ? "on" : ""}">${ICON[k]}${esc(label)}</a>`).join("")}</nav>`;
+    <nav class="tabbar">${TABS.map(([k, label, , icon]) => `<a href="#/${state.sub[k] || k}" class="${k === tab ? "on" : ""}">${ICON[icon || k]}${esc(label)}</a>`).join("")}</nav>`;
   screen.bind?.($("main"));
   $("#showIng")?.addEventListener("click", () => { state.showIng = !state.showIng; save(); render(true); });
   scrollTo(0, y);

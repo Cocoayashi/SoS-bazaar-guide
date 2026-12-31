@@ -3,6 +3,7 @@ import { norm } from "./util.js";
 import { state } from "./state.js";
 
 export let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS, BUGS, INGS;
+export let TITLES = [];        // the game's achievements
 export let MILLED = [];        // everything the windmills make, one entry per windmill
 export let V = new Map();       // villager id -> villager
 export let GIFTS = {};          // gift item id -> { name, group, img }
@@ -29,7 +30,8 @@ function originTags(learn) {
   return [...tags];
 }
 
-export function index(data, people, bugs, goods) {
+export function index(data, people, bugs, goods, titles) {
+  TITLES = titles.titles.map(t => ({ ...t, _search: searchText([t.name, t.group, t.how, t.reward].join(" ")) }));
   D = data;
   BUGS = bugs.critters;
   D.ingredients.push(...BUGS, ...goods.goods); // so their pages, prices and links work like any other item's
@@ -124,7 +126,9 @@ export const priceAt = (base, star, hot) => base == null ? null : Math.floor(bas
 /** Only raw crops and animal products can be branded; branded ones sell for three times as much. */
 export const BRAND_BONUS = 3;
 export const canBrand = item => C.has(item.id) || item.section === "animal-products";
-export const isBranded = item => canBrand(item) && !!state.branded[item.id];
+/** One brand covers the normal and the rare or "+" version, so it's saved under the normal one. */
+export const brandId = item => BASE.get(item.id) || item.id;
+export const isBranded = item => canBrand(item) && !!state.branded[brandId(item)];
 export const baseOf = item => item.basePrice && isBranded(item) ? item.basePrice * BRAND_BONUS : item.basePrice;
 /** What an item sells for: its star level only counts if it has star quality. */
 export const sellPrice = (item, star, hot) => priceAt(baseOf(item), item.noQuality ? "0.5" : star, hot);

@@ -1,6 +1,6 @@
 // "Sell price by quality" on recipe, crop and ingredient pages: short on phones, all stars on tablets.
 import { ui, state, save } from "../state.js";
-import { STARS, BRAND_BONUS, baseOf, canBrand, isBranded } from "../data.js";
+import { STARS, BRAND_BONUS, baseOf, brandId, canBrand, isBranded } from "../data.js";
 import { render } from "../router.js";
 import { priceTable } from "./parts.js";
 
@@ -15,7 +15,7 @@ export function priceCard(item) {
   const rows = [...ALWAYS, state.star];
   return `<div class="card price-card${open ? " open" : ""}">${priceTable(baseOf(item), item, state.star, undefined, rows)}
     <button class="more" data-prices="${item.id}" aria-expanded="${open}">${label(open)}</button>
-    ${canBrand(item) ? `<label class="toggle brand"><input type="checkbox" data-brand="${item.id}"${isBranded(item) ? " checked" : ""}> Branded (sells for ×${BRAND_BONUS})</label>` : ""}</div>`;
+    ${canBrand(item) ? `<label class="toggle brand"><input type="checkbox" data-brand="${brandId(item)}"${isBranded(item) ? " checked" : ""}> Branded (sells for ×${BRAND_BONUS})</label>` : ""}</div>`;
 }
 
 /** The Branded tick, remembered per item. */
