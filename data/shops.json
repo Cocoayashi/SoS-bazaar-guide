@@ -141,7 +141,7 @@
       },
       {
        "name": "Fodder Seeds",
-       "id": null,
+       "id": "fodder-seeds",
        "img": null,
        "star": null,
        "bits": [],
@@ -3193,7 +3193,7 @@
       },
       {
        "name": "Power Berry",
-       "id": null,
+       "id": "power-berry",
        "img": null,
        "star": null,
        "bits": [],
@@ -3587,7 +3587,7 @@
       },
       {
        "name": "Power Berry",
-       "id": null,
+       "id": "power-berry",
        "img": null,
        "star": null,
        "bits": [],
@@ -4122,7 +4122,7 @@
      "rows": [
       {
        "name": "Power Berry",
-       "id": null,
+       "id": "power-berry",
        "img": null,
        "star": null,
        "bits": [],
@@ -4130,7 +4130,7 @@
       },
       {
        "name": "Feather Jewel",
-       "id": null,
+       "id": "feather-jewel",
        "img": null,
        "star": null,
        "bits": [],
@@ -5542,7 +5542,7 @@
      "rows": [
       {
        "name": "Wind Jewel",
-       "id": null,
+       "id": "wind-jewel",
        "img": null,
        "star": null,
        "bits": [
@@ -5552,7 +5552,7 @@
       },
       {
        "name": "Red Wonderstone",
-       "id": null,
+       "id": "red-wonderstone",
        "img": null,
        "star": null,
        "bits": [
@@ -5562,7 +5562,7 @@
       },
       {
        "name": "Yellow Wonderstone",
-       "id": null,
+       "id": "yellow-wonderstone",
        "img": null,
        "star": null,
        "bits": [
@@ -5572,7 +5572,7 @@
       },
       {
        "name": "Orange Wonderstone",
-       "id": null,
+       "id": "orange-wonderstone",
        "img": null,
        "star": null,
        "bits": [
@@ -5582,7 +5582,7 @@
       },
       {
        "name": "Green Wonderstone",
-       "id": null,
+       "id": "green-wonderstone",
        "img": null,
        "star": null,
        "bits": [
@@ -5592,7 +5592,7 @@
       },
       {
        "name": "Purple Wonderstone",
-       "id": null,
+       "id": "purple-wonderstone",
        "img": null,
        "star": null,
        "bits": [
@@ -5612,7 +5612,7 @@
       },
       {
        "name": "Delicious Fodder Seeds",
-       "id": null,
+       "id": "delicious-fodder-seeds",
        "img": null,
        "star": "0.5",
        "bits": [
@@ -5622,7 +5622,7 @@
       },
       {
        "name": "Fast Fodder Seeds",
-       "id": null,
+       "id": "fast-fodder-seeds",
        "img": null,
        "star": "0.5",
        "bits": [
@@ -5632,7 +5632,7 @@
       },
       {
        "name": "Soothing Fodder Seeds",
-       "id": null,
+       "id": "soothing-fodder-seeds",
        "img": null,
        "star": "0.5",
        "bits": [
@@ -5785,7 +5785,7 @@
       },
       {
        "name": "Sky Jewel",
-       "id": null,
+       "id": "sky-jewel",
        "img": null,
        "star": null,
        "bits": []
@@ -5804,7 +5804,7 @@
       },
       {
        "name": "Power Berry",
-       "id": null,
+       "id": "power-berry",
        "img": null,
        "star": null,
        "bits": []

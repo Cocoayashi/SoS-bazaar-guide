@@ -848,7 +848,7 @@
    "unlocks": [],
    "reward": {
     "text": "Power Berry",
-    "id": null,
+    "id": "power-berry",
     "img": null
    }
   },
@@ -1143,7 +1143,7 @@
    "unlocks": [],
    "reward": {
     "text": "Soothing Fodder Seeds ×20",
-    "id": null,
+    "id": "soothing-fodder-seeds",
     "img": null
    }
   },
@@ -1329,7 +1329,7 @@
    "unlocks": [],
    "reward": {
     "text": "Power Berry",
-    "id": null,
+    "id": "power-berry",
     "img": null
    }
   },
@@ -1373,7 +1373,7 @@
    "unlocks": [],
    "reward": {
     "text": "Soothing Fodder Seeds ×20",
-    "id": null,
+    "id": "soothing-fodder-seeds",
     "img": null
    }
   },
@@ -1668,7 +1668,7 @@
    "unlocks": [],
    "reward": {
     "text": "Bottle of Starry Sand ×99",
-    "id": null,
+    "id": "bottle-of-starry-sand",
     "img": null
    }
   },
@@ -1833,7 +1833,7 @@
    "unlocks": [],
    "reward": {
     "text": "Power Berry",
-    "id": null,
+    "id": "power-berry",
     "img": null
    }
   },
