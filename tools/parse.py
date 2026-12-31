@@ -239,11 +239,14 @@ def parse_ingredient(page: str, iid: str, items: dict, problems: list):
         spots = [text(td) for td in re.findall(r"<tr[^>]*>\s*<td[^>]*>(.*?)</td>", sm.group(1), S)]
         spots = [s for s in spots if s]
     no_quality = "does not have star quality" in page
+    base = num(text(f.get("Base Sell Price", "")))
+    # items without star quality (Oil, Rock Salt...) have one plain "Sell Price" instead
+    flat = None if base else num(text(f.get("Sell Price", "")))
     if not about and not facts:
         problems.append(f"ingredient {iid}: no how-to-get info found")
     return {
         "facts": facts, "inputs": inputs, "about": about, "spots": spots,
-        "basePrice": num(text(f.get("Base Sell Price", ""))), "noQuality": no_quality,
+        "basePrice": base or flat, "noQuality": no_quality or bool(flat),
         "img": img,
     }
 

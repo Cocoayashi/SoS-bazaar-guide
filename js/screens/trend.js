@@ -2,7 +2,7 @@
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save } from "../state.js";
-import { R, C, I, T, baseOf, seasonLabel } from "../data.js";
+import { R, C, I, T, baseOf, sellPrice, isHot, seasonLabel } from "../data.js";
 import { notFound, render } from "../router.js";
 import { starSelect, pagedList, foot, bindStar, bindMore } from "../ui/parts.js";
 import { recipeRow, cropRow, catchRow, goodRow } from "../ui/rows.js";
@@ -14,7 +14,8 @@ export const trendScreen = id => {
   const canPick = t.season === "Any" || t.season === state.season;
   const recipes = t.recipes.map(x => R.get(x)).sort((a, b) => b.basePrice - a.basePrice);
   const crops = t.crops.map(x => C.get(x)).sort((a, b) => baseOf(b) - baseOf(a));
-  const goods = t.goods.map(x => I.get(x)).sort((a, b) => baseOf(b) - baseOf(a));
+  const price = x => sellPrice(x, state.star, isHot(x)) || 0; // the price shown on the row: some goods have no star quality
+  const goods = t.goods.map(x => I.get(x)).sort((a, b) => price(b) - price(a));
   const fish = (t.fish || []).map(x => I.get(x)).filter(Boolean).sort((a, b) => b.basePrice - a.basePrice);
   const bugs = t.bugs.map(x => I.get(x)).sort((a, b) => b.basePrice - a.basePrice);
   return {

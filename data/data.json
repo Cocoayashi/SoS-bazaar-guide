@@ -19126,8 +19126,8 @@
     "While Buckwheat isn’t used directly in any cooking recipes, it serves as the raw material for making Buckwheat Flour at the Blue Windmill. Buckwheat Flour can then be used in noodle dishes like Soba and Tempura Soba."
    ],
    "spots": [],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 300,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },
@@ -20437,8 +20437,8 @@
     "Curry Powder is a seasoning ingredient used in a variety of curry-based dishes. It can be purchased year-round at Paradise Sundries for 420 G."
    ],
    "spots": [],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 300,
+   "noQuality": true,
    "usedIn": [
     "curry-bread",
     "curry-bun",
@@ -23783,8 +23783,8 @@
     "Oil is one of the most versatile cooking ingredients in the game, required for 28 different recipes and usable to adapt 20 more recipes."
    ],
    "spots": [],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 200,
+   "noQuality": true,
    "usedIn": [
     "asparagus-soup",
     "bouillabaisse",
@@ -24418,8 +24418,8 @@
     "While Peppercorn isn’t used directly in any cooking recipes, it serves as the raw material for making Pepper at the Red Windmill."
    ],
    "spots": [],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 150,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },
@@ -24899,8 +24899,8 @@
     "While Rock Salt isn’t used directly in any cooking recipes, it serves as the raw material for making Salt at the Red Windmill."
    ],
    "spots": [],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 150,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },
@@ -25345,8 +25345,8 @@
     "Seaweed is a key ingredient in Japanese-style dishes like Onigiri and Simmered Seaweed, and is essential for making Seaweed Curry."
    ],
    "spots": [],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 180,
+   "noQuality": true,
    "usedIn": [
     "onigiri",
     "seaweed-curry",
@@ -26469,8 +26469,8 @@
     "While Sugarcane isn’t used directly in any cooking recipes, it serves as the raw material for making Sugar at the Red Windmill. Sugar is a versatile seasoning used in many dessert and beverage recipes."
    ],
    "spots": [],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 150,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },
@@ -26790,8 +26790,8 @@
     "Urchin is an ingredient that can be purchased year-round at Paradise Sundries for 700 G."
    ],
    "spots": [],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 500,
+   "noQuality": true,
    "usedIn": [
     "morel-cream-stew"
    ],

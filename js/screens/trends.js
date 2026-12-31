@@ -2,7 +2,7 @@
 import { SEASONS, $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, ui, isFav } from "../state.js";
-import { D, I, T, FISH, BUGS, isHot, isBranded, baseOf, trendCount, trendsForSeason } from "../data.js";
+import { D, I, T, FISH, BUGS, isHot, isBranded, baseOf, sellPrice, trendCount, trendsForSeason } from "../data.js";
 import { render } from "../router.js";
 import { starSelect, trendChip, pagedList, foot, bindStar, bindMore } from "../ui/parts.js";
 import { recipeRow, cropRow, catchRow, goodRow } from "../ui/rows.js";
@@ -24,7 +24,8 @@ export const trendsScreen = () => {
   const hotCrops = D.crops.filter(c => isHot(c) && (state.showRare || isBranded(c) || c.kind !== "rare")).sort((a, b) => baseOf(b) - baseOf(a));
   const hotFish = FISH.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
   const hotBugs = BUGS.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
-  const hotGoods = [...new Set(state.active.flatMap(id => T.get(id).goods))].map(id => I.get(id)).sort((a, b) => baseOf(b) - baseOf(a));
+  const price = x => sellPrice(x, state.star, true) || 0; // the price shown on the row: some goods have no star quality
+  const hotGoods = [...new Set(state.active.flatMap(id => T.get(id).goods))].map(id => I.get(id)).sort((a, b) => price(b) - price(a));
   const n = state.active.length;
   // favorites, trending ones first, then by price
   const favs = D.recipes.filter(isFav).sort((a, b) => (isHot(b) - isHot(a)) || b.basePrice - a.basePrice);

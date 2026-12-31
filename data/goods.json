@@ -1121,8 +1121,8 @@
     "When you keep any of those animals indoors, you’ll need to put Fodder into their feed boxes in their barn (or hand-feed them) to keep them happy & healthy .",
     "The most cost-effective way to get Fodder is to grow it and harvest it from your own pasture. You can do this by planting Fodder Seeds, letting the grass spread, then cutting it with your sickle."
    ],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 100,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },
@@ -3677,8 +3677,8 @@
     "Sprinklers are a farming utility that can be crafted and placed in any field. When placed, these items will automatically water any surrounding tiles twice a day.",
     "You can craft Sprinklers at the Red Windmill, but they require the Purple Wonderstone to be active before the recipe becomes available."
    ],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 10000,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },
@@ -4271,8 +4271,8 @@
     "Windscreen Kits are a farming utility item you can craft at the Red Windmill. You use these kits to build Windscreens that act as fences to protect your crops, beehives, and mushroom logs from Hurricanes (in Summer) and Blizzards (in Winter).",
     "To build each kit you just need 1 piece of Lumber, 1 Stone, and 3 pieces of Iron."
    ],
-   "basePrice": null,
-   "noQuality": false,
+   "basePrice": 936,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },

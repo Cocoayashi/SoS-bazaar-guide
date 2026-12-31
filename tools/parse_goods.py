@@ -78,11 +78,14 @@ def main():
         info = P.parse_ingredient(page, iid, found, problems)
         prices = next((v for k, v in P.price_tables(page).items() if "Sell" in k), {})
         img = info["img"] or icon
+        # items without star quality (Sprinkler, Fodder...) have one plain "Sell Price" instead of a base price
+        base = info["basePrice"] or P.num(prices.get("0.5", ""))
+        flat = None if base else P.num(P.text(P.info_table(page)[0].get("Sell Price", "")))
         goods[iid] = {
             "id": iid, "name": clean(name or P.h1(page)), "section": sec,
             "img": images.setdefault(img, f"i-{iid}.png") if img else None,
             "facts": info["facts"], "inputs": info["inputs"], "about": info["about"],
-            "basePrice": info["basePrice"] or P.num(prices.get("0.5", "")), "noQuality": info["noQuality"],
+            "basePrice": base or flat, "noQuality": info["noQuality"] or bool(flat),
             "usedIn": [], "usedInOptional": [],
         }
         for oid, o in found.items():
