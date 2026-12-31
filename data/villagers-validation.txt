@@ -1,0 +1,8 @@
+villagers: 28 (expected 28)
+heart requests: 105
+recipes linked to a request: 33
+gift items: 767 {'recipes': 266, 'animal-products': 16, 'fishing-items': 68, 'processed-goods': 134, 'seasonings': 8, 'mushrooms': 7, 'bugs-critters': 47, 'forageables': 31, 'trees-fruits': 15, 'seeds': 63, 'crops': 35, 'flowers': 15, 'rare-crops': 44, 'special-items': 5, 'animal-food': 5, 'bee-items': 8}
+new pictures: 32
+requests from people without a villager page: ['Charles', 'Destiny', 'Felipe', 'Garon', 'Joy', 'Karina', 'Kat', 'Rebecca', 'Rich', 'Ronaldo']
+
+problems (0):

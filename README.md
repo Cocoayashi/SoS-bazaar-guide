@@ -5,6 +5,8 @@ An offline phone app for **Story of Seasons: Grand Bazaar** (2025 remake). It co
 - **Trends:** pick the 4 trends shown in-game and see the best-paying recipes and crops right now (×1.3, no stacking).
 - **Recipes:** search by name, ingredient or trend; filter by category or trend; sort by price at any star level.
 - **Crops:** filter by season, with seed price, grow time, regrowth, and every recipe a crop is used in (directly, optionally, or through a windmill product).
+- **Ingredients** (inside the Recipes tab): look up any ingredient, like Butter +, and see every recipe that uses it.
+- **Characters:** heart requests and rewards, favorite gift and color, and what each villager likes and dislikes.
 - **Calculator:** the price of any item from its ★0.5 base price.
 
 Price = floor(base × star multiplier × 1.3 if trending). The star multipliers are in `data/data.json` (`starMultipliers`).
@@ -12,6 +14,7 @@ Price = floor(base × star multiplier × 1.3 if trending). The star multipliers 
 ## Files
 - `index.html`, `app.css`, `app.js`: the app
 - `data/data.json`: all game data. `data/validation.txt` is the last data check.
+- `data/villagers.json`: characters, requests and gift preferences. `data/villagers-validation.txt` is its last check.
 - `img/`: pictures. `icons/`: home-screen icons.
 - `sw.js`, `manifest.webmanifest`: offline support and installing
 - `tools/`: scripts that rebuild the data from StratsWiki (see `tools/README.md`)

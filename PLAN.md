@@ -105,6 +105,15 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 
 - **Backup file:** the Back up page has "Share backup file" (iOS share sheet: AirDrop, Save to Files and so on; downloads on desktop) and "Restore from file". Restoring merges and never removes ticks. Copy and paste of the code is still there as a fallback.
 
+## Added 2026-12-31 (round 3)
+- **Ingredient lookup:** a Recipes | Ingredient lookup switch at the top of the Recipes tab lists every ingredient with how many recipes use it. Searching in Recipes also shows matching ingredients as shortcuts. "butter +" and "butter+" both find Butter +.
+- **Request recipes** show the villager, heart level and request name, linked to the character's page.
+- **Characters tab:** all 28 villagers. Each page has favorite gift and color, heart requests with rewards, other requests, loved gifts, general likes and dislikes, and full gift lists.
+  - "Generally likes/dislikes" lists a gift category when more than half of its items are in that villager's lists.
+  - Isaac's requests unlock by date and bazaar rank, not hearts.
+  - Left out: the Nature Sprites (no requests or gifts), your child, and the bazaar-only visitors.
+- Data comes from StratsWiki (`data/villagers.json`), so no new sites were added to the credits.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 

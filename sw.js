@@ -1,9 +1,9 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v1";
+const VERSION = "v2";
 const APP = `app-${VERSION}`;
 const IMG = "img-v1";
-const SHELL = ["./", "index.html", "app.css", "app.js", "data/data.json", "manifest.webmanifest",
+const SHELL = ["./", "index.html", "app.css", "app.js", "data/data.json", "data/villagers.json", "manifest.webmanifest",
                "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
@@ -21,7 +21,8 @@ self.addEventListener("activate", e => {
 async function cacheAllImages() {
   try {
     const data = await (await caches.match("data/data.json")).json();
-    const names = new Set([...data.recipes, ...data.crops, ...data.ingredients].map(x => x.img).filter(Boolean));
+    const people = await (await caches.match("data/villagers.json")).json();
+    const names = new Set([...data.recipes, ...data.crops, ...data.ingredients, ...people.villagers, ...Object.values(people.items)].map(x => x.img).filter(Boolean));
     const cache = await caches.open(IMG);
     for (const n of names) {
       const url = new URL(`img/${n}`, self.registration.scope).href;

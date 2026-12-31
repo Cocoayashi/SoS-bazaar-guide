@@ -20,4 +20,15 @@ py -3.13 -I tools\parse.py $cache .
 py -3.13 -I tools\fetch.py img --images tools\images.txt
 ```
 
+Characters, requests and gift preferences (after `data/data.json` exists):
+
+```powershell
+py -3.13 -I tools\fetch.py $cache "$b/villagers/" "$b/requests/"
+$html = Get-Content "$cache\villagers_*.html" -Raw
+[regex]::Matches($html, "$b/villagers/[a-z0-9-]+/").Value | Sort-Object -Unique | Set-Content "$env:TEMP\villagers.txt"
+py -3.13 -I tools\fetch.py $cache --list "$env:TEMP\villagers.txt"
+py -3.13 -I -X utf8 tools\parse_villagers.py $cache .
+py -3.13 -I tools\fetch.py img --images tools\villager-images.txt
+```
+
 `fetch.py` waits 1 second between pages (0.5 s between images) and skips files it already has. Check `data/validation.txt` after parsing: it should say `problems: 0`.

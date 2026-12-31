@@ -26,6 +26,8 @@ const ICON = {
   share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
   upload: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7.5 10.5L12 15l4.5-4.5"/><path d="M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg>',
   ings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor"/></svg>',
+  characters: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20c0-3.6 2.9-6 6.500-6s6.500 2.400 6.500 6"/><path d="M15.500 4.800a3.600 3.600 0 0 1 0 6.400M18 14.600c2.200.8 3.500 2.700 3.500 5.400"/></svg>',
+  chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
   calc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 15.5h.01M12 15.5h.01M15 15.5h.01"/></svg>',
 };
 
@@ -54,10 +56,13 @@ const state = Object.assign({
   showIng: false,      // show ingredients in recipe rows
   recipeStatus: "",    // "" | "todo" | "done"
   recipeOrigin: "",    // origin tag
+  ingKind: "All",
+  ingSort: "name",     // "name" | "uses"
+  charKind: "All",
 }, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
 const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
 
-const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
+const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", charQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
 
 const isCaught = f => !!state.caught[f.id];
 function setCaught(id, on) {
@@ -96,7 +101,10 @@ function originTags(learn) {
 }
 
 /* ---------- data ---------- */
-let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS;
+let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS, INGS;
+let V = new Map();       // villager id -> villager
+let GIFTS = {};          // gift item id -> { name, group, img }
+const ASKED = new Map(); // recipe id -> { v, q }: the villager and request that reward it
 const FISH_SIZES = ["Small Fish", "Medium Fish", "Large Fish", "Guardian"];
 const BASE = new Map(); // upgraded item -> its normal version
 const MAKES = new Map(); // raw input -> ingredients made from it
@@ -152,8 +160,11 @@ function usageSections(id) {
   ].join("");
 }
 
-function index(data) {
+function index(data, people) {
   D = data;
+  V = new Map(people.villagers.map(v => [v.id, v]));
+  GIFTS = people.items;
+  for (const v of V.values()) for (const q of v.requests) if (q.recipe) ASKED.set(q.recipe, { v, q });
   STARS = Object.keys(D.starMultipliers).sort((a, b) => parseFloat(a) - parseFloat(b));
   R = new Map(D.recipes.map(x => [x.id, x]));
   C = new Map(D.crops.map(x => [x.id, x]));
@@ -173,7 +184,7 @@ function index(data) {
   for (const r of D.recipes) {
     r.origins = originTags(r.learn);
     const ings = r.slots.flatMap(s => s.options).concat(r.optional).map(nameOf);
-    r._search = norm([r.name, r.category, ...ings, ...r.trends.map(t => T.get(t)?.name || "")].join(" "));
+    r._search = searchText([r.name, r.category, ...ings, ...r.trends.map(t => T.get(t)?.name || "")].join(" "));
   }
   for (const c of D.crops) c._search = norm(c.name);
   FISH = D.ingredients.filter(i => i.isFish).sort((a, b) => a.name.localeCompare(b.name));
@@ -182,10 +193,32 @@ function index(data) {
   // upgrades: rare crop -> normal crop, "x-plus" -> "x"
   for (const c of D.crops) if (c.kind === "rare" && c.variantOf) BASE.set(c.id, c.variantOf);
   for (const id of [...C.keys(), ...I.keys()]) if (id.endsWith("-plus") && (C.has(id.slice(0, -5)) || I.has(id.slice(0, -5)))) BASE.set(id, id.slice(0, -5));
+  // everything recipes are made from (plus raw inputs like Buckwheat), for the ingredient lookup
+  const uses = new Map();
+  for (const r of D.recipes) for (const id of new Set([...r.slots.flatMap(s => s.options), ...r.optional])) uses.set(id, (uses.get(id) || 0) + 1);
+  INGS = [...new Set([...uses.keys(), ...MAKES.keys()])].map(id => ({
+    id, name: nameOf(id), uses: uses.get(id) || 0, kind: ingKind(id), plus: id.endsWith("-plus") || C.get(id)?.kind === "rare", _search: searchText(nameOf(id)),
+  })).sort((a, b) => a.name.localeCompare(b.name));
   // drop saved trend ids that no longer exist
   state.active = state.active.filter(id => T.has(id));
   ORIGINS = [...new Set(D.recipes.flatMap(r => r.origins))].sort((a, b) =>
     D.recipes.filter(r => r.origins.includes(b)).length - D.recipes.filter(r => r.origins.includes(a)).length);
+}
+
+/* "butter +", "butter+" and "Butter +" all mean the same item */
+const searchText = s => norm(s).replace(/\s*\+/g, "+");
+const words = q => searchText(q.trim()).split(/\s+/).filter(Boolean);
+const matches = (item, ws) => ws.every(w => item._search.includes(w));
+
+const ING_KINDS = ["Crops & fruit", "Milk, eggs & dairy", "Fish", "Mushrooms & foraged", "Pantry", "Dishes"];
+function ingKind(id) {
+  if (C.has(id)) return "Crops & fruit";
+  if (R.has(id)) return "Dishes";
+  const it = I.get(id);
+  if (it.section === "fishing-items") return "Fish";
+  if (it.section === "animal-products" || /butter|cheese|yogurt|mayonnaise/i.test(it.name)) return "Milk, eggs & dairy";
+  if (["mushrooms", "forageables", "bee-items"].includes(it.section)) return "Mushrooms & foraged";
+  return "Pantry";
 }
 
 const nameOf = id => (C.get(id) || I.get(id) || R.get(id) || { name: id }).name;
@@ -252,6 +285,43 @@ function fishRow(f) {
 function itemRow(it) {
   return `<a class="row" href="${hrefOf(it.id)}">${thumb(it.img)}
     <div class="row-main"><div class="row-title">${esc(it.name)}</div><div class="row-sub">${esc(it.sub || "")}</div></div></a>`;
+}
+
+function ingRow(x) {
+  const makes = MAKES.get(x.id);
+  const sub = [x.kind, makes && `makes ${makes.map(nameOf).join(", ")}`].filter(Boolean).join(" · ");
+  return `<a class="row" href="${hrefOf(x.id)}">${thumb(imgOf(x.id))}
+    <div class="row-main"><div class="row-title">${esc(x.name)}</div><div class="row-sub">${esc(sub)}</div></div>
+    <div class="row-price">${x.uses}<small>${x.uses === 1 ? "recipe" : "recipes"}</small></div></a>`;
+}
+
+const heartsLabel = q => q.hearts ? `${q.hearts}${ICON.heart}` : "";
+const face = v => `<div class="thumb face"><img src="img/${esc(v.img)}" alt="" loading="lazy"></div>`;
+const colorDot = c => `<span class="gift-color g-${esc(c)}"></span>`;
+
+/** link from a recipe to the villager whose request rewards it */
+function askedCard(id) {
+  const a = ASKED.get(id);
+  if (!a) return "";
+  return `<a class="row asked" href="#/character/${a.v.id}">${face(a.v)}
+    <div class="row-main"><div class="row-title">${esc(a.v.name)}${a.q.hearts ? ` <span class="hearts">${heartsLabel(a.q)}</span> request` : "’s request"}</div>
+    <div class="row-sub">“${esc(a.q.title)}”</div></div><span class="chev">${ICON.chevron}</span></a>`;
+}
+
+function giftChip(id) {
+  const g = GIFTS[id] || { name: id };
+  const inner = `${g.img ? `<img src="img/${esc(g.img)}" alt="" loading="lazy">` : ""}${esc(g.name)}`;
+  return C.has(id) || I.has(id) || R.has(id) ? `<a class="ing${g.img ? "" : " noimg"}" href="${hrefOf(id)}">${inner}</a>`
+    : `<span class="ing${g.img ? "" : " noimg"}">${inner}</span>`;
+}
+
+/** kinds of gift where more than half the items are in the given list, e.g. [["Fish", 40, 45]] */
+function giftKinds(ids) {
+  const total = {}, got = {};
+  for (const g of Object.values(GIFTS)) total[g.group] = (total[g.group] || 0) + 1;
+  for (const id of ids) { const g = GIFTS[id].group; got[g] = (got[g] || 0) + 1; }
+  return Object.keys(got).filter(g => g !== "Other" && got[g] / total[g] > 0.5)
+    .sort((a, b) => got[b] / total[b] - got[a] / total[a] || total[b] - total[a]).map(g => [g, got[g], total[g]]);
 }
 
 /** list with "Show more"; key keeps how many are shown per list */
@@ -377,10 +447,128 @@ function progressCard() {
     </div>`;
 }
 
+/** Recipes | Ingredients switch at the top of both lists */
+const cookTabs = on => `<div class="seg">${[["recipes", "Recipes"], ["ingredients", "Ingredient lookup"]].map(([k, label]) =>
+  `<a href="#/${k}" class="${k === on ? "on" : ""}">${label}</a>`).join("")}</div>`;
+
+screens.ingredients = () => ({
+  title: "Ingredients",
+  html: `
+    ${cookTabs("ingredients")}
+    <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search ingredients, like butter +" value="${esc(ui.ingQuery)}" autocomplete="off"></div>
+    <div class="chips">${["All", "+ & rare", ...ING_KINDS].map(k => `<button class="chip${k === state.ingKind ? " on" : ""}" data-kind="${esc(k)}">${esc(k)}</button>`).join("")}</div>
+    <div class="toolbar"><div class="select"><select id="sort" aria-label="Sort">
+      <option value="name"${state.ingSort === "name" ? " selected" : ""}>Name A–Z</option>
+      <option value="uses"${state.ingSort === "uses" ? " selected" : ""}>Used in most recipes</option>
+    </select></div></div>
+    <div id="results"></div>
+    ${foot()}`,
+  bind(main) {
+    const update = () => {
+      const ws = words(ui.ingQuery);
+      const list = INGS.filter(x => (state.ingKind === "All" || (state.ingKind === "+ & rare" ? x.plus : x.kind === state.ingKind)) && matches(x, ws));
+      if (state.ingSort === "uses") list.sort((a, b) => b.uses - a.uses || a.name.localeCompare(b.name));
+      $("#results", main).innerHTML = `<div class="section-title">${list.length} ingredient${list.length === 1 ? "" : "s"}</div>` +
+        pagedList("ings", list, ingRow, "No ingredients match. Try a different search or filter.");
+      bindMore(main, update);
+    };
+    $("#q", main).oninput = e => { ui.ingQuery = e.target.value; ui.shown.ings = 0; update(); };
+    main.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => {
+      state.ingKind = b.dataset.kind; save(); ui.shown.ings = 0;
+      main.querySelectorAll("[data-kind]").forEach(x => x.classList.toggle("on", x === b));
+      update();
+    });
+    $("#sort", main).onchange = e => { state.ingSort = e.target.value; save(); update(); };
+    update();
+  },
+});
+
+screens.characters = () => ({
+  title: "Characters",
+  html: `
+    <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search characters" value="${esc(ui.charQuery)}" autocomplete="off"></div>
+    <div class="seg">${["All", "Romance", "Townsfolk"].map(k => `<button data-kind="${esc(k)}" class="${k === state.charKind ? "on" : ""}">${esc(k)}</button>`).join("")}</div>
+    <div id="results"></div>
+    ${foot()}`,
+  bind(main) {
+    const update = () => {
+      const q = norm(ui.charQuery.trim());
+      const list = [...V.values()].filter(v => (state.charKind === "All" || v.romance === (state.charKind !== "Townsfolk")) && norm(v.name).includes(q));
+      $("#results", main).innerHTML = list.length ? `<div class="people">${list.map(v => `<a class="person" href="#/character/${v.id}">
+          <img src="img/${esc(v.img)}" alt="" loading="lazy"><b>${esc(v.name)}</b><small>${colorDot(v.color)}${esc(v.birthday)}</small></a>`).join("")}</div>`
+        : `<div class="list"><div class="empty">${V.size ? "No characters match." : "Couldn't load the characters. Try again when you're online."}</div></div>`;
+    };
+    $("#q", main).oninput = e => { ui.charQuery = e.target.value; update(); };
+    main.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => {
+      state.charKind = b.dataset.kind; save();
+      main.querySelectorAll("[data-kind]").forEach(x => x.classList.toggle("on", x === b));
+      update();
+    });
+    update();
+  },
+});
+
+function requestCard(q) {
+  const reward = q.recipe ? `<a class="ing" href="#/recipe/${q.recipe}">${imgOf(q.recipe) ? `<img src="img/${esc(imgOf(q.recipe))}" alt="" loading="lazy">` : ""}${esc(nameOf(q.recipe))} recipe</a>`
+    : `<b>${esc(q.reward)}</b>`;
+  return `<div class="slot req"><div class="when">${q.hearts ? `<span class="hearts">${heartsLabel(q)}</span>` : esc(q.unlock)}</div>
+    <div class="req-main"><div class="row-title">${esc(q.title)}</div><div class="req-task">${esc(q.task)}</div>
+    ${q.steps.length ? `<ul>${q.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
+    <div class="reward"><span>Reward</span> ${reward}</div></div></div>`;
+}
+
+screens.character = id => {
+  const v = V.get(id);
+  if (!v) return notFound();
+  const g = v.gifts;
+  const hearts = v.requests.filter(q => q.hearts), other = v.requests.filter(q => !q.hearts);
+  const bad = [...g.disliked, ...g.hated, ...g.mostHated];
+  const kinds = ids => {
+    const ks = giftKinds(ids);
+    return ks.length ? `<div class="chips wrap">${ks.map(([k, n, t]) => `<span class="chip kind">${esc(k)} <span class="n">${n === t ? "all" : `${n} of ${t}`}</span></span>`).join("")}</div>`
+      : `<p class="hint" style="margin:0">No whole category. See the full list.</p>`;
+  };
+  const full = (label, ids) => ids?.length ? `<details class="others"><summary>${label} (${ids.length})</summary><div class="chips wrap gift-list">${ids.map(giftChip).join("")}</div></details>` : "";
+  return {
+    title: v.name,
+    back: true,
+    html: `
+      <div class="hero">
+        <div class="pic portrait"><img src="img/${esc(v.img)}" alt=""></div>
+        <h2>${esc(v.name)}</h2>
+        <div class="pills"><span class="pill">Birthday: ${esc(v.birthday)}</span>${v.romance ? `<span class="pill hot">${ICON.heart.replace("<svg", '<svg class="flame"')} Marriage candidate</span>` : ""}</div>
+        ${/\w/.test(v.job) ? `<div class="base">${esc(v.job)}</div>` : ""}
+      </div>
+      <div class="cols"><div class="col">
+      <div class="section-title">Favorites</div>
+      <div class="card facts">
+        <div class="fact"><div class="k">Favorite gift</div><div class="v">${g.favorite.map(giftChip).join("")}</div></div>
+        <div class="fact"><div class="k">Favorite color</div><div class="v color">${colorDot(v.color)}${esc(v.color)}</div></div>
+      </div>
+      ${hearts.length ? `<div class="section-title">Heart requests</div><div class="card">${hearts.map(requestCard).join("")}</div>` : ""}
+      ${other.length ? `<div class="section-title">${hearts.length ? "Other requests" : "Requests"}</div><div class="card">${other.map(requestCard).join("")}</div>` : ""}
+      </div><div class="col">
+      <div class="section-title">Loves <span class="count">${g.loved.length}</span></div>
+      <div class="card"><div class="chips wrap gift-list">${g.loved.slice(0, 24).map(giftChip).join("")}</div>${g.loved.length > 24 ? full("All loved gifts", g.loved) : ""}</div>
+      <div class="section-title">Generally likes</div>
+      <div class="card">${kinds([...g.favorite, ...g.loved, ...g.liked])}${full("All liked gifts", g.liked)}</div>
+      <div class="section-title">Generally dislikes</div>
+      <div class="card">${kinds(bad)}${full("Most hated", g.mostHated)}${full("Hated", g.hated)}${full("Disliked", g.disliked)}</div>
+      <div class="section-title">Everything else</div>
+      <div class="card">${full("Neutral gifts", g.ok)}${full("Won't accept", g.wontAccept)}</div>
+      <div class="section-title">About</div>
+      <div class="card"><div class="prose">${v.about.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+        <div class="kv"><div class="k">Home</div><div>${esc(v.home)}</div>${v.related.length ? `<div class="k">Family &amp; ties</div><div>${v.related.map(esc).join("<br>")}</div>` : ""}</div></div>
+      </div></div>
+      ${foot()}`,
+  };
+};
+
 screens.recipes = () => ({
   title: "Recipes",
   rows: true,
   html: `
+    ${cookTabs("recipes")}
     <div id="progress">${progressCard()}</div>
     <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search recipes, ingredients, trends" value="${esc(ui.recipeQuery)}" autocomplete="off"></div>
     <div class="chips">${["All", "Favorites", ...CATEGORIES].map(c => `<button class="chip${c === state.recipeCat ? " on" : ""}${c === "Favorites" ? " fav" : ""}" data-cat="${c}">${c === "Favorites" ? `${ICON.heart} Favorites <span class="n">${Object.keys(state.favs).length}</span>` : c}</button>`).join("")}</div>
@@ -413,18 +601,24 @@ screens.recipes = () => ({
     ${foot()}`,
   bind(main) {
     const update = () => {
-      const q = norm(ui.recipeQuery.trim());
+      const ws = words(ui.recipeQuery);
+      // ingredients whose name matches: a shortcut to "what is this used in"
+      const phrase = searchText(ui.recipeQuery.trim());
+      const ings = phrase.length < 2 ? [] : INGS.filter(x => matches(x, ws))
+        .sort((a, b) => (b._search === phrase) - (a._search === phrase) || b._search.startsWith(phrase) - a._search.startsWith(phrase) || b.uses - a.uses);
       let list = D.recipes.filter(r =>
         (state.recipeCat === "All" || (state.recipeCat === "Favorites" ? isFav(r) : r.category === state.recipeCat)) &&
         (!state.recipeTrend || (state.recipeTrend === "active" ? isHot(r) : r.trends.includes(state.recipeTrend))) &&
         (!state.recipeOrigin || r.origins.includes(state.recipeOrigin)) &&
         (!state.recipeStatus || (state.recipeStatus === "done") === isCooked(r)) &&
-        (!q || q.split(/\s+/).every(w => r._search.includes(w))));
+        matches(r, ws));
       const p = r => priceAt(r.basePrice, state.star, isHot(r));
       if (state.recipeSort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
       else if (state.recipeSort === "low") list.sort((a, b) => p(a) - p(b));
       else list.sort((a, b) => p(b) - p(a));
       $("#results", main).innerHTML =
+        (ings.length ? `<div class="section-title">Ingredients: see what they're used in</div>
+          <div class="chips">${ings.slice(0, 8).map(x => `<a class="chip" href="${hrefOf(x.id)}">${imgOf(x.id) ? `<img src="img/${esc(imgOf(x.id))}" alt="">` : ""}${esc(x.name)} <span class="n">${x.uses}</span></a>`).join("")}</div>` : "") +
         `<div class="section-title">${list.length} recipe${list.length === 1 ? "" : "s"}</div>` +
         pagedList("recipes", list, recipeRow, state.recipeCat === "Favorites" && !Object.keys(state.favs).length
           ? "No favorites yet. Tap the heart on a recipe's page to add it here."
@@ -688,6 +882,7 @@ screens.recipe = id => {
       <div class="cols"><div class="col">
       <div class="section-title">Where to get it</div>
       <div class="card origin">
+        ${askedCard(id)}
         <div class="chips wrap">${r.origins.map(o => `<a class="chip" href="#/recipes" data-origin="${esc(o)}">${esc(o)}</a>`).join("")}</div>
         <div class="learn">${(r.learn || "—").split(/\s*(?=\d+\.\s)/).map(p => `<div>${esc(p)}</div>`).join("")}</div>
       </div>
@@ -883,7 +1078,7 @@ screens.credits = () => ({
   html: `
     <div class="card prose">
       <p><b>Grand Bazaar Guide</b> is an unofficial fan tool for <i>Story of Seasons: Grand Bazaar</i>. It isn't affiliated with Marvelous Inc. or XSEED Games.</p>
-      <p><b>Recipes, crops, ingredients, trends and pictures</b> come from <a href="${esc(D.source.url)}" target="_blank" rel="noopener">StratsWiki</a>, by its contributors (collected ${esc(D.source.scraped)}).</p>
+      <p><b>Recipes, crops, ingredients, trends, characters, requests, gift preferences and pictures</b> come from <a href="${esc(D.source.url)}" target="_blank" rel="noopener">StratsWiki</a>, by its contributors (collected ${esc(D.source.scraped)}).</p>
       <p><b>Star-quality price curve:</b> the r/storyofseasons post "Yellow Brooch value growth from level 0.5 to 7.0".</p>
       <p><i>Story of Seasons: Grand Bazaar</i> © Marvelous Inc. Game names and images belong to their owners.</p>
     </div>`,
@@ -907,7 +1102,7 @@ function bindMore(main, rerender) {
 }
 
 /* ---------- router ---------- */
-const TABS = [["trends", "Trends"], ["recipes", "Recipes"], ["crops", "Crops"], ["fish", "Fish"], ["calc", "Calculator"]];
+const TABS = [["trends", "Trends"], ["recipes", "Recipes"], ["crops", "Crops"], ["fish", "Fish"], ["characters", "Characters"], ["calc", "Calculator"]];
 const scrollMemory = {};
 let currentHash = "";
 
@@ -916,7 +1111,7 @@ function render(keepScroll = false) {
   const [, name = "trends", arg] = hash.split("/");
   const screen = screens[name] ? screens[name](decodeURIComponent(arg || "")) : notFound();
   const tab = name === "item" && I.get(decodeURIComponent(arg || ""))?.isFish ? "fish"
-    : { recipe: "recipes", crop: "crops", item: "crops", trend: "trends", credits: null, backup: null }[name] ?? name;
+    : { recipe: "recipes", crop: "crops", item: "recipes", ingredients: "recipes", character: "characters", trend: "trends", credits: null, backup: null }[name] ?? name;
 
   if (!keepScroll && currentHash) scrollMemory[currentHash] = scrollY;
   const y = keepScroll ? scrollY : (scrollMemory[hash] || 0);
@@ -936,9 +1131,12 @@ function render(keepScroll = false) {
 addEventListener("hashchange", () => render());
 
 /* ---------- start ---------- */
-fetch("data/data.json")
-  .then(r => r.json())
-  .then(data => { index(data); render(); })
+Promise.all([
+  fetch("data/data.json").then(r => r.json()),
+  // the rest of the app still works if the characters can't be loaded
+  fetch("data/villagers.json").then(r => r.json()).catch(() => ({ villagers: [], items: {} })),
+])
+  .then(([data, people]) => { index(data, people); render(); })
   .catch(err => {
     $("#app").innerHTML = `<main><div class="empty"><div class="big">😿</div>Couldn't load the recipe data.<br><small>${esc(err.message)}</small></div></main>`;
   });
