@@ -43,4 +43,14 @@ py -3.13 -I tools\fetch.py img --images tools\critter-images.txt
 powershell -ExecutionPolicy Bypass -File tools\trim-images.ps1
 ```
 
+Windmill products and trend goods (after the two above):
+
+```powershell
+py -3.13 -I tools\fetch.py $cache "$b/items/processed-goods/" "$b/items/animal-products/"
+# repeat these two until it says "pages to download: 0" (or only pages the wiki doesn't have)
+py -3.13 -I -X utf8 tools\parse_goods.py $cache .
+py -3.13 -I tools\fetch.py $cache --list tools\goods-missing.txt
+py -3.13 -I tools\fetch.py img --images tools\goods-images.txt
+```
+
 `fetch.py` waits 1 second between pages (0.5 s between images) and skips files it already has. Check `data/validation.txt` after parsing: it should say `problems: 0`.

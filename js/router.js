@@ -9,7 +9,7 @@ export const screens = {};
 // bottom tabs, each with the screens inside it (shown as sub-tabs under the title)
 const TABS = [
   ["trends", "Trends", [["trends", "This month"], ["alltrends", "All trends"], ["calc", "Calculator"]]],
-  ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["ingredients", "Lookup"]]],
+  ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["windmill", "Windmill"], ["ingredients", "Lookup"]]],
   ["crops", "Crops", [["crops", "Crops"]]],
   ["fish", "Fish & Bugs", [["fish", "Fish"], ["bugs", "Bugs & critters"]]],
   ["characters", "Characters", [["characters", "Characters"]]],

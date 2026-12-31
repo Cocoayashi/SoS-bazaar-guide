@@ -6,6 +6,7 @@ An offline phone app for **Story of Seasons: Grand Bazaar** (2025 remake). It co
 - **Recipes:** search by name, ingredient or trend; filter by category or trend; sort by price at any star level.
 - **Crops:** filter by season, with seed price, grow time, regrowth, and every recipe a crop is used in (directly, optionally, or through a windmill product).
 - **What can I cook?** (inside the Recipes tab): tick the ingredients you have to see what you can make, what you could make after using the windmill, and what you're one ingredient away from. Teas are included.
+- **Windmill** (inside the Recipes tab): everything the three windmills make, with ingredients, price and time.
 - **Ingredient lookup** (inside the Recipes tab): look up any ingredient, like Butter +, and see every recipe that uses it.
 - **Fish & Bugs:** tick off what you've caught, and see when, where and in what weather to find each one. Bugs have maps.
 - **Characters:** heart requests and rewards, favorite gift and color, and what each villager likes and dislikes.
@@ -24,6 +25,7 @@ Price = floor(base × star multiplier × 1.3 if trending). The star multipliers 
 - `data/data.json`: all game data. `data/validation.txt` is the last data check.
 - `data/villagers.json`: characters, requests and gift preferences. `data/villagers-validation.txt` is its last check.
 - `data/critters.json`: bugs and critters. `data/critters-validation.txt` is its last check.
+- `data/goods.json`: windmill products, and the goods in trends like Wool, Ore and Bouquets. `data/goods-validation.txt` is its last check.
 - `img/`: pictures. `icons/`: home-screen icons.
 - `sw.js`, `manifest.webmanifest`: offline support and installing
 - `tools/`: scripts that rebuild the data from StratsWiki (see `tools/README.md`)

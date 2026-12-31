@@ -1,7 +1,7 @@
 // One crop or fruit.
 import { esc, fmt } from "../util.js";
 import { ICON } from "../icons.js";
-import { R, C, I, T, fact, nameOf, isHot } from "../data.js";
+import { R, C, I, T, MAKES, fact, nameOf, isHot } from "../data.js";
 import { notFound, render } from "../router.js";
 import { trendChip, pagedList, foot, bindMore } from "../ui/parts.js";
 import { recipeRow } from "../ui/rows.js";
@@ -18,7 +18,9 @@ export const cropScreen = id => {
   const kind = c.kind === "rare" ? "Rare variant" : c.kind === "fruit" ? "Fruit tree" : "Crop";
   const byPrice = ids => ids.map(x => R.get(x)).filter(Boolean).sort((a, b) => b.basePrice - a.basePrice);
   const via = byPrice(c.usedInVia || []);
+  // what the wiki's crop page lists, plus anything else that needs it (perfume, pickles...)
   const products = (c.processedInto || []).filter(p => p.id);
+  for (const made of MAKES.get(id) || []) if (!products.some(p => p.id === made)) products.push({ id: made });
   const box = (k, v, wide) => v ? `<div class="fact${wide ? " wide" : ""}"><div class="k">${k}</div><div class="v">${v}</div></div>` : "";
   return {
     title: c.name,

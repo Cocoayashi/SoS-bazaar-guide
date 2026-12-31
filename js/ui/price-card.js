@@ -1,6 +1,7 @@
 // "Sell price by quality" on recipe, crop and ingredient pages: short on phones, all stars on tablets.
-import { ui, state } from "../state.js";
-import { STARS } from "../data.js";
+import { ui, state, save } from "../state.js";
+import { STARS, BRAND_BONUS, baseOf, canBrand, isBranded } from "../data.js";
+import { render } from "../router.js";
 import { priceTable } from "./parts.js";
 
 const ALWAYS = ["0.5", "5", "7"]; // stars shown when it's short, plus the one picked in the lists
@@ -12,8 +13,17 @@ const label = open => open ? "Show fewer" : `Show all ${STARS.length} star level
 export function priceCard(item) {
   const open = ui.pricesOpen[item.id] ?? isBigScreen();
   const rows = [...ALWAYS, state.star];
-  return `<div class="card price-card${open ? " open" : ""}">${priceTable(item.basePrice, item, state.star, undefined, rows)}
-    <button class="more" data-prices="${item.id}" aria-expanded="${open}">${label(open)}</button></div>`;
+  return `<div class="card price-card${open ? " open" : ""}">${priceTable(baseOf(item), item, state.star, undefined, rows)}
+    <button class="more" data-prices="${item.id}" aria-expanded="${open}">${label(open)}</button>
+    ${canBrand(item) ? `<label class="toggle brand"><input type="checkbox" data-brand="${item.id}"${isBranded(item) ? " checked" : ""}> Branded (sells for ×${BRAND_BONUS})</label>` : ""}</div>`;
+}
+
+/** The Branded tick, remembered per item. */
+export function onBrandChange(e) {
+  const id = e.target.dataset?.brand;
+  if (!id) return;
+  if (e.target.checked) state.branded[id] = true; else delete state.branded[id];
+  save(); render(true);
 }
 
 /** One handler for the button. The choice is kept per item until the app is closed. */

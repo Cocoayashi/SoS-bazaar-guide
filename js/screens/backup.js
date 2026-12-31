@@ -1,10 +1,10 @@
 // Back up and restore progress.
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
-import { state, setCaught, setFav, setCooked } from "../state.js";
-import { R, I, isCatch } from "../data.js";
+import { state, save, setCaught, setFav, setCooked } from "../state.js";
+import { R, C, I, isCatch, canBrand } from "../data.js";
 
-const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught) });
+const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught), branded: Object.keys(state.branded) });
 
 /** Merge a backup (code text or file contents) into this device. Returns a message. */
 function restoreBackup(textIn) {
@@ -12,11 +12,13 @@ function restoreBackup(textIn) {
   const cooked = (data.cooked || []).filter(id => R.has(id));
   const favs = (data.favs || []).filter(id => R.has(id));
   const caught = (data.caught || []).filter(id => isCatch(I.get(id)));
-  if (!cooked.length && !favs.length && !caught.length) throw new Error("empty");
+  const branded = (data.branded || []).filter(id => canBrand(C.get(id) || I.get(id) || {}));
+  if (!cooked.length && !favs.length && !caught.length && !branded.length) throw new Error("empty");
   cooked.forEach(id => setCooked(id, true));
   favs.forEach(id => setFav(id, true));
   caught.forEach(id => setCaught(id, true));
-  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes and ${caught.length} caught fish and bugs.`;
+  branded.forEach(id => { state.branded[id] = true; }); save();
+  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes, ${caught.length} caught fish and bugs${branded.length ? `, and ${branded.length} branded` : ""}.`;
 }
 
 function backupFile() {

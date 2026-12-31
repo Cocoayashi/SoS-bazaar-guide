@@ -2,10 +2,10 @@
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save } from "../state.js";
-import { R, C, I, T, seasonLabel } from "../data.js";
+import { R, C, I, T, baseOf, seasonLabel } from "../data.js";
 import { notFound, render } from "../router.js";
 import { starSelect, pagedList, foot, bindStar, bindMore } from "../ui/parts.js";
-import { recipeRow, cropRow, catchRow } from "../ui/rows.js";
+import { recipeRow, cropRow, catchRow, goodRow } from "../ui/rows.js";
 
 export const trendScreen = id => {
   const t = T.get(id);
@@ -13,7 +13,8 @@ export const trendScreen = id => {
   const on = state.active.includes(id);
   const canPick = t.season === "Any" || t.season === state.season;
   const recipes = t.recipes.map(x => R.get(x)).sort((a, b) => b.basePrice - a.basePrice);
-  const crops = t.crops.map(x => C.get(x)).sort((a, b) => b.basePrice - a.basePrice);
+  const crops = t.crops.map(x => C.get(x)).sort((a, b) => baseOf(b) - baseOf(a));
+  const goods = t.goods.map(x => I.get(x)).sort((a, b) => baseOf(b) - baseOf(a));
   const fish = (t.fish || []).map(x => I.get(x)).filter(Boolean).sort((a, b) => b.basePrice - a.basePrice);
   const bugs = t.bugs.map(x => I.get(x)).sort((a, b) => b.basePrice - a.basePrice);
   return {
@@ -32,6 +33,7 @@ export const trendScreen = id => {
       ${crops.length ? `<div class="section-title">Crops <span class="count">${crops.length}</span></div>${pagedList("tc-" + id, crops, cropRow)}` : ""}
       ${fish.length ? `<div class="section-title">Fish <span class="count">${fish.length}</span></div>${pagedList("tf-" + id, fish, catchRow)}` : ""}
       ${bugs.length ? `<div class="section-title">Bugs <span class="count">${bugs.length}</span></div>${pagedList("tb-" + id, bugs, catchRow)}` : ""}
+      ${goods.length ? `<div class="section-title">Goods <span class="count">${goods.length}</span></div>${pagedList("tg-" + id, goods, goodRow)}` : ""}
       ${t.otherCount ? `<p class="hint" style="text-align:center;margin-top:1rem">Plus ${t.otherCount} other item${t.otherCount === 1 ? "" : "s"} (goods and so on) that aren't in this app.</p>` : ""}
       ${foot()}`,
     bind(main) {

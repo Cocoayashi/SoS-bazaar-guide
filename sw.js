@@ -1,16 +1,16 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v6";
+const VERSION = "v7";
 const APP = `app-${VERSION}`;
 const IMG = "img-v1";
-const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "data/critters.json", "manifest.webmanifest",
+const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "data/critters.json", "data/goods.json", "manifest.webmanifest",
                "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
   // every file in js/ must be listed here to work offline
   "js/cooking.js", "js/data.js", "js/icons.js", "js/main.js",
   "js/router.js", "js/screens/all-trends.js", "js/screens/backup.js", "js/screens/bugs.js", "js/screens/calculator.js", "js/screens/character.js",
   "js/screens/characters.js", "js/screens/cook.js", "js/screens/credits.js", "js/screens/crop.js",
   "js/screens/crops.js", "js/screens/fish.js", "js/screens/ingredient.js", "js/screens/ingredients.js",
-  "js/screens/recipe.js", "js/screens/recipes.js", "js/screens/trend.js", "js/screens/trends.js",
+  "js/screens/recipe.js", "js/screens/recipes.js", "js/screens/trend.js", "js/screens/trends.js", "js/screens/windmill.js",
   "js/state.js", "js/ui/catch-list.js", "js/ui/parts.js", "js/ui/price-card.js", "js/ui/rows.js", "js/ui/storage-button.js",
   "js/ui/usage-list.js", "js/ui/windmill-groups.js", "js/util.js"];
 
@@ -39,7 +39,8 @@ async function cacheAllImages() {
     const data = await (await caches.match("data/data.json")).json();
     const people = await (await caches.match("data/villagers.json")).json();
     const { critters } = await (await caches.match("data/critters.json")).json();
-    const names = new Set([...critters, ...critters.flatMap(c => c.places.map(p => ({ img: p.map }))), ...data.recipes, ...data.crops, ...data.ingredients, ...people.villagers, ...Object.values(people.items)].map(x => x.img).filter(Boolean));
+    const { goods, windmill } = await (await caches.match("data/goods.json")).json();
+    const names = new Set([...goods, ...windmill, ...critters, ...critters.flatMap(c => c.places.map(p => ({ img: p.map }))), ...data.recipes, ...data.crops, ...data.ingredients, ...people.villagers, ...Object.values(people.items)].map(x => x.img).filter(Boolean));
     const cache = await caches.open(IMG);
     for (const n of names) {
       const url = new URL(`img/${n}`, self.registration.scope).href;

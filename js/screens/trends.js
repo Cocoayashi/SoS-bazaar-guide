@@ -2,17 +2,18 @@
 import { SEASONS, $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, ui, isFav } from "../state.js";
-import { D, T, FISH, BUGS, isHot, trendCount, trendsForSeason } from "../data.js";
+import { D, I, T, FISH, BUGS, isHot, isBranded, baseOf, trendCount, trendsForSeason } from "../data.js";
 import { render } from "../router.js";
 import { starSelect, trendChip, pagedList, foot, bindStar, bindMore } from "../ui/parts.js";
-import { recipeRow, cropRow, catchRow } from "../ui/rows.js";
+import { recipeRow, cropRow, catchRow, goodRow } from "../ui/rows.js";
 
 export const trendsScreen = () => {
   const list = trendsForSeason(state.season);
   const seasonal = list.filter(t => t.season !== "Any");
   const anyGroups = {};
-  for (const t of list.filter(t => t.season === "Any" && trendCount(t))) (anyGroups[t.group || "Other"] ||= []).push(t);
-  const empties = list.filter(t => t.season === "Any" && !trendCount(t));
+  for (const t of list.filter(t => t.season === "Any" && trendCount(t) > t.goods.length)) (anyGroups[t.group || "Other"] ||= []).push(t);
+  // trends of only goods (wool, ore, bouquets...) are tucked away to keep the picker short
+  const others = list.filter(t => t.season === "Any" && trendCount(t) === t.goods.length);
   const chip = t => {
     const on = state.active.includes(t.id);
     const n = trendCount(t);
@@ -20,9 +21,10 @@ export const trendsScreen = () => {
   };
 
   const hotRecipes = D.recipes.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
-  const hotCrops = D.crops.filter(c => isHot(c) && (state.showRare || c.kind !== "rare")).sort((a, b) => b.basePrice - a.basePrice);
+  const hotCrops = D.crops.filter(c => isHot(c) && (state.showRare || isBranded(c) || c.kind !== "rare")).sort((a, b) => baseOf(b) - baseOf(a));
   const hotFish = FISH.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
   const hotBugs = BUGS.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
+  const hotGoods = [...new Set(state.active.flatMap(id => T.get(id).goods))].map(id => I.get(id)).sort((a, b) => baseOf(b) - baseOf(a));
   const n = state.active.length;
   // favorites, trending ones first, then by price
   const favs = D.recipes.filter(isFav).sort((a, b) => (isHot(b) - isHot(a)) || b.basePrice - a.basePrice);
@@ -39,9 +41,9 @@ export const trendsScreen = () => {
         <div class="picker-label"><span class="dot s-${state.season}"></span>${state.season} only</div>
         <div class="chips wrap">${seasonal.map(chip).join("")}</div>
         ${Object.entries(anyGroups).map(([g, ts]) => `<div class="picker-label"><span class="dot s-Any"></span>${esc(g)}</div><div class="chips wrap">${ts.map(chip).join("")}</div>`).join("")}
-        <details class="others"${empties.some(t => state.active.includes(t.id)) ? " open" : ""}><summary>Other trends: no recipes, crops, fish or bugs (${empties.length})</summary>
-          <div class="chips wrap" style="margin-top:.4rem">${empties.map(chip).join("")}</div></details>
-        <p class="hint" style="margin:.8rem 0 0">The number shows how many recipes, crops, fish and bugs are in each trend.</p>
+        <details class="others"${others.some(t => state.active.includes(t.id)) ? " open" : ""}><summary>More trends: dairy, wool, ore, bouquets and so on (${others.length})</summary>
+          <div class="chips wrap" style="margin-top:.4rem">${others.map(chip).join("")}</div></details>
+        <p class="hint" style="margin:.8rem 0 0">The number shows how many things are in each trend.</p>
       </div>`;
 
   return {
@@ -62,6 +64,7 @@ export const trendsScreen = () => {
         ${pagedList("hotC", hotCrops, cropRow, "None of the active trends include crops.")}
         ${hotFish.length ? `<div class="section-title">Trending fish <span class="count">${hotFish.length}</span></div>${pagedList("hotF", hotFish, catchRow)}` : ""}
         ${hotBugs.length ? `<div class="section-title">Trending bugs <span class="count">${hotBugs.length}</span></div>${pagedList("hotB", hotBugs, catchRow)}` : ""}
+        ${hotGoods.length ? `<div class="section-title">Trending goods <span class="count">${hotGoods.length}</span></div>${pagedList("hotG", hotGoods, goodRow)}` : ""}
       ` : `<div class="empty"><div class="big">🔥</div>Pick this month's trends to see what sells best.</div>`}
       </div></div>
       ${foot()}`,

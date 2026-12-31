@@ -3,6 +3,7 @@ import { norm } from "./util.js";
 import { state } from "./state.js";
 
 export let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS, BUGS, INGS;
+export let MILLED = [];        // everything the windmills make, one entry per windmill
 export let V = new Map();       // villager id -> villager
 export let GIFTS = {};          // gift item id -> { name, group, img }
 export const ASKED = new Map(); // recipe id -> { v, q }: the villager and request that reward it
@@ -28,13 +29,14 @@ function originTags(learn) {
   return [...tags];
 }
 
-export function index(data, people, bugs) {
+export function index(data, people, bugs, goods) {
   D = data;
   BUGS = bugs.critters;
-  D.ingredients.push(...BUGS); // so their pages, prices and links work like any other item's
+  D.ingredients.push(...BUGS, ...goods.goods); // so their pages, prices and links work like any other item's
   for (const t of D.trends) {
     t.bugs = BUGS.filter(b => b.trends.includes(t.id)).map(b => b.id);
-    t.otherCount -= t.bugs.length;
+    t.goods = goods.trends[t.id] || []; // wool, ore, cheese, bouquets...
+    t.otherCount -= t.bugs.length + t.goods.length;
   }
   V = new Map(people.villagers.map(v => [v.id, v]));
   GIFTS = people.items;
@@ -44,6 +46,12 @@ export function index(data, people, bugs) {
   C = new Map(D.crops.map(x => [x.id, x]));
   I = new Map(D.ingredients.map(x => [x.id, x]));
   T = new Map(D.trends.map(x => [x.id, x]));
+  for (const t of D.trends) for (const id of t.goods) (I.get(id).trends ||= []).push(t.id);
+  // windmill products get their trend and quality from their own item, when they have one
+  MILLED = goods.windmill.map(x => ({ ...x, trends: I.get(x.id)?.trends || [], noQuality: I.get(x.id)?.noQuality ?? true,
+    _search: searchText([x.name, x.kind, ...x.inputs.map(i => i.text)].join(" ")) }));
+  const idByName = new Map(goods.goods.map(x => [x.name, x.id]));
+  for (const c of D.crops) for (const p of c.processedInto || []) p.id ||= idByName.get(p.name);
   // windmill products -> crops they come from
   for (const c of D.crops) for (const p of c.processedInto || []) {
     const it = p.id && I.get(p.id);
@@ -72,7 +80,10 @@ export function index(data, people, bugs) {
   // everything recipes are made from (plus raw inputs like Buckwheat), for the ingredient lookup
   const uses = new Map();
   for (const r of D.recipes) for (const id of new Set([...r.slots.flatMap(s => s.options), ...r.optional])) uses.set(id, (uses.get(id) || 0) + 1);
-  INGS = [...new Set([...uses.keys(), ...MAKES.keys()])].map(id => ({
+  // recipe ingredients, and whatever those are milled from (a Set also visits ids added on the way)
+  const useful = new Set(uses.keys());
+  for (const id of useful) for (const s of I.get(id)?.inputs || []) for (const o of s.options) useful.add(o);
+  INGS = [...useful].map(id => ({
     id, name: nameOf(id), uses: uses.get(id) || 0, kind: ingKind(id), plus: id.endsWith("-plus") || C.get(id)?.kind === "rare", _search: searchText(nameOf(id)),
   })).sort((a, b) => a.name.localeCompare(b.name));
   // drop saved trend ids that no longer exist
@@ -110,7 +121,14 @@ export const hrefOf = id => C.has(id) ? `#/crop/${id}` : R.has(id) ? `#/recipe/$
 export const isCatch = it => !!(it?.isFish || it?.isBug); // things you can tick off as caught
 export const isHot = item => item.trends?.some(t => state.active.includes(t));
 export const priceAt = (base, star, hot) => base == null ? null : Math.floor(base * D.starMultipliers[star] * (hot ? D.trendBonus : 1));
+/** Only raw crops and animal products can be branded; branded ones sell for three times as much. */
+export const BRAND_BONUS = 3;
+export const canBrand = item => C.has(item.id) || item.section === "animal-products";
+export const isBranded = item => canBrand(item) && !!state.branded[item.id];
+export const baseOf = item => item.basePrice && isBranded(item) ? item.basePrice * BRAND_BONUS : item.basePrice;
+/** What an item sells for: its star level only counts if it has star quality. */
+export const sellPrice = (item, star, hot) => priceAt(baseOf(item), item.noQuality ? "0.5" : star, hot);
 export const trendsForSeason = s => D.trends.filter(t => t.season === s || t.season === "Any");
 /** how many things in this app are in a trend */
-export const trendCount = t => t.recipes.length + t.crops.length + (t.fish || []).length + t.bugs.length;
+export const trendCount = t => t.recipes.length + t.crops.length + (t.fish || []).length + t.bugs.length + t.goods.length;
 export const seasonLabel = s => s === "Any" ? "Any season" : s;

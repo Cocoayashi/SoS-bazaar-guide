@@ -1,0 +1,15 @@
+new items: 126
+windmill products: 269 (expected 269)
+kinds: {'Tools': 37, 'Farm supplies': 11, 'Dairy & mayo': 12, 'Bazaar decor': 9, 'Accessories': 12, 'Yarn': 8, 'Dyes': 5, 'Perfumes': 5, 'Bouquets': 4, 'Pickled foods': 25, 'Cooking ingredients': 24, 'Animal food': 4, 'Special items': 8, 'Honey': 4, 'Bait': 4, 'Seeds & seedlings': 69, 'Tea tins': 28}
+trends with other items: 29
+pictures: 250
+pages to download: 0
+ingredients without a page: ['Ancient Fish Fossil', 'Any Flower', 'Any Herb', 'Any Tea Leaves', 'Any fish: Amur Minnow, Pale Chub, Dark Chub, Tamoroko, Silver Carp, Dace, Sculpin, Bitterling, Rainbow Trout, or Basa', 'Bottle of Starry Sand', 'Copper Fishing Rod', 'Copper Fishing Rod +', 'Copper Hatchet', 'Copper Hoe', 'Copper Hoe +', 'Copper Sickle', 'Copper Sickle +', 'Copper Watering Can', 'Copper Watering Can +', 'Feather Jewel', 'Fish Bait Stock', 'Fish Bones', 'Fishing Rod', 'Golden Crops', 'Golden Fishing Rod', 'Golden Fishing Rod +', 'Golden Hatchet', 'Golden Hoe', 'Golden Hoe +', 'Golden Sickle', 'Golden Sickle +', 'Golden Watering Can', 'Golden Watering Can +', 'Hatchet', 'Hoe', 'Legendary Treasure Chest', 'Orichalcum Hatchet', 'Orichalcum Hoe', 'Orichalcum Sickle', 'Orichalcum Watering Can', 'Pumpkin Seeds', 'Sickle', 'Silver Fishing Rod', 'Silver Fishing Rod +', 'Silver Hatchet', 'Silver Hoe', 'Silver Hoe +', 'Silver Sickle', 'Silver Sickle +', 'Silver Watering Can', 'Silver Watering Can +', 'Sky Jewel', 'Watering Can', 'Weeds', 'Weeds x2 or Rotted Food', 'Wind Jewel']
+
+problems (6):
+oil: in a trend but has no price
+curry-powder: in a trend but has no price
+buckwheat: in a trend but has no price
+rock-salt: in a trend but has no price
+sugarcane: in a trend but has no price
+peppercorn: in a trend but has no price

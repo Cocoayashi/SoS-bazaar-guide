@@ -397,6 +397,8 @@ textarea.code {
 .mill { display: flex; align-items: baseline; font-size: .82rem; margin-top: .2rem; }
 .mill-group + .mill-group { margin-top: .9rem; }
 .mill-group .picker-label { margin-top: 0; gap: 0; }
+.needs { font-size: .84rem; margin: .05rem 0 .1rem; }
+.toggle.brand { margin-top: .8rem; padding-top: .8rem; border-top: 1px solid var(--line); font-size: .85rem; }
 .mill .gift-color { width: .6rem; height: .6rem; }
 .chip[hidden] { display: none; }
 details .seg { margin: .3rem 0 .6rem; }

@@ -8,7 +8,7 @@ import { foot } from "../ui/parts.js";
 function trendRow(t) {
   const count = (list, one, many) => list?.length && `${list.length} ${list.length === 1 ? one : many}`;
   const sub = [t.group, count(t.recipes, "recipe", "recipes"), count(t.crops, "crop", "crops"), count(t.fish, "fish", "fish"),
-    count(t.bugs, "bug", "bugs"), !trendCount(t) && "nothing in this app"].filter(Boolean).join(" · ");
+    count(t.bugs, "bug", "bugs"), count(t.goods, "good", "goods"), !trendCount(t) && "nothing in this app"].filter(Boolean).join(" · ");
   return `<a class="row" href="#/trend/${t.id}"><div class="row-main"><div class="row-title"><span class="dot s-${t.season}" style="display:inline-block;margin-right:.45rem"></span>${esc(t.name)}</div>
     <div class="row-sub">${state.active.includes(t.id) ? ICON.flame + " " : ""}${esc(sub)}</div></div></a>`;
 }

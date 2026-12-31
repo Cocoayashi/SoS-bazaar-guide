@@ -30,6 +30,10 @@ export const state = Object.assign({
   bugWeather: "",
   bugStatus: "",       // "" | "todo" | "done"
   bugSort: "name",
+  millColor: "All",    // "All" | "Red" | "Blue" | "Yellow"
+  millKind: "",
+  millSort: "name",    // "name" | "price" | "time"
+  branded: {},         // crop or animal product id -> true: sells for 3x
   showIng: false,      // show ingredients in recipe rows
   recipeStatus: "",    // "" | "todo" | "done"
   recipeOrigin: "",    // origin tag
@@ -55,7 +59,7 @@ export function syncState() {
   Object.assign(state, JSON.parse(saved), { sub: state.sub });
   return true;
 }
-export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", bugQuery: "", ingQuery: "", cookQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, fishQuick: false, bugQuick: false };
+export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", bugQuery: "", millQuery: "", ingQuery: "", cookQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, fishQuick: false, bugQuick: false };
 export const isCaught = f => !!state.caught[f.id];
 
 export function setCaught(id, on) {

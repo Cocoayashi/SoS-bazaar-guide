@@ -4,13 +4,14 @@ import { syncState } from "./state.js";
 import { index } from "./data.js";
 import { screens, render, openAtTop } from "./router.js";
 import { onStorageClick } from "./ui/storage-button.js";
-import { onPricesClick } from "./ui/price-card.js";
+import { onPricesClick, onBrandChange } from "./ui/price-card.js";
 import { trendsScreen } from "./screens/trends.js";
 import { allTrendsScreen } from "./screens/all-trends.js";
 import { trendScreen } from "./screens/trend.js";
 import { calcScreen } from "./screens/calculator.js";
 import { recipesScreen } from "./screens/recipes.js";
 import { recipeScreen } from "./screens/recipe.js";
+import { windmillScreen } from "./screens/windmill.js";
 import { cookScreen } from "./screens/cook.js";
 import { ingredientsScreen } from "./screens/ingredients.js";
 import { itemScreen } from "./screens/ingredient.js";
@@ -31,6 +32,7 @@ Object.assign(screens, {
   recipes: recipesScreen,
   recipe: recipeScreen,
   cook: cookScreen,
+  windmill: windmillScreen,
   ingredients: ingredientsScreen,
   item: itemScreen,
   crops: cropsScreen,
@@ -46,16 +48,18 @@ Object.assign(screens, {
 addEventListener("hashchange", () => render());
 document.addEventListener("click", onStorageClick);
 document.addEventListener("click", onPricesClick);
+document.addEventListener("change", onBrandChange);
 document.addEventListener("click", openAtTop);
 
 Promise.all([
   fetch("data/data.json").then(r => r.json()),
-  // the rest of the app still works if the characters or bugs can't be loaded
+  // the rest of the app still works if one of these can't be loaded
   fetch("data/villagers.json").then(r => r.json()).catch(() => ({ villagers: [], items: {} })),
   fetch("data/critters.json").then(r => r.json()).catch(() => ({ critters: [] })),
+  fetch("data/goods.json").then(r => r.json()).catch(() => ({ goods: [], windmill: [], trends: {} })),
 ])
-  .then(([data, people, bugs]) => {
-    index(data, people, bugs); render();
+  .then(([data, people, bugs, goods]) => {
+    index(data, people, bugs, goods); render();
     // the app can be open twice (two tabs, or two windows on iPad): pick up what the other one saved
     const sync = () => { if (syncState()) render(true); };
     addEventListener("storage", sync);
