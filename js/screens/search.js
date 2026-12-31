@@ -54,7 +54,7 @@ function build() {
     group("More from the windmill", MILLED.filter(x => !I.has(x.id) && !C.has(x.id) && !R.has(x.id)), milledRow, x => [x.windmill]),
     group("Characters", [...V.values()], personRow, v => [v.birthday, v.job, ...v.gifts.favorite.map(nameOf), ...v.requests.map(requestText)]),
     group("Trends", D.trends, trendRow, t => [t.group || ""]),
-    group("Titles", TITLES, titleRow, () => []),
+    group("Titles", TITLES, titleRow, t => [t.group, t.reward]),
     group("Shops", SHOPS, (s, ws) => shopRow(s, ws.every(w => searchText(s.name).includes(w)) ? [] : sold(s).filter(n => ws.every(w => searchText(n).includes(w)))),
       s => [s.owner, s.sells, s.stall ? "stall" : "", ...sold(s)]),
     group("Outfits", OUTFITS, outfitRow, o => [o.color, o.kind, ...o.needs]),
@@ -92,13 +92,15 @@ function results(query) {
 // The bar sits at the very bottom, under the tabs. What was searched is remembered per page (ui.queries, by address).
 export const searchBar = hash => `<div class="search find">${ICON.search}<input id="find" type="search" placeholder="Search everything" aria-label="Search everything" value="${esc(ui.queries[hash] || "")}" autocomplete="off" autocapitalize="off" enterkeyhint="search"></div>`;
 
-/** While there's something in the bar, the results take the place of the page. */
-export function bindSearchBar(hash, input, page, box) {
+/** While there's something in the bar, the results take the place of the page. refresh: makes the page again. */
+export function bindSearchBar(hash, input, box, refresh) {
+  let ticked = false;
   const update = () => {
     const query = (ui.queries[hash] || "").trim();
     box.innerHTML = query ? results(query) + foot() : "";
     box.hidden = !query;
-    page.hidden = !!query;
+    if (!query && ticked) { ticked = false; refresh(); }
+    document.querySelector("main").hidden = !!query;
   };
   input.oninput = e => { ui.queries[hash] = e.target.value; ui.searchOpen = {}; update(); scrollTo(0, 0); };
   input.onkeydown = e => { if (e.key === "Enter") e.target.blur(); }; // puts the keyboard away
@@ -108,6 +110,7 @@ export function bindSearchBar(hash, input, page, box) {
   input.onblur = () => { dock.classList.remove("typing"); liftDock(); };
   // the storage buttons are handled in storage-button.js
   box.addEventListener("click", e => {
+    if (e.target.closest("[aria-pressed]")) ticked = true;
     const all = e.target.closest("[data-all]");
     if (all) { ui.searchOpen[all.dataset.all] = true; update(); }
     else tapTitle(e) || tapCraft(e) || tapOutfit(e);

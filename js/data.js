@@ -37,7 +37,7 @@ export function index(data, people, bugs, goods, titles, ranks, shops) {
   SHOPS = shops.shops;
   OUTFITS = shops.outfits;
   RANKS = ranks.ranks.map(r => ({ ...r, name: `Rank ${r.rank}: ${r.title}` }));
-  TITLES = titles.titles.map(t => ({ ...t, _search: searchText([t.name, t.group, t.how, t.reward].join(" ")) }));
+  TITLES = titles.titles.map(t => ({ ...t, _search: searchText([t.name, t.how].join(" ")) }));
   D = data;
   BUGS = bugs.critters;
   D.ingredients.push(...BUGS, ...goods.goods); // so their pages, prices and links work like any other item's

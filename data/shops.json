@@ -8163,9 +8163,9 @@
    "need": "Bazaar rank 4"
   },
   {
-   "id": "knit-vest-blue",
+   "id": "knit-vest-yellow",
    "name": "Knit Vest",
-   "color": "Blue",
+   "color": "Yellow",
    "kind": "Clothing",
    "img": "o-knit-vest.jpg",
    "needs": [

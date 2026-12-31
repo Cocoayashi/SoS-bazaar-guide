@@ -60,7 +60,12 @@ export function render(keepScroll = false) {
         : `<a href="#/${subs.some(([s]) => s === state.sub[k]) ? state.sub[k] : k}" class="${on}">${inner}</a>`;
     }).join("")}</nav>${searchBar(hash)}</div>`;
   screen.bind?.($("main"));
-  bindSearchBar(hash, $("#find"), $("main"), $("#found"));
+  bindSearchBar(hash, $("#find"), $("#found"), () => { // something was ticked in the results, so make the page again
+    const fresh = document.createElement("main"), now = screens[name](decodeURIComponent(arg || ""));
+    fresh.innerHTML = now.html;
+    $("main").replaceWith(fresh);
+    now.bind?.(fresh);
+  });
   $("#showIng")?.addEventListener("click", () => { state.showIng = !state.showIng; save(); render(true); });
   scrollTo(0, y);
 }

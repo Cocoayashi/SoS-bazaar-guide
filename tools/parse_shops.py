@@ -126,7 +126,9 @@ def main():
     def outfit_rows(table):
         kind = P.text(grid(table)[0][0])
         for name, color, materials, req in grid(table)[1:]:
-            label = P.text(name)
+            label, color = P.text(name), P.text(color)
+            if (label, color) == ("Knit Vest", "Blue"):  # it takes Warm and Natural Dye, like every yellow outfit; fogu.com lists it as yellow
+                color = "Yellow"
             icon = re.search(r'src="([^"]+)"', name)
             slug = P.slugify(label)
             if icon:
@@ -134,7 +136,7 @@ def main():
             parts = [P.text(x) for x in re.findall(r"<li[^>]*>(.*?)</li>", materials, S)] or [P.text(materials)]
             price = next((P.num(x) for x in parts if re.fullmatch(r"[\d,]+ ?g", x, re.I)), None)
             needs = [re.sub(r" x(\d+)$", r" ×\1", x) for x in parts if not re.fullmatch(r"[\d,]+ ?g", x, re.I)]
-            outfits.append({"id": P.slugify(f"{label} {P.text(color)}"), "name": label, "color": P.text(color), "kind": {"Outfit": "Clothing"}.get(kind, kind),
+            outfits.append({"id": P.slugify(f"{label} {color}"), "name": label, "color": color, "kind": {"Outfit": "Clothing"}.get(kind, kind),
                             "img": images.get(icon[1]) if icon else None, "needs": needs, "price": price, "need": need(P.text(req))})
 
     listing = P.content(next(cache.glob("shops_??????.html")).read_text(encoding="utf-8"))

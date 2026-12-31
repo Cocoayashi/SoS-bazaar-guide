@@ -37,7 +37,7 @@ export const titlesScreen = () => {
     title: "Titles",
     html: `
       <div class="card progress" id="progress">${progress()}</div>
-      <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search titles, goals or rewards" value="${esc(ui.titleQuery)}" autocomplete="off"></div>
+      <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search titles or goals" value="${esc(ui.titleQuery)}" autocomplete="off"></div>
       <div class="toolbar">
         <div class="select"><select id="group" aria-label="Category">${pick("", state.titleGroup, "All categories")}${groups.map(g => pick(g, state.titleGroup, g)).join("")}</select></div>
         <div class="select"><select id="status" aria-label="Earned">${[["", "Earned or not"], ["todo", "Not earned yet"], ["done", "Earned"]].map(([v, t]) => pick(v, state.titleStatus, t)).join("")}</select></div>

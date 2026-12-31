@@ -41,7 +41,7 @@ export const outfitsScreen = () => ({
     <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search outfits, colors or materials" value="${esc(ui.outfitQuery)}" autocomplete="off"></div>
     <div class="seg">${["All", ...KINDS].map(k => `<button data-kind="${k}" class="${k === state.outfitKind ? "on" : ""}">${k}</button>`).join("")}</div>
     <div class="toolbar"><div class="select"><select id="status" aria-label="Collected">${[["", "Collected or not"], ["todo", "Not collected yet"], ["done", "Collected"]].map(([v, t]) => `<option value="${v}"${v === state.outfitStatus ? " selected" : ""}>${t}</option>`).join("")}</select></div></div>
-    <p class="hint">Sold by Karina at <a class="link-btn" href="#/shop/ailes-dange-boutique">Ailes D’ange Boutique</a>. You need the materials as well as the money.</p>
+    <p class="hint">Sold by Karina at <a class="link-btn" href="#/shop/ailes-dange-boutique">Ailes D’ange Boutique</a>. You need the materials as well as the money. Ushi No Tane has pictures of every color: <a class="link-btn" href="https://fogu.com/sos6/farming/clothing_hats.html" target="_blank" rel="noopener">hats</a> <a class="link-btn" href="https://fogu.com/sos6/farming/clothing_glasses.html" target="_blank" rel="noopener">glasses</a> <a class="link-btn" href="https://fogu.com/sos6/farming/clothing_outfits.html" target="_blank" rel="noopener">clothes</a></p>
     <div id="results"></div>
     ${foot()}`,
   bind(main) {
