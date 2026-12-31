@@ -29,7 +29,7 @@ function progress() {
       const left = next ? `${next.n - n} more for ${esc(next.name)}` : n < all.length ? `${all.length - n} left to craft them all` : "All crafted";
       return `<div data-goal="${c}">${colorDot(c)}<b>${c}</b> <span>${n} of ${all.length}</span><span class="left">${left}</span></div>`;
     }).join("")}</div>
-    <div class="progress-actions"><span class="hint" style="margin:0">Tap + when you've crafted one.</span><a class="link-btn" href="#/backup">Back up</a></div>`;
+    <div class="progress-actions"><button class="chip${ui.millQuick ? " on" : ""}" id="quick">${ICON.check} ${ui.millQuick ? "Check-off mode on: tap rows to tick" : "Check-off mode"}</button><a class="link-btn" href="#/backup">Back up</a></div>`;
 }
 
 export const windmillScreen = () => {
@@ -57,7 +57,7 @@ export const windmillScreen = () => {
         const groups = COLORS.filter(c => state.millColor === "All" || state.millColor === c)
           .map(c => [c, list.filter(x => x.windmill.startsWith(c))]).filter(([, xs]) => xs.length);
         $("#results", main).innerHTML = groups.map(([c, xs]) =>
-          `<div class="section-title"><span>${colorDot(c)}${c} Windmill</span> <span class="count">${xs.length}</span></div>${pagedList("mill-" + c, xs, milledRow)}`).join("")
+          `<div class="section-title"><span>${colorDot(c)}${c} Windmill</span> <span class="count">tap + when crafted · <b>${xs.length}</b></span></div>${pagedList("mill-" + c, xs, milledRow)}`).join("")
           || `<div class="list"><div class="empty">Nothing matches. Try a different search or filter.</div></div>`;
         bindMore(main, update);
       };
@@ -69,7 +69,16 @@ export const windmillScreen = () => {
       });
       for (const [id, key] of [["kind", "millKind"], ["sort", "millOrder"], ["status", "millStatus"], ["star", "star"]])
         $("#" + id, main).onchange = e => { state[key] = e.target.value; save(); update(); };
-      $("#results", main).addEventListener("click", e => { if (tapCraft(e)) $("#progress", main).innerHTML = progress(); });
+      $("#progress", main).addEventListener("click", e => {
+        if (!e.target.closest("#quick")) return;
+        ui.millQuick = !ui.millQuick;
+        $("#progress", main).innerHTML = progress();
+      });
+      $("#results", main).addEventListener("click", e => {
+        // check-off mode: tapping anywhere on a row works like its + button, instead of opening the item
+        const button = e.target.closest("[data-craft]") || (ui.millQuick && e.target.closest("[data-milled]")?.querySelector("[data-craft]"));
+        if (button && tapCraft({ target: button, preventDefault: () => e.preventDefault() })) $("#progress", main).innerHTML = progress();
+      });
       update();
     },
   };

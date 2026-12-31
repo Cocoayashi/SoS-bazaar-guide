@@ -23,7 +23,7 @@
    "inputs": [],
    "about": [
     "Adamantite is an extremely rare and valuable ore in Story of Seasons: Grand Bazaar.",
-    "Unlike most other ores and gems, Adamantite cannot be mined. It can only be acquired in two ways: (1) purchased from The Emp-ore-ium for a hefty 280,000 G after you reach Bazaar Rank 6, or (2) or won as a 1st place prize at Prize Palooza ."
+    "Unlike most other ores and gems, Adamantite cannot be mined. It can only be acquired in two ways: (1) purchased from The Emp-ore-ium for a hefty 280,000 G after you reach Bazaar Rank 6, or (2) or won as a 1st place prize at Prize Palooza."
    ],
    "basePrice": 200000,
    "noQuality": false,
@@ -77,7 +77,7 @@
    "inputs": [],
    "about": [
     "Alpaca Wool is an animal product you can obtain by shearing your Alpaca using the Clippers. Unlike milk or eggs, wool doesn’t spoil and has no freshness rating.",
-    "You can process Alpaca Wool at the Red Windmill to create Alpaca Yarn . There’s also a chance to obtain Alpaca Wool + when shearing, which is a premium variant worth more."
+    "You can process Alpaca Wool at the Red Windmill to create Alpaca Yarn. There’s also a chance to obtain Alpaca Wool + when shearing, which is a premium variant worth more."
    ],
    "basePrice": 250,
    "noQuality": false,
@@ -206,10 +206,52 @@
    "inputs": [],
    "about": [
     "Amethyst is a purple gem that you can get in Story of Seasons: Grand Bazaar.",
-    "It can be mined from Gold Ore Nodes at the Equestrian Park, dug up from dirt mounds on your Farm, or purchased from The Emp-ore-ium . But the shop will only stock this gem after you reach Bazaar Rank 4.",
+    "It can be mined from Gold Ore Nodes at the Equestrian Park, dug up from dirt mounds on your Farm, or purchased from The Emp-ore-ium. But the shop will only stock this gem after you reach Bazaar Rank 4.",
     "Amethyst is one of Freya’s loved gifts."
    ],
    "basePrice": 2000,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "ancient-fish-fossil",
+   "name": "Ancient Fish Fossil",
+   "section": "fishing-items",
+   "img": "i-ancient-fish-fossil.png",
+   "facts": [
+    [
+     "Category",
+     "Treasure"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Silver Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Ancient Fish Fossil (古代魚の化石) is a rare treasure item that can be caught while fishing in Story of Seasons: Grand Bazaar.",
+    "This item can only spawn in one fishing spot: Zephyr Town (West). The easiest way to fish for it is to stand directly beside the Yellow Windmill and fish from there.",
+    "You will also need at least a Silver Fishing Rod, and the weather has to be anything but sunny."
+   ],
+   "basePrice": 5000,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -255,9 +297,84 @@
    ],
    "about": [
     "The Autumn Bouquet is a processed item made by combining a Rose, a Clematis, and a Daisy at the Red Windmill. It takes 6 hours to produce.",
-    "Bouquets can be used as a fantastic gift for the Flower Festival ."
+    "Bouquets can be used as a fantastic gift for the Flower Festival."
    ],
    "basePrice": 1239,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "autumn-sun-stone",
+   "name": "Autumn Sun Stone",
+   "section": "special-items",
+   "img": "i-autumn-sun-stone.png",
+   "facts": [
+    [
+     "Category",
+     "Sun Stone"
+    ],
+    [
+     "Made At",
+     "Blue Windmill (Purple Wonderstone required)"
+    ],
+    [
+     "Processing Time",
+     "10 days"
+    ],
+    [
+     "What it does",
+     "Set in your home’s cellar to grow autumn crops year-round."
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 5,
+     "options": [
+      "pink-diamond"
+     ]
+    },
+    {
+     "qty": 10,
+     "options": [
+      "diamond"
+     ]
+    },
+    {
+     "qty": 10,
+     "options": [
+      "golden-bok-choy",
+      "golden-napa-cabbage",
+      "golden-strawberry",
+      "golden-garlic",
+      "golden-olive",
+      "golden-banana",
+      "golden-peach",
+      "golden-apple",
+      "golden-coffee-bean",
+      "golden-cacao-bean"
+     ]
+    },
+    {
+     "qty": 10,
+     "options": [
+      "milk-plus",
+      "buffalo-milk-plus"
+     ]
+    },
+    {
+     "qty": 10,
+     "options": [
+      "egg-plus",
+      "silkie-egg-plus"
+     ]
+    }
+   ],
+   "about": [
+    "The Autumn Sun Stone is a special item that allows you to grow autumn crops year-round in your basement field.",
+    "You can craft this sun stone at the Blue Windmill, though you will need the Purple Wonderstone active in the windmill to unlock the crafting recipe. Also note that the “Golden Crop” material slot accepts any golden rare crops."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -424,6 +541,106 @@
    "usedInOptional": []
   },
   {
+   "id": "blue-feather",
+   "name": "Blue Feather",
+   "section": "special-items",
+   "img": "i-blue-feather.png",
+   "facts": [
+    [
+     "Category",
+     "Proposal Item"
+    ],
+    [
+     "What it does",
+     "Give to an eligible marriage candidate who meets the requirements to propose marriage."
+    ],
+    [
+     "Where to get it",
+     "Obtained from unique event"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Blue Feather is a special one-time-use item that you use to propose marriage. You present it to an eligible marriage candidate to trigger a proposal, and if all marriage requirements are met, your partner will accept and your wedding will be scheduled for 7 days later.",
+    "You will receive the Blue Feather through a story event in which Stuart and Sonia visit your home and explain the town’s custom of giving a Blue Feather as a marriage proposal. After this event, the Blue Feather is placed in your inventory.",
+    "You can only ever obtain one Blue Feather per playthrough, and marriage cannot be undone."
+   ],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "blue-wonderstone",
+   "name": "Blue Wonderstone",
+   "section": "special-items",
+   "img": "i-blue-wonderstone.png",
+   "facts": [
+    [
+     "Category",
+     "Wonderstone"
+    ],
+    [
+     "What it does",
+     "Cuts total processing time in half."
+    ],
+    [
+     "Where to get it",
+     "Complete the request “Accessory to Love” from Isaac"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Blue Wonderstone is a special item that can be placed into any windmill to dramatically speed up the processing times of your processed goods.",
+    "You will get the Blue Wonderstone as a reward for completing a request for Isaac. The other five wonderstones can be purchased from Felipe’s Fineries, making the Blue Wonderstone the only one you cannot purchase."
+   ],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "bottle-of-starry-sand",
+   "name": "Bottle of Starry Sand",
+   "section": "fishing-items",
+   "img": "i-bottle-of-starry-sand.png",
+   "facts": [
+    [
+     "Category",
+     "Treasure"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Any Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Bottle of Starry Sand (星の砂が入ったビン) is a treasure item that can be caught while fishing in Story of Seasons: Grand Bazaar.",
+    "This rare treasure can be found year-round in almost any fishing zone (except the Bazaar Area), and it can spawn in all weather conditions with any fishing rod level."
+   ],
+   "basePrice": 500,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "bronze-medal",
    "name": "Bronze Medal",
    "section": "special-items",
@@ -440,6 +657,10 @@
     [
      "Processing Time",
      "1 hour"
+    ],
+    [
+     "What it does",
+     "Use 5 Bronze Medals to draw once at Rich’s Prize Palooza"
     ]
    ],
    "inputs": [
@@ -488,7 +709,7 @@
    "inputs": [],
    "about": [
     "Brown Alpaca Wool is an animal product you can obtain by shearing your Brown Alpaca using the Clippers. Unlike milk or eggs, wool doesn’t spoil and has no freshness rating.",
-    "You can process Brown Alpaca Wool at the Red Windmill to create Brown Alpaca Yarn . There’s also a chance to obtain Brown Alpaca Wool + when shearing, which is a premium variant worth more."
+    "You can process Brown Alpaca Wool at the Red Windmill to create Brown Alpaca Yarn. There’s also a chance to obtain Brown Alpaca Wool + when shearing, which is a premium variant worth more."
    ],
    "basePrice": 300,
    "noQuality": false,
@@ -690,7 +911,7 @@
     }
    ],
    "about": [
-    "Chicken Feed is an item used to feed your chickens and silkie chickens .",
+    "Chicken Feed is an item used to feed your chickens and silkie chickens.",
     "You can craft it at the Red Windmill from a single piece of Fodder, or you can buy it from Miguel’s Mercantile year-round for 140 G."
    ],
    "basePrice": 100,
@@ -899,6 +1120,44 @@
    "usedInOptional": []
   },
   {
+   "id": "delicious-fodder-seeds",
+   "name": "Delicious Fodder Seeds",
+   "section": "animal-food",
+   "img": "i-delicious-fodder-seeds.png",
+   "facts": [
+    [
+     "Category",
+     "Fodder Seeds"
+    ],
+    [
+     "Where to Buy",
+     "Felipe’s Fineries"
+    ],
+    [
+     "Buy Price",
+     "420 G"
+    ],
+    [
+     "Happiness",
+     "↑↑↑"
+    ],
+    [
+     "Health",
+     "↑↑"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Delicious Fodder Seeds are a variant of Fodder Seeds that grow into a grass that raises your barn animals’ happiness even more than traditional fodder seeds.",
+    "Like all pasture grass seeds, animals that graze on this planted fodder will get a boost to their Happiness and Health stats for each hour they spend outdoors, up to three times per day.",
+    "The main advantage of Delicious Fodder Seeds is the higher Happiness boost compared to regular Fodder Seeds."
+   ],
+   "basePrice": 300,
+   "noQuality": true,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "diamond",
    "name": "Diamond",
    "section": "forageables",
@@ -987,6 +1246,77 @@
     "Emeralds are one of Freya’s loved gifts."
    ],
    "basePrice": 3000,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "fast-fodder-seeds",
+   "name": "Fast Fodder Seeds",
+   "section": "animal-food",
+   "img": "i-fast-fodder-seeds.png",
+   "facts": [
+    [
+     "Category",
+     "Fodder Seeds"
+    ],
+    [
+     "Where to Buy",
+     "Felipe’s Fineries"
+    ],
+    [
+     "Buy Price",
+     "420 G"
+    ],
+    [
+     "Happiness",
+     "↑↑"
+    ],
+    [
+     "Health",
+     "↑↑"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Fast Fodder Seeds are a variant of Fodder Seeds that grow into a fast-spreading grass for your barn animals to graze on.",
+    "Like all pasture grass, animals that graze on this planted fodder will get a boost to their Happiness and Health stats for each hour they spend outdoors, up to three times per day.",
+    "The main advantage of Fast Fodder Seeds is that the grass spreads quicker than other varieties, so your pasture fills in faster with fewer bags needed. But these seeds provide the same Happiness and Health boosts as standard Fodder Seeds."
+   ],
+   "basePrice": 300,
+   "noQuality": true,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "feather-jewel",
+   "name": "Feather Jewel",
+   "section": "special-items",
+   "img": "i-feather-jewel.png",
+   "facts": [
+    [
+     "Category",
+     "Gemstones"
+    ],
+    [
+     "Buy Price",
+     "50 Recyclables (Treasureland)"
+    ],
+    [
+     "What it does",
+     "A material used to create a Travel Stone at the Yellow Windmill."
+    ],
+    [
+     "Where to get it",
+     "Charles’ Treasureland (exchange for 50 Recycled Material)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Feather Jewel is one of three rare gemstones needed to craft the Travel Stone. The item has no other uses or purposes beyond crafting.",
+    "You can get the Feather Jewel by exchanging 50 Recyclables at Treasureland. You can first unlock the Treasureland stall at Bazaar Rank 4, but the Feather Jewel only becomes available after you reach Bazaar Rank 6."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -1118,8 +1448,46 @@
    "inputs": [],
    "about": [
     "Fodder is food for your large barn animals in Story of Seasons: Grand Bazaar. This includes Cows, Buffalos, Sheep, Suffolk Sheep, Alpacas, and Brown Alpacas.",
-    "When you keep any of those animals indoors, you’ll need to put Fodder into their feed boxes in their barn (or hand-feed them) to keep them happy & healthy .",
+    "When you keep any of those animals indoors, you’ll need to put Fodder into their feed boxes in their barn (or hand-feed them) to keep them happy & healthy.",
     "The most cost-effective way to get Fodder is to grow it and harvest it from your own pasture. You can do this by planting Fodder Seeds, letting the grass spread, then cutting it with your sickle."
+   ],
+   "basePrice": 100,
+   "noQuality": true,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "fodder-seeds",
+   "name": "Fodder Seeds",
+   "section": "animal-food",
+   "img": "i-fodder-seeds.png",
+   "facts": [
+    [
+     "Category",
+     "Fodder Seeds"
+    ],
+    [
+     "Where to Buy",
+     "Miguel’s Mercantile (Year-round)"
+    ],
+    [
+     "Buy Price",
+     "140 G"
+    ],
+    [
+     "Happiness",
+     "↑↑"
+    ],
+    [
+     "Health",
+     "↑↑"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Fodder Seeds are seeds you plant in your pasture area to grow grass for your barn animals to graze on.",
+    "Once planted, the grass spreads to neighboring tiles on its own, gradually covering your pasture without you needing to replant. Animals that graze on planted pasture grass will get a boost to their Happiness and Health stats for each hour they spend outdoors, up to three times max per day.",
+    "Fodder Seeds can be purchased year-round from Miguel’s Mercantile for 140 G."
    ],
    "basePrice": 100,
    "noQuality": true,
@@ -1173,6 +1541,10 @@
     [
      "Processing Time",
      "3 hours"
+    ],
+    [
+     "What it does",
+     "Use 1 Gold Medal to draw once at Rich’s Prize Palooza."
     ]
    ],
    "inputs": [
@@ -1289,6 +1661,35 @@
     "The Green Brooch is a processed item made by combining an Emerald, Silver, and Copper at the Blue Windmill. It takes a full 2 days to produce."
    ],
    "basePrice": 6192,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "green-wonderstone",
+   "name": "Green Wonderstone",
+   "section": "special-items",
+   "img": "i-green-wonderstone.png",
+   "facts": [
+    [
+     "Category",
+     "Wonderstone"
+    ],
+    [
+     "Buy Price",
+     "140,000 G"
+    ],
+    [
+     "What it does",
+     "Doubles the total number of production lines from 6 to 12."
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Green Wonderstone is a special item that can be placed into any windmill to double the number of production lines available for queuing jobs.",
+    "You can purchase the Green Wonderstone from Felipe’s Fineries at the bazaar for 140,000 G. It is available year-round after you unlock the stall (requires Bazaar Rank 5 and a bazaar request)."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -1432,6 +1833,48 @@
    "usedInOptional": []
   },
   {
+   "id": "legendary-treasure-chest",
+   "name": "Legendary Treasure Chest",
+   "section": "fishing-items",
+   "img": "i-legendary-treasure-chest.png",
+   "facts": [
+    [
+     "Category",
+     "Treasure"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Time",
+     "Any time"
+    ],
+    [
+     "Weather",
+     "Cloudy, Rainy, Stormy, Snowy, Hurricane, Blizzard"
+    ],
+    [
+     "Rarity",
+     "Very Rare"
+    ],
+    [
+     "Min. Rod Level",
+     "Golden Fishing Rod"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Legendary Treasure Chest (伝説の宝箱) is an extremely rare treasure item that can be caught while fishing in Story of Seasons: Grand Bazaar.",
+    "This item can only spawn in one fishing zone: Mountains (Upstream).",
+    "It also requires a Golden Fishing Rod or better to catch one, and it also notably cannot be fished during sunny weather."
+   ],
+   "basePrice": 10000,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "lumber",
    "name": "Lumber",
    "section": "processed-goods",
@@ -1483,8 +1926,7 @@
    ],
    "inputs": [],
    "about": [
-    "Magic Blue Flowers are a wild flower that can be foraged during Spring. They grow naturally in various outdoor areas and can be harvested with your Sickle.",
-    "These flowers also have multiple uses:"
+    "Magic Blue Flowers are a wild flower that can be foraged during Spring. They grow naturally in various outdoor areas and can be harvested with your Sickle."
    ],
    "basePrice": 60,
    "noQuality": false,
@@ -1508,8 +1950,7 @@
    ],
    "inputs": [],
    "about": [
-    "Magic Red Flowers are a wild flower that can be foraged during Fall. They grow naturally in various outdoor areas and can be harvested with your Sickle.",
-    "These flowers also have multiple uses:"
+    "Magic Red Flowers are a wild flower that can be foraged during Fall. They grow naturally in various outdoor areas and can be harvested with your Sickle."
    ],
    "basePrice": 60,
    "noQuality": false,
@@ -1547,6 +1988,14 @@
     [
      "Category",
      "Medal"
+    ],
+    [
+     "What it does",
+     "A material used to create Bronze Medals at the Blue Windmill."
+    ],
+    [
+     "Where to get it",
+     "Charles’ Treasureland (exchange for 1 Recycled Material). Also found by fishing, digging dirt piles, digging in your field, or sometimes on the ground in any area (all year)."
     ]
    ],
    "inputs": [],
@@ -1603,8 +2052,7 @@
    ],
    "inputs": [],
    "about": [
-    "Moondrop Flowers are a wild flower that can be foraged during Spring. They only grow around Zephyr Town and the Mountain area (not on your farm).",
-    "These flowers also have multiple uses:"
+    "Moondrop Flowers are a wild flower that can be foraged during Spring. They only grow around Zephyr Town and the Mountain area (not on your farm)."
    ],
    "basePrice": 90,
    "noQuality": false,
@@ -1633,7 +2081,7 @@
    "inputs": [],
    "about": [
     "Moonstone is a gem that you can get in Story of Seasons: Grand Bazaar.",
-    "It can be mined from Copper Ore Nodes on your Farm or in the Mountain Area, dug up from dirt mounds on your Farm, or purchased from The Emp-ore-ium .",
+    "It can be mined from Copper Ore Nodes on your Farm or in the Mountain Area, dug up from dirt mounds on your Farm, or purchased from The Emp-ore-ium.",
     "Moonstone is one of Freya’s loved gifts."
    ],
    "basePrice": 1000,
@@ -1721,6 +2169,35 @@
    "usedInOptional": []
   },
   {
+   "id": "orange-wonderstone",
+   "name": "Orange Wonderstone",
+   "section": "special-items",
+   "img": "i-orange-wonderstone.png",
+   "facts": [
+    [
+     "Category",
+     "Wonderstone"
+    ],
+    [
+     "Buy Price",
+     "140,000 G"
+    ],
+    [
+     "What it does",
+     "Increases your max batch size from 10 to 30 items per production line."
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Orange Wonderstone is a special item that can be placed into any windmill to triple the maximum number of items you can process in a single batch.",
+    "You can purchase the Orange Wonderstone from Felipe’s Fineries at the bazaar for 140,000 G. It is available year-round after you unlock the stall (requires Bazaar Rank 5 and a bazaar request)."
+   ],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "orichalcum",
    "name": "Orichalcum",
    "section": "forageables",
@@ -1794,7 +2271,7 @@
    "inputs": [],
    "about": [
     "Peridot is a gem that you can get in Story of Seasons: Grand Bazaar.",
-    "It can be mined from Silver Ore Nodes in Zephyr Town, dug up from dirt mounds on your Farm, or purchased from The Emp-ore-ium .",
+    "It can be mined from Silver Ore Nodes in Zephyr Town, dug up from dirt mounds on your Farm, or purchased from The Emp-ore-ium.",
     "Peridot is one of Freya’s loved gifts."
    ],
    "basePrice": 1500,
@@ -1891,7 +2368,7 @@
    "about": [
     "Pet Treats are an item you can use to raise your pet’s Training Level.",
     "You can craft them at the Red Windmill from a Soybean and any one of ten common fish, or you can buy them from Miguel’s Mercantile year-round for 397 G.",
-    "Like Pet Food , Pet Treats also become available after the event on Summer 1, Year 1, when Ramon gives you your first pet."
+    "Like Pet Food, Pet Treats also become available after the event on Summer 1, Year 1, when Ramon gives you your first pet."
    ],
    "basePrice": 284,
    "noQuality": false,
@@ -3066,8 +3543,7 @@
    ],
    "inputs": [],
    "about": [
-    "Pink Cat Flowers are a wild flower that can be foraged during Summer. They grow naturally in various outdoor areas and can be harvested with your Sickle.",
-    "These flowers also have multiple uses:"
+    "Pink Cat Flowers are a wild flower that can be foraged during Summer. They grow naturally in various outdoor areas and can be harvested with your Sickle."
    ],
    "basePrice": 60,
    "noQuality": false,
@@ -3092,11 +3568,45 @@
    "inputs": [],
    "about": [
     "Pink Diamonds are the most valuable gem you can get in Story of Seasons: Grand Bazaar.",
-    "They can be mined very rarely from Mithril Ore Nodes in the Mountain Area, or dug up from dirt mounds on your Farm or in the Mountain Area. You can also get Pink Diamonds from the Treasure Land stall by trading 20 Recyclables, or as the 1st prize at the Prize Palooza lottery .",
+    "They can be mined very rarely from Mithril Ore Nodes in the Mountain Area, or dug up from dirt mounds on your Farm or in the Mountain Area. You can also get Pink Diamonds from the Treasure Land stall by trading 20 Recyclables, or as the 1st prize at the Prize Palooza lottery.",
     "Pink Diamonds are a loved gift for both Freya and Lloyd."
    ],
    "basePrice": 30000,
    "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "power-berry",
+   "name": "Power Berry",
+   "section": "special-items",
+   "img": "i-power-berry.png",
+   "facts": [
+    [
+     "Category",
+     "Special Item (Power Berries)"
+    ],
+    [
+     "Buy Price",
+     "15,000 & 300,000 HE at The Happy Shoppe"
+    ],
+    [
+     "What it does",
+     "Eating it increases your max Stamina and fully restores your Stamina."
+    ],
+    [
+     "Where to get it",
+     "Various locations (ex: Dirt Mounds, Wilbur’s Shop, The Happy Shoppe, Charles’ Treasureland, etc); 9 possible acquisition methods in total"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Power Berries are special items that permanently increase your maximum Stamina by 100 points each time you eat one.",
+    "You will begin the game with a Stamina cap of 1,000 points. Consuming Power Berries will gradually raises this limit until you reach the maximum of 2,000 Stamina points.",
+    "Eating a Power Berry also fully restores your current Stamina at the moment of consumption, making it both a permanent upgrade and a convenient emergency refill."
+   ],
+   "basePrice": 10000,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },
@@ -3264,6 +3774,35 @@
    "usedInOptional": []
   },
   {
+   "id": "purple-wonderstone",
+   "name": "Purple Wonderstone",
+   "section": "special-items",
+   "img": "i-purple-wonderstone.png",
+   "facts": [
+    [
+     "Category",
+     "Wonderstone"
+    ],
+    [
+     "Buy Price",
+     "140,000 G"
+    ],
+    [
+     "What it does",
+     "Unlocks special crafting recipes at all three windmills."
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Purple Wonderstone is a special item that can be placed into any windmill to unlock exclusive recipes that aren’t available by default. This includes unlocking the ultimate tier of tools, the seasonal suns for your basement, and other rare or unique items.",
+    "You can purchase the Purple Wonderstone from Felipe’s Fineries at the bazaar for 140,000 G. It is available year-round after you unlock the stall (requires Bazaar Rank 5 and a bazaar request)."
+   ],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "red-brooch",
    "name": "Red Brooch",
    "section": "processed-goods",
@@ -3353,6 +3892,35 @@
     "The Red Necklace is a processed item made by combining a Ruby, 3 Silver ores, and 2 Copper ores at the Yellow Windmill. It takes a full 3 days to complete."
    ],
    "basePrice": 10656,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "red-wonderstone",
+   "name": "Red Wonderstone",
+   "section": "special-items",
+   "img": "i-red-wonderstone.png",
+   "facts": [
+    [
+     "Category",
+     "Wonderstone"
+    ],
+    [
+     "Buy Price",
+     "140,000 G"
+    ],
+    [
+     "What it does",
+     "Increases each finished item’s quality by +★0.5."
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Red Wonderstone is a special item that can be placed into any windmill to boost the item quality of all processed goods produced at that windmill.",
+    "You can purchase the Red Wonderstone from Felipe’s Fineries at the bazaar for 140,000 G. It is available year-round after you unlock the stall (requires Bazaar Rank 5 and a bazaar request)."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -3511,6 +4079,10 @@
     [
      "Processing Time",
      "2 hours"
+    ],
+    [
+     "What it does",
+     "Use 3 Silver Medals to draw once at Rich’s Prize Palooza."
     ]
    ],
    "inputs": [
@@ -3534,6 +4106,73 @@
    ],
    "basePrice": 500,
    "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "sky-jewel",
+   "name": "Sky Jewel",
+   "section": "special-items",
+   "img": "i-sky-jewel.png",
+   "facts": [
+    [
+     "Category",
+     "Gemstones"
+    ],
+    [
+     "What it does",
+     "A material used to create a Travel Stone at the Yellow Windmill."
+    ],
+    [
+     "Where to get it",
+     "Rich’s Prize Palooza (Grand Prize)"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Sky Jewel is one of three rare gemstones needed to craft the Travel Stone. The item has no other uses or purposes beyond crafting.",
+    "You can only get the Sky Jewel by winning the Grand Prize at Prize Palooza, a lottery stall that becomes available at Bazaar Rank 5 after you complete the request “ A Prize Stall at the Bazaar “."
+   ],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "soothing-fodder-seeds",
+   "name": "Soothing Fodder Seeds",
+   "section": "animal-food",
+   "img": "i-soothing-fodder-seeds.png",
+   "facts": [
+    [
+     "Category",
+     "Fodder Seeds"
+    ],
+    [
+     "Where to Buy",
+     "Felipe’s Fineries"
+    ],
+    [
+     "Buy Price",
+     "1,260 G"
+    ],
+    [
+     "Happiness",
+     "↑↑↑↑"
+    ],
+    [
+     "Health",
+     "↑↑↑"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "Soothing Fodder Seeds are the premium variant of Fodder Seeds, growing into the most nourishing pasture grass available for your barn animals.",
+    "Like all pasture grass seeds, animals that graze on this planted fodder will get a boost to their Happiness and Health stats for each hour they spend outdoors, up to three times per day.",
+    "Soothing Fodder Seeds offer the highest stat boosts of any plantable grass, though they only become available for sale at Felipe’s Fineries after you acquire them via some other means (either from the Animal Show or from two Ranching Titles ). Once these seeds do appear for sale, they sell for 1,260 G per bag."
+   ],
+   "basePrice": 900,
+   "noQuality": true,
    "usedIn": [],
    "usedInOptional": []
   },
@@ -3621,9 +4260,39 @@
    ],
    "about": [
     "The Spring Bouquet is a processed item made by combining a Baby Blue Flower, a Pansy, and a Buttercup at the Red Windmill. It takes 6 hours to produce.",
-    "Bouquets can be used as a fantastic gift for the Flower Festival ."
+    "Bouquets can be used as a fantastic gift for the Flower Festival."
    ],
    "basePrice": 999,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "spring-sun-stone",
+   "name": "Spring Sun Stone",
+   "section": "special-items",
+   "img": "i-spring-sun-stone.png",
+   "facts": [
+    [
+     "Category",
+     "Sun Stone"
+    ],
+    [
+     "What it does",
+     "Set in your home’s cellar to grow spring crops year-round."
+    ],
+    [
+     "Where to get it",
+     "Gift from Wilbur when he builds the cellar in your home"
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Spring Sun Stone is a special item that allows you to grow spring crops year-round in your basement/cellar field. Unlike the other seasonal sun stones, the Spring Sun Stone is given to you for free by Wilbur when you commission the cellar construction.",
+    "You can order the cellar construction from Wilbur’s Workshop.",
+    "When the basement is finished, Wilbur will give you the Spring Sun Stone automatically. This makes it the only seasonal sun stone that doesn’t require crafting at a windmill."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -3812,7 +4481,7 @@
    "inputs": [],
    "about": [
     "Suffolk Wool is an animal product you can obtain by shearing your Suffolk Sheep using the Clippers. Unlike milk or eggs, wool doesn’t spoil and has no freshness rating.",
-    "You can process Suffolk Wool at the Red Windmill to create Suffolk Yarn . There’s also a chance to obtain Suffolk Wool + when shearing, which is a premium variant of regular Suffolk Wool."
+    "You can process Suffolk Wool at the Red Windmill to create Suffolk Yarn. There’s also a chance to obtain Suffolk Wool + when shearing, which is a premium variant of regular Suffolk Wool."
    ],
    "basePrice": 250,
    "noQuality": false,
@@ -3960,9 +4629,74 @@
    ],
    "about": [
     "The Summer Bouquet is a processed item made by combining a Hibiscus, a Petunia, and a Marigold at the Red Windmill. It takes 6 hours to produce.",
-    "Bouquets can be used as a fantastic gift for the Flower Festival ."
+    "Bouquets can be used as a fantastic gift for the Flower Festival."
    ],
    "basePrice": 1085,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "summer-sun-stone",
+   "name": "Summer Sun Stone",
+   "section": "special-items",
+   "img": "i-summer-sun-stone.png",
+   "facts": [
+    [
+     "Category",
+     "Sun Stone"
+    ],
+    [
+     "Made At",
+     "Red Windmill (Purple Wonderstone required)"
+    ],
+    [
+     "Processing Time",
+     "10 days"
+    ],
+    [
+     "What it does",
+     "Set in your home’s cellar to grow summer crops year-round."
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 5,
+     "options": [
+      "pink-diamond"
+     ]
+    },
+    {
+     "qty": 10,
+     "options": [
+      "diamond"
+     ]
+    },
+    {
+     "qty": 3,
+     "options": [
+      "legendary-treasure-chest"
+     ]
+    },
+    {
+     "qty": 3,
+     "options": [
+      "ancient-fish-fossil"
+     ]
+    },
+    {
+     "qty": 3,
+     "options": [
+      "bottle-of-starry-sand"
+     ]
+    }
+   ],
+   "about": [
+    "The Summer Sun Stone is a special item that allows you to grow summer crops year-round in your basement field.",
+    "You can craft this sun stone at the Red Windmill, though you will need the Purple Wonderstone active in the windmill to unlock the crafting recipe.",
+    "The recipe for the Summer Sun Stone mostly requires “treasure items” obtained through fishing."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -4078,10 +4812,62 @@
    ],
    "inputs": [],
    "about": [
-    "Toy Flowers are a wild flower that can be foraged during Spring. They grow naturally in various outdoor areas and can be harvested with your Sickle.",
-    "These flowers also have multiple uses:"
+    "Toy Flowers are a wild flower that can be foraged during Spring. They grow naturally in various outdoor areas and can be harvested with your Sickle."
    ],
    "basePrice": 50,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "travel-stone",
+   "name": "Travel Stone",
+   "section": "special-items",
+   "img": "i-travel-stone.png",
+   "facts": [
+    [
+     "Category",
+     "Travel Stone"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill (Purple Wonderstone required)"
+    ],
+    [
+     "Processing Time",
+     "10 days"
+    ],
+    [
+     "What it does",
+     "Allows you to instantly teleport to any location in each area of the map."
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 1,
+     "options": [
+      "wind-jewel"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "feather-jewel"
+     ]
+    },
+    {
+     "qty": 1,
+     "options": [
+      "sky-jewel"
+     ]
+    }
+   ],
+   "about": [
+    "The Travel Stone is the ultimate fast travel item in Story of Seasons: Grand Bazaar. It lets you instantly warp to any chosen destination within each area.",
+    "To craft this item you’ll need the Purple Wonderstone active in the Yellow Windmill, along with all three rare gemstones: the Wind Jewel, the Feather Jewel, and the Sky Jewel.",
+    "Crafting the Travel Stone is arguably the most useful endgame task. It offers a massive quality of life improvement to help you get around the map quickly."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -4229,6 +5015,97 @@
    "usedInOptional": []
   },
   {
+   "id": "white-wonderstone",
+   "name": "White Wonderstone",
+   "section": "special-items",
+   "img": "i-white-wonderstone.png",
+   "facts": [
+    [
+     "Category",
+     "Wonderstone"
+    ],
+    [
+     "Processing Time",
+     "10 days"
+    ],
+    [
+     "What it does",
+     "Allows you to craft all standard recipes from all three windmills in a single windmill; also cuts total processing time in half."
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 5,
+     "options": [
+      "pink-diamond"
+     ]
+    },
+    {
+     "qty": 5,
+     "options": [
+      "sparkly-bracelet"
+     ]
+    },
+    {
+     "qty": 5,
+     "options": [
+      "gold-medal"
+     ]
+    },
+    {
+     "qty": 5,
+     "options": [
+      "blended-perfume"
+     ]
+    },
+    {
+     "qty": 20,
+     "options": [
+      "ultimate-stone"
+     ]
+    }
+   ],
+   "about": [
+    "The White Wonderstone is a special item that can be placed into any windmill to let you craft all standard recipes across all 3 windmills, while also accelerating crafting time by 2x speed.",
+    "It was first added to SoS: Grand Bazaar in the version 1.5 update.",
+    "While the other Wonderstones only grant a single windmill bonus, the White Wonderstone combines two powerful effects at once that let you craft any recipe across all windmills (except the Purple Wonderstone recipes) and that lets you craft in half the time."
+   ],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "wind-jewel",
+   "name": "Wind Jewel",
+   "section": "special-items",
+   "img": "i-wind-jewel.png",
+   "facts": [
+    [
+     "Category",
+     "Gemstones"
+    ],
+    [
+     "Buy Price",
+     "210,000 G"
+    ],
+    [
+     "What it does",
+     "A material used to create a Travel Stone at the Yellow Windmill."
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Wind Jewel is one of three rare gemstones needed to craft the Travel Stone. The item has no other uses or purposes beyond crafting.",
+    "You can buy the Wind Jewel from Felipe’s Fineries for 210,000 G. The stall becomes available at Bazaar Rank 5 after you complete the request “ Felipe Issues a Challenge “.",
+    "After the stall is unlocked, the Wind Jewel will be stocked year-round with no additional unlock requirements."
+   ],
+   "basePrice": null,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
    "id": "windscreen-kit",
    "name": "Windscreen Kit",
    "section": "processed-goods",
@@ -4317,9 +5194,73 @@
    ],
    "about": [
     "The Winter Bouquet is a processed item made by combining a Primrose, a Begonia, and a Bellflower at the Red Windmill. It takes 6 hours to produce.",
-    "Bouquets can be used as a fantastic gift for the Flower Festival ."
+    "Bouquets can be used as a fantastic gift for the Flower Festival."
    ],
    "basePrice": 1344,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "winter-sun-stone",
+   "name": "Winter Sun Stone",
+   "section": "special-items",
+   "img": "i-winter-sun-stone.png",
+   "facts": [
+    [
+     "Category",
+     "Sun Stone"
+    ],
+    [
+     "Made At",
+     "Yellow Windmill (Purple Wonderstone required)"
+    ],
+    [
+     "Processing Time",
+     "10 days"
+    ],
+    [
+     "What it does",
+     "Set in your home’s cellar to grow winter crops year-round."
+    ]
+   ],
+   "inputs": [
+    {
+     "qty": 5,
+     "options": [
+      "pink-diamond"
+     ]
+    },
+    {
+     "qty": 10,
+     "options": [
+      "diamond"
+     ]
+    },
+    {
+     "qty": 30,
+     "options": [
+      "ruby"
+     ]
+    },
+    {
+     "qty": 30,
+     "options": [
+      "emerald"
+     ]
+    },
+    {
+     "qty": 30,
+     "options": [
+      "amethyst"
+     ]
+    }
+   ],
+   "about": [
+    "The Winter Sun Stone is a special item that allows you to grow winter crops year-round in your basement field.",
+    "You can craft this sun stone at the Yellow Windmill, though you will need the Purple Wonderstone active in the windmill to unlock the crafting recipe."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -4372,7 +5313,7 @@
    "inputs": [],
    "about": [
     "Wool is an animal product you can obtain by shearing your Sheep using the Clippers. Unlike milk or eggs, wool doesn’t spoil and has no freshness rating.",
-    "You can process Wool at the Red Windmill to create Woolen Yarn . There’s also a chance to obtain Wool + when shearing, which is a premium variant of regular Wool."
+    "You can process Wool at the Red Windmill to create Woolen Yarn. There’s also a chance to obtain Wool + when shearing, which is a premium variant of regular Wool."
    ],
    "basePrice": 200,
    "noQuality": false,
@@ -4522,6 +5463,35 @@
     "The Yellow Brooch is a processed item made by combining a Topaz, Silver, and Copper at the Blue Windmill. It takes a full 2 days to produce."
    ],
    "basePrice": 5472,
+   "noQuality": false,
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "yellow-wonderstone",
+   "name": "Yellow Wonderstone",
+   "section": "special-items",
+   "img": "i-yellow-wonderstone.png",
+   "facts": [
+    [
+     "Category",
+     "Wonderstone"
+    ],
+    [
+     "Buy Price",
+     "140,000 G"
+    ],
+    [
+     "What it does",
+     "Produces bonus items when batch processing larger batches."
+    ]
+   ],
+   "inputs": [],
+   "about": [
+    "The Yellow Wonderstone is a special item that can be placed into any windmill to create extra processed items when you process larger batches.",
+    "You can purchase the Yellow Wonderstone from Felipe’s Fineries at the bazaar for 140,000 G. It is available year-round after you unlock the stall (requires Bazaar Rank 5 and a bazaar request)."
+   ],
+   "basePrice": null,
    "noQuality": false,
    "usedIn": [],
    "usedInOptional": []
@@ -6126,7 +7096,7 @@
    "img": "i-windscreen-kit.png"
   },
   {
-   "id": null,
+   "id": "summer-sun-stone",
    "name": "Summer Sun Stone",
    "windmill": "Red Windmill",
    "wonderstone": true,
@@ -6149,22 +7119,28 @@
     {
      "text": "Legendary Treasure Chest",
      "qty": 3,
-     "ids": []
+     "ids": [
+      "legendary-treasure-chest"
+     ]
     },
     {
      "text": "Ancient Fish Fossil",
      "qty": 3,
-     "ids": []
+     "ids": [
+      "ancient-fish-fossil"
+     ]
     },
     {
      "text": "Bottle of Starry Sand",
      "qty": 3,
-     "ids": []
+     "ids": [
+      "bottle-of-starry-sand"
+     ]
     }
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "w-summer-sun-stone.png"
+   "img": "i-summer-sun-stone.png"
   },
   {
    "id": "sprinkler",
@@ -6287,7 +7263,7 @@
    "img": "i-blended-perfume.png"
   },
   {
-   "id": null,
+   "id": "white-wonderstone",
    "name": "White Wonderstone",
    "windmill": "Red Windmill",
    "wonderstone": true,
@@ -6331,7 +7307,7 @@
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "w-white-wonderstone.png"
+   "img": "i-white-wonderstone.png"
   },
   {
    "id": null,
@@ -8821,7 +9797,7 @@
    "img": "w-matsutake-spores.png"
   },
   {
-   "id": null,
+   "id": "autumn-sun-stone",
    "name": "Autumn Sun Stone",
    "windmill": "Blue Windmill",
    "wonderstone": true,
@@ -8865,7 +9841,7 @@
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "w-autumn-sun-stone.png"
+   "img": "i-autumn-sun-stone.png"
   },
   {
    "id": "bronze-medal",
@@ -10774,7 +11750,7 @@
    "img": "w-apple-seedling.png"
   },
   {
-   "id": null,
+   "id": "winter-sun-stone",
    "name": "Winter Sun Stone",
    "windmill": "Yellow Windmill",
    "wonderstone": true,
@@ -10818,10 +11794,10 @@
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "w-winter-sun-stone.png"
+   "img": "i-winter-sun-stone.png"
   },
   {
-   "id": null,
+   "id": "travel-stone",
    "name": "Travel Stone",
    "windmill": "Yellow Windmill",
    "wonderstone": true,
@@ -10830,22 +11806,28 @@
     {
      "text": "Wind Jewel",
      "qty": 1,
-     "ids": []
+     "ids": [
+      "wind-jewel"
+     ]
     },
     {
      "text": "Feather Jewel",
      "qty": 1,
-     "ids": []
+     "ids": [
+      "feather-jewel"
+     ]
     },
     {
      "text": "Sky Jewel",
      "qty": 1,
-     "ids": []
+     "ids": [
+      "sky-jewel"
+     ]
     }
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "w-travel-stone.png"
+   "img": "i-travel-stone.png"
   },
   {
    "id": null,

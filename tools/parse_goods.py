@@ -1,4 +1,5 @@
-"""Everything the windmills make, plus the trend items that aren't in data.json (wool, ore, bouquets...).
+"""Everything the windmills make, plus the items that aren't in data.json: trend items (wool, ore, bouquets...),
+special items (wonderstones, jewels, sun stones, Power Berry...) and animal food.
 
 Usage: py -3.13 -I -X utf8 parse_goods.py <cache_dir> <project_dir>   (after data.json and critters.json exist)
 Writes:
@@ -42,6 +43,31 @@ def product_kind(section, name, category):
     return "Cooking ingredients"
 
 
+def table_rows(page):
+    """Each table row as {column: text}, keyed by its first cell."""
+    out = {}
+    for table in re.findall(r"<table[^>]*>(.*?)</table>", P.content(page), S):
+        rows = [[P.text(c) for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", r, S)] for r in re.findall(r"<tr[^>]*>(.*?)</tr>", table, S)]
+        for r in rows[1:]:
+            if len(r) == len(rows[0]):
+                out.setdefault(r[0], {}).update(zip(rows[0][1:], r[1:]))
+    return out
+
+
+def extra_facts(pages):
+    """What the lists and the wonderstone guide say about an item that its own page doesn't: name -> facts."""
+    out = {}
+    guide = table_rows(pages["guides__wonderstones"])
+    for name, r in table_rows(pages["items__special-items"]).items():
+        out[name] = [["What it does", guide.get(name, {}).get("Effect") or r["Usage"]]]
+        if not re.match(r"Made at|Felipe’s", r["Location"]):  # already on the page: how it's made, or the shop that sells it
+            out[name].append(["Where to get it", r["Location"]])
+    for name, r in table_rows(pages["items__animal-food"]).items():
+        if "Happiness" in r:
+            out[name] = [["Happiness", r["Happiness"]], ["Health", r["Health"]]]
+    return out
+
+
 def main():
     cache, proj = Path(sys.argv[1]), Path(sys.argv[2])
     data = json.loads((proj / "data" / "data.json").read_text(encoding="utf-8"))
@@ -50,17 +76,18 @@ def main():
     pages = {re.sub(r"_[0-9a-f]{6}$", "", f.stem): f.read_text(encoding="utf-8", errors="replace") for f in cache.glob("*.html")}
     problems, images = [], {}
 
-    # 1. which items are needed: trend members, and everything on the processed goods and animal products lists
+    # 1. which items are needed: trend members, and everything on these lists
     wanted = {}  # id -> (section, name, icon)
     members = {}
     for t in P.parse_trends(pages["guides__trends"]):
         members[t["id"]] = [m["id"] for m in t["members"]]
         for m in t["members"]:
             wanted.setdefault(m["id"], (m["section"], m["name"], None))
-    for sec in ("processed-goods", "animal-products"):
+    for sec in ("processed-goods", "animal-products", "special-items", "animal-food"):
         for s, iid, name, img in P.links(pages[f"items__{sec}"]):
             if s == sec:
                 wanted.setdefault(iid, (s, name, img))
+    extra = extra_facts(pages)
 
     # 2. their pages, and the pages of whatever they're made from
     goods, missing, queue = {}, [], [i for i in wanted if i not in known]
@@ -84,7 +111,9 @@ def main():
         goods[iid] = {
             "id": iid, "name": clean(name or P.h1(page)), "section": sec,
             "img": images.setdefault(img, f"i-{iid}.png") if img else None,
-            "facts": info["facts"], "inputs": info["inputs"], "about": info["about"],
+            "facts": info["facts"] + extra.get(P.h1(page), []), "inputs": info["inputs"],
+            # a last sentence like "The requirements are:" introduces a table that isn't copied
+            "about": [p for p in (re.sub(r" +(?=[.,”])", "", re.sub(r"(^|(?<=[.!?]) )[^.!?]*:$", "", p)) for p in info["about"]) if p],
             "basePrice": base or flat, "noQuality": info["noQuality"] or bool(flat),
             "usedIn": [], "usedInOptional": [],
         }
