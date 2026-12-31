@@ -10,7 +10,7 @@ const PAGE = 40; // rows shown before "Show more"
 const $ = (sel, el = document) => el.querySelector(sel);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmt = n => n == null ? "—" : n.toLocaleString("en-US");
-const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ'‘’]/g, ""); // accents and apostrophes don't matter when searching
 
 const ICON = {
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
@@ -59,10 +59,13 @@ const state = Object.assign({
   ingKind: "All",
   ingSort: "name",     // "name" | "uses"
   charKind: "All",
+  pantry: {},          // ingredient id -> true: what you have, for "What can I cook?"
+  cookTodo: false,     // only show recipes not cooked yet
+  sub: {},             // tab -> the sub-tab used last
 }, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
 const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
 
-const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", charQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
+const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", charQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
 
 const isCaught = f => !!state.caught[f.id];
 function setCaught(id, on) {
@@ -430,6 +433,7 @@ screens.trends = () => {
       $("#edit", main)?.addEventListener("click", () => { ui.editTrends = true; render(true); });
       $("#done", main)?.addEventListener("click", () => { ui.editTrends = false; render(true); });
       bindStar(main);
+      bindMore(main, () => render(true));
     },
   };
 };
@@ -447,14 +451,86 @@ function progressCard() {
     </div>`;
 }
 
-/** Recipes | Ingredients switch at the top of both lists */
-const cookTabs = on => `<div class="seg">${[["recipes", "Recipes"], ["ingredients", "Ingredient lookup"]].map(([k, label]) =>
-  `<a href="#/${k}" class="${k === on ? "on" : ""}">${label}</a>`).join("")}</div>`;
+/** The slots of a recipe that nothing in the pantry can fill. */
+const missingSlots = r => r.slots.filter(s => !s.options.some(o => state.pantry[o]));
+
+screens.cook = () => {
+  const chip = x => `<button class="chip have${state.pantry[x.id] ? " on" : ""}" data-have="${x.id}" aria-pressed="${!!state.pantry[x.id]}">${imgOf(x.id) ? `<img src="img/${esc(imgOf(x.id))}" alt="" loading="lazy">` : ""}${esc(x.name)}</button>`;
+  const usable = INGS.filter(x => x.uses);
+  return {
+    title: "What can I cook?",
+    rows: true,
+    html: `
+      <div class="cols"><div class="col">
+      <div class="card">
+        <div id="mine"></div>
+        <div class="search">${ICON.search}<input id="q" type="search" placeholder="Add an ingredient you have" value="${esc(ui.cookQuery)}" autocomplete="off"></div>
+        <div id="found" class="chips wrap"></div>
+        <div id="browse">${ING_KINDS.map(k => `<details class="others"><summary>${esc(k)}</summary><div class="chips wrap gift-list">${usable.filter(x => x.kind === k).map(chip).join("")}</div></details>`).join("")}</div>
+      </div>
+      </div><div class="col">
+      <div class="toolbar">${starSelect("star", state.star)}
+        <label class="toggle"><input type="checkbox" id="todo"${state.cookTodo ? " checked" : ""}> Not cooked yet</label></div>
+      <div id="results"></div>
+      </div></div>
+      ${foot()}`,
+    bind(main) {
+      const have = () => usable.filter(x => state.pantry[x.id]);
+      const update = () => {
+        const mine = have();
+        $("#mine", main).innerHTML = `<div class="counter"><span><b>${mine.length}</b> ingredient${mine.length === 1 ? "" : "s"} you have</span>${mine.length ? `<button class="link-btn" id="clear">Clear</button>` : ""}</div>
+          ${mine.length ? `<div class="chips wrap">${mine.map(chip).join("")}</div>` : ""}`;
+        const price = r => priceAt(r.basePrice, state.star, isHot(r));
+        const ready = [], close = [];
+        if (mine.length) for (const r of D.recipes) {
+          if (state.cookTodo && isCooked(r)) continue;
+          const miss = missingSlots(r);
+          if (!miss.length) ready.push(r);
+          else if (miss.length === 1 && r.slots.length > 1) close.push({ r, slot: miss[0] });
+        }
+        ready.sort((a, b) => price(b) - price(a));
+        close.sort((a, b) => price(b.r) - price(a.r));
+        const need = s => {
+          const real = s.options.filter(o => !s.options.includes(BASE.get(o))); // don't list "Egg +" next to "Egg"
+          return `need ${real.slice(0, 2).map(nameOf).join(" or ")}${real.length > 2 ? ` +${real.length - 2} more` : ""}`;
+        };
+        $("#results", main).innerHTML = !mine.length
+          ? `<div class="empty"><div class="big">🍳</div>Tap the ingredients you have to see what you can cook.</div>`
+          : `<div class="section-title">You can cook <span class="count">${ready.length}</span></div>
+             ${pagedList("cook-ready", ready, r => recipeRow(r), "Nothing yet. Add a few more ingredients.")}
+             ${close.length ? `<div class="section-title">One ingredient away <span class="count">${close.length}</span></div>${pagedList("cook-close", close, x => recipeRow(x.r, need(x.slot)))}` : ""}
+             <p class="hint" style="margin-top:.8rem">Amounts aren't checked, so make sure you have enough of each.</p>`;
+        bindMore(main, update);
+      };
+      const find = () => {
+        const ws = words(ui.cookQuery), phrase = searchText(ui.cookQuery.trim());
+        $("#browse", main).hidden = ws.length > 0;
+        const list = ws.length ? usable.filter(x => matches(x, ws)).sort((a, b) => b._search.startsWith(phrase) - a._search.startsWith(phrase)) : [];
+        $("#found", main).innerHTML = list.slice(0, 24).map(chip).join("") || (ws.length ? `<p class="hint">No ingredients match.</p>` : "");
+      };
+      main.addEventListener("click", e => {
+        const b = e.target.closest("[data-have]");
+        if (b) {
+          const id = b.dataset.have, on = !state.pantry[id];
+          if (on) state.pantry[id] = true; else delete state.pantry[id];
+          main.querySelectorAll(`[data-have="${id}"]`).forEach(x => { x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); });
+        } else if (e.target.closest("#clear")) {
+          state.pantry = {};
+          main.querySelectorAll("[data-have]").forEach(x => { x.classList.remove("on"); x.setAttribute("aria-pressed", false); });
+        } else return;
+        save(); update();
+      });
+      $("#q", main).oninput = e => { ui.cookQuery = e.target.value; find(); };
+      $("#star", main).onchange = e => { state.star = e.target.value; save(); update(); };
+      $("#todo", main).onchange = e => { state.cookTodo = e.target.checked; save(); update(); };
+      find(); update();
+    },
+  };
+};
 
 screens.ingredients = () => ({
   title: "Ingredients",
   html: `
-    ${cookTabs("ingredients")}
     <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search ingredients, like butter +" value="${esc(ui.ingQuery)}" autocomplete="off"></div>
     <div class="chips">${["All", "+ & rare", ...ING_KINDS].map(k => `<button class="chip${k === state.ingKind ? " on" : ""}" data-kind="${esc(k)}">${esc(k)}</button>`).join("")}</div>
     <div class="toolbar"><div class="select"><select id="sort" aria-label="Sort">
@@ -568,7 +644,6 @@ screens.recipes = () => ({
   title: "Recipes",
   rows: true,
   html: `
-    ${cookTabs("recipes")}
     <div id="progress">${progressCard()}</div>
     <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search recipes, ingredients, trends" value="${esc(ui.recipeQuery)}" autocomplete="off"></div>
     <div class="chips">${["All", "Favorites", ...CATEGORIES].map(c => `<button class="chip${c === state.recipeCat ? " on" : ""}${c === "Favorites" ? " fav" : ""}" data-cat="${c}">${c === "Favorites" ? `${ICON.heart} Favorites <span class="n">${Object.keys(state.favs).length}</span>` : c}</button>`).join("")}</div>
@@ -906,11 +981,13 @@ screens.recipe = id => {
       </div></div>
       ${foot()}`,
     bind(main) {
+      bindMore(main, () => render(true));
       $("#cook", main).onclick = () => { setCooked(id, !isCooked(r)); render(true); };
       $("#fav", main).onclick = () => { setFav(id, !isFav(r)); render(true); };
       // tapping an origin tag opens Recipes filtered to it
       main.querySelectorAll("[data-origin]").forEach(a => a.onclick = () => {
-        state.recipeOrigin = a.dataset.origin; state.recipeCat = "All"; state.recipeTrend = ""; ui.recipeQuery = ""; save();
+        state.recipeOrigin = a.dataset.origin; state.recipeCat = "All"; state.recipeTrend = ""; state.recipeStatus = ""; ui.recipeQuery = ""; save();
+        ui.shown.recipes = 0;
       });
     },
   };
@@ -1102,8 +1179,16 @@ function bindMore(main, rerender) {
 }
 
 /* ---------- router ---------- */
-const TABS = [["trends", "Trends"], ["recipes", "Recipes"], ["crops", "Crops"], ["fish", "Fish"], ["characters", "Characters"], ["calc", "Calculator"]];
+// bottom tabs, each with the screens inside it (shown as sub-tabs under the title)
+const TABS = [
+  ["trends", "Trends", [["trends", "This month"], ["calc", "Calculator"]]],
+  ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["ingredients", "Ingredient lookup"]]],
+  ["crops", "Crops", [["crops", "Crops"]]],
+  ["fish", "Fish", [["fish", "Fish"]]],
+  ["characters", "Characters", [["characters", "Characters"]]],
+];
 const scrollMemory = {};
+history.scrollRestoration = "manual"; // otherwise Back moves the page before its position is saved
 let currentHash = "";
 
 function render(keepScroll = false) {
@@ -1111,7 +1196,10 @@ function render(keepScroll = false) {
   const [, name = "trends", arg] = hash.split("/");
   const screen = screens[name] ? screens[name](decodeURIComponent(arg || "")) : notFound();
   const tab = name === "item" && I.get(decodeURIComponent(arg || ""))?.isFish ? "fish"
-    : { recipe: "recipes", crop: "crops", item: "recipes", ingredients: "recipes", character: "characters", trend: "trends", credits: null, backup: null }[name] ?? name;
+    : { recipe: "recipes", crop: "crops", item: "recipes", character: "characters", trend: "trends", credits: null, backup: null }[name] ?? TABS.find(([, , subs]) => subs.some(([k]) => k === name))?.[0];
+  const subs = TABS.find(([k]) => k === tab)?.[2] || [];
+  const isSub = subs.length > 1 && subs.some(([k]) => k === name);
+  if (isSub && state.sub[tab] !== name) { state.sub[tab] = name; save(); }
 
   if (!keepScroll && currentHash) scrollMemory[currentHash] = scrollY;
   const y = keepScroll ? scrollY : (scrollMemory[hash] || 0);
@@ -1120,15 +1208,21 @@ function render(keepScroll = false) {
   document.title = `${screen.title} · Grand Bazaar Guide`;
   $("#app").innerHTML = `
     <header class="topbar">${screen.back ? `<button class="back" aria-label="Back" onclick="history.length > 1 ? history.back() : location.hash = '#/trends'">${ICON.back}</button>` : ""}<h1>${esc(screen.title)}</h1>${
-      screen.rows ? `<button class="topbtn${state.showIng ? " on" : ""}" id="showIng" aria-pressed="${state.showIng}">${ICON.ings}<span>Ingredients</span></button>` : ""}</header>
+      screen.rows ? `<button class="topbtn${state.showIng ? " on" : ""}" id="showIng" aria-pressed="${state.showIng}">${ICON.ings}<span>Ingredients</span></button>` : ""}${
+      isSub ? `<nav class="subtabs">${subs.map(([k, label]) => `<a href="#/${k}" class="${k === name ? "on" : ""}">${label}</a>`).join("")}</nav>` : ""}</header>
     <main>${screen.html}</main>
-    <nav class="tabbar">${TABS.map(([k, label]) => `<a href="#/${k}" class="${k === tab ? "on" : ""}">${ICON[k]}${label}</a>`).join("")}</nav>`;
+    <nav class="tabbar">${TABS.map(([k, label]) => `<a href="#/${state.sub[k] || k}" class="${k === tab ? "on" : ""}">${ICON[k]}${esc(label)}</a>`).join("")}</nav>`;
   screen.bind?.($("main"));
   $("#showIng")?.addEventListener("click", () => { state.showIng = !state.showIng; save(); render(true); });
   scrollTo(0, y);
 }
 
 addEventListener("hashchange", () => render());
+// links inside a page open at the top; Back and the tabs return to where you were
+document.addEventListener("click", e => {
+  const a = e.target.closest?.('main a[href^="#/"]');
+  if (a) delete scrollMemory[a.getAttribute("href")];
+});
 
 /* ---------- start ---------- */
 Promise.all([
@@ -1143,4 +1237,6 @@ Promise.all([
 
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
   navigator.serviceWorker.register("sw.js");
+  // the browser can stop the picture download partway, so carry on each time the app opens
+  navigator.serviceWorker.ready.then(reg => reg.active.postMessage("cache-images"));
 }

@@ -1,6 +1,6 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v2";
+const VERSION = "v3";
 const APP = `app-${VERSION}`;
 const IMG = "img-v1";
 const SHELL = ["./", "index.html", "app.css", "app.js", "data/data.json", "data/villagers.json", "manifest.webmanifest",
@@ -14,9 +14,17 @@ self.addEventListener("activate", e => {
   e.waitUntil((async () => {
     for (const k of await caches.keys()) if (k !== APP && k !== IMG) await caches.delete(k);
     await self.clients.claim();
-    cacheAllImages(); // not awaited: runs in the background
+    fillImages(); // not awaited: runs in the background
   })());
 });
+
+// sent by the app each time it opens: finish any pictures still missing
+self.addEventListener("message", e => {
+  if (e.data === "cache-images") e.waitUntil(fillImages());
+});
+
+let filling = null; // only one download run at a time
+const fillImages = () => filling ||= cacheAllImages().finally(() => { filling = null; });
 
 async function cacheAllImages() {
   try {

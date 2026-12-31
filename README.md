@@ -5,7 +5,8 @@ An offline phone app for **Story of Seasons: Grand Bazaar** (2025 remake). It co
 - **Trends:** pick the 4 trends shown in-game and see the best-paying recipes and crops right now (×1.3, no stacking).
 - **Recipes:** search by name, ingredient or trend; filter by category or trend; sort by price at any star level.
 - **Crops:** filter by season, with seed price, grow time, regrowth, and every recipe a crop is used in (directly, optionally, or through a windmill product).
-- **Ingredients** (inside the Recipes tab): look up any ingredient, like Butter +, and see every recipe that uses it.
+- **What can I cook?** (inside the Recipes tab): tick the ingredients you have to see what you can make, and what you're one ingredient away from.
+- **Ingredient lookup** (inside the Recipes tab): look up any ingredient, like Butter +, and see every recipe that uses it.
 - **Characters:** heart requests and rewards, favorite gift and color, and what each villager likes and dislikes.
 - **Calculator:** the price of any item from its ★0.5 base price.
 

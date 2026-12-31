@@ -114,6 +114,10 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
   - Left out: the Nature Sprites (no requests or gifts), your child, and the bazaar-only visitors.
 - Data comes from StratsWiki (`data/villagers.json`), so no new sites were added to the credits.
 
+## Added 2026-12-31 (round 4)
+- **What can I cook?** Tick the ingredients you have (search or browse). It lists the recipes you can make and the ones you're one ingredient away from, best price first, with trends counted. Your ingredients are remembered on the device. Amounts aren't checked, and optional ingredients are ignored.
+- **Fewer tabs:** the bottom bar went from six to five (Trends, Recipes, Crops, Fish, Characters). The calculator is a sub-tab of Trends; What can I cook? and Ingredient lookup are sub-tabs of Recipes. Each tab reopens on the sub-tab used last.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 
