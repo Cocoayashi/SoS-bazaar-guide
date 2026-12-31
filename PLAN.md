@@ -118,6 +118,14 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - **What can I cook?** Tick the ingredients you have (search or browse). It lists the recipes you can make and the ones you're one ingredient away from, best price first, with trends counted. Your ingredients are remembered on the device. Amounts aren't checked, and optional ingredients are ignored.
 - **Fewer tabs:** the bottom bar went from six to five (Trends, Recipes, Crops, Fish, Characters). The calculator is a sub-tab of Trends; What can I cook? and Ingredient lookup are sub-tabs of Recipes. Each tab reopens on the sub-tab used last.
 
+## Added 2026-12-31 (round 5)
+- **Tea** is its own sub-tab in Recipes, with the same tools as What can I cook? Teas no longer show in What can I cook? Both share one list of ingredients you have.
+- **If you use the windmill:** recipes you can make after processing something you have, with each step and which windmill (Rice → Rice Flour). Steps can chain (tea leaves → Green Tea Tin → Matcha Tea Tin). Raw inputs like tea leaves and Buckwheat can now be ticked.
+- One ingredient away also counts things you could mill.
+- **The picker stays still while you tap:** the list of what you have is below it, and unticked ones stay in place (faded) until you come back to the page.
+- **My storage:** a + button on every Lookup row, and "Add to my storage" on each ingredient's page, add it to the list used by What can I cook? and Tea.
+- **Season buttons** on Crops & fruit and Fish in What can I cook?, Tea and Lookup. The choice is remembered and shared between them.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 

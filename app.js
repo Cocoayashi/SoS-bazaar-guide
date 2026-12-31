@@ -27,6 +27,7 @@ const ICON = {
   upload: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7.5 10.5L12 15l4.5-4.5"/><path d="M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg>',
   ings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor"/></svg>',
   characters: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20c0-3.6 2.9-6 6.500-6s6.500 2.400 6.500 6"/><path d="M15.500 4.800a3.600 3.600 0 0 1 0 6.400M18 14.600c2.200.8 3.500 2.700 3.500 5.400"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
   chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
   calc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8.5 7.5h7M9 12h.01M12 12h.01M15 12h.01M9 15.5h.01M12 15.5h.01M15 15.5h.01"/></svg>',
 };
@@ -57,6 +58,7 @@ const state = Object.assign({
   recipeStatus: "",    // "" | "todo" | "done"
   recipeOrigin: "",    // origin tag
   ingKind: "All",
+  ingSeason: "All",    // season shown in ingredient lists (crops, fruit and fish)
   ingSort: "name",     // "name" | "uses"
   charKind: "All",
   pantry: {},          // ingredient id -> true: what you have, for "What can I cook?"
@@ -65,7 +67,7 @@ const state = Object.assign({
 }, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
 const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
 
-const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", charQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
+const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", teaQuery: "", charQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
 
 const isCaught = f => !!state.caught[f.id];
 function setCaught(id, on) {
@@ -214,6 +216,9 @@ const words = q => searchText(q.trim()).split(/\s+/).filter(Boolean);
 const matches = (item, ws) => ws.every(w => item._search.includes(w));
 
 const ING_KINDS = ["Crops & fruit", "Milk, eggs & dairy", "Fish", "Mushrooms & foraged", "Pantry", "Dishes"];
+const SEASONAL = ["Crops & fruit", "Fish"]; // kinds that can be narrowed down by season
+const inSeason = id => state.ingSeason === "All" || (C.get(id) || I.get(id))?.seasons?.includes(state.ingSeason);
+const seasonSeg = () => `<div class="seg">${["All", ...SEASONS].map(s => `<button data-season="${s}" class="${s === state.ingSeason ? "on" : ""}">${s}</button>`).join("")}</div>`;
 function ingKind(id) {
   if (C.has(id)) return "Crops & fruit";
   if (R.has(id)) return "Dishes";
@@ -253,12 +258,13 @@ function ingLine(r) {
   }).join("")}</div>`;
 }
 
-function recipeRow(r, note) {
+/** note: extra words on the grey line; extra: html under it */
+function recipeRow(r, note, extra = "") {
   const hot = isHot(r);
   const sub = [...new Set([r.category, ...r.trends.filter(t => state.active.includes(t)).map(t => T.get(t).name)]), ...(note ? [note] : [])].join(" · ");
   const done = isCooked(r);
   return `<a class="row${done ? " cooked" : ""}" href="#/recipe/${r.id}" data-recipe="${r.id}"><div class="thumb">${r.img ? `<img src="img/${esc(r.img)}" alt="" loading="lazy">` : ""}${done ? `<span class="tick" title="Cooked">${ICON.check}</span>` : ""}</div>
-    <div class="row-main"><div class="row-title">${esc(r.name)}${isFav(r) ? `<span class="fav-mark" title="Favorite">${ICON.heart}</span>` : ""}</div><div class="row-sub">${hot ? ICON.flame + " " : ""}${esc(sub)}</div>${state.showIng ? ingLine(r) : ""}</div>
+    <div class="row-main"><div class="row-title">${esc(r.name)}${isFav(r) ? `<span class="fav-mark" title="Favorite">${ICON.heart}</span>` : ""}</div><div class="row-sub">${hot ? ICON.flame + " " : ""}${esc(sub)}</div>${extra}${state.showIng ? ingLine(r) : ""}</div>
     <div class="row-price${hot ? " hot" : ""}">${fmt(priceAt(r.basePrice, state.star, hot))} G<small>${starLabel(state.star)}</small></div></a>`;
 }
 
@@ -290,12 +296,20 @@ function itemRow(it) {
     <div class="row-main"><div class="row-title">${esc(it.name)}</div><div class="row-sub">${esc(it.sub || "")}</div></div></a>`;
 }
 
+/* "In my storage" buttons: the same list as What can I cook? and Tea. Clicks are handled in one place, at the bottom of this file. */
+const storeInner = (on, small) => `${on ? ICON.check : ICON.plus}${small ? "" : ` ${on ? "In my storage" : "Add to my storage"}`}`;
+function storeButton(id, small = false) {
+  if (!INGS.some(x => x.id === id)) return "";
+  const on = !!state.pantry[id];
+  return `<button class="${small ? "store-mini" : "cook-btn store"}${on ? " on" : ""}" data-store="${id}" aria-pressed="${on}"${small ? ` aria-label="${esc(nameOf(id))} is in my storage"` : ""}>${storeInner(on, small)}</button>`;
+}
+
 function ingRow(x) {
   const makes = MAKES.get(x.id);
   const sub = [x.kind, makes && `makes ${makes.map(nameOf).join(", ")}`].filter(Boolean).join(" · ");
   return `<a class="row" href="${hrefOf(x.id)}">${thumb(imgOf(x.id))}
     <div class="row-main"><div class="row-title">${esc(x.name)}</div><div class="row-sub">${esc(sub)}</div></div>
-    <div class="row-price">${x.uses}<small>${x.uses === 1 ? "recipe" : "recipes"}</small></div></a>`;
+    <div class="row-price">${x.uses}<small>${x.uses === 1 ? "recipe" : "recipes"}</small></div>${storeButton(x.id, true)}</a>`;
 }
 
 const heartsLabel = q => q.hearts ? `${q.hearts}${ICON.heart}` : "";
@@ -451,22 +465,52 @@ function progressCard() {
     </div>`;
 }
 
-/** The slots of a recipe that nothing in the pantry can fill. */
-const missingSlots = r => r.slots.filter(s => !s.options.some(o => state.pantry[o]));
+/**
+ * What the windmills can make from the ingredients you have, including things made from other milled things.
+ * Returns item id -> the inputs used, one per slot. Easier (fewer-step) items come first.
+ */
+function millable(has) {
+  const made = new Map();
+  for (let more = true; more;) {
+    const round = [];
+    for (const it of D.ingredients) {
+      if (!it.inputs?.length || has(it.id) || made.has(it.id)) continue;
+      const from = it.inputs.map(s => s.options.find(has) || s.options.find(o => made.has(o)));
+      if (from.every(Boolean)) round.push([it.id, from]);
+    }
+    for (const [id, from] of round) made.set(id, from);
+    more = round.length > 0;
+  }
+  return made;
+}
 
-screens.cook = () => {
-  const chip = x => `<button class="chip have${state.pantry[x.id] ? " on" : ""}" data-have="${x.id}" aria-pressed="${!!state.pantry[x.id]}">${imgOf(x.id) ? `<img src="img/${esc(imgOf(x.id))}" alt="" loading="lazy">` : ""}${esc(x.name)}</button>`;
-  const usable = INGS.filter(x => x.uses);
+/** Everything that can end up in these recipes: their ingredients, and whatever those are milled from. */
+function ingredientsFor(recipes, withOptional) {
+  const ids = new Set(recipes.flatMap(r => [...r.slots.flatMap(s => s.options), ...(withOptional ? r.optional : [])]));
+  for (const id of ids) for (const s of I.get(id)?.inputs || []) for (const o of s.options) ids.add(o); // a Set also visits ids added on the way
+  return ids;
+}
+
+/** "What can I cook?" and its Tea twin. Both use the same list of ingredients you have. */
+function cookScreen(tea) {
+  const recipes = D.recipes.filter(r => (r.category === "Tea") === tea);
+  const wanted = ingredientsFor(recipes, !tea);
+  const usable = INGS.filter(x => wanted.has(x.id));
+  const queryKey = tea ? "teaQuery" : "cookQuery", listKey = tea ? "tea" : "cook";
+  const has = id => !!state.pantry[id];
+  const chip = x => `<button class="chip have${has(x.id) ? " on" : ""}" data-have="${x.id}" aria-pressed="${has(x.id)}">${imgOf(x.id) ? `<img src="img/${esc(imgOf(x.id))}" alt="" loading="lazy">` : ""}${esc(x.name)}</button>`;
   return {
-    title: "What can I cook?",
+    title: tea ? "What tea can I make?" : "What can I cook?",
     rows: true,
     html: `
       <div class="cols"><div class="col">
       <div class="card">
-        <div id="mine"></div>
-        <div class="search">${ICON.search}<input id="q" type="search" placeholder="Add an ingredient you have" value="${esc(ui.cookQuery)}" autocomplete="off"></div>
+        <div class="counter" id="count"></div>
+        <div class="search">${ICON.search}<input id="q" type="search" placeholder="Add an ingredient you have" value="${esc(ui[queryKey])}" autocomplete="off"></div>
         <div id="found" class="chips wrap"></div>
-        <div id="browse">${ING_KINDS.map(k => `<details class="others"><summary>${esc(k)}</summary><div class="chips wrap gift-list">${usable.filter(x => x.kind === k).map(chip).join("")}</div></details>`).join("")}</div>
+        <div id="browse">${ING_KINDS.map(k => [k, usable.filter(x => x.kind === k)]).filter(([, xs]) => xs.length).map(([k, xs]) =>
+          `<details class="others"><summary>${esc(k)}</summary>${SEASONAL.includes(k) ? seasonSeg() : ""}<div class="chips wrap gift-list${SEASONAL.includes(k) ? " seasonal" : ""}">${xs.map(chip).join("")}</div></details>`).join("")}</div>
+        <div id="mine"></div>
       </div>
       </div><div class="col">
       <div class="toolbar">${starSelect("star", state.star)}
@@ -475,64 +519,106 @@ screens.cook = () => {
       </div></div>
       ${foot()}`,
     bind(main) {
-      const have = () => usable.filter(x => state.pantry[x.id]);
+      // Nothing above or inside the picker may change size while tapping, or the next tap hits the wrong thing.
+      // So the picked list is below it, new picks go at its end, and unticked ones stay (faded) until you come back.
+      const picked = new Set(usable.filter(x => has(x.id)));
       const update = () => {
-        const mine = have();
-        $("#mine", main).innerHTML = `<div class="counter"><span><b>${mine.length}</b> ingredient${mine.length === 1 ? "" : "s"} you have</span>${mine.length ? `<button class="link-btn" id="clear">Clear</button>` : ""}</div>
-          ${mine.length ? `<div class="chips wrap">${mine.map(chip).join("")}</div>` : ""}`;
-        const price = r => priceAt(r.basePrice, state.star, isHot(r));
-        const ready = [], close = [];
-        if (mine.length) for (const r of D.recipes) {
-          if (state.cookTodo && isCooked(r)) continue;
-          const miss = missingSlots(r);
-          if (!miss.length) ready.push(r);
-          else if (miss.length === 1 && r.slots.length > 1) close.push({ r, slot: miss[0] });
-        }
-        ready.sort((a, b) => price(b) - price(a));
-        close.sort((a, b) => price(b.r) - price(a.r));
+        const mine = usable.filter(x => has(x.id));
+        mine.forEach(x => picked.add(x));
+        $("#count", main).innerHTML = `<span><b>${mine.length}</b> ${tea ? "tea " : ""}ingredient${mine.length === 1 ? "" : "s"} in storage</span><button class="link-btn" id="clear"${mine.length ? "" : ' style="visibility:hidden"'}>Clear</button>`;
+        $("#mine", main).innerHTML = picked.size ? `<div class="picker-label">In my storage</div><div class="chips wrap">${[...picked].map(chip).join("")}</div>` : "";
+
+        const made = millable(has);
+        const canGet = s => s.options.some(o => has(o) || made.has(o));
+        // milled items needed to fill a slot, in the order to make them
+        const steps = (id, list = []) => {
+          if (has(id) || list.includes(id)) return list;
+          made.get(id).forEach(from => steps(from, list));
+          list.push(id);
+          return list;
+        };
+        const order = [...made.keys()];
+        const easiest = s => s.options.filter(o => made.has(o)).sort((x, y) => order.indexOf(x) - order.indexOf(y))[0];
+        const millSteps = slots => {
+          const list = [];
+          for (const s of slots) if (!s.options.some(has) && canGet(s)) steps(easiest(s), list);
+          return list.map(id => {
+            const at = fact(I.get(id), "Made At") || "";
+            return `<div class="mill"><span class="gift-color g-${esc(at.split(" ")[0])}"></span><span>${made.get(id).map(o => esc(nameOf(o))).join(" + ")} → <b>${esc(nameOf(id))}</b>${/Wonderstone/.test(at) ? " (needs the Purple Wonderstone)" : ""}</span></div>`;
+          }).join("");
+        };
         const need = s => {
           const real = s.options.filter(o => !s.options.includes(BASE.get(o))); // don't list "Egg +" next to "Egg"
           return `need ${real.slice(0, 2).map(nameOf).join(" or ")}${real.length > 2 ? ` +${real.length - 2} more` : ""}`;
         };
+
+        const ready = [], mill = [], close = [];
+        if (mine.length) for (const r of recipes) {
+          if (state.cookTodo && isCooked(r)) continue;
+          const miss = r.slots.filter(s => !canGet(s));
+          if (r.slots.every(s => s.options.some(has))) ready.push({ r });
+          else if (!miss.length) mill.push({ r, extra: millSteps(r.slots) });
+          else if (miss.length === 1 && r.slots.length > 1) close.push({ r, note: need(miss[0]), extra: millSteps(r.slots) });
+          else if (miss.length === 1) {
+            // a one-ingredient recipe (most teas): close if that ingredient is one input away at the windmill
+            for (const o of miss[0].options) {
+              const inputs = I.get(o)?.inputs || [], lack = inputs.filter(s => !canGet(s));
+              if (inputs.length > 1 && lack.length === 1) { close.push({ r, note: need(lack[0]), extra: millSteps(inputs) }); break; }
+            }
+          }
+        }
+        const price = x => priceAt(x.r.basePrice, state.star, isHot(x.r));
+        const section = (key, title, list, hint = "") => {
+          list.sort((x, y) => price(y) - price(x));
+          return `<div class="section-title">${title} <span class="count">${list.length}</span></div>${hint}${pagedList(`${listKey}-${key}`, list, x => recipeRow(x.r, x.note, x.extra), "Nothing yet. Add a few more ingredients.")}`;
+        };
         $("#results", main).innerHTML = !mine.length
-          ? `<div class="empty"><div class="big">🍳</div>Tap the ingredients you have to see what you can cook.</div>`
-          : `<div class="section-title">You can cook <span class="count">${ready.length}</span></div>
-             ${pagedList("cook-ready", ready, r => recipeRow(r), "Nothing yet. Add a few more ingredients.")}
-             ${close.length ? `<div class="section-title">One ingredient away <span class="count">${close.length}</span></div>${pagedList("cook-close", close, x => recipeRow(x.r, need(x.slot)))}` : ""}
-             <p class="hint" style="margin-top:.8rem">Amounts aren't checked, so make sure you have enough of each.</p>`;
+          ? `<div class="empty"><div class="big">${tea ? "🍵" : "🍳"}</div>Tap the ingredients you have to see what you can ${tea ? "make" : "cook"}.</div>`
+          : section("ready", tea ? "You can make" : "You can cook", ready)
+            + (mill.length ? section("mill", "If you use the windmill", mill, `<p class="hint">You can make these after processing something you have. The dot is the windmill's color.</p>`) : "")
+            + (close.length ? section("close", "One ingredient away", close) : "")
+            + `<p class="hint" style="margin-top:.8rem">Amounts aren't checked, so make sure you have enough of each.</p>`;
         bindMore(main, update);
       };
       const find = () => {
-        const ws = words(ui.cookQuery), phrase = searchText(ui.cookQuery.trim());
+        const ws = words(ui[queryKey]), phrase = searchText(ui[queryKey].trim());
         $("#browse", main).hidden = ws.length > 0;
-        const list = ws.length ? usable.filter(x => matches(x, ws)).sort((a, b) => b._search.startsWith(phrase) - a._search.startsWith(phrase)) : [];
-        $("#found", main).innerHTML = list.slice(0, 24).map(chip).join("") || (ws.length ? `<p class="hint">No ingredients match.</p>` : "");
+        const list = ws.length ? usable.filter(x => matches(x, ws)).sort((x, y) => y._search.startsWith(phrase) - x._search.startsWith(phrase)) : [];
+        $("#found", main).innerHTML = list.slice(0, 24).map(chip).join("") || (ws.length ? `<p class="hint">No ${tea ? "tea " : ""}ingredients match.</p>` : "");
+      };
+      const mark = (id, on) => {
+        if (on) state.pantry[id] = true; else delete state.pantry[id];
+        main.querySelectorAll(`[data-have="${id}"]`).forEach(x => { x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); });
+      };
+      const showSeason = () => {
+        main.querySelectorAll(".seasonal [data-have]").forEach(x => { x.hidden = !inSeason(x.dataset.have); });
+        main.querySelectorAll("[data-season]").forEach(x => x.classList.toggle("on", x.dataset.season === state.ingSeason));
       };
       main.addEventListener("click", e => {
+        const season = e.target.closest("[data-season]");
+        if (season) { state.ingSeason = season.dataset.season; save(); showSeason(); return; }
         const b = e.target.closest("[data-have]");
-        if (b) {
-          const id = b.dataset.have, on = !state.pantry[id];
-          if (on) state.pantry[id] = true; else delete state.pantry[id];
-          main.querySelectorAll(`[data-have="${id}"]`).forEach(x => { x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); });
-        } else if (e.target.closest("#clear")) {
-          state.pantry = {};
-          main.querySelectorAll("[data-have]").forEach(x => { x.classList.remove("on"); x.setAttribute("aria-pressed", false); });
-        } else return;
+        if (b) mark(b.dataset.have, !has(b.dataset.have));
+        else if (e.target.closest("#clear")) { usable.forEach(x => mark(x.id, false)); picked.clear(); }
+        else return;
         save(); update();
       });
-      $("#q", main).oninput = e => { ui.cookQuery = e.target.value; find(); };
+      $("#q", main).oninput = e => { ui[queryKey] = e.target.value; find(); };
       $("#star", main).onchange = e => { state.star = e.target.value; save(); update(); };
       $("#todo", main).onchange = e => { state.cookTodo = e.target.checked; save(); update(); };
-      find(); update();
+      showSeason(); find(); update();
     },
   };
-};
+}
+screens.cook = () => cookScreen(false);
+screens.tea = () => cookScreen(true);
 
 screens.ingredients = () => ({
   title: "Ingredients",
   html: `
     <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search ingredients, like butter +" value="${esc(ui.ingQuery)}" autocomplete="off"></div>
     <div class="chips">${["All", "+ & rare", ...ING_KINDS].map(k => `<button class="chip${k === state.ingKind ? " on" : ""}" data-kind="${esc(k)}">${esc(k)}</button>`).join("")}</div>
+    <div id="season">${seasonSeg()}</div>
     <div class="toolbar"><div class="select"><select id="sort" aria-label="Sort">
       <option value="name"${state.ingSort === "name" ? " selected" : ""}>Name A–Z</option>
       <option value="uses"${state.ingSort === "uses" ? " selected" : ""}>Used in most recipes</option>
@@ -541,10 +627,12 @@ screens.ingredients = () => ({
     ${foot()}`,
   bind(main) {
     const update = () => {
-      const ws = words(ui.ingQuery);
-      const list = INGS.filter(x => (state.ingKind === "All" || (state.ingKind === "+ & rare" ? x.plus : x.kind === state.ingKind)) && matches(x, ws));
+      const ws = words(ui.ingQuery), seasonal = SEASONAL.includes(state.ingKind);
+      $("#season", main).hidden = !seasonal;
+      const list = INGS.filter(x => (state.ingKind === "All" || (state.ingKind === "+ & rare" ? x.plus : x.kind === state.ingKind)) && (!seasonal || inSeason(x.id)) && matches(x, ws));
       if (state.ingSort === "uses") list.sort((a, b) => b.uses - a.uses || a.name.localeCompare(b.name));
       $("#results", main).innerHTML = `<div class="section-title">${list.length} ingredient${list.length === 1 ? "" : "s"}</div>` +
+        `<p class="hint">Tap + if it's in your storage. It's added to What can I cook? and Tea.</p>` +
         pagedList("ings", list, ingRow, "No ingredients match. Try a different search or filter.");
       bindMore(main, update);
     };
@@ -552,6 +640,11 @@ screens.ingredients = () => ({
     main.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => {
       state.ingKind = b.dataset.kind; save(); ui.shown.ings = 0;
       main.querySelectorAll("[data-kind]").forEach(x => x.classList.toggle("on", x === b));
+      update();
+    });
+    main.querySelectorAll("[data-season]").forEach(b => b.onclick = () => {
+      state.ingSeason = b.dataset.season; save(); ui.shown.ings = 0;
+      main.querySelectorAll("[data-season]").forEach(x => x.classList.toggle("on", x === b));
       update();
     });
     $("#sort", main).onchange = e => { state.ingSort = e.target.value; save(); update(); };
@@ -952,6 +1045,7 @@ screens.recipe = id => {
         <div class="hero-actions">
           <button class="cook-btn${isCooked(r) ? " on" : ""}" id="cook">${ICON.check} ${isCooked(r) ? "Cooked" : "Mark as cooked"}</button>
           <button class="fav-btn${isFav(r) ? " on" : ""}" id="fav" aria-pressed="${isFav(r)}" aria-label="Favorite">${isFav(r) ? ICON.heart : ICON.heartOutline}</button>
+          ${storeButton(id)}
         </div>
       </div>
       <div class="cols"><div class="col">
@@ -1013,6 +1107,7 @@ screens.crop = id => {
         <h2>${esc(c.name)}</h2>
         <div class="pills"><span class="pill">${kind}</span>${c.seasons.map(s => `<span class="pill season s-${s}">${s}</span>`).join("")}${hot ? `<span class="pill hot">${ICON.flame} Trending now</span>` : ""}</div>
         <div class="base">Base price <b>${fmt(c.basePrice)} G</b> at ★0.5</div>
+        <div class="hero-actions">${storeButton(id)}</div>
       </div>
       <div class="cols wide-left"><div class="col">
       <div class="card facts">
@@ -1055,7 +1150,7 @@ screens.item = id => {
         <h2>${esc(it.name)}</h2>
         <div class="pills"><span class="pill">${esc(category || "Ingredient")}</span>${(it.isFish ? it.seasons || [] : []).map(s => `<span class="pill season s-${s}">${s}</span>`).join("")}${isHot(it) ? `<span class="pill hot">${ICON.flame} Trending now</span>` : ""}</div>
         ${it.basePrice ? `<div class="base">${it.noQuality ? "Sells for" : "Base price"} <b>${fmt(it.basePrice)} G</b>${it.noQuality ? " (no star quality)" : " at ★0.5"}</div>` : ""}
-        ${it.isFish ? `<div class="hero-actions"><button class="cook-btn caught${isCaught(it) ? " on" : ""}" id="caught">${ICON.check} ${isCaught(it) ? "Caught" : "Mark as caught"}</button></div>` : ""}
+        <div class="hero-actions">${it.isFish ? `<button class="cook-btn caught${isCaught(it) ? " on" : ""}" id="caught">${ICON.check} ${isCaught(it) ? "Caught" : "Mark as caught"}</button>` : ""}${storeButton(id)}</div>
       </div>
       ${it.trends?.length ? `<div class="section-title">Trends</div><div class="chips wrap" style="margin-bottom:.3rem">${it.trends.map(t => trendChip(T.get(t))).join("")}</div>` : ""}
       <div class="cols wide-left"><div class="col">
@@ -1182,7 +1277,7 @@ function bindMore(main, rerender) {
 // bottom tabs, each with the screens inside it (shown as sub-tabs under the title)
 const TABS = [
   ["trends", "Trends", [["trends", "This month"], ["calc", "Calculator"]]],
-  ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["ingredients", "Ingredient lookup"]]],
+  ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["tea", "Tea"], ["ingredients", "Lookup"]]],
   ["crops", "Crops", [["crops", "Crops"]]],
   ["fish", "Fish", [["fish", "Fish"]]],
   ["characters", "Characters", [["characters", "Characters"]]],
@@ -1219,6 +1314,18 @@ function render(keepScroll = false) {
 
 addEventListener("hashchange", () => render());
 // links inside a page open at the top; Back and the tabs return to where you were
+document.addEventListener("click", e => {
+  const b = e.target.closest?.("[data-store]");
+  if (!b) return;
+  e.preventDefault(); // the small buttons sit inside a link to the ingredient
+  const id = b.dataset.store, on = !state.pantry[id];
+  if (on) state.pantry[id] = true; else delete state.pantry[id];
+  save();
+  document.querySelectorAll(`[data-store="${id}"]`).forEach(x => {
+    x.classList.toggle("on", on); x.setAttribute("aria-pressed", on); x.innerHTML = storeInner(on, x.classList.contains("store-mini"));
+  });
+});
+
 document.addEventListener("click", e => {
   const a = e.target.closest?.('main a[href^="#/"]');
   if (a) delete scrollMemory[a.getAttribute("href")];

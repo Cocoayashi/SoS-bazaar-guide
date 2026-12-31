@@ -391,8 +391,23 @@ textarea.code {
 .reward > span { font-size: .72rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-right: .3rem; }
 .ing.noimg { padding-left: .65rem; }
 .chip.kind { cursor: default; background: var(--card-2); border-color: transparent; }
+.mill { display: flex; align-items: baseline; font-size: .82rem; margin-top: .2rem; }
+.mill .gift-color { width: .6rem; height: .6rem; }
+.chip[hidden] { display: none; }
+details .seg { margin: .3rem 0 .6rem; }
 .chip.have img { margin-right: -.1rem; }
-#mine .chips { margin-bottom: .7rem; }
+#mine:not(:empty) { border-top: 1px solid var(--line); margin-top: .8rem; padding-top: .2rem; }
+.store-mini {
+  flex: none; width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 1.5px solid var(--line); background: transparent;
+  color: var(--accent); display: grid; place-items: center; cursor: pointer;
+}
+.store-mini svg { width: 1.05rem; height: 1.05rem; }
+.store-mini.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.cook-btn.store { border-color: var(--accent); color: var(--accent); }
+.cook-btn.store.on { background: var(--accent); color: #fff; }
+.hero-actions { flex-wrap: wrap; }
+.hero-actions:empty { display: none; }
+#mine .chip:not(.on) { opacity: .5; }
 .chips.wrap.gift-list { max-height: 22rem; overflow-y: auto; }
 
 /* ===== tablets (iPad) ===== */
@@ -402,7 +417,7 @@ main, .col { container-type: inline-size; }
 
 /* lists go two-across whenever there's room for it */
 @container (min-width: 620px) {
-  .list { display: grid; grid-template-columns: 1fr 1fr; }
+  .list { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .list .row { border-bottom: 0; box-shadow: 1px 0 0 var(--line), 0 1px 0 var(--line); }
   .list .more, .list .empty { grid-column: 1 / -1; box-shadow: 0 -1px 0 var(--line); }
 }
