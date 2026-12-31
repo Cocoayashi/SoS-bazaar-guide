@@ -119,7 +119,7 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - **Fewer tabs:** the bottom bar went from six to five (Trends, Recipes, Crops, Fish, Characters). The calculator is a sub-tab of Trends; What can I cook? and Ingredient lookup are sub-tabs of Recipes. Each tab reopens on the sub-tab used last.
 
 ## Added 2026-12-31 (round 5)
-- **Tea** is its own sub-tab in Recipes, with the same tools as What can I cook? Teas no longer show in What can I cook? Both share one list of ingredients you have.
+- **Tea** is one side of a Food | Tea switch inside What can I cook? Both sides share one list of ingredients you have.
 - **If you use the windmill:** recipes you can make after processing something you have, with each step and which windmill (Rice → Rice Flour). Steps can chain (tea leaves → Green Tea Tin → Matcha Tea Tin). Raw inputs like tea leaves and Buckwheat can now be ticked.
 - One ingredient away also counts things you could mill.
 - **The picker stays still while you tap:** the list of what you have is below it, and unticked ones stay in place (faded) until you come back to the page.
@@ -130,6 +130,9 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - `app.js` was split into small files in `js/`: `main.js` starts everything, each screen has its own file in `js/screens/`, shared pieces are in `js/ui/`. No build step. New files in `js/` must be added to the list in `sw.js`.
 
 - **Sell price by quality** is short on phones (★0.5, ★5, ★7 and the star picked in the lists) with a button for all 14. Tablets start with all of them.
+
+- **Windmill lists** on crop and ingredient pages name each windmill once, with its items under it.
+- **iPad:** recipe, crop, ingredient, fish and character pages have the picture and name at the top of the left column.
 
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).

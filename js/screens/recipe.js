@@ -29,6 +29,7 @@ export const recipeScreen = id => {
     rows: usedElsewhere,
     back: true,
     html: `
+      <div class="cols detail"><div class="col">
       <div class="hero">
         <div class="pic">${r.img ? `<img src="img/${esc(r.img)}" alt="">` : ""}</div>
         <h2>${esc(r.name)}</h2>
@@ -40,7 +41,6 @@ export const recipeScreen = id => {
           ${storeButton(id)}
         </div>
       </div>
-      <div class="cols"><div class="col">
       <div class="section-title">Where to get it</div>
       <div class="card origin">
         ${askedCard(id)}

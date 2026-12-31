@@ -1,13 +1,14 @@
 // One crop or fruit.
 import { esc, fmt } from "../util.js";
 import { ICON } from "../icons.js";
-import { R, C, T, nameOf, isHot } from "../data.js";
+import { R, C, I, T, fact, nameOf, isHot } from "../data.js";
 import { notFound, render } from "../router.js";
-import { trendChip, ingChip, pagedList, foot, bindMore } from "../ui/parts.js";
+import { trendChip, pagedList, foot, bindMore } from "../ui/parts.js";
 import { recipeRow } from "../ui/rows.js";
 import { priceCard } from "../ui/price-card.js";
 import { storeButton } from "../ui/storage-button.js";
 import { usageSections } from "../ui/usage-list.js";
+import { windmillGroups } from "../ui/windmill-groups.js";
 
 export const cropScreen = id => {
   const c = C.get(id);
@@ -18,12 +19,13 @@ export const cropScreen = id => {
   const byPrice = ids => ids.map(x => R.get(x)).filter(Boolean).sort((a, b) => b.basePrice - a.basePrice);
   const via = byPrice(c.usedInVia || []);
   const products = (c.processedInto || []).filter(p => p.id);
-  const fact = (k, v, wide) => v ? `<div class="fact${wide ? " wide" : ""}"><div class="k">${k}</div><div class="v">${v}</div></div>` : "";
+  const box = (k, v, wide) => v ? `<div class="fact${wide ? " wide" : ""}"><div class="k">${k}</div><div class="v">${v}</div></div>` : "";
   return {
     title: c.name,
     back: true,
     rows: true,
     html: `
+      <div class="cols detail wide-left"><div class="col">
       <div class="hero">
         <div class="pic">${c.img ? `<img src="img/${esc(c.img)}" alt="">` : ""}</div>
         <h2>${esc(c.name)}</h2>
@@ -31,19 +33,18 @@ export const cropScreen = id => {
         <div class="base">Base price <b>${fmt(c.basePrice)} G</b> at ★0.5</div>
         <div class="hero-actions">${storeButton(id)}</div>
       </div>
-      <div class="cols wide-left"><div class="col">
       <div class="card facts">
-        ${fact(c.kind === "fruit" ? "Seedling" : "Seeds", c.seedPrice ? `${fmt(c.seedPrice)} G` : "")}
-        ${fact("Grow time", esc(c.growText || ""))}
-        ${fact("Regrows", esc(c.regrow || ""))}
-        ${fact("Yield", esc(c.yield || ""))}
-        ${fact("Where to buy", esc(c.seedShop || ""), true)}
-        ${c.variantOf ? fact("Rare variant of", `<a href="#/crop/${c.variantOf}" style="color:var(--accent)">${esc(nameOf(c.variantOf))} ›</a>`, true) : ""}
-        ${c.rareVariant && C.has(c.rareVariant) ? fact("Rare variant", `<a href="#/crop/${c.rareVariant}" style="color:var(--accent)">${esc(nameOf(c.rareVariant))} ›</a>`, true) : ""}
+        ${box(c.kind === "fruit" ? "Seedling" : "Seeds", c.seedPrice ? `${fmt(c.seedPrice)} G` : "")}
+        ${box("Grow time", esc(c.growText || ""))}
+        ${box("Regrows", esc(c.regrow || ""))}
+        ${box("Yield", esc(c.yield || ""))}
+        ${box("Where to buy", esc(c.seedShop || ""), true)}
+        ${c.variantOf ? box("Rare variant of", `<a href="#/crop/${c.variantOf}" style="color:var(--accent)">${esc(nameOf(c.variantOf))} ›</a>`, true) : ""}
+        ${c.rareVariant && C.has(c.rareVariant) ? box("Rare variant", `<a href="#/crop/${c.rareVariant}" style="color:var(--accent)">${esc(nameOf(c.rareVariant))} ›</a>`, true) : ""}
       </div>
       ${trends.length ? `<div class="section-title">Trends</div><div class="chips wrap" style="margin-bottom:.3rem">${trends.map(t => trendChip(t)).join("")}</div>` : ""}
       ${products.length ? `<div class="section-title">Windmill</div>
-        <div class="card"><div class="chips wrap">${products.map(p => `${ingChip(p.id)}<span class="or">${esc(p.windmill)}</span>`).join("")}</div></div>` : ""}
+        <div class="card">${windmillGroups(products.map(p => [p.id, fact(I.get(p.id), "Made At") || p.windmill]))}</div>` : ""}
       <div class="section-title">Sell price by quality</div>
       ${priceCard(c)}
       </div><div class="col">

@@ -32,10 +32,22 @@ export const state = Object.assign({
   charKind: "All",
   pantry: {},          // ingredient id -> true: what you have, for "What can I cook?"
   cookTodo: false,     // only show recipes not cooked yet
-  sub: {},             // tab -> the sub-tab used last
+  sub: {},             // tab -> the sub-tab used last; cook -> "cook" (food) or "tea"
 }, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
 
-export const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
+let lastSaved = localStorage.getItem(STORE_KEY);
+
+export const save = () => localStorage.setItem(STORE_KEY, lastSaved = JSON.stringify(state));
+
+/** Take over what another open tab or window saved, so saving here doesn't undo it. Returns true if anything changed. */
+export function syncState() {
+  const saved = localStorage.getItem(STORE_KEY);
+  if (!saved || saved === lastSaved) return false;
+  lastSaved = saved;
+  // keep our own sub-tabs: render() saves them, and two tabs would answer each other forever
+  Object.assign(state, JSON.parse(saved), { sub: state.sub });
+  return true;
+}
 export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", teaQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, quickFish: false };
 export const isCaught = f => !!state.caught[f.id];
 

@@ -2,7 +2,7 @@
 import { SEASONS, $, esc, norm } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, ui, isCaught, setCaught } from "../state.js";
-import { FISH, SPOTS, fact } from "../data.js";
+import { FISH, SPOTS, fact, isHot, priceAt } from "../data.js";
 import { starSelect, pagedList, foot, bindMore } from "../ui/parts.js";
 import { fishRow } from "../ui/rows.js";
 
@@ -65,7 +65,8 @@ export const fishScreen = () => ({
         (!state.fishWeather || (fact(f, "Weather") || "").split(", ").includes(state.fishWeather)) &&
         (!state.fishStatus || (state.fishStatus === "done") === isCaught(f)) &&
         (!q || q.split(/\s+/).every(w => f._search.includes(w))));
-      if (state.fishSort === "price") list.sort((a, b) => b.basePrice - a.basePrice);
+      const p = f => priceAt(f.basePrice, state.star, isHot(f)); // the price shown on the row
+      if (state.fishSort === "price") list.sort((a, b) => p(b) - p(a));
       else if (state.fishSort === "rarity") list.sort((a, b) => (RARITY[fact(b, "Rarity")] ?? 9) - (RARITY[fact(a, "Rarity")] ?? 9) || a.name.localeCompare(b.name));
       else list.sort((a, b) => a.name.localeCompare(b.name));
       $("#results", main).innerHTML = `<div class="section-title">${list.length} fish</div>` +

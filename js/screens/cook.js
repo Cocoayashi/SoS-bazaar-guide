@@ -1,4 +1,4 @@
-// What can I cook? and Tea.
+// What can I cook?, with a Food | Tea switch.
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, ui, isCooked } from "../state.js";
@@ -7,7 +7,7 @@ import { millable, ingredientsFor } from "../cooking.js";
 import { starSelect, seasonSeg, pagedList, foot, bindMore } from "../ui/parts.js";
 import { recipeRow } from "../ui/rows.js";
 
-/** "What can I cook?" and its Tea twin. Both use the same list of ingredients you have. */
+/** Both sides of the switch use the same list of ingredients you have. */
 function pantryScreen(tea) {
   const recipes = D.recipes.filter(r => (r.category === "Tea") === tea);
   const wanted = ingredientsFor(recipes, !tea);
@@ -16,9 +16,10 @@ function pantryScreen(tea) {
   const has = id => !!state.pantry[id];
   const chip = x => `<button class="chip have${has(x.id) ? " on" : ""}" data-have="${x.id}" aria-pressed="${has(x.id)}">${imgOf(x.id) ? `<img src="img/${esc(imgOf(x.id))}" alt="" loading="lazy">` : ""}${esc(x.name)}</button>`;
   return {
-    title: tea ? "What tea can I make?" : "What can I cook?",
+    title: "What can I cook?",
     rows: true,
     html: `
+      <nav class="seg side"><a href="#/cook" class="${tea ? "" : "on"}">Food</a><a href="#/tea" class="${tea ? "on" : ""}">Tea</a></nav>
       <div class="cols"><div class="col">
       <div class="card">
         <div class="counter" id="count"></div>

@@ -2,12 +2,13 @@
 import { $, esc, fmt } from "../util.js";
 import { ICON } from "../icons.js";
 import { isCaught, setCaught } from "../state.js";
-import { I, T, BASE, MAKES, isHot } from "../data.js";
+import { I, T, BASE, MAKES, fact, isHot } from "../data.js";
 import { notFound, render } from "../router.js";
 import { trendChip, ingChip, foot, bindMore } from "../ui/parts.js";
 import { priceCard } from "../ui/price-card.js";
 import { storeButton } from "../ui/storage-button.js";
 import { usageSections } from "../ui/usage-list.js";
+import { windmillGroups } from "../ui/windmill-groups.js";
 
 export const itemScreen = id => {
   const it = I.get(id);
@@ -15,12 +16,15 @@ export const itemScreen = id => {
   const facts = (it.facts || []).filter(([k]) => k !== "Category");
   const category = (it.facts || []).find(([k]) => k === "Category")?.[1];
   const makes = MAKES.get(id) || [];
-  const hasPrices = it.basePrice && !it.noQuality;
+  const prices = it.basePrice && !it.noQuality ? `<div class="section-title">Sell price by quality</div>${priceCard(it)}` : "";
+  // when no recipe uses it, the prices take the right column so it isn't empty
+  const uses = (makes.length || it.isFish) && !it.usedIn.length && !it.usedInOptional.length ? "" : usageSections(id);
   return {
     title: it.name,
     back: true,
     rows: true,
     html: `
+      <div class="cols detail wide-left"><div class="col">
       <div class="hero">
         <div class="pic">${it.img ? `<img src="img/${esc(it.img)}" alt="">` : ""}</div>
         <h2>${esc(it.name)}</h2>
@@ -29,7 +33,6 @@ export const itemScreen = id => {
         <div class="hero-actions">${it.isFish ? `<button class="cook-btn caught${isCaught(it) ? " on" : ""}" id="caught">${ICON.check} ${isCaught(it) ? "Caught" : "Mark as caught"}</button>` : ""}${storeButton(id)}</div>
       </div>
       ${it.trends?.length ? `<div class="section-title">Trends</div><div class="chips wrap" style="margin-bottom:.3rem">${it.trends.map(t => trendChip(T.get(t))).join("")}</div>` : ""}
-      <div class="cols wide-left"><div class="col">
       <div class="section-title">How to get it</div>
       <div class="card how">
         ${it.about?.length ? `<div class="prose">${it.about.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
@@ -40,12 +43,12 @@ export const itemScreen = id => {
       ${it.inputs?.length ? `<div class="section-title">Made from</div>
         <div class="card">${it.inputs.map((s, i) => `<div class="slot"><div class="num">${i + 1}</div><div class="opts">${s.qty > 1 ? `<b>${s.qty}×</b>` : ""}${s.options.map(ingChip).join(`<span class="or">or</span>`)}</div></div>`).join("")}</div>`
         : it.madeFrom?.length ? `<div class="section-title">Made at the windmill from</div>
-        <div class="card"><div class="chips wrap">${it.madeFrom.map(m => `${ingChip(m.crop)}<span class="or">${esc(m.windmill)}</span>`).join("")}</div></div>` : ""}
-      ${makes.length ? `<div class="section-title">Used to make</div><div class="card"><div class="chips wrap">${makes.map(ingChip).join("")}</div></div>` : ""}
+        <div class="card">${windmillGroups(it.madeFrom.map(m => [m.crop, fact(it, "Made At") || m.windmill]))}</div>` : ""}
+      ${makes.length ? `<div class="section-title">Used to make</div><div class="card">${windmillGroups(makes.map(x => [x, fact(I.get(x), "Made At")]))}</div>` : ""}
       ${BASE.has(id) ? `<p class="hint" style="text-align:center">Upgraded version of ${ingChip(BASE.get(id))}</p>` : ""}
-      ${hasPrices ? `<div class="section-title">Sell price by quality</div>${priceCard(it)}` : ""}
+      ${uses ? prices : ""}
       </div><div class="col">
-      ${(makes.length || it.isFish) && !it.usedIn.length && !it.usedInOptional.length ? "" : usageSections(id)}
+      ${uses || prices}
       </div></div>
       ${foot()}`,
     bind(main) {

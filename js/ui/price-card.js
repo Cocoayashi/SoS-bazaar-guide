@@ -20,8 +20,11 @@ export function priceCard(item) {
 export function onPricesClick(e) {
   const b = e.target.closest?.("[data-prices]");
   if (!b) return;
+  const before = b.getBoundingClientRect().top;
   const open = b.closest(".price-card").classList.toggle("open");
   ui.pricesOpen[b.dataset.prices] = open;
   b.setAttribute("aria-expanded", open);
   b.textContent = label(open);
+  // the rows above the button just went away: keep it under your finger instead of letting the page jump
+  if (!open) scrollBy(0, b.getBoundingClientRect().top - before);
 }

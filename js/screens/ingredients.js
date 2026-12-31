@@ -25,7 +25,7 @@ export const ingredientsScreen = () => ({
       const list = INGS.filter(x => (state.ingKind === "All" || (state.ingKind === "+ & rare" ? x.plus : x.kind === state.ingKind)) && (!seasonal || inSeason(x.id)) && matches(x, ws));
       if (state.ingSort === "uses") list.sort((a, b) => b.uses - a.uses || a.name.localeCompare(b.name));
       $("#results", main).innerHTML = `<div class="section-title">${list.length} ingredient${list.length === 1 ? "" : "s"}</div>` +
-        `<p class="hint">Tap + if it's in your storage. It's added to What can I cook? and Tea.</p>` +
+        `<p class="hint">Tap + if it's in your storage. It's added to What can I cook?</p>` +
         pagedList("ings", list, ingRow, "No ingredients match. Try a different search or filter.");
       bindMore(main, update);
     };

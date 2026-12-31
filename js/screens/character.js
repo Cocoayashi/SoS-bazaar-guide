@@ -46,13 +46,13 @@ export const characterScreen = id => {
     title: v.name,
     back: true,
     html: `
+      <div class="cols detail"><div class="col">
       <div class="hero">
         <div class="pic portrait"><img src="img/${esc(v.img)}" alt=""></div>
         <h2>${esc(v.name)}</h2>
         <div class="pills"><span class="pill">Birthday: ${esc(v.birthday)}</span>${v.romance ? `<span class="pill hot">${ICON.heart.replace("<svg", '<svg class="flame"')} Marriage candidate</span>` : ""}</div>
         ${/\w/.test(v.job) ? `<div class="base">${esc(v.job)}</div>` : ""}
       </div>
-      <div class="cols"><div class="col">
       <div class="section-title">Favorites</div>
       <div class="card facts">
         <div class="fact"><div class="k">Favorite gift</div><div class="v">${g.favorite.map(giftChip).join("")}</div></div>

@@ -7,7 +7,7 @@ $cache = "$env:TEMP\sos-wiki-cache"   # downloaded pages (not committed)
 $b = "https://stratswiki.com/sos-gb"
 
 # 1. list pages
-py -3.13 -I tools\fetch.py $cache "$b/items/recipes/" "$b/items/crops/" "$b/items/trees-fruits/" "$b/items/rare-crops/" "$b/guides/trends/"
+py -3.13 -I tools\fetch.py $cache "$b/items/recipes/" "$b/items/crops/" "$b/items/trees-fruits/" "$b/items/rare-crops/" "$b/items/fishing-items/" "$b/guides/trends/"
 # 2. every recipe/crop/fruit/rare-crop page linked from those list pages (about 6 minutes)
 py -3.13 -I tools\fetch.py $cache --detail
 # 3. parse -> data/data.json, data/validation.txt, tools/images.txt

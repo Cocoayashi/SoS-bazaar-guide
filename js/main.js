@@ -1,5 +1,6 @@
 // Starts the app: registers the screens, loads the data, draws the first page.
 import { $, esc } from "./util.js";
+import { syncState } from "./state.js";
 import { index } from "./data.js";
 import { screens, render, openAtTop } from "./router.js";
 import { onStorageClick } from "./ui/storage-button.js";
@@ -49,7 +50,13 @@ Promise.all([
   // the rest of the app still works if the characters can't be loaded
   fetch("data/villagers.json").then(r => r.json()).catch(() => ({ villagers: [], items: {} })),
 ])
-  .then(([data, people]) => { index(data, people); render(); })
+  .then(([data, people]) => {
+    index(data, people); render();
+    // the app can be open twice (two tabs, or two windows on iPad): pick up what the other one saved
+    const sync = () => { if (syncState()) render(true); };
+    addEventListener("storage", sync);
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) sync(); });
+  })
   .catch(err => {
     $("#app").innerHTML = `<main><div class="empty"><div class="big">😿</div>Couldn't load the recipe data.<br><small>${esc(err.message)}</small></div></main>`;
   });

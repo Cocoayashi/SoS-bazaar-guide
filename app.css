@@ -172,11 +172,11 @@ main { max-width: 640px; margin: 0 auto; padding: .9rem 1rem 0; }
 .seg {
   display: flex; background: var(--card-2); border-radius: 14px; padding: 4px; gap: 4px; margin-bottom: .8rem;
 }
-.seg button {
+.seg button, .seg a {
   flex: 1; border: 0; background: transparent; padding: .5rem .2rem; border-radius: 10px;
-  font-weight: 700; font-size: .85rem; color: var(--muted); cursor: pointer;
+  font-weight: 700; font-size: .85rem; color: var(--muted); cursor: pointer; text-align: center;
 }
-.seg button.on { background: var(--card); color: var(--ink); box-shadow: var(--shadow); }
+.seg button.on, .seg a.on { background: var(--card); color: var(--ink); box-shadow: var(--shadow); }
 .seg button.on[data-season="Spring"] { color: var(--spring); }
 .seg button.on[data-season="Summer"] { color: var(--summer); }
 .seg button.on[data-season="Autumn"] { color: var(--autumn); }
@@ -395,6 +395,8 @@ textarea.code {
 .ing.noimg { padding-left: .65rem; }
 .chip.kind { cursor: default; background: var(--card-2); border-color: transparent; }
 .mill { display: flex; align-items: baseline; font-size: .82rem; margin-top: .2rem; }
+.mill-group + .mill-group { margin-top: .9rem; }
+.mill-group .picker-label { margin-top: 0; gap: 0; }
 .mill .gift-color { width: .6rem; height: .6rem; }
 .chip[hidden] { display: none; }
 details .seg { margin: .3rem 0 .6rem; }
@@ -424,7 +426,13 @@ main, .col { container-type: inline-size; }
   .list .row { border-bottom: 0; box-shadow: 1px 0 0 var(--line), 0 1px 0 var(--line); }
   .list .more, .list .empty { grid-column: 1 / -1; box-shadow: 0 -1px 0 var(--line); }
 }
-/* detail pages and the trends screen go two-column on wide screens */
+/* one item's page is two-column on any iPad, upright too, with its picture and name on the left (not on a sideways phone) */
+@media (min-height: 600px) {
+  @container (min-width: 660px) {
+    .cols.detail { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+  }
+}
+/* the other two-column screens need more room */
 @container (min-width: 900px) {
   .cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
   .cols.wide-left { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
@@ -432,7 +440,7 @@ main, .col { container-type: inline-size; }
   .sticky-col { position: sticky; top: 7.5rem; }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 744px) { /* 744 is an upright iPad mini */
   :root { --tabbar: 70px; }
   body { font-size: 17px; }
   main { max-width: 1120px; padding: 1.4rem 2rem 0; }
@@ -455,6 +463,7 @@ main, .col { container-type: inline-size; }
   .row { padding: .7rem 1rem; }
   .search, .toolbar { max-width: none; }
   .facts { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+  .detail .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (hover: hover) {
   .row:hover, .chip:hover, .person:hover { background: var(--card-2); }

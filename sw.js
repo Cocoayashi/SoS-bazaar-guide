@@ -1,6 +1,6 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v4";
+const VERSION = "v5";
 const APP = `app-${VERSION}`;
 const IMG = "img-v1";
 const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "manifest.webmanifest",
@@ -12,7 +12,7 @@ const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.
   "js/screens/crops.js", "js/screens/fish.js", "js/screens/ingredient.js", "js/screens/ingredients.js",
   "js/screens/recipe.js", "js/screens/recipes.js", "js/screens/trend.js", "js/screens/trends.js",
   "js/state.js", "js/ui/parts.js", "js/ui/price-card.js", "js/ui/rows.js", "js/ui/storage-button.js",
-  "js/ui/usage-list.js", "js/util.js"];
+  "js/ui/usage-list.js", "js/ui/windmill-groups.js", "js/util.js"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(APP).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
