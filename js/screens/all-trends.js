@@ -5,7 +5,7 @@ import { state } from "../state.js";
 import { D, seasonLabel, trendCount } from "../data.js";
 import { foot } from "../ui/parts.js";
 
-function trendRow(t) {
+export function trendRow(t) {
   const count = (list, one, many) => list?.length && `${list.length} ${list.length === 1 ? one : many}`;
   const sub = [t.group, count(t.recipes, "recipe", "recipes"), count(t.crops, "crop", "crops"), count(t.fish, "fish", "fish"),
     count(t.bugs, "bug", "bugs"), count(t.goods, "good", "goods"), !trendCount(t) && "nothing in this app"].filter(Boolean).join(" · ");

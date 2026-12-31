@@ -13,6 +13,7 @@ const TABS = [
   ["crops", "Crops", [["crops", "Crops"]]],
   ["fish", "Collection", [["fish", "Fish"], ["bugs", "Bugs & critters"], ["titles", "Titles"]], "collection"],
   ["characters", "Characters", [["characters", "Characters"]]],
+  ["search", "Search", [["search", "Search"]]],
 ];
 
 // old addresses that may still be saved on a device

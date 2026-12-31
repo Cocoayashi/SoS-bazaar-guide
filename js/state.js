@@ -62,7 +62,7 @@ export function syncState() {
   Object.assign(state, JSON.parse(saved), { sub: state.sub });
   return true;
 }
-export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", bugQuery: "", millQuery: "", titleQuery: "", ingQuery: "", cookQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, fishQuick: false, bugQuick: false };
+export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", bugQuery: "", millQuery: "", titleQuery: "", searchQuery: "", searchOpen: {}, ingQuery: "", cookQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, fishQuick: false, bugQuick: false };
 export const isCaught = f => !!state.caught[f.id];
 
 export function setCaught(id, on) {

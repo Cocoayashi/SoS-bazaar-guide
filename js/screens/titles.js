@@ -7,6 +7,17 @@ import { foot } from "../ui/parts.js";
 
 const earned = t => !!state.titles[t.id];
 
+/** Ticks or unticks the title whose button was tapped. Only the button changes, so nothing moves under your finger. */
+export function tapTitle(e) {
+  const b = e.target.closest("[data-title]");
+  if (!b) return false;
+  const t = TITLES.find(x => x.id === b.dataset.title);
+  if (earned(t)) delete state.titles[t.id]; else state.titles[t.id] = true;
+  save();
+  b.outerHTML = tick(t);
+  return true;
+}
+
 function progress() {
   const done = TITLES.filter(earned).length, pct = Math.round(done / (TITLES.length || 1) * 100);
   return `<div class="counter"><span>Earned <b>${done}</b> of ${TITLES.length} titles</span><span class="pct">${pct}%</span></div>
@@ -15,7 +26,7 @@ function progress() {
 }
 
 const tick = t => `<button class="store-mini${earned(t) ? " on" : ""}" data-title="${t.id}" aria-pressed="${earned(t)}" aria-label="${esc(t.name)} is earned">${earned(t) ? ICON.check : ICON.plus}</button>`;
-const row = t => `<div class="row title-row"><div class="row-main"><div class="row-title">${esc(t.name)}</div><div class="needs">${esc(t.how)}</div>
+export const titleRow = t => `<div class="row title-row"><div class="row-main"><div class="row-title">${esc(t.name)}</div><div class="needs">${esc(t.how)}</div>
   <div class="reward"><span>Reward</span> ${esc(t.reward)}</div></div>${tick(t)}</div>`;
 
 export const titlesScreen = () => {
@@ -39,20 +50,14 @@ export const titlesScreen = () => {
         const list = TITLES.filter(t => (!state.titleGroup || t.group === state.titleGroup) &&
           (!state.titleStatus || (state.titleStatus === "done") === earned(t)) && matches(t, ws));
         $("#results", main).innerHTML = groups.map(g => [g, list.filter(t => t.group === g)]).filter(([, ts]) => ts.length).map(([g, ts]) =>
-          `<div class="section-title">${esc(g)} <span class="count" data-group="${esc(g)}">${count(g)}</span></div><div class="list">${ts.map(row).join("")}</div>`).join("")
+          `<div class="section-title">${esc(g)} <span class="count" data-group="${esc(g)}">${count(g)}</span></div><div class="list">${ts.map(titleRow).join("")}</div>`).join("")
           || `<div class="list"><div class="empty">No titles match. Try a different search or filter.</div></div>`;
       };
       $("#q", main).oninput = e => { ui.titleQuery = e.target.value; update(); };
       for (const [id, key] of [["group", "titleGroup"], ["status", "titleStatus"]])
         $("#" + id, main).onchange = e => { state[key] = e.target.value; save(); update(); };
-      // ticking only changes the button and the counts, so nothing moves under your finger
       $("#results", main).addEventListener("click", e => {
-        const b = e.target.closest("[data-title]");
-        if (!b) return;
-        const t = TITLES.find(x => x.id === b.dataset.title);
-        if (earned(t)) delete state.titles[t.id]; else state.titles[t.id] = true;
-        save();
-        b.outerHTML = tick(t);
+        if (!tapTitle(e)) return;
         $("#progress", main).innerHTML = progress();
         main.querySelectorAll("[data-group]").forEach(x => { x.textContent = count(x.dataset.group); });
       });

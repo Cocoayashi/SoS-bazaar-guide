@@ -84,6 +84,7 @@ main { max-width: 640px; margin: 0 auto; padding: .9rem 1rem 0; }
   flex: 1; max-width: 120px; display: flex; flex-direction: column; align-items: center; gap: 2px;
   font-size: .72rem; font-weight: 600; color: var(--muted); padding: .3rem 0; border-radius: 12px;
 }
+@media (max-width: 389px) { .tabbar { padding-inline: .15rem; } .tabbar a { font-size: .68rem; } } /* six tabs on a small phone */
 .tabbar svg { width: 1.55rem; height: 1.55rem; }
 .tabbar a.on { color: var(--accent); }
 

@@ -147,6 +147,8 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 
 - **Collection** (was Fish & Bugs) now holds Fish, Bugs & critters and **Titles**: all 208 achievements in 22 categories, with how to earn them, rewards, ticks and progress. Titles and brands are in the backup.
 
+- **Search** is the sixth tab: one box for recipes, crops, ingredients and goods, fish, bugs, windmill items, characters, trends and titles, grouped, with the closest name first. Titles can be ticked right there.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 

@@ -20,6 +20,7 @@ import { cropScreen } from "./screens/crop.js";
 import { fishScreen } from "./screens/fish.js";
 import { bugsScreen } from "./screens/bugs.js";
 import { titlesScreen } from "./screens/titles.js";
+import { searchScreen } from "./screens/search.js";
 import { charactersScreen } from "./screens/characters.js";
 import { characterScreen } from "./screens/character.js";
 import { backupScreen } from "./screens/backup.js";
@@ -41,6 +42,7 @@ Object.assign(screens, {
   fish: fishScreen,
   bugs: bugsScreen,
   titles: titlesScreen,
+  search: searchScreen,
   characters: charactersScreen,
   character: characterScreen,
   backup: backupScreen,

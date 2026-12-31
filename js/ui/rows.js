@@ -64,7 +64,7 @@ export function goodRow(x) {
 /** something a windmill makes, with what it takes; a link when the item has its own page */
 export function milledRow(x) {
   const hot = isHot(x), tag = x.id ? "a" : "div";
-  const needs = x.inputs.map(i => `${esc(i.text)}${i.qty > 1 ? ` ×${i.qty}` : ""}`).join(" + ");
+  const needs = x.inputs.map(i => `${esc(i.text)}${i.qty > 1 ? ` ×${i.qty}` : ""}`).join(", ");
   return `<${tag} class="row"${x.id ? ` href="${hrefOf(x.id)}"` : ""} data-milled="${esc(x.name)}">${thumb(x.img)}
     <div class="row-main"><div class="row-title">${esc(x.name)}</div><div class="needs">${needs}</div>
     <div class="row-sub">${hot ? ICON.flame + " " : ""}${esc(x.time)}${x.wonderstone ? " · needs Purple Wonderstone" : ""}</div></div>${rowPrice(x, hot)}</${tag}>`;

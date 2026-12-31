@@ -10,6 +10,7 @@ An offline phone app for **Story of Seasons: Grand Bazaar** (2025 remake). It co
 - **Ingredient lookup** (inside the Recipes tab): look up any ingredient, like Butter +, and see every recipe that uses it.
 - **Collection:** fish, bugs and titles (the game's achievements). Tick off what you've caught, and see when, where and in what weather to find each one. Bugs have maps, and titles show how to earn them and their rewards.
 - **Characters:** heart requests and rewards, favorite gift and color, and what each villager likes and dislikes.
+- **Search:** one box for everything in the app. Best matches come first, then things that only mention the word (recipes using an ingredient, a title's reward, a character's request).
 - **Calculator:** the price of any item from its ★0.5 base price.
 
 Price = floor(base × star multiplier × 1.3 if trending). The star multipliers are in `data/data.json` (`starMultipliers`).
