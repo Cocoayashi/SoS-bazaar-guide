@@ -63,7 +63,8 @@ def main():
     data, goods = load("data.json"), load("goods.json")
     villagers = {v["name"]: v["id"] for v in load("villagers.json")["villagers"]}
     ids = {x["name"]: x["id"] for x in [*data["recipes"], *data["ingredients"], *goods["goods"], *data["crops"]]}
-    pictures = {x["name"]: x["img"] for x in goods["windmill"]}
+    pictures = {x["name"]: x["img"] for s in load("shops.json")["shops"] for y in s["sections"] for x in y["rows"] if x.get("img")}
+    pictures.update({x["name"]: x["img"] for x in goods["windmill"]})
     problems, ranks = [], {}
 
     body = page("guides__bazaar-ranks")

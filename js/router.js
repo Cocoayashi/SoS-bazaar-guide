@@ -34,7 +34,8 @@ export function render(keepScroll = false) {
   const hash = location.hash || "#/trends";
   const [, link = "trends", arg] = hash.split("/");
   const name = MOVED[link] || link;
-  const screen = screens[name] ? screens[name](decodeURIComponent(arg || "")) : notFound();
+  const make = () => screens[name] ? screens[name](decodeURIComponent(arg || "")) : notFound();
+  const screen = make();
   const tab = name === "item" && isCatch(I.get(decodeURIComponent(arg || ""))) ? "fish"
     : { recipe: "recipes", crop: "crops", item: "recipes", character: "more", shop: "more", trend: "trends", credits: null, backup: null }[name] ?? TABS.find(([, , subs]) => subs.some(([k]) => k === name))?.[0];
   const subs = TABS.find(([k]) => k === tab)?.[2] || [];
@@ -61,7 +62,7 @@ export function render(keepScroll = false) {
     }).join("")}</nav>${searchBar(hash)}</div>`;
   screen.bind?.($("main"));
   bindSearchBar(hash, $("#find"), $("#found"), () => { // something was ticked in the results, so make the page again
-    const fresh = document.createElement("main"), now = screens[name](decodeURIComponent(arg || ""));
+    const fresh = document.createElement("main"), now = make();
     fresh.innerHTML = now.html;
     $("main").replaceWith(fresh);
     now.bind?.(fresh);
@@ -73,10 +74,11 @@ export function render(keepScroll = false) {
 
 /** A link always shows the page itself. Going Back to a page you searched from shows the results again. */
 export function leaveSearch(e) {
+  if (e.defaultPrevented) return; // a + button inside the link was tapped, not the link
   const href = e.target.closest?.('a[href^="#/"]')?.getAttribute("href");
   if (!href || !ui.queries[href]) return;
   delete ui.queries[href];
-  if (href === (location.hash || "#/trends")) { render(true); scrollTo(0, 0); } // already there, so the address won't change
+  if (href === (location.hash || "#/trends")) { scrollTo(0, 0); render(true); } // already there, so the address won't change
   delete scrollMemory[href];
 }
 
@@ -90,6 +92,7 @@ export function onMenu(e) {
 
 /** Links inside a page open at the top; Back and the tabs return to where you were. */
 export function openAtTop(e) {
+  if (e.defaultPrevented) return;
   const a = e.target.closest?.('main a[href^="#/"]');
   if (a) delete scrollMemory[a.getAttribute("href")];
 }

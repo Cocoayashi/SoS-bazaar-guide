@@ -190,7 +190,7 @@
       {
        "name": "Fish Bait Stock",
        "id": null,
-       "img": null,
+       "img": "p-fish-bait-stock.webp",
        "star": null,
        "bits": [],
        "price": "70 G"
@@ -1434,7 +1434,7 @@
       {
        "name": "Cow",
        "id": null,
-       "img": null,
+       "img": "p-cow.webp",
        "star": null,
        "bits": [],
        "price": "8,000 G"
@@ -1450,7 +1450,7 @@
       {
        "name": "Sheep",
        "id": null,
-       "img": null,
+       "img": "p-sheep.webp",
        "star": null,
        "bits": [],
        "price": "8,000 G"
@@ -1466,7 +1466,7 @@
       {
        "name": "Alpaca",
        "id": null,
-       "img": null,
+       "img": "p-alpaca.webp",
        "star": null,
        "bits": [],
        "price": "8,000 G"
@@ -1482,7 +1482,7 @@
       {
        "name": "Chicken",
        "id": null,
-       "img": null,
+       "img": "p-chicken.webp",
        "star": null,
        "bits": [],
        "price": "4,000 G"
@@ -1499,7 +1499,7 @@
       {
        "name": "Brown Cow",
        "id": null,
-       "img": null,
+       "img": "p-brown-cow.webp",
        "star": null,
        "bits": [],
        "price": "10,000 G",
@@ -1517,7 +1517,7 @@
       {
        "name": "Suffolk Sheep",
        "id": null,
-       "img": null,
+       "img": "p-suffolk-sheep.webp",
        "star": null,
        "bits": [],
        "price": "10,000 G",
@@ -1535,7 +1535,7 @@
       {
        "name": "Brown Alpaca",
        "id": null,
-       "img": null,
+       "img": "p-brown-alpaca.webp",
        "star": null,
        "bits": [],
        "price": "10,000 G",
@@ -1553,7 +1553,7 @@
       {
        "name": "Silkie Chicken",
        "id": null,
-       "img": null,
+       "img": "p-silkie-chicken.webp",
        "star": null,
        "bits": [],
        "price": "5,000 G",
@@ -1571,7 +1571,7 @@
       {
        "name": "Black Cow",
        "id": null,
-       "img": null,
+       "img": "p-black-cow.webp",
        "star": null,
        "bits": [],
        "price": "10,000 G",
@@ -1589,7 +1589,7 @@
       {
        "name": "Buffalo",
        "id": null,
-       "img": null,
+       "img": "p-buffalo.webp",
        "star": null,
        "bits": [],
        "price": "16,000 G",
@@ -1807,7 +1807,7 @@
       {
        "name": "Chicken",
        "id": null,
-       "img": null,
+       "img": "p-chicken.webp",
        "star": null,
        "bits": [],
        "price": "2,000 G"
@@ -1815,7 +1815,7 @@
       {
        "name": "Silkie Chicken",
        "id": null,
-       "img": null,
+       "img": "p-silkie-chicken.webp",
        "star": null,
        "bits": [],
        "price": "2,500 G"
@@ -1823,7 +1823,7 @@
       {
        "name": "Cow",
        "id": null,
-       "img": null,
+       "img": "p-cow.webp",
        "star": null,
        "bits": [],
        "price": "4,000 G"
@@ -1831,7 +1831,7 @@
       {
        "name": "Brown Cow",
        "id": null,
-       "img": null,
+       "img": "p-brown-cow.webp",
        "star": null,
        "bits": [],
        "price": "5,000 G"
@@ -1839,7 +1839,7 @@
       {
        "name": "Black Cow",
        "id": null,
-       "img": null,
+       "img": "p-black-cow.webp",
        "star": null,
        "bits": [],
        "price": "5,000 G"
@@ -1847,7 +1847,7 @@
       {
        "name": "Buffalo",
        "id": null,
-       "img": null,
+       "img": "p-buffalo.webp",
        "star": null,
        "bits": [],
        "price": "8,000 G"
@@ -1855,7 +1855,7 @@
       {
        "name": "Sheep",
        "id": null,
-       "img": null,
+       "img": "p-sheep.webp",
        "star": null,
        "bits": [],
        "price": "4,000 G"
@@ -1863,7 +1863,7 @@
       {
        "name": "Alpaca",
        "id": null,
-       "img": null,
+       "img": "p-alpaca.webp",
        "star": null,
        "bits": [],
        "price": "4,000 G"
@@ -1871,7 +1871,7 @@
       {
        "name": "Suffolk Sheep",
        "id": null,
-       "img": null,
+       "img": "p-suffolk-sheep.webp",
        "star": null,
        "bits": [],
        "price": "5,000 G"
@@ -1879,7 +1879,7 @@
       {
        "name": "Brown Alpaca",
        "id": null,
-       "img": null,
+       "img": "p-brown-alpaca.webp",
        "star": null,
        "bits": [],
        "price": "5,000 G"
@@ -2177,7 +2177,7 @@
       {
        "name": "Farmer Tent",
        "id": null,
-       "img": null,
+       "img": "p-farmer-tent.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2188,7 +2188,7 @@
       {
        "name": "Florist Tent",
        "id": null,
-       "img": null,
+       "img": "p-florist-tent.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2199,7 +2199,7 @@
       {
        "name": "Rancher Tent",
        "id": null,
-       "img": null,
+       "img": "p-rancher-tent.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2210,7 +2210,7 @@
       {
        "name": "Bug Tent",
        "id": null,
-       "img": null,
+       "img": "p-bug-tent.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2221,7 +2221,7 @@
       {
        "name": "Forager Tent",
        "id": null,
-       "img": null,
+       "img": "p-forager-tent.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2232,7 +2232,7 @@
       {
        "name": "Fish Tent",
        "id": null,
-       "img": null,
+       "img": "p-fish-tent.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2243,7 +2243,7 @@
       {
        "name": "Chef Tent",
        "id": null,
-       "img": null,
+       "img": "p-chef-tent.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2254,7 +2254,7 @@
       {
        "name": "Farmer Counter",
        "id": null,
-       "img": null,
+       "img": "p-farmer-counter.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2263,9 +2263,9 @@
        "price": "2,800 G"
       },
       {
-       "name": "Florist Conter",
+       "name": "Florist Counter",
        "id": null,
-       "img": null,
+       "img": "p-florist-counter.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2276,7 +2276,7 @@
       {
        "name": "Rancher Counter",
        "id": null,
-       "img": null,
+       "img": "p-rancher-counter.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2287,7 +2287,7 @@
       {
        "name": "Bug Counter",
        "id": null,
-       "img": null,
+       "img": "p-bug-counter.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2298,7 +2298,7 @@
       {
        "name": "Forager Counter",
        "id": null,
-       "img": null,
+       "img": "p-forager-counter.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2309,7 +2309,7 @@
       {
        "name": "Fish Counter",
        "id": null,
-       "img": null,
+       "img": "p-fish-counter.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2320,7 +2320,7 @@
       {
        "name": "Chef Counter",
        "id": null,
-       "img": null,
+       "img": "p-chef-counter.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2331,7 +2331,7 @@
       {
        "name": "Windmill Counter",
        "id": null,
-       "img": null,
+       "img": "p-windmill-counter.webp",
        "star": null,
        "bits": [
         "Windmill series",
@@ -2342,7 +2342,7 @@
       {
        "name": "Vegetable Assortment",
        "id": null,
-       "img": null,
+       "img": "p-vegetable-assortment.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2353,7 +2353,7 @@
       {
        "name": "Flower Basket",
        "id": null,
-       "img": null,
+       "img": "p-flower-basket.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2364,7 +2364,7 @@
       {
        "name": "Egg Tower",
        "id": null,
-       "img": null,
+       "img": "p-egg-tower.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2375,7 +2375,7 @@
       {
        "name": "Bug Cage",
        "id": null,
-       "img": null,
+       "img": "p-bug-cage.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2386,7 +2386,7 @@
       {
        "name": "Beehive Lamp",
        "id": null,
-       "img": null,
+       "img": "p-beehive-lamp.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2397,7 +2397,7 @@
       {
        "name": "Fishing Set",
        "id": null,
-       "img": null,
+       "img": "p-fishing-set.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2408,7 +2408,7 @@
       {
        "name": "Cooking Utensils",
        "id": null,
-       "img": null,
+       "img": "p-cooking-utensils.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2419,7 +2419,7 @@
       {
        "name": "Good Farmer Counter",
        "id": null,
-       "img": null,
+       "img": "p-good-farmer-counter.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2431,7 +2431,7 @@
       {
        "name": "Good Florist Counter",
        "id": null,
-       "img": null,
+       "img": "p-good-florist-counter.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2443,7 +2443,7 @@
       {
        "name": "Good Rancher Counter",
        "id": null,
-       "img": null,
+       "img": "p-good-rancher-counter.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2455,7 +2455,7 @@
       {
        "name": "Good Bug Counter",
        "id": null,
-       "img": null,
+       "img": "p-good-bug-counter.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2467,7 +2467,7 @@
       {
        "name": "Good Forager Counter",
        "id": null,
-       "img": null,
+       "img": "p-good-forager-counter.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2479,7 +2479,7 @@
       {
        "name": "Good Fish Counter",
        "id": null,
-       "img": null,
+       "img": "p-good-fish-counter.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2491,7 +2491,7 @@
       {
        "name": "Good Chef Counter",
        "id": null,
-       "img": null,
+       "img": "p-good-chef-counter.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2503,7 +2503,7 @@
       {
        "name": "Good Windmill Counter",
        "id": null,
-       "img": null,
+       "img": "p-good-windmill-counter.webp",
        "star": null,
        "bits": [
         "Windmill series",
@@ -2515,7 +2515,7 @@
       {
        "name": "Crops Cart",
        "id": null,
-       "img": null,
+       "img": "p-crops-cart.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2527,7 +2527,7 @@
       {
        "name": "Flower Display",
        "id": null,
-       "img": null,
+       "img": "p-flower-display.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2539,7 +2539,7 @@
       {
        "name": "Milk Can",
        "id": null,
-       "img": null,
+       "img": "p-milk-can.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2551,7 +2551,7 @@
       {
        "name": "Beetle Battle Toy",
        "id": null,
-       "img": null,
+       "img": "p-beetle-battle-toy.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2563,7 +2563,7 @@
       {
        "name": "Mushroom Stand",
        "id": null,
-       "img": null,
+       "img": "p-mushroom-stand.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2575,7 +2575,7 @@
       {
        "name": "Fish Pool",
        "id": null,
-       "img": null,
+       "img": "p-fish-pool.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2587,7 +2587,7 @@
       {
        "name": "Outdoor Kitchen",
        "id": null,
-       "img": null,
+       "img": "p-outdoor-kitchen.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2599,7 +2599,7 @@
       {
        "name": "Good Farmer Tent",
        "id": null,
-       "img": null,
+       "img": "p-good-farmer-tent.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2611,7 +2611,7 @@
       {
        "name": "Good Florist Tent",
        "id": null,
-       "img": null,
+       "img": "p-good-florist-tent.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2623,7 +2623,7 @@
       {
        "name": "Good Rancher Tent",
        "id": null,
-       "img": null,
+       "img": "p-good-rancher-tent.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2635,7 +2635,7 @@
       {
        "name": "Good Bug Tent",
        "id": null,
-       "img": null,
+       "img": "p-good-bug-tent.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2647,7 +2647,7 @@
       {
        "name": "Good Forager Tent",
        "id": null,
-       "img": null,
+       "img": "p-good-forager-tent.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2659,7 +2659,7 @@
       {
        "name": "Good Fish Tent",
        "id": null,
-       "img": null,
+       "img": "p-good-fish-tent.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2671,7 +2671,7 @@
       {
        "name": "Good Chef Tent",
        "id": null,
-       "img": null,
+       "img": "p-good-chef-tent.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2683,7 +2683,7 @@
       {
        "name": "Fruit Tree",
        "id": null,
-       "img": null,
+       "img": "p-fruit-tree.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2695,7 +2695,7 @@
       {
        "name": "Flower Balloons",
        "id": null,
-       "img": null,
+       "img": "p-flower-balloons.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2707,7 +2707,7 @@
       {
        "name": "Animal Balloons",
        "id": null,
-       "img": null,
+       "img": "p-animal-balloons.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2719,7 +2719,7 @@
       {
        "name": "Bug Flag",
        "id": null,
-       "img": null,
+       "img": "p-bug-flag.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2731,7 +2731,7 @@
       {
        "name": "Honey Balloons",
        "id": null,
-       "img": null,
+       "img": "p-honey-balloons.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2743,7 +2743,7 @@
       {
        "name": "Fish Windsock",
        "id": null,
-       "img": null,
+       "img": "p-fish-windsock.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2755,7 +2755,7 @@
       {
        "name": "Cooking Balloons",
        "id": null,
-       "img": null,
+       "img": "p-cooking-balloons.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2767,7 +2767,7 @@
       {
        "name": "Excellent Farmer Counter",
        "id": null,
-       "img": null,
+       "img": "p-excellent-farmer-counter.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2779,7 +2779,7 @@
       {
        "name": "Excellent Florist Counter",
        "id": null,
-       "img": null,
+       "img": "p-excellent-florist-counter.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2791,7 +2791,7 @@
       {
        "name": "Excellent Rancher Counter",
        "id": null,
-       "img": null,
+       "img": "p-excellent-rancher-counter.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2803,7 +2803,7 @@
       {
        "name": "Excellent Bug Counter",
        "id": null,
-       "img": null,
+       "img": "p-excellent-bug-counter.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2815,7 +2815,7 @@
       {
        "name": "Excellent Forager Counter",
        "id": null,
-       "img": null,
+       "img": "p-excellent-forager-counter.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2827,7 +2827,7 @@
       {
        "name": "Excellent Fish Counter",
        "id": null,
-       "img": null,
+       "img": "p-excellent-fish-counter.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2839,7 +2839,7 @@
       {
        "name": "Excellent Chef Counter",
        "id": null,
-       "img": null,
+       "img": "p-excellent-chef-counter.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2851,7 +2851,7 @@
       {
        "name": "Excellent Windmill Counter",
        "id": null,
-       "img": null,
+       "img": "p-excellent-windmill-counter.webp",
        "star": null,
        "bits": [
         "Windmill series",
@@ -2863,7 +2863,7 @@
       {
        "name": "Great Vegetable Assortment",
        "id": null,
-       "img": null,
+       "img": "p-great-vegetable-assortment.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2875,7 +2875,7 @@
       {
        "name": "Cute Flower Basket",
        "id": null,
-       "img": null,
+       "img": "p-cute-flower-basket.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2887,7 +2887,7 @@
       {
        "name": "Golden Egg Tower",
        "id": null,
-       "img": null,
+       "img": "p-golden-egg-tower.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2899,7 +2899,7 @@
       {
        "name": "Rare Bug Cage",
        "id": null,
-       "img": null,
+       "img": "p-rare-bug-cage.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2911,7 +2911,7 @@
       {
        "name": "Invigorating Beehive Lamp",
        "id": null,
-       "img": null,
+       "img": "p-invigorating-beehive-lamp.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -2923,7 +2923,7 @@
       {
        "name": "Pro Fishing Set",
        "id": null,
-       "img": null,
+       "img": "p-pro-fishing-set.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -2935,7 +2935,7 @@
       {
        "name": "Noble Cooking Utensils",
        "id": null,
-       "img": null,
+       "img": "p-noble-cooking-utensils.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -2947,7 +2947,7 @@
       {
        "name": "Excellent Farmer Tent",
        "id": null,
-       "img": null,
+       "img": "p-excellent-farmer-tent.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -2959,7 +2959,7 @@
       {
        "name": "Excellent Florist Tent",
        "id": null,
-       "img": null,
+       "img": "p-excellent-florist-tent.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -2971,7 +2971,7 @@
       {
        "name": "Excellent Rancher Tent",
        "id": null,
-       "img": null,
+       "img": "p-excellent-rancher-tent.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -2983,7 +2983,7 @@
       {
        "name": "Excellent Bug Tent",
        "id": null,
-       "img": null,
+       "img": "p-excellent-bug-tent.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -2995,7 +2995,7 @@
       {
        "name": "Excellent Forager Tent",
        "id": null,
-       "img": null,
+       "img": "p-excellent-forager-tent.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -3007,7 +3007,7 @@
       {
        "name": "Excellent Fish Tent",
        "id": null,
-       "img": null,
+       "img": "p-excellent-fish-tent.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -3019,7 +3019,7 @@
       {
        "name": "Excellent Chef Tent",
        "id": null,
-       "img": null,
+       "img": "p-excellent-chef-tent.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -3031,7 +3031,7 @@
       {
        "name": "Speedy Crops Cart",
        "id": null,
-       "img": null,
+       "img": "p-speedy-crops-cart.webp",
        "star": null,
        "bits": [
         "Farmer series",
@@ -3043,7 +3043,7 @@
       {
        "name": "Gorgeous Flower Display",
        "id": null,
-       "img": null,
+       "img": "p-gorgeous-flower-display.webp",
        "star": null,
        "bits": [
         "Florist series",
@@ -3055,7 +3055,7 @@
       {
        "name": "Golden Milk Can",
        "id": null,
-       "img": null,
+       "img": "p-golden-milk-can.webp",
        "star": null,
        "bits": [
         "Rancher series",
@@ -3067,7 +3067,7 @@
       {
        "name": "Champion Beetle Battle Toy",
        "id": null,
-       "img": null,
+       "img": "p-champion-beetle-battle-toy.webp",
        "star": null,
        "bits": [
         "Bug series",
@@ -3079,7 +3079,7 @@
       {
        "name": "Mysterious Mushroom Stand",
        "id": null,
-       "img": null,
+       "img": "p-mysterious-mushroom-stand.webp",
        "star": null,
        "bits": [
         "Forager series",
@@ -3091,7 +3091,7 @@
       {
        "name": "Guardian Fish Pool",
        "id": null,
-       "img": null,
+       "img": "p-guardian-fish-pool.webp",
        "star": null,
        "bits": [
         "Fish series",
@@ -3103,7 +3103,7 @@
       {
        "name": "Elegant Outdoor Kitchen",
        "id": null,
-       "img": null,
+       "img": "p-elegant-outdoor-kitchen.webp",
        "star": null,
        "bits": [
         "Chef series",
@@ -3196,13 +3196,15 @@
        "id": "power-berry",
        "img": null,
        "star": null,
-       "bits": [],
-       "price": "15,000 HE (first purchase only)"
+       "bits": [
+        "First purchase only"
+       ],
+       "price": "15,000 HE"
       },
       {
        "name": "Leaf Tent",
        "id": null,
-       "img": null,
+       "img": "p-leaf-tent.webp",
        "star": null,
        "bits": [],
        "price": "6,000 HE"
@@ -3210,7 +3212,7 @@
       {
        "name": "Leaf Counter",
        "id": null,
-       "img": null,
+       "img": "p-leaf-counter.webp",
        "star": null,
        "bits": [],
        "price": "5,000 HE"
@@ -3218,7 +3220,7 @@
       {
        "name": "Nature Sprite Gift",
        "id": null,
-       "img": null,
+       "img": "p-nature-sprite-gift.webp",
        "star": null,
        "bits": [],
        "price": "4,500 HE"
@@ -3234,7 +3236,7 @@
       {
        "name": "Weeds",
        "id": null,
-       "img": null,
+       "img": "p-weeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "300 HE"
@@ -3312,9 +3314,9 @@
        "price": "1,000 HE"
       },
       {
-       "name": "Burdock Seed",
-       "id": null,
-       "img": null,
+       "name": "Burdock Seeds",
+       "id": "burdock",
+       "img": "w-burdock-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3381,7 +3383,7 @@
       {
        "name": "Blossom Glider",
        "id": null,
-       "img": null,
+       "img": "p-blossom-glider.webp",
        "star": null,
        "bits": [],
        "price": "10,000 HE",
@@ -3390,7 +3392,7 @@
       {
        "name": "Drifter Glider",
        "id": null,
-       "img": null,
+       "img": "p-drifter-glider.webp",
        "star": null,
        "bits": [],
        "price": "10,000 HE",
@@ -3399,7 +3401,7 @@
       {
        "name": "Bumble Glider",
        "id": null,
-       "img": null,
+       "img": "p-bumble-glider.webp",
        "star": null,
        "bits": [],
        "price": "10,000 HE",
@@ -3408,7 +3410,7 @@
       {
        "name": "Signal Glider",
        "id": null,
-       "img": null,
+       "img": "p-signal-glider.webp",
        "star": null,
        "bits": [],
        "price": "10,000 HE",
@@ -3417,7 +3419,7 @@
       {
        "name": "Fortune Glider",
        "id": null,
-       "img": null,
+       "img": "p-fortune-glider.webp",
        "star": null,
        "bits": [],
        "price": "10,000 HE",
@@ -3426,7 +3428,7 @@
       {
        "name": "Sprouting Leaf Counter",
        "id": null,
-       "img": null,
+       "img": "p-sprouting-leaf-counter.webp",
        "star": null,
        "bits": [],
        "price": "20,000 HE",
@@ -3435,7 +3437,7 @@
       {
        "name": "Sprouting Leaf Tent",
        "id": null,
-       "img": null,
+       "img": "p-sprouting-leaf-tent.webp",
        "star": null,
        "bits": [],
        "price": "30,000 HE",
@@ -3444,7 +3446,7 @@
       {
        "name": "Wonderful Nature Sprite Gift",
        "id": null,
-       "img": null,
+       "img": "p-wonderful-nature-sprite-gift.webp",
        "star": null,
        "bits": [],
        "price": "20,000 HE",
@@ -3453,7 +3455,7 @@
       {
        "name": "Tree Stump House",
        "id": null,
-       "img": null,
+       "img": "p-tree-stump-house.webp",
        "star": null,
        "bits": [],
        "price": "8,000 HE",
@@ -3543,7 +3545,7 @@
       {
        "name": "Flourishing Leaf Counter",
        "id": null,
-       "img": null,
+       "img": "p-flourishing-leaf-counter.webp",
        "star": null,
        "bits": [],
        "price": "80,000 HE",
@@ -3552,7 +3554,7 @@
       {
        "name": "Flourishing Leaf Tent",
        "id": null,
-       "img": null,
+       "img": "p-flourishing-leaf-tent.webp",
        "star": null,
        "bits": [],
        "price": "150,000 HE",
@@ -3561,7 +3563,7 @@
       {
        "name": "Happy Nature Sprite Gift",
        "id": null,
-       "img": null,
+       "img": "p-happy-nature-sprite-gift.webp",
        "star": null,
        "bits": [],
        "price": "100,000 HE",
@@ -3570,7 +3572,7 @@
       {
        "name": "Cozy Tree Stump House",
        "id": null,
-       "img": null,
+       "img": "p-cozy-tree-stump-house.webp",
        "star": null,
        "bits": [],
        "price": "40,000 HE",
@@ -3579,7 +3581,7 @@
       {
        "name": "Comfy Tree Stump House",
        "id": null,
-       "img": null,
+       "img": "p-comfy-tree-stump-house.webp",
        "star": null,
        "bits": [],
        "price": "200,000 HE",
@@ -3597,7 +3599,7 @@
       {
        "name": "Finley’s Rosette",
        "id": null,
-       "img": null,
+       "img": "p-finley-s-rosette.webp",
        "star": null,
        "bits": [],
        "price": "560,000 HE",
@@ -3606,7 +3608,7 @@
       {
        "name": "Honey’s Rosette",
        "id": null,
-       "img": null,
+       "img": "p-honey-s-rosette.webp",
        "star": null,
        "bits": [],
        "price": "560,000 HE",
@@ -3615,7 +3617,7 @@
       {
        "name": "Ivy’s Rosette",
        "id": null,
-       "img": null,
+       "img": "p-ivy-s-rosette.webp",
        "star": null,
        "bits": [],
        "price": "560,000 HE",
@@ -3624,7 +3626,7 @@
       {
        "name": "Penny’s Rosette",
        "id": null,
-       "img": null,
+       "img": "p-penny-s-rosette.webp",
        "star": null,
        "bits": [],
        "price": "560,000 HE",
@@ -3633,7 +3635,7 @@
       {
        "name": "Webby’s Rosette",
        "id": null,
-       "img": null,
+       "img": "p-webby-s-rosette.webp",
        "star": null,
        "bits": [],
        "price": "560,000 HE",
@@ -3757,7 +3759,7 @@
       {
        "name": "Frying Pan",
        "id": null,
-       "img": null,
+       "img": "p-frying-pan.webp",
        "star": null,
        "bits": [],
        "text": "Allows you to cook recipes which require the Frying Pan",
@@ -3766,7 +3768,7 @@
       {
        "name": "Cooking Pot",
        "id": null,
-       "img": null,
+       "img": "p-cooking-pot.webp",
        "star": null,
        "bits": [],
        "text": "Allows you to cook recipes which require the Cooking Pot",
@@ -3775,7 +3777,7 @@
       {
        "name": "Oven",
        "id": null,
-       "img": null,
+       "img": "p-oven.webp",
        "star": null,
        "bits": [],
        "text": "Allows you to cook recipes which require the Oven",
@@ -4251,7 +4253,7 @@
       {
        "name": "Empty Can",
        "id": null,
-       "img": null,
+       "img": "p-empty-can.webp",
        "star": null,
        "bits": [
         "1 G at your own stall"
@@ -4261,7 +4263,7 @@
       {
        "name": "Large Empty Can",
        "id": null,
-       "img": null,
+       "img": "p-large-empty-can.webp",
        "star": null,
        "bits": [
         "2 G at your own stall"
@@ -4269,9 +4271,9 @@
        "price": "400 G"
       },
       {
-       "name": "Rare Can",
+       "name": "Rare Empty Can",
        "id": null,
-       "img": null,
+       "img": "p-rare-empty-can.webp",
        "star": null,
        "bits": [
         "3 G at your own stall"
@@ -4281,7 +4283,7 @@
       {
        "name": "Empty Bottle",
        "id": null,
-       "img": null,
+       "img": "p-empty-bottle.webp",
        "star": null,
        "bits": [
         "2 G at your own stall"
@@ -4291,7 +4293,7 @@
       {
        "name": "Large Empty Bottle",
        "id": null,
-       "img": null,
+       "img": "p-large-empty-bottle.webp",
        "star": null,
        "bits": [
         "3 G at your own stall"
@@ -4301,7 +4303,7 @@
       {
        "name": "Green Bottle",
        "id": null,
-       "img": null,
+       "img": "p-green-bottle.webp",
        "star": null,
        "bits": [
         "7 G at your own stall"
@@ -4311,7 +4313,7 @@
       {
        "name": "Red Bottle",
        "id": null,
-       "img": null,
+       "img": "p-red-bottle.webp",
        "star": null,
        "bits": [
         "7 G at your own stall"
@@ -4321,7 +4323,7 @@
       {
        "name": "Purple Bottle",
        "id": null,
-       "img": null,
+       "img": "p-purple-bottle.webp",
        "star": null,
        "bits": [
         "7 G at your own stall"
@@ -4331,7 +4333,7 @@
       {
        "name": "Blue Bottle",
        "id": null,
-       "img": null,
+       "img": "p-blue-bottle.webp",
        "star": null,
        "bits": [
         "7 G at your own stall"
@@ -4341,7 +4343,7 @@
       {
        "name": "Aqua Bottle",
        "id": null,
-       "img": null,
+       "img": "p-aqua-bottle.webp",
        "star": null,
        "bits": [
         "7 G at your own stall"
@@ -4351,7 +4353,7 @@
       {
        "name": "Yellow Bottle",
        "id": null,
-       "img": null,
+       "img": "p-yellow-bottle.webp",
        "star": null,
        "bits": [
         "7 G at your own stall"
@@ -4361,7 +4363,7 @@
       {
        "name": "Orange Bottle",
        "id": null,
-       "img": null,
+       "img": "p-orange-bottle.webp",
        "star": null,
        "bits": [
         "7 G at your own stall"
@@ -4371,7 +4373,7 @@
       {
        "name": "Old Left Boot",
        "id": null,
-       "img": null,
+       "img": "p-old-left-boot.webp",
        "star": null,
        "bits": [
         "4 G at your own stall"
@@ -4381,7 +4383,7 @@
       {
        "name": "Old Right Boot",
        "id": null,
-       "img": null,
+       "img": "p-old-right-boot.webp",
        "star": null,
        "bits": [
         "5 G at your own stall"

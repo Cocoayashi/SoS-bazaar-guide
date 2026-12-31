@@ -43,6 +43,24 @@ def grid(table):
     return out
 
 
+def gallery(cache):
+    """Pictures of things that don't have a page in the app, from the wiki's lists: name -> picture address."""
+    out = {}
+    for sec in ("bazaar-decor", "gliders", "utensils", "treasure-recyclables", "fishing-items", "forageables"):
+        for f in cache.glob(f"items__{sec}_??????.html"):
+            for row in re.findall(r"<tr[^>]*>(.*?)</tr>", P.content(f.read_text(encoding="utf-8")), S):
+                cell, icon = re.search(r"<td[^>]*>(.*?)</td>", row, S), re.search(r'src="([^"]+)"', row)
+                if cell and icon:
+                    out.setdefault(P.text(cell[1]), icon[1])
+    for f in cache.glob("animals__*.html"):
+        page = f.read_text(encoding="utf-8")
+        slug = f.stem.split("__")[1].rsplit("_", 1)[0]
+        icon = re.search(rf'src="([^"]+/{slug}\.png)"', P.content(page))
+        if icon:
+            out[P.h1(page)] = icon[1]
+    return out
+
+
 def money(s):
     return re.sub(r"(?<=\d)g$", " G", s)
 
@@ -65,17 +83,21 @@ def main():
     dishes = [x["name"] for x in data["recipes"]]
     pictures = {x["name"]: x["img"] for x in goods["windmill"]}
     problems, images, shops, outfits = [], {}, [], []
+    photos = gallery(cache)
 
     def item(cell):
         """name, the app page it belongs to, and a picture for things without a page"""
-        name = P.text(cell).replace("Study Lumber", "Sturdy Lumber").replace("Matcah", "Matcha")
+        name = P.text(cell).replace("Study Lumber", "Sturdy Lumber").replace("Matcah", "Matcha").replace("Florist Conter", "Florist Counter").replace("Burdock Seed", "Burdock Seeds").replace("Seedss", "Seeds").replace("Rare Can", "Rare Empty Can")
         star = re.search(r" \(☆([\d.]+)\)$", name)
         name = name[:star.start()] if star else name
         if name not in ids:  # the shop pages misspell a few dishes ("Hash Brown", "Cappucchino")
             close = difflib.get_close_matches(name, dishes, 1, 0.87)
             name = close[0] if close else name
         page = ids.get(name) or crops.get(re.sub(r" (Seeds|Seedling)$", "", name))
-        return {"name": name, "id": page, "img": pictures.get(name) if name not in ids else None, "star": star and star[1].removesuffix(".0")}
+        img = pictures.get(name) if name not in ids else None
+        if not img and not page and name in photos:
+            img = images.setdefault(photos[name], f"p-{P.slugify(name)}.webp")
+        return {"name": name, "id": page, "img": img, "star": star and star[1].removesuffix(".0")}
 
     def rows_of(table):
         rows = grid(table)
@@ -119,6 +141,10 @@ def main():
                     bits.append(value)
                 else:
                     problems.append(f"unknown column {key}")
+            note = re.fullmatch(r"(.+?) \((.+)\)", entry.get("price", ""))
+            if note:  # "15,000 HE (first purchase only)"
+                entry["price"] = note[1]
+                bits.append(note[2][:1].upper() + note[2][1:])
             entry["bits"] = bits
             out.append(entry)
         return out

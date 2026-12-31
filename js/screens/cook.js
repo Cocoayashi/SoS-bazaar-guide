@@ -20,7 +20,7 @@ export const cookScreen = () => {
       <div class="card">
         <div class="counter" id="count"></div>
         <div class="search">${ICON.search}<input id="q" type="search" placeholder="Add an ingredient you have" value="${esc(ui.cookQuery)}" autocomplete="off"></div>
-        <div id="found" class="chips wrap"></div>
+        <div id="picks" class="chips wrap"></div>
         <div id="browse">${ING_KINDS.map(k => [k, usable.filter(x => inKind(x, k))]).filter(([, xs]) => xs.length).map(([k, xs]) =>
           `<details class="others"><summary>${esc(k)}</summary>${SEASONAL.includes(k) ? seasonSeg() : ""}<div class="chips wrap gift-list${SEASONAL.includes(k) ? " seasonal" : ""}">${xs.map(chip).join("")}</div></details>`).join("")}</div>
         <div id="mine"></div>
@@ -97,7 +97,7 @@ export const cookScreen = () => {
         const ws = words(ui.cookQuery), phrase = searchText(ui.cookQuery.trim());
         $("#browse", main).hidden = ws.length > 0;
         const list = ws.length ? usable.filter(x => matches(x, ws)).sort((x, y) => y._search.startsWith(phrase) - x._search.startsWith(phrase)) : [];
-        $("#found", main).innerHTML = list.slice(0, 24).map(chip).join("") || (ws.length ? `<p class="hint">No ingredients match.</p>` : "");
+        $("#picks", main).innerHTML = list.slice(0, 24).map(chip).join("") || (ws.length ? `<p class="hint">No ingredients match.</p>` : "");
       };
       const mark = (id, on) => {
         if (on) state.pantry[id] = true; else delete state.pantry[id];

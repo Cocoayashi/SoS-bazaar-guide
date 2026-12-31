@@ -65,6 +65,8 @@ Shops and outfits (after `parse_goods.py`, before the bazaar ranks, which use th
 
 ```powershell
 py -3.13 -I tools\fetch.py $cache "$b/shops/"      # then every shop page linked from it
+# pictures of what they sell: these lists, and each "$b/animals/.../" page
+py -3.13 -I tools\fetch.py $cache "$b/items/bazaar-decor/" "$b/items/gliders/" "$b/items/utensils/" "$b/items/treasure-recyclables/" "$b/items/fishing-items/" "$b/items/forageables/"
 py -3.13 -I -X utf8 tools\parse_shops.py $cache .
 py -3.13 -I tools\fetch.py img --images tools\shops-images.txt
 ```

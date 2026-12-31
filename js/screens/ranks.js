@@ -55,7 +55,8 @@ const PARTS = [["story", "1–7 Main story"], ["after", "8–99 Post-game"]];
 
 /** goTo: a rank to open at, when you come from a search result */
 export const ranksScreen = goTo => {
-  if (+goTo) { state.rankPart = +goTo <= STORY ? "story" : "after"; save(); }
+  // not saved here: two open tabs at different ranks would answer each other forever
+  if (+goTo) state.rankPart = +goTo <= STORY ? "story" : "after";
   const story = RANKS.filter(r => r.rank <= STORY), later = RANKS.filter(r => r.rank > STORY);
   const names = [...new Set(later.map(r => r.title))];
   const span = rs => rs.length > 1 ? `Ranks ${rs[0].rank}–${rs[rs.length - 1].rank}` : `Rank ${rs[0].rank}`;

@@ -16,7 +16,7 @@ const NO_RECIPES = ["special-items", "animal-food"]; // never cooked with, so th
 
 /** the shops that sell it, with the price */
 function soldAt(id) {
-  const rows = SHOPS.flatMap(s => s.sections.flatMap(x => x.rows).filter(r => r.id === id && / (G|HE|recyclables?)$/.test(r.price || "")).map(r => ({ s, r })));
+  const rows = SHOPS.flatMap(s => s.sections.flatMap(x => x.rows).filter(r => r.id === id && / (G|HE|recyclables?)( \(.*\))?$/.test(r.price || "")).map(r => ({ s, r })));
   return rows.length ? `<div class="section-title">Sold at</div><div class="list">${rows.map(({ s, r }) => `<a class="row unlock" href="#/shop/${s.id}" data-sold="${s.id}"><div class="thumb shop-pic"><img src="img/${esc(s.img)}" alt="" loading="lazy"></div>
     <div class="row-main"><div class="row-title">${esc(s.name)}</div><div class="note">${esc([...r.bits, r.need].filter(Boolean).join(" · "))}</div></div><div class="row-price">${esc(r.price)}</div></a>`).join("")}</div>` : "";
 }

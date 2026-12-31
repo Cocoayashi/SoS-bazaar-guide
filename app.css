@@ -474,6 +474,7 @@ main, .col { container-type: inline-size; }
   .list { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .list .row { border-bottom: 0; box-shadow: 1px 0 0 var(--line), 0 1px 0 var(--line); }
   .list .more, .list .empty { grid-column: 1 / -1; box-shadow: 0 -1px 0 var(--line); }
+  .list .list-label { grid-column: 1 / -1; }
 }
 /* one item's page is two-column on any iPad, upright too, with its picture and name on the left (not on a sideways phone) */
 @media (min-height: 600px) {

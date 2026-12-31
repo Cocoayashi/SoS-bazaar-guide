@@ -1,6 +1,6 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v20";
+const VERSION = "v23";
 const APP = `app-${VERSION}`;
 const IMG = "img-v2"; // change this when pictures are replaced under the same or new names, so old copies are cleared
 const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "data/critters.json", "data/goods.json", "data/titles.json", "data/ranks.json", "data/shops.json", "manifest.webmanifest",
@@ -41,7 +41,7 @@ async function cacheAllImages() {
     const { critters } = await (await caches.match("data/critters.json")).json();
     const { goods, windmill } = await (await caches.match("data/goods.json")).json();
     const { shops, outfits } = await (await caches.match("data/shops.json")).json();
-    const names = new Set([...shops, ...outfits, ...goods, ...windmill, ...critters, ...critters.flatMap(c => c.places.map(p => ({ img: p.map }))), ...data.recipes, ...data.crops, ...data.ingredients, ...people.villagers, ...Object.values(people.items)].map(x => x.img).filter(Boolean));
+    const names = new Set([...shops, ...shops.flatMap(s => s.sections.flatMap(x => x.rows)), ...outfits, ...goods, ...windmill, ...critters, ...critters.flatMap(c => c.places.map(p => ({ img: p.map }))), ...data.recipes, ...data.crops, ...data.ingredients, ...people.villagers, ...Object.values(people.items)].map(x => x.img).filter(Boolean));
     const cache = await caches.open(IMG);
     for (const n of names) {
       const url = new URL(`img/${n}`, self.registration.scope).href;
