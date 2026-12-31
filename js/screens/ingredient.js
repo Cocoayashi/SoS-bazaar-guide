@@ -37,7 +37,7 @@ export const itemScreen = id => {
   return {
     title: it.name,
     back: true,
-    rows: !it.isBug,
+    rows: !it.isBug && !NO_RECIPES.includes(it.section),
     html: `
       <div class="cols detail wide-left"><div class="col">
       <div class="hero">
