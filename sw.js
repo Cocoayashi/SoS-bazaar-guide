@@ -11,7 +11,7 @@ const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.
   "js/screens/characters.js", "js/screens/cook.js", "js/screens/credits.js", "js/screens/crop.js",
   "js/screens/crops.js", "js/screens/fish.js", "js/screens/ingredient.js", "js/screens/ingredients.js",
   "js/screens/recipe.js", "js/screens/recipes.js", "js/screens/trend.js", "js/screens/trends.js",
-  "js/state.js", "js/ui/parts.js", "js/ui/rows.js", "js/ui/storage-button.js",
+  "js/state.js", "js/ui/parts.js", "js/ui/price-card.js", "js/ui/rows.js", "js/ui/storage-button.js",
   "js/ui/usage-list.js", "js/util.js"];
 
 self.addEventListener("install", e => {

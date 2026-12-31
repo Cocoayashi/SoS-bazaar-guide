@@ -4,7 +4,8 @@ import { ICON } from "../icons.js";
 import { state, save, ui, isCooked, isFav, setFav, setCooked } from "../state.js";
 import { D, R, T, ASKED, isHot } from "../data.js";
 import { notFound, render } from "../router.js";
-import { trendChip, ingChip, heartsLabel, face, priceTable, foot, bindMore } from "../ui/parts.js";
+import { trendChip, ingChip, heartsLabel, face, foot, bindMore } from "../ui/parts.js";
+import { priceCard } from "../ui/price-card.js";
 import { storeButton } from "../ui/storage-button.js";
 import { usageSections } from "../ui/usage-list.js";
 
@@ -55,7 +56,7 @@ export const recipeScreen = id => {
         <div class="card"><div class="chips wrap">${r.optional.map(ingChip).join("")}</div></div>` : ""}
       </div><div class="col">
       <div class="section-title">Sell price by quality</div>
-      <div class="card">${priceTable(r.basePrice, r)}</div>
+      ${priceCard(r)}
       <div class="section-title">Details</div>
       <div class="card kv">
         ${r.effect ? `<div class="k">Effect</div><div>${esc(r.effect)}</div>` : ""}

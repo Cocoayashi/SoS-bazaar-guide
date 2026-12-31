@@ -3,6 +3,7 @@ import { $, esc } from "./util.js";
 import { index } from "./data.js";
 import { screens, render, openAtTop } from "./router.js";
 import { onStorageClick } from "./ui/storage-button.js";
+import { onPricesClick } from "./ui/price-card.js";
 import { trendsScreen } from "./screens/trends.js";
 import { trendScreen } from "./screens/trend.js";
 import { calcScreen } from "./screens/calculator.js";
@@ -40,6 +41,7 @@ Object.assign(screens, {
 
 addEventListener("hashchange", () => render());
 document.addEventListener("click", onStorageClick);
+document.addEventListener("click", onPricesClick);
 document.addEventListener("click", openAtTop);
 
 Promise.all([

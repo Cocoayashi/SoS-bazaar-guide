@@ -4,7 +4,8 @@ import { ICON } from "../icons.js";
 import { isCaught, setCaught } from "../state.js";
 import { I, T, BASE, MAKES, isHot } from "../data.js";
 import { notFound, render } from "../router.js";
-import { trendChip, ingChip, priceTable, foot, bindMore } from "../ui/parts.js";
+import { trendChip, ingChip, foot, bindMore } from "../ui/parts.js";
+import { priceCard } from "../ui/price-card.js";
 import { storeButton } from "../ui/storage-button.js";
 import { usageSections } from "../ui/usage-list.js";
 
@@ -42,7 +43,7 @@ export const itemScreen = id => {
         <div class="card"><div class="chips wrap">${it.madeFrom.map(m => `${ingChip(m.crop)}<span class="or">${esc(m.windmill)}</span>`).join("")}</div></div>` : ""}
       ${makes.length ? `<div class="section-title">Used to make</div><div class="card"><div class="chips wrap">${makes.map(ingChip).join("")}</div></div>` : ""}
       ${BASE.has(id) ? `<p class="hint" style="text-align:center">Upgraded version of ${ingChip(BASE.get(id))}</p>` : ""}
-      ${hasPrices ? `<div class="section-title">Sell price by quality</div><div class="card">${priceTable(it.basePrice, it)}</div>` : ""}
+      ${hasPrices ? `<div class="section-title">Sell price by quality</div>${priceCard(it)}` : ""}
       </div><div class="col">
       ${(makes.length || it.isFish) && !it.usedIn.length && !it.usedInOptional.length ? "" : usageSections(id)}
       </div></div>

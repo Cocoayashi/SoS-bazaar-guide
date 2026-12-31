@@ -29,9 +29,10 @@ export const heartsLabel = q => q.hearts ? `${q.hearts}${ICON.heart}` : "";
 export const face = v => `<div class="thumb face"><img src="img/${esc(v.img)}" alt="" loading="lazy"></div>`;
 export const colorDot = c => `<span class="gift-color g-${esc(c)}"></span>`;
 
-export function priceTable(base, item, sel = state.star, hot = isHot(item)) {
+/** short: the only stars to show until the table is opened (see price-card.js); leave it out to show them all */
+export function priceTable(base, item, sel = state.star, hot = isHot(item), short = STARS) {
   const canTrend = item.trends?.length > 0;
-  const rows = STARS.map(s => `<tr class="${s === sel ? "sel" : ""}">
+  const rows = STARS.map(s => `<tr class="${s === sel ? "sel" : ""}${short.includes(s) ? "" : " extra"}">
       <td class="star">★ ${s}</td>
       <td class="${hot ? "" : "on-trend"}">${fmt(priceAt(base, s, false))} G</td>
       ${canTrend ? `<td class="t ${hot ? "on-trend" : ""}">${fmt(priceAt(base, s, true))} G</td>` : ""}</tr>`).join("");

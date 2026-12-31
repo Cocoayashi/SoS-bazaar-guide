@@ -129,6 +129,8 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 ## Code split up 2026-12-31
 - `app.js` was split into small files in `js/`: `main.js` starts everything, each screen has its own file in `js/screens/`, shared pieces are in `js/ui/`. No build step. New files in `js/` must be added to the list in `sw.js`.
 
+- **Sell price by quality** is short on phones (★0.5, ★5, ★7 and the star picked in the lists) with a button for all 14. Tablets start with all of them.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 

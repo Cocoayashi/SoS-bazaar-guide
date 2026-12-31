@@ -3,8 +3,9 @@ import { esc, fmt } from "../util.js";
 import { ICON } from "../icons.js";
 import { R, C, T, nameOf, isHot } from "../data.js";
 import { notFound, render } from "../router.js";
-import { trendChip, ingChip, priceTable, pagedList, foot, bindMore } from "../ui/parts.js";
+import { trendChip, ingChip, pagedList, foot, bindMore } from "../ui/parts.js";
 import { recipeRow } from "../ui/rows.js";
+import { priceCard } from "../ui/price-card.js";
 import { storeButton } from "../ui/storage-button.js";
 import { usageSections } from "../ui/usage-list.js";
 
@@ -44,7 +45,7 @@ export const cropScreen = id => {
       ${products.length ? `<div class="section-title">Windmill</div>
         <div class="card"><div class="chips wrap">${products.map(p => `${ingChip(p.id)}<span class="or">${esc(p.windmill)}</span>`).join("")}</div></div>` : ""}
       <div class="section-title">Sell price by quality</div>
-      <div class="card">${priceTable(c.basePrice, c)}</div>
+      ${priceCard(c)}
       </div><div class="col">
       ${usageSections(id)}
       ${via.length ? `<div class="section-title">Used via windmill <span class="count">${via.length}</span></div>${pagedList("via-" + id, via, recipeRow)}` : ""}

@@ -36,7 +36,7 @@ export const state = Object.assign({
 }, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
 
 export const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
-export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", teaQuery: "", charQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
+export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", teaQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, quickFish: false };
 export const isCaught = f => !!state.caught[f.id];
 
 export function setCaught(id, on) {
