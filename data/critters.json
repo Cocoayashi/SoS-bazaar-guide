@@ -1,0 +1,3146 @@
+{
+ "scraped": "2026-12-31",
+ "critters": [
+  {
+   "id": "bagworm-moth",
+   "name": "Bagworm Moth",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-bagworm-moth.png",
+   "facts": [
+    [
+     "Category",
+     "Bagworm"
+    ],
+    [
+     "Season",
+     "Winter"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "Any Time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Bagworm Moth (ミノムシ) is a bug that can be caught during winter in Story of Seasons: Grand Bazaar.",
+    "It is the only bug available solely in winter, making it a unique seasonal catch.",
+    "And unlike other tree bugs such as cicadas and beetles that cling to tree trunks, the Bagworm Moth hangs from a tree branch. It can be found near the Nature Sprite’s tree in Zephyr Town."
+   ],
+   "seasons": [
+    "Winter"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Tree at point (d)",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 200,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "bee",
+   "name": "Bee",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-bee.png",
+   "facts": [
+    [
+     "Category",
+     "Bee"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "Any Time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Bee (ハチ) is a bug that can be caught during any season in Story of Seasons: Grand Bazaar.",
+    "It can be found in the air near the beehives in the Mountain Area.",
+    "Note that bees will only appear once you have flowers planted in your beekeeping field."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Near Beehives",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 180,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "bell-cricket",
+   "name": "Bell Cricket",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-bell-cricket.png",
+   "facts": [
+    [
+     "Category",
+     "Cricket"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Bell Cricket (スズムシ) is a cricket that can be caught during fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug that you can find near your home and near the red windmill on your farm.",
+    "Bell Crickets appear throughout the entire month of fall, but only during evening and nighttime hours from 6:00 PM to 4:59 AM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Autumn"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Near Your Home and Red Windmill",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 90,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "black-firefly",
+   "name": "Black Firefly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-black-firefly.png",
+   "facts": [
+    [
+     "Category",
+     "Firefly"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Black Firefly (クロマドホタル) is a firefly that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air near the eastern river area in Zephyr Town, caught by jumping and pressing A.",
+    "Black Fireflies appear throughout the entire month of summer, but only during evening and nighttime hours from 6:00 PM to 4:59 AM. They require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Near East Stream",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 150,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "black-swallowtail-butterfly",
+   "name": "Black Swallowtail Butterfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-black-swallowtail-butterfly.png",
+   "facts": [
+    [
+     "Category",
+     "Butterfly"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Days",
+     "10th – 19th"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ]
+   ],
+   "about": [
+    "The Black Swallowtail Butterfly (ミヤマカラスアゲハ) is a butterfly that can be caught during spring in Story of Seasons: Grand Bazaar. It is a flying bug found throughout the entire Mountain Area, caught by jumping and pressing A.",
+    "Black Swallowtail Butterflies have a limited spawn window, appearing only from the 10th to the 19th of spring during daytime hours from 6:00 AM to 5:59 PM. They require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 600,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "brown-cicada",
+   "name": "Brown Cicada",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-brown-cicada.png",
+   "facts": [
+    [
+     "Category",
+     "Cicada"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "1st – 20th"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Brown Cicada (アブラゼミ) is a cicada that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree-dwelling bug found on a specific tree on your farm (marked on the map below).",
+    "Brown Cicadas can only appear during the first 20 days of summer (1st – 20th), and only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Tree at Point C",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 100,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "brown-firefly",
+   "name": "Brown Firefly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-brown-firefly.png",
+   "facts": [
+    [
+     "Category",
+     "Firefly"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "15th – 31st"
+    ],
+    [
+     "Time",
+     "8:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Brown Firefly (シブイロヒゲホタル) is a firefly that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air near the riverside and Point D (mapped below) in Zephyr Town.",
+    "Brown Fireflies only appear during the second half of summer, from the 15th to the 31st, and only during nighttime hours from 8:00 PM to 4:59 AM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Near Riverside and Point D",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 180,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "cabbage-white-butterfly",
+   "name": "Cabbage White Butterfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-cabbage-white-butterfly.png",
+   "facts": [
+    [
+     "Category",
+     "Butterfly"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Cabbage White Butterfly (モンシロチョウ) is a butterfly that can be caught during spring in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air throughout your Farm, Zephyr Town, and the Mountain Area.",
+    "These butterflies appear throughout the entire month of spring during daytime hours from 6:00 AM to 5:59 PM. And they will only appear when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Farm",
+    "Zephyr Town",
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    },
+    {
+     "area": "Zephyr Town",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    },
+    {
+     "area": "Mountain Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 50,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "cricket",
+   "name": "Cricket",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-cricket.png",
+   "facts": [
+    [
+     "Category",
+     "Cricket"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "Any Time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Rare"
+    ]
+   ],
+   "about": [
+    "The Cricket (コオロギ) is a bug that can be caught during fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug found near the entrance and slope to the upstream summit in the Mountain Area.",
+    "Crickets appear throughout the entire month of fall and can be found at any time of day. Yet despite their wide availability window, Crickets are very rare and one of the more valuable bugs in the game."
+   ],
+   "seasons": [
+    "Autumn"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Near Entrance and slope the summit",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 1600,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "elephant-beetle",
+   "name": "Elephant Beetle",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-elephant-beetle.png",
+   "facts": [
+    [
+     "Category",
+     "Beetle"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "7:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Elephant Beetle (ゾウカブト) is a beetle that can be caught during summer nights in Story of Seasons: Grand Bazaar.",
+    "It spawns on a set of specific trees in Zephyr Town (noted on the map below).",
+    "Elephant Beetles can appear throughout the entire month of summer, but only during evening and nighttime hours from 7:00 PM to 4:59 AM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Trees labeled (b)",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 150,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "emperor-butterfly",
+   "name": "Emperor Butterfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-emperor-butterfly.png",
+   "facts": [
+    [
+     "Category",
+     "Butterfly"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ]
+   ],
+   "about": [
+    "The Emperor Butterfly (オオムラサキ) is a rare butterfly that can be caught during spring in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air near Field 3 on your farm, so you will need to purchase the Extra Field Expansion from Wilbur’s Workshop first before this can spawn.",
+    "Emperor Butterflies appear throughout the entire month of spring during daytime hours from 6:00 AM to 5:59 PM. They require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Near Field 3",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 500,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "emperor-dragonfly",
+   "name": "Emperor Dragonfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-emperor-dragonfly.png",
+   "facts": [
+    [
+     "Category",
+     "Dragonfly"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Days",
+     "15th – 31st"
+    ],
+    [
+     "Time",
+     "12:00 PM – 4:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ]
+   ],
+   "about": [
+    "The Emperor Dragonfly (オオギンヤンマ) is a dragonfly that can be caught during fall in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air throughout the Mountain Area.",
+    "Emperor Dragonflies only appear during the second half of fall, from the 15th through the 31st. They can be spotted during the afternoon hours from 12:00 PM to 4:59 PM, and require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Autumn"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 1800,
+   "trends": [
+    "dragonflies-grasshoppers"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "evening-cicada",
+   "name": "Evening Cicada",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-evening-cicada.png",
+   "facts": [
+    [
+     "Category",
+     "Cicada"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "4:00 PM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ]
+   ],
+   "about": [
+    "The Evening Cicada (ヒグラシ) is a cicada that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree-dwelling bug found on a specific tree in Zephyr Town (detailed on the map below).",
+    "Evening Cicadas also have one of the narrowest time windows of any bug in the game, appearing only during a two-hour window from 4:00 PM to 5:59 PM. They can be found throughout the entire month of summer, but require clear weather to spawn (sunny or cloudy only)."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Trees or points marked (a)",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 800,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "ezo-cicada",
+   "name": "Ezo Cicada",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-ezo-cicada.png",
+   "facts": [
+    [
+     "Category",
+     "Cicada"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "21st – 31st"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ]
+   ],
+   "about": [
+    "The Ezo Cicada (エゾゼミ) is a cicada that can be caught during late summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree-dwelling bug that can be found on a specific tree on your farm (marked on the map below).",
+    "Unlike most cicadas that can spawn across all of summer, the Ezo Cicada only spawns during the last third of summer, from the 21st to the 31st. It is active during daytime hours from 6:00 AM to 5:59 PM, and requires sunny or cloudy weather."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Tree at point (d)",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 600,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "genji-firefly",
+   "name": "Genji Firefly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-genji-firefly.png",
+   "facts": [
+    [
+     "Category",
+     "Firefly"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "4:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Genji Firefly (ゲンジボタル) is a firefly that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air near the upstream pond and warp portal in the Mountain Area.",
+    "These firefiles are out for the entire month of summer, but they only appear in the evening & late night hours from 4:00 PM to 4:59 AM."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Near Upstream Pond and Warp Portal",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 70,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "giant-stag-beetle",
+   "name": "Giant Stag Beetle",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-giant-stag-beetle.png",
+   "facts": [
+    [
+     "Category",
+     "Stag Beetle"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "8:00 PM – 11:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Giant Stag Beetle (オオクワガタ) is a beetle that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree-dwelling bug found only on specific trees in the Mountain Area (noted on the map below).",
+    "Giant Stag Beetles appear throughout all of summer, but only during a narrow nighttime window from 8:00 PM to 11:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Trees at points marked (b)",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 200,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "glossy-stag-beetle",
+   "name": "Glossy Stag Beetle",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-glossy-stag-beetle.png",
+   "facts": [
+    [
+     "Category",
+     "Stag Beetle"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "1st – 20th"
+    ],
+    [
+     "Time",
+     "7:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ]
+   ],
+   "about": [
+    "The Glossy Stag Beetle (ツヤクワガタ) is a beetle that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree-dwelling bug found on a specific tree on your farm (labeled in the map below).",
+    "Glossy Stag Beetles only appear during the first 20 days of summer, from the 1st to the 20th. They are only active during the late nighttime hours from 7:00 PM to 4:59 AM and they require clear weather, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Tree marked at point (a)",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 2000,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "granti-beetle",
+   "name": "Granti Beetle",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-granti-beetle.png",
+   "facts": [
+    [
+     "Category",
+     "Beetle"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "20th – 31st"
+    ],
+    [
+     "Time",
+     "8:00 PM – 11:59 PM"
+    ],
+    [
+     "Weather",
+     "Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ]
+   ],
+   "about": [
+    "The Granti Beetle (グラントシロカブト) is a beetle that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree-dwelling bug found in the Mountain Area on a specific tree (marked in the map below).",
+    "Granti Beetles have a limited spawn window, appearing only from the 20th to the 31st of summer during late evening hours from 8:00 PM to 11:59 PM. And they only appear during rainy or stormy weather, making them one of the few insects that require wet conditions to spawn."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Tree at point (a)",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 2800,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "grass-cicada",
+   "name": "Grass Cicada",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-grass-cicada.png",
+   "facts": [
+    [
+     "Category",
+     "Cicada"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "21st – 31st"
+    ],
+    [
+     "Time",
+     "6:00 AM – 8:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ]
+   ],
+   "about": [
+    "The Grass Cicada (クマゼミ) is a cicada that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree-dwelling bug found at a specific zone in the Mountain Area (marked on the map below).",
+    "Grass Cicadas have a very narrow spawn window, appearing only during the last third of summer from the 21st to the 31st, and only during early morning hours from 6:00 AM to 8:59 AM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Point marked (c)",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 2000,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "green-tree-frog",
+   "name": "Green Tree Frog",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-green-tree-frog.png",
+   "facts": [
+    [
+     "Category",
+     "Frog"
+    ],
+    [
+     "Season",
+     "Summer, Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "Any Time"
+    ],
+    [
+     "Weather",
+     "Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Green Tree Frog (イエアメガエル) is a frog that can be caught during summer and fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground critter found near Field 2 on your farm (marked on the map below).",
+    "Unlike most other bugs or critters in the game, Green Tree Frogs only appear during rainy or stormy weather. Though they can appear at any time of day throughout the entire months of summer or fall so they are fairly easy to find."
+   ],
+   "seasons": [
+    "Summer",
+    "Autumn"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Near Field 2",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 180,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "heike-firefly",
+   "name": "Heike Firefly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-heike-firefly.png",
+   "facts": [
+    [
+     "Category",
+     "Firefly"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Heike Firefly (ヘイケボタル) is a firefly that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air near both ponds and the entrance area of the Equestrian Park.",
+    "Heike Fireflies can spawn throughout the entire month of summer, but only during evening and nighttime hours from 6:00 PM to 4:59 AM. They are also one of the more weather-tolerant fireflies, as they can appear in sunny, cloudy, rainy, and stormy weather conditions."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Equestrian Park"
+   ],
+   "places": [
+    {
+     "area": "Equestrian Park",
+     "where": "Near Left/Right Ponds and near the Entrance",
+     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+    }
+   ],
+   "basePrice": 90,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "helena-morpho-butterfly",
+   "name": "Helena Morpho Butterfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-helena-morpho-butterfly.png",
+   "facts": [
+    [
+     "Category",
+     "Butterfly"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Days",
+     "20th – 25th"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ]
+   ],
+   "about": [
+    "The Helena Morpho Butterfly (ヘレナモルフォ) is a rare butterfly found only in the Mountain Area during spring in Story of Seasons: Grand Bazaar.",
+    "It has one of the more narrow spawn windows in the game, appearing only from the 20th to the 25th of spring, and only during daytime hours from 6:00 AM to 5:59 PM.",
+    "Additionally, this butterfly also requires having your beekeeping field fully expanded via Heavy Lifters before it will appear."
+   ],
+   "seasons": [
+    "Spring"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Near Beekeeping Field",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 1000,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "hercules-beetle",
+   "name": "Hercules Beetle",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-hercules-beetle.png",
+   "facts": [
+    [
+     "Category",
+     "Beetle"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "1st – 15th"
+    ],
+    [
+     "Time",
+     "12:00 AM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Hercules Beetle (ヘラクレス) is a beetle that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It spawns on a specific tree in the Mountain Area (marked on the map below), and it can only be found during the very early morning hours from 12:00 AM to 4:59 AM.",
+    "Additionally, Hercules Beetles can only spawn during the 1st through the 15th of summer. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Tree at point (e)",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 800,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "hermit-crab",
+   "name": "Hermit Crab",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-hermit-crab.png",
+   "facts": [
+    [
+     "Category",
+     "Hermit Crab"
+    ],
+    [
+     "Season",
+     "Spring, Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "Any Time"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Hermit Crab (ヤドカリ) is a critter that can be caught during spring and summer in Story of Seasons: Grand Bazaar.",
+    "It is a ground critter that can be found along the mid-level path going up to the upstream pond in the Mountain Area.",
+    "Hermit Crabs can appear throughout all of spring or summer, and they can be found at any time of day. So these are one of the easier common critters you can find."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Mid-level path and near the Upstream Pond",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 150,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "jumbo-dragonfly",
+   "name": "Jumbo Dragonfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-jumbo-dragonfly.png",
+   "facts": [
+    [
+     "Category",
+     "Dragonfly"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ]
+   ],
+   "about": [
+    "The Jumbo Dragonfly (オニヤンマ) is a dragonfly that can be caught during fall in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air near the left and right ponds at the Equestrian Park.",
+    "Jumbo Dragonflies appear throughout the entire month of fall, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Autumn"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Equestrian Park"
+   ],
+   "places": [
+    {
+     "area": "Equestrian Park",
+     "where": "Near both ponds",
+     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+    }
+   ],
+   "basePrice": 700,
+   "trends": [
+    "dragonflies-grasshoppers"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "large-dotted-firefly",
+   "name": "Large Dotted Firefly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-large-dotted-firefly.png",
+   "facts": [
+    [
+     "Category",
+     "Firefly"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "15th – 25th"
+    ],
+    [
+     "Time",
+     "5:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Uncommon"
+    ]
+   ],
+   "about": [
+    "The Large Dotted Firefly (オオオバボタル) is a firefly that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air near the upstream river in the Mountain Area.",
+    "Large Dotted Fireflies only appear from the 15th to the 25th of summer, and only during evening and nighttime hours from 5:00 PM to 4:59 AM. They also only appear in clear weather when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Near Upstream Pond",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 1100,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "maya-beetle",
+   "name": "Maya Beetle",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-maya-beetle.png",
+   "facts": [
+    [
+     "Category",
+     "Beetle"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ]
+   ],
+   "about": [
+    "The Maya Beetle (マヤシロカブト) is a beetle that can be caught during summer nights in Story of Seasons: Grand Bazaar.",
+    "It spawns on a specific tree on your farm (marked in the map below), and it can only be found from 6:00 PM to 4:59 AM."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Tree at point (e)",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 900,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "migratory-locust",
+   "name": "Migratory Locust",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-migratory-locust.png",
+   "facts": [
+    [
+     "Category",
+     "Grasshopper"
+    ],
+    [
+     "Season",
+     "Fall, Winter"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Migratory Locust (トノサマバッタ) is a grasshopper that can be caught during fall and winter in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug found near the Awards Podium at the Equestrian Park.",
+    "Migratory Locusts appear throughout the entire month during both fall and winter, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Autumn",
+    "Winter"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Equestrian Park"
+   ],
+   "places": [
+    {
+     "area": "Equestrian Park",
+     "where": "Near the Winners Podium",
+     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+    }
+   ],
+   "basePrice": 90,
+   "trends": [
+    "dragonflies-grasshoppers"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "opal-cicada",
+   "name": "Opal Cicada",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-opal-cicada.png",
+   "facts": [
+    [
+     "Category",
+     "Cicada"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Opal Cicada (ツクツクボウシ) is a cicada that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree bug found on specific trees in Zephyr Town (marked on the map below).",
+    "Opal Cicadas can appear throughout the entire month of summer, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Trees marked as (c)",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 110,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "pale-clouded-butterfly",
+   "name": "Pale Clouded Butterfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-pale-clouded-butterfly.png",
+   "facts": [
+    [
+     "Category",
+     "Butterfly"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Pale Clouded Butterfly (モンキチョウ) is a butterfly that can be caught during spring in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air throughout both Zephyr Town and the Bazaar Area.",
+    "Pale Clouded Butterflies can appear throughout the entire month of spring, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Zephyr Town",
+    "Bazaar Area"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    },
+    {
+     "area": "Bazaar Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-bazaar.jpg"
+    }
+   ],
+   "basePrice": 80,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "pine-cricket",
+   "name": "Pine Cricket",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-pine-cricket.png",
+   "facts": [
+    [
+     "Category",
+     "Cricket"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Pine Cricket (マツムシ) is a cricket that can be caught during fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug that can be found throughout all of Zephyr Town.",
+    "Pine Crickets can spawn during any day in fall, but only during evening and nighttime hours from 6:00 PM to 4:59 AM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Autumn"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 80,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "princess-firefly",
+   "name": "Princess Firefly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-princess-firefly.png",
+   "facts": [
+    [
+     "Category",
+     "Firefly"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "5:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ]
+   ],
+   "about": [
+    "The Princess Firefly (ヒメボタル) is a firefly that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air near the pond in the Bazaar Area.",
+    "Princess Fireflies can spawn throughout the entire month of summer, but only during evening and nighttime hours from 5:00 PM to 4:59 AM."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Bazaar Area"
+   ],
+   "places": [
+    {
+     "area": "Bazaar Area",
+     "where": "Near the Bazaar Pond",
+     "map": "map-sosgb-map-bugs-bazaar.jpg"
+    }
+   ],
+   "basePrice": 500,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "pygmy-grasshopper",
+   "name": "Pygmy Grasshopper",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-pygmy-grasshopper.png",
+   "facts": [
+    [
+     "Category",
+     "Grasshopper"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Rare"
+    ]
+   ],
+   "about": [
+    "The Pygmy Grasshopper (ハラヒシバッタ) is a grasshopper that can be caught during spring, summer, and fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug that can spawn in Zephyr Town in a variety of areas (detailed on the map below).",
+    "Pygmy Grasshoppers can appear during any day across all of Spring-Fall, but only during daytime hours from 6:00 AM to 5:59 PM. Yet despite their wide seasonal availability, Pygmy Grasshoppers are a rare bug."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Near Café Madeleine, Elevated area north of Diana’s house, Near point (d)",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 400,
+   "trends": [
+    "dragonflies-grasshoppers"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "red-dragonfly",
+   "name": "Red Dragonfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-red-dragonfly.png",
+   "facts": [
+    [
+     "Category",
+     "Dragonfly"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Red Dragonfly (アカトンボ) is a dragonfly that can be caught during fall in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug that can be found anywhere in your farm, in the Mountain area, and in the Equestrian Park.",
+    "Red Dragonflies can appear throughout the entire month of fall, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Autumn"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Farm",
+    "Mountain Area",
+    "Equestrian Park"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    },
+    {
+     "area": "Mountain Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    },
+    {
+     "area": "Equestrian Park",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+    }
+   ],
+   "basePrice": 80,
+   "trends": [
+    "dragonflies-grasshoppers"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "rhinoceros-beetle",
+   "name": "Rhinoceros Beetle",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-rhinoceros-beetle.png",
+   "facts": [
+    [
+     "Category",
+     "Beetle"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "7:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Rhinoceros Beetle (カブトムシ) is a beetle that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree bug found on a specific tree on your farm (marked in the map below).",
+    "Rhinoceros Beetles can appear on any days throughout all of summer, but only during nighttime hours from 7:00 PM to 4:59 AM."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Tree at point (f)",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 120,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "robust-cicada",
+   "name": "Robust Cicada",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-robust-cicada.png",
+   "facts": [
+    [
+     "Category",
+     "Cicada"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "1st – 20th"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Robust Cicada (ミンミンゼミ) is a cicada that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree bug found on at specific points in the Mountain Area (marked on the map below).",
+    "Robust Cicadas only appear during the first 20 days of summer, and only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Trees marked (d)",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 140,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "ruby-ladybug",
+   "name": "Ruby Ladybug",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-ruby-ladybug.png",
+   "facts": [
+    [
+     "Category",
+     "Ladybug"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Ruby Ladybug (アカホシテントウ) is a ladybug that can be caught year-round in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug found throughout Zephyr Town and near the vacant lot and pond in the Bazaar Area.",
+    "Ruby Ladybugs can appear any day of all four seasons, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Zephyr Town",
+    "Bazaar Area"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    },
+    {
+     "area": "Bazaar Area",
+     "where": "Near Vacant Lot and Pond",
+     "map": "map-sosgb-map-bugs-bazaar.jpg"
+    }
+   ],
+   "basePrice": 60,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "seven-spotted-ladybug",
+   "name": "Seven-Spotted Ladybug",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-seven-spotted-ladybug.png",
+   "facts": [
+    [
+     "Category",
+     "Ladybug"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Seven-Spotted Ladybug (ナナホシテントウ) is a ladybug that can be caught during all seasons in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug found near your home and near field 2 on your farm, as well as near the ponds and the entrance at the Equestrian Park.",
+    "Seven-Spotted Ladybugs can appear on any day of any season, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Farm",
+    "Equestrian Park"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Near Your House and Field 2",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    },
+    {
+     "area": "Equestrian Park",
+     "where": "Near both Ponds and the Entrance",
+     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+    }
+   ],
+   "basePrice": 70,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "smallheaded-locust",
+   "name": "Smallheaded Locust",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-smallheaded-locust.png",
+   "facts": [
+    [
+     "Category",
+     "Grasshopper"
+    ],
+    [
+     "Season",
+     "All Seasons"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Smallheaded Locust (ショウリョウバッタ) is a grasshopper that can be caught during all four seasons in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug found across multiple areas including your farm, Zephyr Town, the Bazaar Area, and the Equestrian Park.",
+    "Smallheaded Locusts can appear on any day of any season, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Farm",
+    "Zephyr Town",
+    "Bazaar Area",
+    "Equestrian Park"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Near Your Home and the Red Windmill",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    },
+    {
+     "area": "Zephyr Town",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    },
+    {
+     "area": "Bazaar Area",
+     "where": "Near Vacant Lot",
+     "map": "map-sosgb-map-bugs-bazaar.jpg"
+    },
+    {
+     "area": "Equestrian Park",
+     "where": "Near Winners Podium",
+     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+    }
+   ],
+   "basePrice": 40,
+   "trends": [
+    "dragonflies-grasshoppers"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "spotted-frog",
+   "name": "Spotted Frog",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-spotted-frog.png",
+   "facts": [
+    [
+     "Category",
+     "Frog"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "Any Time"
+    ],
+    [
+     "Weather",
+     "Hurricane"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Spotted Frog (トノサマガエル) is a frog that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a ground critter found near the upstream pond in the Mountain Area.",
+    "But unlike most other bugs or critters, Spotted Frogs can only appear during hurricanes. So these are one of the most weather-restricted catches in the game."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Near Upstream Pond",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 2500,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "stag-beetle",
+   "name": "Stag Beetle",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-stag-beetle.png",
+   "facts": [
+    [
+     "Category",
+     "Stag Beetle"
+    ],
+    [
+     "Season",
+     "Summer"
+    ],
+    [
+     "Days",
+     "1st – 25th"
+    ],
+    [
+     "Time",
+     "7:00 PM – 4:59 AM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On trees"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Stag Beetle (クワガタ) is a beetle that can be caught during summer in Story of Seasons: Grand Bazaar.",
+    "It is a tree-dwelling bug found on a specific tree on your farm (marked on the map below).",
+    "Stag Beetles can appear from the 1st to the 25th of summer, and only during evening and nighttime hours from 7:00 PM to 4:59 AM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Summer"
+   ],
+   "when": [
+    "Night"
+   ],
+   "areas": [
+    "Farm"
+   ],
+   "places": [
+    {
+     "area": "Farm",
+     "where": "Tree at point (b)",
+     "map": "map-sosgb-map-bugs-farm.jpg"
+    }
+   ],
+   "basePrice": 150,
+   "trends": [
+    "tree-bugs-fireflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "swallowtail-butterfly",
+   "name": "Swallowtail Butterfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-swallowtail-butterfly.png",
+   "facts": [
+    [
+     "Category",
+     "Butterfly"
+    ],
+    [
+     "Season",
+     "Spring"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Swallowtail Butterfly (アゲハチョウ) is a butterfly that can be caught during spring in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air throughout the Mountain Area and Bazaar Area.",
+    "Swallowtail Butterflies can appear on any day throughout the entire month of spring, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Mountain Area",
+    "Bazaar Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    },
+    {
+     "area": "Bazaar Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-bazaar.jpg"
+    }
+   ],
+   "basePrice": 100,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "thorny-grasshopper",
+   "name": "Thorny Grasshopper",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-thorny-grasshopper.png",
+   "facts": [
+    [
+     "Category",
+     "Grasshopper"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 11:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy, Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Rare"
+    ]
+   ],
+   "about": [
+    "The Thorny Grasshopper (トゲヒシバッタ) is a rare grasshopper that can be caught during spring, summer, and fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug found throughout the entire Mountain Area. It can appear on any day of Spring through Fall, though only between 6:00 AM to 11:59 PM."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 1800,
+   "trends": [
+    "dragonflies-grasshoppers"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "tree-frog",
+   "name": "Tree Frog",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-tree-frog.png",
+   "facts": [
+    [
+     "Category",
+     "Frog"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "Any Time"
+    ],
+    [
+     "Weather",
+     "Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Tree Frog (アマガエル) is a frog that can be caught during spring, summer, and fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground critter that spawns near the river in Zephyr Town, and near both ponds at the Equestrian Park.",
+    "Tree Frogs also only spawn during rainy or stormy weather, making them unique catches that prefer wet weather conditions."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Zephyr Town",
+    "Equestrian Park"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Near the river",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    },
+    {
+     "area": "Equestrian Park",
+     "where": "Near both ponds",
+     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+    }
+   ],
+   "basePrice": 80,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "white-lipped-tree-frog",
+   "name": "White-Lipped Tree Frog",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-white-lipped-tree-frog.png",
+   "facts": [
+    [
+     "Category",
+     "Frog"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "Any Time"
+    ],
+    [
+     "Weather",
+     "Rainy, Stormy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The White-Lipped Tree Frog (クツワアメガエル) is a frog that can be caught during spring, summer, and fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground critter that can spawn throughout the entire Mountain Area.",
+    "White-Lipped Tree Frogs can appear on any day and at any time of day, but they only spawn during rainy or stormy weather."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
+   "when": [
+    "Day",
+    "Night"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 120,
+   "trends": [],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "yellow-damselfly",
+   "name": "Yellow Damselfly",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-yellow-damselfly.png",
+   "facts": [
+    [
+     "Category",
+     "Dragonfly"
+    ],
+    [
+     "Season",
+     "Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "Flying"
+    ],
+    [
+     "Rarity",
+     "Very Common"
+    ]
+   ],
+   "about": [
+    "The Yellow Damselfly (キイトトンボ) is a dragonfly that can be caught during fall in Story of Seasons: Grand Bazaar.",
+    "It is a flying bug found in the air throughout all of Zephyr Town.",
+    "Yellow Damselflies can appear on any day in fall, but only during daytime hours from 6:00 AM to 5:59 PM. They also require either sunny or cloudy weather."
+   ],
+   "seasons": [
+    "Autumn"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Zephyr Town"
+   ],
+   "places": [
+    {
+     "area": "Zephyr Town",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+    }
+   ],
+   "basePrice": 90,
+   "trends": [
+    "dragonflies-grasshoppers"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  },
+  {
+   "id": "yellow-ladybug",
+   "name": "Yellow Ladybug",
+   "section": "bugs-critters",
+   "isBug": true,
+   "img": "b-yellow-ladybug.png",
+   "facts": [
+    [
+     "Category",
+     "Ladybug"
+    ],
+    [
+     "Season",
+     "Spring, Summer, Fall"
+    ],
+    [
+     "Days",
+     "Any Day"
+    ],
+    [
+     "Time",
+     "6:00 AM – 5:59 PM"
+    ],
+    [
+     "Weather",
+     "Sunny, Cloudy"
+    ],
+    [
+     "Found",
+     "On the ground"
+    ],
+    [
+     "Rarity",
+     "Very Rare"
+    ]
+   ],
+   "about": [
+    "The Yellow Ladybug (キイロテントウ) is a ladybug that can be caught during spring, summer, and fall in Story of Seasons: Grand Bazaar.",
+    "It is a ground bug found throughout the entire Mountain Area.",
+    "Yellow Ladybugs can appear on any day of Spring-Fall, but only during daytime hours from 6:00 AM to 5:59 PM. They also require clear weather to spawn, appearing only when it’s sunny or cloudy."
+   ],
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
+   "when": [
+    "Day"
+   ],
+   "areas": [
+    "Mountain Area"
+   ],
+   "places": [
+    {
+     "area": "Mountain Area",
+     "where": "Entire Area",
+     "map": "map-sosgb-map-bugs-mountain.jpg"
+    }
+   ],
+   "basePrice": 1000,
+   "trends": [
+    "ladybugs-butterflies"
+   ],
+   "inputs": [],
+   "usedIn": [],
+   "usedInOptional": []
+  }
+ ]
+}

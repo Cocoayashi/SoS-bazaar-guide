@@ -415,6 +415,13 @@ details .seg { margin: .3rem 0 .6rem; }
 #mine .chip:not(.on) { opacity: .5; }
 .chips.wrap.gift-list { max-height: 22rem; overflow-y: auto; }
 
+.place + .place { border-top: 1px solid var(--line); padding-top: .8rem; }
+.place .hint { margin: .1rem 0 .5rem; }
+.map { display: block; width: 100%; padding: 0; border: 0; background: none; border-radius: 12px; overflow: auto; margin-bottom: .8rem; cursor: zoom-in; }
+.map img { display: block; width: 100%; height: auto; }
+.map.big { cursor: zoom-out; }
+.map.big img { width: 1100px; max-width: none; }
+
 /* ===== tablets (iPad) ===== */
 main, .col { container-type: inline-size; }
 .cols { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 1.4rem; }

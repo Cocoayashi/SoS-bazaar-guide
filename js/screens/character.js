@@ -7,9 +7,10 @@ import { heartsLabel, colorDot, foot } from "../ui/parts.js";
 
 function giftChip(id) {
   const g = GIFTS[id] || { name: id };
-  const inner = `${g.img ? `<img src="img/${esc(g.img)}" alt="" loading="lazy">` : ""}${esc(g.name)}`;
-  return C.has(id) || I.has(id) || R.has(id) ? `<a class="ing${g.img ? "" : " noimg"}" href="${hrefOf(id)}">${inner}</a>`
-    : `<span class="ing${g.img ? "" : " noimg"}">${inner}</span>`;
+  const img = g.img || imgOf(id);
+  const inner = `${img ? `<img src="img/${esc(img)}" alt="" loading="lazy">` : ""}${esc(g.name)}`;
+  return C.has(id) || I.has(id) || R.has(id) ? `<a class="ing${img ? "" : " noimg"}" href="${hrefOf(id)}">${inner}</a>`
+    : `<span class="ing${img ? "" : " noimg"}">${inner}</span>`;
 }
 
 /** kinds of gift where more than half the items are in the given list, e.g. [["Fish", 40, 45]] */

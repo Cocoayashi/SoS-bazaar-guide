@@ -2,7 +2,7 @@
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, setCaught, setFav, setCooked } from "../state.js";
-import { R, I } from "../data.js";
+import { R, I, isCatch } from "../data.js";
 
 const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught) });
 
@@ -11,12 +11,12 @@ function restoreBackup(textIn) {
   const data = JSON.parse(textIn);
   const cooked = (data.cooked || []).filter(id => R.has(id));
   const favs = (data.favs || []).filter(id => R.has(id));
-  const caught = (data.caught || []).filter(id => I.get(id)?.isFish);
+  const caught = (data.caught || []).filter(id => isCatch(I.get(id)));
   if (!cooked.length && !favs.length && !caught.length) throw new Error("empty");
   cooked.forEach(id => setCooked(id, true));
   favs.forEach(id => setFav(id, true));
   caught.forEach(id => setCaught(id, true));
-  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes and ${caught.length} caught fish.`;
+  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes and ${caught.length} caught fish and bugs.`;
 }
 
 function backupFile() {
@@ -28,7 +28,7 @@ export const backupScreen = () => ({
   title: "Back up progress",
   back: true,
   html: `
-    <p class="hint">Your cooked recipes, favorites and caught fish are saved on this device only. To move them to another device (for example from your iPhone to your iPad), share a backup file and restore it on the other device. Restoring only <b>adds</b> ticks; it never removes any.</p>
+    <p class="hint">Your cooked recipes, favorites, and caught fish and bugs are saved on this device only. To move them to another device (for example from your iPhone to your iPad), share a backup file and restore it on the other device. Restoring only <b>adds</b> ticks; it never removes any.</p>
     <div class="section-title">Easiest: backup file</div>
     <div class="card">
       <p class="hint" style="margin:0 0 .8rem"><b>On this device:</b> tap Share and choose AirDrop (to your other device) or Save to Files.<br><b>On the other device:</b> open Back up here, tap Restore from file and pick it.</p>

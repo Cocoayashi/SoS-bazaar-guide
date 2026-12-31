@@ -1,0 +1,5 @@
+critters: 47 (expected 47)
+in a trend: 37
+pictures: 52
+
+problems (0):

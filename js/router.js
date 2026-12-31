@@ -2,16 +2,16 @@
 import { $, esc } from "./util.js";
 import { ICON } from "./icons.js";
 import { state, save } from "./state.js";
-import { I } from "./data.js";
+import { I, isCatch } from "./data.js";
 
 export const screens = {};
 
 // bottom tabs, each with the screens inside it (shown as sub-tabs under the title)
 const TABS = [
-  ["trends", "Trends", [["trends", "This month"], ["calc", "Calculator"]]],
+  ["trends", "Trends", [["trends", "This month"], ["alltrends", "All trends"], ["calc", "Calculator"]]],
   ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["ingredients", "Lookup"]]],
   ["crops", "Crops", [["crops", "Crops"]]],
-  ["fish", "Fish", [["fish", "Fish"]]],
+  ["fish", "Fish & Bugs", [["fish", "Fish"], ["bugs", "Bugs & critters"]]],
   ["characters", "Characters", [["characters", "Characters"]]],
 ];
 
@@ -33,7 +33,7 @@ export function render(keepScroll = false) {
   const [, link = "trends", arg] = hash.split("/");
   const name = MOVED[link] || link;
   const screen = screens[name] ? screens[name](decodeURIComponent(arg || "")) : notFound();
-  const tab = name === "item" && I.get(decodeURIComponent(arg || ""))?.isFish ? "fish"
+  const tab = name === "item" && isCatch(I.get(decodeURIComponent(arg || ""))) ? "fish"
     : { recipe: "recipes", crop: "crops", item: "recipes", character: "characters", trend: "trends", credits: null, backup: null }[name] ?? TABS.find(([, , subs]) => subs.some(([k]) => k === name))?.[0];
   const subs = TABS.find(([k]) => k === tab)?.[2] || [];
   const isSub = subs.length > 1 && subs.some(([k]) => k === name);

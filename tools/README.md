@@ -31,4 +31,16 @@ py -3.13 -I -X utf8 tools\parse_villagers.py $cache .
 py -3.13 -I tools\fetch.py img --images tools\villager-images.txt
 ```
 
+Bugs and critters (after `data/data.json` exists):
+
+```powershell
+py -3.13 -I tools\fetch.py $cache "$b/items/bugs-critters/" "$b/guides/trends/"
+$html = Get-Content "$cache\items__bugs-critters_*.html" -Raw
+[regex]::Matches($html, "$b/items/bugs-critters/[a-z0-9-]+/").Value | Sort-Object -Unique | Set-Content "$env:TEMP\critters.txt"
+py -3.13 -I tools\fetch.py $cache --list "$env:TEMP\critters.txt"
+py -3.13 -I -X utf8 tools\parse_critters.py $cache .
+py -3.13 -I tools\fetch.py img --images tools\critter-images.txt
+powershell -ExecutionPolicy Bypass -File tools\trim-images.ps1
+```
+
 `fetch.py` waits 1 second between pages (0.5 s between images) and skips files it already has. Check `data/validation.txt` after parsing: it should say `problems: 0`.

@@ -2,7 +2,7 @@
 import { norm } from "./util.js";
 import { state } from "./state.js";
 
-export let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS, INGS;
+export let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS, BUGS, INGS;
 export let V = new Map();       // villager id -> villager
 export let GIFTS = {};          // gift item id -> { name, group, img }
 export const ASKED = new Map(); // recipe id -> { v, q }: the villager and request that reward it
@@ -28,8 +28,14 @@ function originTags(learn) {
   return [...tags];
 }
 
-export function index(data, people) {
+export function index(data, people, bugs) {
   D = data;
+  BUGS = bugs.critters;
+  D.ingredients.push(...BUGS); // so their pages, prices and links work like any other item's
+  for (const t of D.trends) {
+    t.bugs = BUGS.filter(b => b.trends.includes(t.id)).map(b => b.id);
+    t.otherCount -= t.bugs.length;
+  }
   V = new Map(people.villagers.map(v => [v.id, v]));
   GIFTS = people.items;
   for (const v of V.values()) for (const q of v.requests) if (q.recipe) ASKED.set(q.recipe, { v, q });
@@ -57,6 +63,8 @@ export function index(data, people) {
   for (const c of D.crops) c._search = norm(c.name);
   FISH = D.ingredients.filter(i => i.isFish).sort((a, b) => a.name.localeCompare(b.name));
   for (const f of FISH) f._search = norm([f.name, fact(f, "Category"), ...(f.spots || [])].join(" "));
+  BUGS.sort((a, b) => a.name.localeCompare(b.name));
+  for (const b of BUGS) b._search = norm([b.name, fact(b, "Category"), ...b.places.flatMap(p => [p.area, p.where])].join(" "));
   SPOTS = [...new Set(FISH.flatMap(f => f.spots || []))].sort();
   // upgrades: rare crop -> normal crop, "x-plus" -> "x"
   for (const c of D.crops) if (c.kind === "rare" && c.variantOf) BASE.set(c.id, c.variantOf);
@@ -99,7 +107,10 @@ function ingKind(id) {
 export const nameOf = id => (C.get(id) || I.get(id) || R.get(id) || { name: id }).name;
 export const imgOf = id => (C.get(id) || I.get(id) || R.get(id) || {}).img;
 export const hrefOf = id => C.has(id) ? `#/crop/${id}` : R.has(id) ? `#/recipe/${id}` : `#/item/${id}`;
+export const isCatch = it => !!(it?.isFish || it?.isBug); // things you can tick off as caught
 export const isHot = item => item.trends?.some(t => state.active.includes(t));
 export const priceAt = (base, star, hot) => base == null ? null : Math.floor(base * D.starMultipliers[star] * (hot ? D.trendBonus : 1));
 export const trendsForSeason = s => D.trends.filter(t => t.season === s || t.season === "Any");
+/** how many things in this app are in a trend */
+export const trendCount = t => t.recipes.length + t.crops.length + (t.fish || []).length + t.bugs.length;
 export const seasonLabel = s => s === "Any" ? "Any season" : s;

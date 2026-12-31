@@ -1,4 +1,4 @@
-// List rows: recipes, crops, fish and ingredients.
+// List rows: recipes, crops, catches (fish and bugs) and ingredients.
 import { esc, fmt } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, isCaught, isCooked, isFav } from "../state.js";
@@ -40,11 +40,12 @@ export function cropRow(c) {
     <div class="row-price${hot ? " hot" : ""}">${fmt(priceAt(c.basePrice, state.star, hot))} G<small>${starLabel(state.star)}</small></div></a>`;
 }
 
-export function fishRow(f) {
+export function catchRow(f) {
   const hot = isHot(f);
   const done = isCaught(f);
-  const sub = [fact(f, "Category"), fact(f, "Rarity"), (f.spots || []).length === 1 ? f.spots[0] : `${(f.spots || []).length} spots`].filter(Boolean).join(" · ");
-  return `<a class="row${done ? " cooked" : ""}" href="#/item/${f.id}" data-fish="${f.id}"><div class="thumb">${f.img ? `<img src="img/${esc(f.img)}" alt="" loading="lazy">` : ""}${done ? `<span class="tick caught" title="Caught">${ICON.check}</span>` : ""}</div>
+  const where = f.areas || f.spots || [];
+  const sub = [fact(f, "Category"), fact(f, "Rarity"), where.length === 1 ? where[0] : `${where.length} ${f.isBug ? "areas" : "spots"}`].filter(Boolean).join(" · ");
+  return `<a class="row${done ? " cooked" : ""}" href="#/item/${f.id}" data-catch="${f.id}"><div class="thumb">${f.img ? `<img src="img/${esc(f.img)}" alt="" loading="lazy">` : ""}${done ? `<span class="tick caught" title="Caught">${ICON.check}</span>` : ""}</div>
     <div class="row-main"><div class="row-title">${esc(f.name)}</div><div class="row-sub">${dots(f.seasons || [])}${hot ? ICON.flame + " " : ""}${esc(sub)}</div></div>
     <div class="row-price${hot ? " hot" : ""}">${fmt(priceAt(f.basePrice, state.star, hot))} G<small>${starLabel(state.star)}</small></div></a>`;
 }

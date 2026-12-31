@@ -134,6 +134,12 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - **Windmill lists** on crop and ingredient pages name each windmill once, with its items under it.
 - **iPad:** recipe, crop, ingredient, fish and character pages have the picture and name at the top of the left column.
 
+## Fish & Bugs, All trends (2026-12-31)
+- The Fish tab is now **Fish & Bugs**, with sub-tabs Fish and Bugs & critters (all 47: insects, frogs and the Hermit Crab). Same tools as fish: check-off mode, progress, prices, search, and filters for season, kind, area, time of day and weather.
+- Each bug's page shows the days, time and weather it appears in, and the wiki's map of where to find it.
+- The three bug trends list their bugs, and trending bugs show on This month. Caught bugs are in the backup.
+- **All trends** is its own sub-tab in Trends, grouped by season.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 

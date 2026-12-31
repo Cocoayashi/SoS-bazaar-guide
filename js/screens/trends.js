@@ -2,27 +2,27 @@
 import { SEASONS, $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, ui, isFav } from "../state.js";
-import { D, T, FISH, isHot, trendsForSeason, seasonLabel } from "../data.js";
+import { D, T, FISH, BUGS, isHot, trendCount, trendsForSeason } from "../data.js";
 import { render } from "../router.js";
 import { starSelect, trendChip, pagedList, foot, bindStar, bindMore } from "../ui/parts.js";
-import { recipeRow, cropRow, fishRow } from "../ui/rows.js";
+import { recipeRow, cropRow, catchRow } from "../ui/rows.js";
 
 export const trendsScreen = () => {
   const list = trendsForSeason(state.season);
-  const hasItems = t => t.recipes.length + t.crops.length + (t.fish || []).length > 0;
   const seasonal = list.filter(t => t.season !== "Any");
   const anyGroups = {};
-  for (const t of list.filter(t => t.season === "Any" && hasItems(t))) (anyGroups[t.group || "Other"] ||= []).push(t);
-  const empties = list.filter(t => t.season === "Any" && !hasItems(t));
+  for (const t of list.filter(t => t.season === "Any" && trendCount(t))) (anyGroups[t.group || "Other"] ||= []).push(t);
+  const empties = list.filter(t => t.season === "Any" && !trendCount(t));
   const chip = t => {
     const on = state.active.includes(t.id);
-    const n = t.recipes.length + t.crops.length + (t.fish || []).length;
+    const n = trendCount(t);
     return `<button class="chip trend${on ? " on" : ""}${n ? "" : " dim"}" data-trend="${t.id}">${on ? ICON.flame + " " : ""}${esc(t.name)}${n ? ` <span class="n">${n}</span>` : ""}</button>`;
   };
 
   const hotRecipes = D.recipes.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
   const hotCrops = D.crops.filter(c => isHot(c) && (state.showRare || c.kind !== "rare")).sort((a, b) => b.basePrice - a.basePrice);
   const hotFish = FISH.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
+  const hotBugs = BUGS.filter(isHot).sort((a, b) => b.basePrice - a.basePrice);
   const n = state.active.length;
   // favorites, trending ones first, then by price
   const favs = D.recipes.filter(isFav).sort((a, b) => (isHot(b) - isHot(a)) || b.basePrice - a.basePrice);
@@ -39,9 +39,9 @@ export const trendsScreen = () => {
         <div class="picker-label"><span class="dot s-${state.season}"></span>${state.season} only</div>
         <div class="chips wrap">${seasonal.map(chip).join("")}</div>
         ${Object.entries(anyGroups).map(([g, ts]) => `<div class="picker-label"><span class="dot s-Any"></span>${esc(g)}</div><div class="chips wrap">${ts.map(chip).join("")}</div>`).join("")}
-        <details class="others"${empties.some(t => state.active.includes(t.id)) ? " open" : ""}><summary>Other trends: no recipes, crops or fish (${empties.length})</summary>
+        <details class="others"${empties.some(t => state.active.includes(t.id)) ? " open" : ""}><summary>Other trends: no recipes, crops, fish or bugs (${empties.length})</summary>
           <div class="chips wrap" style="margin-top:.4rem">${empties.map(chip).join("")}</div></details>
-        <p class="hint" style="margin:.8rem 0 0">The number shows how many recipes, crops and fish are in each trend.</p>
+        <p class="hint" style="margin:.8rem 0 0">The number shows how many recipes, crops, fish and bugs are in each trend.</p>
       </div>`;
 
   return {
@@ -60,11 +60,10 @@ export const trendsScreen = () => {
         ${pagedList("hotR", hotRecipes, recipeRow, "None of the active trends include recipes.")}
         <div class="section-title">Trending crops <span class="count">${hotCrops.length}</span></div>
         ${pagedList("hotC", hotCrops, cropRow, "None of the active trends include crops.")}
-        ${hotFish.length ? `<div class="section-title">Trending fish <span class="count">${hotFish.length}</span></div>${pagedList("hotF", hotFish, fishRow)}` : ""}
+        ${hotFish.length ? `<div class="section-title">Trending fish <span class="count">${hotFish.length}</span></div>${pagedList("hotF", hotFish, catchRow)}` : ""}
+        ${hotBugs.length ? `<div class="section-title">Trending bugs <span class="count">${hotBugs.length}</span></div>${pagedList("hotB", hotBugs, catchRow)}` : ""}
       ` : `<div class="empty"><div class="big">🔥</div>Pick this month's trends to see what sells best.</div>`}
       </div></div>
-      <div class="section-title">All trends</div>
-      <div class="list">${D.trends.map(t => `<a class="row" href="#/trend/${t.id}"><div class="row-main"><div class="row-title"><span class="dot s-${t.season}" style="display:inline-block;margin-right:.45rem"></span>${esc(t.name)}</div><div class="row-sub">${[seasonLabel(t.season), t.recipes.length && `${t.recipes.length} recipes`, t.crops.length && `${t.crops.length} crops`, t.fish?.length && `${t.fish.length} fish`, !(t.recipes.length + t.crops.length + (t.fish?.length || 0)) && "nothing in this app"].filter(Boolean).join(" · ")}</div></div></a>`).join("")}</div>
       ${foot()}`,
     bind(main) {
       main.querySelectorAll("[data-season]").forEach(b => b.onclick = () => {

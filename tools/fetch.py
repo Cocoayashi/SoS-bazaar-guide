@@ -13,7 +13,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-UA = "SoS-bazaar-guide/1.0 (personal fan tool; polite 1 req/s scraper)"
+UA = "python-urllib (polite, 1 request per second)"
 
 
 def cache_path(cache: Path, url: str) -> Path:

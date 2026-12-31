@@ -6,6 +6,7 @@ import { screens, render, openAtTop } from "./router.js";
 import { onStorageClick } from "./ui/storage-button.js";
 import { onPricesClick } from "./ui/price-card.js";
 import { trendsScreen } from "./screens/trends.js";
+import { allTrendsScreen } from "./screens/all-trends.js";
 import { trendScreen } from "./screens/trend.js";
 import { calcScreen } from "./screens/calculator.js";
 import { recipesScreen } from "./screens/recipes.js";
@@ -16,6 +17,7 @@ import { itemScreen } from "./screens/ingredient.js";
 import { cropsScreen } from "./screens/crops.js";
 import { cropScreen } from "./screens/crop.js";
 import { fishScreen } from "./screens/fish.js";
+import { bugsScreen } from "./screens/bugs.js";
 import { charactersScreen } from "./screens/characters.js";
 import { characterScreen } from "./screens/character.js";
 import { backupScreen } from "./screens/backup.js";
@@ -23,6 +25,7 @@ import { creditsScreen } from "./screens/credits.js";
 
 Object.assign(screens, {
   trends: trendsScreen,
+  alltrends: allTrendsScreen,
   trend: trendScreen,
   calc: calcScreen,
   recipes: recipesScreen,
@@ -33,6 +36,7 @@ Object.assign(screens, {
   crops: cropsScreen,
   crop: cropScreen,
   fish: fishScreen,
+  bugs: bugsScreen,
   characters: charactersScreen,
   character: characterScreen,
   backup: backupScreen,
@@ -46,11 +50,12 @@ document.addEventListener("click", openAtTop);
 
 Promise.all([
   fetch("data/data.json").then(r => r.json()),
-  // the rest of the app still works if the characters can't be loaded
+  // the rest of the app still works if the characters or bugs can't be loaded
   fetch("data/villagers.json").then(r => r.json()).catch(() => ({ villagers: [], items: {} })),
+  fetch("data/critters.json").then(r => r.json()).catch(() => ({ critters: [] })),
 ])
-  .then(([data, people]) => {
-    index(data, people); render();
+  .then(([data, people, bugs]) => {
+    index(data, people, bugs); render();
     // the app can be open twice (two tabs, or two windows on iPad): pick up what the other one saved
     const sync = () => { if (syncState()) render(true); };
     addEventListener("storage", sync);
