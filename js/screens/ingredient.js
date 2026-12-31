@@ -2,13 +2,28 @@
 import { $, esc, fmt } from "../util.js";
 import { ICON } from "../icons.js";
 import { isCaught, setCaught } from "../state.js";
-import { I, T, BASE, MAKES, fact, isCatch, isHot } from "../data.js";
+import { I, T, BASE, MAKES, MILLED, SHOPS, fact, isCatch, isHot } from "../data.js";
 import { notFound, render } from "../router.js";
 import { trendChip, ingChip, foot, bindMore } from "../ui/parts.js";
 import { priceCard } from "../ui/price-card.js";
 import { storeButton } from "../ui/storage-button.js";
 import { usageSections } from "../ui/usage-list.js";
+import { milledRow } from "../ui/rows.js";
+import { tapCraft } from "../ui/craft-button.js";
 import { windmillGroups } from "../ui/windmill-groups.js";
+
+const NO_RECIPES = ["special-items", "animal-food"]; // never cooked with, so there's no need to say so
+
+/** the shops that sell it, with the price */
+function soldAt(id) {
+  const rows = SHOPS.flatMap(s => s.sections.flatMap(x => x.rows).filter(r => r.id === id && / (G|HE|recyclables?)$/.test(r.price || "")).map(r => ({ s, r })));
+  return rows.length ? `<div class="section-title">Sold at</div><div class="list">${rows.map(({ s, r }) => `<a class="row unlock" href="#/shop/${s.id}" data-sold="${s.id}"><div class="thumb shop-pic"><img src="img/${esc(s.img)}" alt="" loading="lazy"></div>
+    <div class="row-main"><div class="row-title">${esc(s.name)}</div><div class="note">${esc([...r.bits, r.need].filter(Boolean).join(" · "))}</div></div><div class="row-price">${esc(r.price)}</div></a>`).join("")}</div>` : "";
+}
+
+/** what the Purple Wonderstone lets you make */
+const unlocked = id => id !== "purple-wonderstone" ? "" : `<div class="section-title">Unlocks at the windmills <span class="count">tap + when crafted</span></div>
+  <div class="list" id="unlocked">${MILLED.filter(x => x.wonderstone).map(milledRow).join("")}</div>`;
 
 export const itemScreen = id => {
   const it = I.get(id);
@@ -18,7 +33,7 @@ export const itemScreen = id => {
   const makes = MAKES.get(id) || [];
   const prices = it.basePrice && !it.noQuality ? `<div class="section-title">Sell price by quality</div>${priceCard(it)}` : "";
   // when no recipe uses it, the prices take the right column so it isn't empty
-  const uses = (makes.length || isCatch(it)) && !it.usedIn.length && !it.usedInOptional.length ? "" : usageSections(id);
+  const uses = (makes.length || isCatch(it) || NO_RECIPES.includes(it.section)) && !it.usedIn.length && !it.usedInOptional.length ? "" : usageSections(id);
   return {
     title: it.name,
     back: true,
@@ -53,10 +68,12 @@ export const itemScreen = id => {
       ${uses ? prices : ""}
       </div><div class="col">
       ${uses || prices}
+      ${soldAt(id)}${unlocked(id)}
       </div></div>
       ${foot()}`,
     bind(main) {
       bindMore(main, () => render(true));
+      $("#unlocked", main)?.addEventListener("click", tapCraft);
       main.querySelectorAll(".map").forEach(b => b.onclick = () => b.classList.toggle("big"));
       $("#caught", main)?.addEventListener("click", () => { setCaught(id, !isCaught(it)); render(true); });
     },

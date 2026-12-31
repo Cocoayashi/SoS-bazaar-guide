@@ -60,7 +60,9 @@ py -3.13 -I tools\fetch.py $cache "$b/guides/titles/"
 py -3.13 -I -X utf8 tools\parse_titles.py $cache .
 ```
 
-Shops and outfits (before the bazaar ranks, which use them):
+Special items and animal food are part of `parse_goods.py` too: fetch `$b/items/special-items/`, `$b/items/animal-food/`, the pages they link to and `$b/guides/wonderstones/` first.
+
+Shops and outfits (after `parse_goods.py`, before the bazaar ranks, which use them):
 
 ```powershell
 py -3.13 -I tools\fetch.py $cache "$b/shops/"      # then every shop page linked from it
