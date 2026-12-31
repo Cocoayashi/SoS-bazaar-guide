@@ -55,8 +55,8 @@ export function millable(has) {
 }
 
 /** Everything that can end up in these recipes: their ingredients, and whatever those are milled from. */
-export function ingredientsFor(recipes, withOptional) {
-  const ids = new Set(recipes.flatMap(r => [...r.slots.flatMap(s => s.options), ...(withOptional ? r.optional : [])]));
+export function ingredientsFor(recipes) {
+  const ids = new Set(recipes.flatMap(r => [...r.slots.flatMap(s => s.options), ...r.optional]));
   for (const id of ids) for (const s of I.get(id)?.inputs || []) for (const o of s.options) ids.add(o); // a Set also visits ids added on the way
   return ids;
 }

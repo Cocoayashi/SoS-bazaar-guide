@@ -10,7 +10,7 @@ import { trendScreen } from "./screens/trend.js";
 import { calcScreen } from "./screens/calculator.js";
 import { recipesScreen } from "./screens/recipes.js";
 import { recipeScreen } from "./screens/recipe.js";
-import { cookScreen, teaScreen } from "./screens/cook.js";
+import { cookScreen } from "./screens/cook.js";
 import { ingredientsScreen } from "./screens/ingredients.js";
 import { itemScreen } from "./screens/ingredient.js";
 import { cropsScreen } from "./screens/crops.js";
@@ -28,7 +28,6 @@ Object.assign(screens, {
   recipes: recipesScreen,
   recipe: recipeScreen,
   cook: cookScreen,
-  tea: teaScreen,
   ingredients: ingredientsScreen,
   item: itemScreen,
   crops: cropsScreen,

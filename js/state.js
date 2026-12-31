@@ -32,7 +32,7 @@ export const state = Object.assign({
   charKind: "All",
   pantry: {},          // ingredient id -> true: what you have, for "What can I cook?"
   cookTodo: false,     // only show recipes not cooked yet
-  sub: {},             // tab -> the sub-tab used last; cook -> "cook" (food) or "tea"
+  sub: {},             // tab -> the sub-tab used last
 }, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
 
 let lastSaved = localStorage.getItem(STORE_KEY);
@@ -48,7 +48,7 @@ export function syncState() {
   Object.assign(state, JSON.parse(saved), { sub: state.sub });
   return true;
 }
-export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", teaQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, quickFish: false };
+export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", charQuery: "", shown: {}, pricesOpen: {}, editTrends: false, quickCheck: false, quickFish: false };
 export const isCaught = f => !!state.caught[f.id];
 
 export function setCaught(id, on) {

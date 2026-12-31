@@ -1,31 +1,27 @@
-// What can I cook?, with a Food | Tea switch.
+// What can I cook?
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, ui, isCooked } from "../state.js";
-import { D, I, INGS, BASE, fact, searchText, words, matches, ING_KINDS, SEASONAL, inSeason, nameOf, imgOf, isHot, priceAt } from "../data.js";
+import { D, I, INGS, BASE, fact, searchText, words, matches, ING_KINDS, inKind, SEASONAL, inSeason, nameOf, imgOf, isHot, priceAt } from "../data.js";
 import { millable, ingredientsFor } from "../cooking.js";
 import { starSelect, seasonSeg, pagedList, foot, bindMore } from "../ui/parts.js";
 import { recipeRow } from "../ui/rows.js";
 
-/** Both sides of the switch use the same list of ingredients you have. */
-function pantryScreen(tea) {
-  const recipes = D.recipes.filter(r => (r.category === "Tea") === tea);
-  const wanted = ingredientsFor(recipes, !tea);
+export const cookScreen = () => {
+  const wanted = ingredientsFor(D.recipes);
   const usable = INGS.filter(x => wanted.has(x.id));
-  const queryKey = tea ? "teaQuery" : "cookQuery", listKey = tea ? "tea" : "cook";
   const has = id => !!state.pantry[id];
   const chip = x => `<button class="chip have${has(x.id) ? " on" : ""}" data-have="${x.id}" aria-pressed="${has(x.id)}">${imgOf(x.id) ? `<img src="img/${esc(imgOf(x.id))}" alt="" loading="lazy">` : ""}${esc(x.name)}</button>`;
   return {
     title: "What can I cook?",
     rows: true,
     html: `
-      <nav class="seg side"><a href="#/cook" class="${tea ? "" : "on"}">Food</a><a href="#/tea" class="${tea ? "on" : ""}">Tea</a></nav>
       <div class="cols"><div class="col">
       <div class="card">
         <div class="counter" id="count"></div>
-        <div class="search">${ICON.search}<input id="q" type="search" placeholder="Add an ingredient you have" value="${esc(ui[queryKey])}" autocomplete="off"></div>
+        <div class="search">${ICON.search}<input id="q" type="search" placeholder="Add an ingredient you have" value="${esc(ui.cookQuery)}" autocomplete="off"></div>
         <div id="found" class="chips wrap"></div>
-        <div id="browse">${ING_KINDS.map(k => [k, usable.filter(x => x.kind === k)]).filter(([, xs]) => xs.length).map(([k, xs]) =>
+        <div id="browse">${ING_KINDS.map(k => [k, usable.filter(x => inKind(x, k))]).filter(([, xs]) => xs.length).map(([k, xs]) =>
           `<details class="others"><summary>${esc(k)}</summary>${SEASONAL.includes(k) ? seasonSeg() : ""}<div class="chips wrap gift-list${SEASONAL.includes(k) ? " seasonal" : ""}">${xs.map(chip).join("")}</div></details>`).join("")}</div>
         <div id="mine"></div>
       </div>
@@ -42,7 +38,7 @@ function pantryScreen(tea) {
       const update = () => {
         const mine = usable.filter(x => has(x.id));
         mine.forEach(x => picked.add(x));
-        $("#count", main).innerHTML = `<span><b>${mine.length}</b> ${tea ? "tea " : ""}ingredient${mine.length === 1 ? "" : "s"} in storage</span><button class="link-btn" id="clear"${mine.length ? "" : ' style="visibility:hidden"'}>Clear</button>`;
+        $("#count", main).innerHTML = `<span><b>${mine.length}</b> ingredient${mine.length === 1 ? "" : "s"} in storage</span><button class="link-btn" id="clear"${mine.length ? "" : ' style="visibility:hidden"'}>Clear</button>`;
         $("#mine", main).innerHTML = picked.size ? `<div class="picker-label">In my storage</div><div class="chips wrap">${[...picked].map(chip).join("")}</div>` : "";
 
         const made = millable(has);
@@ -70,7 +66,7 @@ function pantryScreen(tea) {
         };
 
         const ready = [], mill = [], close = [];
-        if (mine.length) for (const r of recipes) {
+        if (mine.length) for (const r of D.recipes) {
           if (state.cookTodo && isCooked(r)) continue;
           const miss = r.slots.filter(s => !canGet(s));
           if (r.slots.every(s => s.options.some(has))) ready.push({ r });
@@ -87,21 +83,21 @@ function pantryScreen(tea) {
         const price = x => priceAt(x.r.basePrice, state.star, isHot(x.r));
         const section = (key, title, list, hint = "") => {
           list.sort((x, y) => price(y) - price(x));
-          return `<div class="section-title">${title} <span class="count">${list.length}</span></div>${hint}${pagedList(`${listKey}-${key}`, list, x => recipeRow(x.r, x.note, x.extra), "Nothing yet. Add a few more ingredients.")}`;
+          return `<div class="section-title">${title} <span class="count">${list.length}</span></div>${hint}${pagedList(`cook-${key}`, list, x => recipeRow(x.r, x.note, x.extra), "Nothing yet. Add a few more ingredients.")}`;
         };
         $("#results", main).innerHTML = !mine.length
-          ? `<div class="empty"><div class="big">${tea ? "🍵" : "🍳"}</div>Tap the ingredients you have to see what you can ${tea ? "make" : "cook"}.</div>`
-          : section("ready", tea ? "You can make" : "You can cook", ready)
+          ? `<div class="empty"><div class="big">🍳</div>Tap the ingredients you have to see what you can cook.</div>`
+          : section("ready", "You can cook", ready)
             + (mill.length ? section("mill", "If you use the windmill", mill, `<p class="hint">You can make these after processing something you have. The dot is the windmill's color.</p>`) : "")
             + (close.length ? section("close", "One ingredient away", close) : "")
             + `<p class="hint" style="margin-top:.8rem">Amounts aren't checked, so make sure you have enough of each.</p>`;
         bindMore(main, update);
       };
       const find = () => {
-        const ws = words(ui[queryKey]), phrase = searchText(ui[queryKey].trim());
+        const ws = words(ui.cookQuery), phrase = searchText(ui.cookQuery.trim());
         $("#browse", main).hidden = ws.length > 0;
         const list = ws.length ? usable.filter(x => matches(x, ws)).sort((x, y) => y._search.startsWith(phrase) - x._search.startsWith(phrase)) : [];
-        $("#found", main).innerHTML = list.slice(0, 24).map(chip).join("") || (ws.length ? `<p class="hint">No ${tea ? "tea " : ""}ingredients match.</p>` : "");
+        $("#found", main).innerHTML = list.slice(0, 24).map(chip).join("") || (ws.length ? `<p class="hint">No ingredients match.</p>` : "");
       };
       const mark = (id, on) => {
         if (on) state.pantry[id] = true; else delete state.pantry[id];
@@ -120,13 +116,10 @@ function pantryScreen(tea) {
         else return;
         save(); update();
       });
-      $("#q", main).oninput = e => { ui[queryKey] = e.target.value; find(); };
+      $("#q", main).oninput = e => { ui.cookQuery = e.target.value; find(); };
       $("#star", main).onchange = e => { state.star = e.target.value; save(); update(); };
       $("#todo", main).onchange = e => { state.cookTodo = e.target.checked; save(); update(); };
       showSeason(); find(); update();
     },
   };
-}
-
-export const cookScreen = () => pantryScreen(false);
-export const teaScreen = () => pantryScreen(true);
+};

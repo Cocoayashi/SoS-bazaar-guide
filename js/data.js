@@ -77,12 +77,17 @@ export function index(data, people) {
 export const searchText = s => norm(s).replace(/\s*\+/g, "+");
 export const words = q => searchText(q.trim()).split(/\s+/).filter(Boolean);
 export const matches = (item, ws) => ws.every(w => item._search.includes(w));
-export const ING_KINDS = ["Crops & fruit", "Milk, eggs & dairy", "Fish", "Mushrooms & foraged", "Pantry", "Dishes"];
+export const ING_KINDS = ["Crops & fruit", "Tea", "Milk, eggs & dairy", "Fish", "Mushrooms & foraged", "Pantry", "Dishes"];
+/** Is a lookup item in this kind? Tea leaves are in two: Tea, and Crops & fruit. */
+export const inKind = (x, kind) => x.kind === kind || (kind === "Tea" && isTea(x.name));
 export const SEASONAL = ["Crops & fruit", "Fish"]; // kinds that can be narrowed down by season
 export const inSeason = id => state.ingSeason === "All" || (C.get(id) || I.get(id))?.seasons?.includes(state.ingSeason);
 
+const isTea = name => /\btea\b/i.test(name); // leaves, tins and brewed teas
+
 function ingKind(id) {
   if (C.has(id)) return "Crops & fruit";
+  if (isTea(nameOf(id))) return "Tea";
   if (R.has(id)) return "Dishes";
   const it = I.get(id);
   if (it.section === "fishing-items") return "Fish";

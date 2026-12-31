@@ -119,7 +119,7 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - **Fewer tabs:** the bottom bar went from six to five (Trends, Recipes, Crops, Fish, Characters). The calculator is a sub-tab of Trends; What can I cook? and Ingredient lookup are sub-tabs of Recipes. Each tab reopens on the sub-tab used last.
 
 ## Added 2026-12-31 (round 5)
-- **Tea** is one side of a Food | Tea switch inside What can I cook? Both sides share one list of ingredients you have.
+- **Tea** has its own dropdown in What can I cook? (leaves, tins and brewed teas) and its own filter in Lookup. Teas you can make are listed with the food.
 - **If you use the windmill:** recipes you can make after processing something you have, with each step and which windmill (Rice → Rice Flour). Steps can chain (tea leaves → Green Tea Tin → Matcha Tea Tin). Raw inputs like tea leaves and Buckwheat can now be ticked.
 - One ingredient away also counts things you could mill.
 - **The picker stays still while you tap:** the list of what you have is below it, and unticked ones stay in place (faded) until you come back to the page.
