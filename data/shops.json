@@ -2161,7 +2161,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-rebeccas-decor.jpg",
-   "unlock": "Bazaar rank 2, then complete “Bazaar Decor for Sale?” Request",
+   "unlock": "Bazaar rank 2, then the request “Bazaar Decor for Sale?”",
    "about": [
     "Rebecca’s Decor is one of the 21 stalls at the bazaar.",
     "It is run by Rebecca, who sells various types of decorations for your bazaar stall. These decorations can provide boosts to profits and selling bonuses that affect different types of goods at your bazaar stall.",
@@ -3126,7 +3126,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-fuzzy-friends-shelter.jpg",
-   "unlock": "Bazaar rank 2, then complete “SOS! Runaway Birds!” Request",
+   "unlock": "Bazaar rank 2, then the request “SOS! Runaway Birds!”",
    "about": [
     "Fuzzy Friends Shelter is one of 21 unlockable stalls at the bazaar. It offers free animal rehoming services for unwanted barn animals and pets.",
     "Fuzzy Friends Shelter will be unlocked after you reach Bazaar Rank 2, and after you complete the “SOS! Runaway Birds!” request. The stall can be found in the upper left area of the bazaar grounds, directly to the right of Ramon’s Critters.",
@@ -3653,7 +3653,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-ailes-dange-boutique.jpg",
-   "unlock": "Bazaar rank 2, then complete “Bringing Fashion to the Bazaar” Request",
+   "unlock": "Bazaar rank 2, then the request “Bringing Fashion to the Bazaar”",
    "about": [
     "Ailes D’ange Boutique is one of 21 unlockable stalls at the bazaar. It is unlocked after you reach Bazaar Rank 2 and after you complete the request “Bring Fashion to the Bazaar”.",
     "The stall is run by Karina, who sells a wide selection of outfits, glasses, and hats. Her stall can be found directly to the northwest of the entrance to the bazaar grounds.",
@@ -3672,7 +3672,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-thats-a-wrap.jpg",
-   "unlock": "Bazaar rank 3, then complete “A Giftwrap Stall at the Bazaar” Request",
+   "unlock": "Bazaar rank 3, then the request “A Giftwrap Stall at the Bazaar”",
    "about": [
     "That’s a Wrap is one of 21 stalls available at the bazaar each week.",
     "It is run by Joy, who offers gift-wrapping services. The stall is unlocked after reaching Bazaar Rank 3 and after you complete the request “A Giftwrap Stall at the Bazaar”.",
@@ -3723,7 +3723,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-garons-construction.jpg",
-   "unlock": "Bazaar rank 3, then complete “Garon Aims to Set Up Shop” Request",
+   "unlock": "Bazaar rank 3, then the request “Garon Aims to Set Up Shop”",
    "about": [
     "Garon’s Construction is one of 21 stalls at the bazaar each week, run by Garon.",
     "He sells various farm construction upgrades such as higher quality soil for your fields, more efficient home storage , and cooking utensils.",
@@ -3865,7 +3865,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-heavy-lifters.jpg",
-   "unlock": "Bazaar rank 3, then complete “Prepping for Some Heavy Lifting” Request",
+   "unlock": "Bazaar rank 3, then the request “Prepping for Some Heavy Lifting”",
    "about": [
     "Heavy Lifters is one of 21 stalls available at the bazaar each week. It gets unlocked after you reach Bazaar Rank 3 and after you complete the request “Prepping for Some Heavy Lifting”.",
     "It is run by Arata, who offers construction services for beehives and mushroom logs. His stall can be found in the southeast corner of the bazaar grounds."
@@ -3943,7 +3943,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-the-emp-ore-ium.jpg",
-   "unlock": "Bazaar rank 3, then complete “Ore You Ready to Sell?” Request",
+   "unlock": "Bazaar rank 3, then the request “Ore You Ready to Sell?”",
    "about": [
     "The Emp-ore-ium is one of the 21 stalls available at the weekly bazaar. It is run by Lloyd, who sells rocks, ores, and gems.",
     "This stall can be unlocked once you reach Bazaar Rank 3 and after you complete the request “Ore You Ready to Sell?”. Lloyd’s stall is located in the southeast area of the bazaar grounds, right next to Heavy Lifters."
@@ -4107,7 +4107,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-treasureland.jpg",
-   "unlock": "Bazaar rank 4, then complete “Charles Has Plans” Request",
+   "unlock": "Bazaar rank 4, then the request “Charles Has Plans”",
    "about": [
     "Treasureland is a stall at the weekly bazaar that’s run by Charles.",
     "Charles offers recycling services, and he will take trash that you’ve obtained from fishing in exchange for more valuable items.",
@@ -4126,7 +4126,7 @@
        "img": null,
        "star": null,
        "bits": [],
-       "price": "30 Items"
+       "price": "30 recyclables"
       },
       {
        "name": "Feather Jewel",
@@ -4134,7 +4134,7 @@
        "img": null,
        "star": null,
        "bits": [],
-       "price": "50 Items"
+       "price": "50 recyclables"
       },
       {
        "name": "Medal",
@@ -4142,7 +4142,7 @@
        "img": null,
        "star": null,
        "bits": [],
-       "price": "1 Item"
+       "price": "1 recyclable"
       },
       {
        "name": "Sturdy Stone",
@@ -4150,7 +4150,7 @@
        "img": null,
        "star": "0.5",
        "bits": [],
-       "price": "1 Item"
+       "price": "1 recyclable"
       },
       {
        "name": "Sturdy Lumber",
@@ -4158,7 +4158,7 @@
        "img": null,
        "star": "0.5",
        "bits": [],
-       "price": "1 Item"
+       "price": "1 recyclable"
       },
       {
        "name": "Small Fish Bait",
@@ -4166,7 +4166,7 @@
        "img": "w-small-fish-bait.png",
        "star": null,
        "bits": [],
-       "price": "1 Item"
+       "price": "1 recyclable"
       },
       {
        "name": "Medium Fish Bait",
@@ -4174,7 +4174,7 @@
        "img": "w-medium-fish-bait.png",
        "star": null,
        "bits": [],
-       "price": "1 Item"
+       "price": "1 recyclable"
       },
       {
        "name": "Large Fish Bait",
@@ -4182,7 +4182,7 @@
        "img": "w-large-fish-bait.png",
        "star": null,
        "bits": [],
-       "price": "2 Items"
+       "price": "2 recyclables"
       },
       {
        "name": "Guardian Bait",
@@ -4190,7 +4190,7 @@
        "img": "w-guardian-bait.png",
        "star": null,
        "bits": [],
-       "price": "5 Items"
+       "price": "5 recyclables"
       },
       {
        "name": "Amethyst",
@@ -4198,7 +4198,7 @@
        "img": null,
        "star": "0.5",
        "bits": [],
-       "price": "3 Items"
+       "price": "3 recyclables"
       },
       {
        "name": "Topaz",
@@ -4206,7 +4206,7 @@
        "img": null,
        "star": "0.5",
        "bits": [],
-       "price": "4 Items"
+       "price": "4 recyclables"
       },
       {
        "name": "Emerald",
@@ -4214,7 +4214,7 @@
        "img": null,
        "star": "0.5",
        "bits": [],
-       "price": "4 Items"
+       "price": "4 recyclables"
       },
       {
        "name": "Ruby",
@@ -4222,7 +4222,7 @@
        "img": null,
        "star": "0.5",
        "bits": [],
-       "price": "5 Items"
+       "price": "5 recyclables"
       },
       {
        "name": "Diamond",
@@ -4230,7 +4230,7 @@
        "img": null,
        "star": "0.5",
        "bits": [],
-       "price": "10 Items"
+       "price": "10 recyclables"
       },
       {
        "name": "Pink Diamond",
@@ -4238,7 +4238,7 @@
        "img": null,
        "star": "0.5",
        "bits": [],
-       "price": "20 Items"
+       "price": "20 recyclables"
       }
      ]
     },
@@ -4402,7 +4402,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-fruitopia.jpg",
-   "unlock": "Bazaar rank 4, then complete “Sophie’s Choice” Request",
+   "unlock": "Bazaar rank 4, then the request “Sophie’s Choice”",
    "about": [
     "Fruitopia is one of the stalls available at the bazaar each week, offering all varieties of fruit tree seedlings.",
     "The stall is run by Sophie, and it’s unlocked after you reach Bazaar Rank 4 and after you complete her request “Sophie’s Choice”.",
@@ -4607,7 +4607,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-mini-madeleines.jpg",
-   "unlock": "Bazaar rank 4, then complete “Café Madeleine’s Expanding” Request",
+   "unlock": "Bazaar rank 4, then the request “Café Madeleine’s Expanding”",
    "about": [
     "Mini Madeleine’s is one of the 21 available stalls at the bazaar each week.",
     "It is run by Madeleine where she offers an expanded menu of cooked food, including dishes not found at Café Madeleine .",
@@ -4729,8 +4729,8 @@
        "price": "287 G"
       },
       {
-       "name": "Sauteed Cauliflower",
-       "id": null,
+       "name": "Sautéed Cauliflower",
+       "id": "sauteed-cauliflower",
        "img": null,
        "star": null,
        "bits": [
@@ -4739,8 +4739,8 @@
        "price": "842 G"
       },
       {
-       "name": "Hash Brown",
-       "id": null,
+       "name": "Hash Browns",
+       "id": "hash-browns",
        "img": null,
        "star": null,
        "bits": [
@@ -4846,8 +4846,8 @@
        "price": "1,169 G"
       },
       {
-       "name": "Meuniere Fish",
-       "id": null,
+       "name": "Meunière Fish",
+       "id": "meuniere-fish",
        "img": null,
        "star": null,
        "bits": [],
@@ -5209,7 +5209,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-paradise-sundries.jpg",
-   "unlock": "Bazaar rank 4, then complete “Ronaldo Wants to Open a Stall” Request",
+   "unlock": "Bazaar rank 4, then the request “Ronaldo Wants to Open a Stall”",
    "about": [
     "Paradise Sundries is one of 21 stalls available at the bazaar each week. It sells rare seeds and cooking ingredients.",
     "The stall is run by Ronaldo, and it’s unlocked after you reach Bazaar Rank 4 and after you complete the request “Ronaldo Wants to Open a Stall”. It is located in the middle of the bazaar grounds, just to the left of your own stall."
@@ -5529,7 +5529,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-felipes-fineries.jpg",
-   "unlock": "Bazaar rank 5, then complete “Felipe Issues a Challenge” Request",
+   "unlock": "Bazaar rank 5, then the request “Felipe Issues a Challenge”",
    "about": [
     "Felipe’s Fineries is one of 21 unlockable stalls operating at the bazaar each week.",
     "It is run by Felipe, the final brother of Miguel and Ramon. He sells various items including some fodders, fruit tree seedlings, and rare Wonderstones.",
@@ -5687,7 +5687,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-prize-palooza.jpg",
-   "unlock": "Bazaar rank 5, then complete “A Prize Stall at the Bazaar” Request",
+   "unlock": "Bazaar rank 5, then the request “A Prize Stall at the Bazaar”",
    "about": [
     "Prize Palooza is one of 21 stalls available at the weekly bazaar.",
     "The stall is manned by Rich, and it’s unlocked after you reach Bazaar Rank 5 and after completing the request “A Prize Stall at the Bazaar”.",
@@ -5724,7 +5724,7 @@
        "img": null,
        "star": null,
        "bits": [],
-       "price": "1 medals"
+       "price": "1 medal"
       }
      ]
     },
@@ -5733,7 +5733,7 @@
      "text": [],
      "rows": [
       {
-       "name": "Prism",
+       "name": "Prism ball",
        "id": null,
        "img": null,
        "star": null,
@@ -5741,15 +5741,15 @@
        "text": "Grand Prize"
       },
       {
-       "name": "Gold",
-       "id": "gold",
+       "name": "Gold ball",
+       "id": null,
        "img": null,
        "star": null,
        "bits": [],
        "text": "1st Place"
       },
       {
-       "name": "Red",
+       "name": "Red ball",
        "id": null,
        "img": null,
        "star": null,
@@ -5757,7 +5757,7 @@
        "text": "2nd Place"
       },
       {
-       "name": "Blue",
+       "name": "Blue ball",
        "id": null,
        "img": null,
        "star": null,
@@ -5765,7 +5765,7 @@
        "text": "3rd Place"
       },
       {
-       "name": "White",
+       "name": "White ball",
        "id": null,
        "img": null,
        "star": null,
@@ -6106,7 +6106,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-claras-diner.jpg",
-   "unlock": "Bazaar rank 5, then complete “Clara’s Got a Dream” Request",
+   "unlock": "Bazaar rank 5, then the request “Clara’s Got a Dream”",
    "about": [
     "Clara’s Diner is one of 21 unlockable stalls operating at the bazaar each week.",
     "It is run by Clara, and you’ll unlock it after reaching Bazaar Rank 5 and after completing the request “Clara’s Got a Dream”.",
@@ -6657,7 +6657,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-nadines-bistro.jpg",
-   "unlock": "Bazaar rank 5, then complete “Sharing Nadine’s Cooking” Request",
+   "unlock": "Bazaar rank 6, then the request “Sharing Nadine’s Cooking”",
    "about": [
     "Nadine’s Bistro is a restaurant stall operating at the weekly bazaar. It is run by Nadine where she offers cooked dishes not available at other restaurants, giving you access to even more recipes .",
     "The stall is unlocked after you reach Bazaar Rank 6 and after you complete completing the request “Sharing Nadine’s Cooking”. Her bistro can be found in the upper northeast corner of the bazaar grounds, between Mini Madeleine’s and Clara’s Diner."
@@ -6754,8 +6754,8 @@
        "price": "1,078 G"
       },
       {
-       "name": "Cream Croquette",
-       "id": null,
+       "name": "Cream Croquettes",
+       "id": "cream-croquettes",
        "img": null,
        "star": null,
        "bits": [
@@ -6764,8 +6764,8 @@
        "price": "1,537 G"
       },
       {
-       "name": "Cheese Croquette",
-       "id": null,
+       "name": "Cheese Croquettes",
+       "id": "cheese-croquettes",
        "img": null,
        "star": null,
        "bits": [
@@ -6804,8 +6804,8 @@
        "price": "373 G"
       },
       {
-       "name": "Broccoli & Garlic Saute",
-       "id": null,
+       "name": "Broccoli & Garlic Sauté",
+       "id": "broccoli-and-garlic-saute",
        "img": null,
        "star": null,
        "bits": [
@@ -6814,8 +6814,8 @@
        "price": "788 G"
       },
       {
-       "name": "Chili Con Carne",
-       "id": null,
+       "name": "Chili con Carne",
+       "id": "chili-con-carne",
        "img": null,
        "star": null,
        "bits": [
@@ -7231,8 +7231,8 @@
        "price": "1,058 G"
       },
       {
-       "name": "Cappucchino",
-       "id": null,
+       "name": "Cappuccino",
+       "id": "cappuccino",
        "img": null,
        "star": null,
        "bits": [
@@ -7274,7 +7274,7 @@
    "days": "Saturdays",
    "stall": true,
    "img": "s-fortunes-favor.jpg",
-   "unlock": "Bazaar rank 6, then complete “Telling Fortunes at the Bazaar” Request",
+   "unlock": "Bazaar rank 6, then the request “Telling Fortunes at the Bazaar”",
    "about": [
     "In Story of Seasons: Grand Bazaar, Fortune’s Favor is one of 21 unlockable stalls available at the bazaar each week.",
     "It is run by Destiny the fortune teller, and it will open after you reach Bazaar Rank 6 and after completing the request “Telling Fortunes at the Bazaar”.",

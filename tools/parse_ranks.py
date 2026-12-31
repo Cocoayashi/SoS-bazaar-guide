@@ -2,7 +2,7 @@
 
 Usage: py -3.13 -I -X utf8 parse_ranks.py <cache_dir> <project_dir>   (after the other data files exist)
 The wiki's rank page only covers rank 8 and up well, so ranks 1-7 are put together from the pages on requests,
-farm upgrades, techniques, ores and characters.
+techniques, characters and shops (data/shops.json, so run parse_shops.py first).
 """
 import datetime
 import json
@@ -76,8 +76,12 @@ def main():
             name = {"Windscreen": "Windscreen Kit"}.get(name, name)
             r["reward"] = {"text": reward, "id": ids.get(name), "img": None if name in ids else pictures.get(name)}
 
-    def unlock(n, kind, name, note="", price=None, villager=None, item=None, todo=""):
-        ranks[n]["unlocks"].append({"kind": kind, "name": name, "note": note, "price": price, "villager": villager, "item": item, "task": todo})
+    def unlock(n, kind, name, note="", price=None, villager=None, todo="", shop=None):
+        ranks[n]["unlocks"].append({"kind": kind, "name": name, "note": note, "price": price, "villager": villager, "task": todo, "shop": shop})
+
+    def squash(name):  # "Emp-ore-ium" and "The Emp-ore-ium", "Fortune’s Favors" and "Fortune’s Favor"
+        return re.sub(r"^the|s$|[^a-z]", "", name.lower())
+    stalls = {squash(s["name"]): s["id"] for s in load("shops.json")["shops"]}
 
     # requests that open stalls and windmills
     for cells in rows(page("requests")):
@@ -87,20 +91,28 @@ def main():
         who, title, what = P.text(cells[0]), P.text(cells[1]), P.text(cells[3]).replace("Bazaar Stall: ", "")
         stall = "Bazaar Stall" in P.text(cells[3])
         note = f"{who}’s request “{title}”" + (", after you choose to progress the story" if "progress the story" in P.text(cells[-1]) else "")
-        unlock(int(n[1]), "stall" if stall else "request", what, note, villager=villagers.get(who), todo=task(cells[2]))
+        unlock(int(n[1]), "stall" if stall else "request", what, note, villager=villagers.get(who), todo=task(cells[2]), shop=stalls.get(squash(what)) if stall else None)
     for n, stem, words, name, note, villager in FACTS:
         if words not in P.text(page(stem)):
             problems.append(f"rank {n}: {stem} no longer says {words!r}")
         unlock(n, "other", name, note, villager=villager)
-    # upgrades to buy
-    body = page("guides__farm-upgrades")
-    parts = re.split(r"<h[23][^>]*>(.*?)</h[23]>", body, flags=S)
-    for head, html in zip(map(P.text, parts[1::2]), parts[2::2]):
-        for cells in rows(html):
-            rank = re.fullmatch(r"Rank (\d+)\+", P.text(cells[-1]))
-            if rank and int(rank[1]) < 8:  # the later ones are on the rank page too
-                name, shop = P.text(cells[0]), re.search(r"\((.*?)\)", P.text(cells[0]) + " " + head)[1]
-                unlock(int(rank[1]), "buy", name.split(" (")[0], f"{P.text(cells[1])}. {shop}", P.num(P.text(cells[2])))
+    # what each shop starts selling at a rank: upgrades one by one, the rest as one line per shop
+    shops = load("shops.json")
+    for s in shops["shops"]:
+        upgrades = s["id"] in ("wilburs-workshop", "garons-construction", "heavy-lifters")
+        sold = [r for x in s["sections"] for r in x["rows"] if "name" in r]
+        if s.get("outfits"):
+            sold = shops["outfits"]
+        for n in range(2, 8):
+            new = [r for r in sold if re.match(rf"Bazaar rank {n}\b", r.get("need") or "")]
+            if upgrades:
+                for r in new:
+                    more = re.sub(r"^Bazaar rank \d(; )?", "", r["need"])
+                    note = ". ".join(filter(None, [r.get("text"), s["name"], more[:1].upper() + more[1:]]))
+                    unlock(n, "buy", r["name"], note, P.num(r["price"]), shop=s["id"])
+            elif new:
+                names = list(dict.fromkeys(r["name"] for r in new))
+                unlock(n, "shop", s["name"], ", ".join(names[:8]) + (f" and {len(names) - 8} more" if len(names) > 8 else ""), shop=s["id"])
     for cells in rows(page("guides__techniques")):
         if P.text(cells[1]) == "Bazaar Rank 6+":
             unlock(6, "buy", P.text(cells[0]), "Forage while riding your horse", P.num(P.text(cells[2])))
@@ -108,14 +120,7 @@ def main():
         n, what, price = map(P.text, cells)
         shop, name = what.split(" – ")
         unlock(int(n), "buy", name, shop, P.num(price))
-    # ores that a shop starts selling
-    for f in sorted(cache.glob("items__forageables__*.html")):
-        html = f.read_text(encoding="utf-8")
-        m = re.search(r"The Emp-ore-ium — (?:Costs )?([\d,]+) G \(Rank (\d)\+\)", P.text(P.content(html)))
-        if m:
-            name = P.h1(html)
-            unlock(int(m[2]), "stock", name, "", P.num(m[1]), item=ids.get(name))
-
+    problems += [f"rank {n}: no shop page for {u['name']}" for n in ranks for u in ranks[n]["unlocks"] if u["kind"] == "stall" and not u["shop"]]
     if sorted(ranks) != list(range(1, 100)):
         problems.append(f"ranks missing: {sorted(set(range(1, 100)) - set(ranks))}")
     total = sum(r["cost"] or 0 for n, r in ranks.items() if n > 7)

@@ -36,7 +36,7 @@ export const windmillScreen = () => {
   const kinds = [...new Set(MILLED.map(x => x.kind))].sort();
   const pick = (value, now, text) => `<option value="${esc(value)}"${value === now ? " selected" : ""}>${esc(text)}</option>`;
   return {
-    title: "Windmill",
+    title: "Windmill recipes",
     html: `
       <div class="card progress" id="progress">${progress()}</div>
       <div class="search">${ICON.search}<input id="q" type="search" placeholder="Search by name or ingredient" value="${esc(ui.millQuery)}" autocomplete="off"></div>

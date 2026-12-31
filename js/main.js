@@ -2,7 +2,7 @@
 import { $, esc } from "./util.js";
 import { syncState } from "./state.js";
 import { index } from "./data.js";
-import { screens, render, openAtTop, leaveSearch } from "./router.js";
+import { screens, render, openAtTop, leaveSearch, onMenu } from "./router.js";
 import { onStorageClick } from "./ui/storage-button.js";
 import { onPricesClick, onBrandChange } from "./ui/price-card.js";
 import { trendsScreen } from "./screens/trends.js";
@@ -19,6 +19,8 @@ import { cropScreen } from "./screens/crop.js";
 import { fishScreen } from "./screens/fish.js";
 import { bugsScreen } from "./screens/bugs.js";
 import { ranksScreen } from "./screens/ranks.js";
+import { outfitsScreen } from "./screens/outfits.js";
+import { shopsScreen, shopScreen } from "./screens/shops.js";
 import { titlesScreen } from "./screens/titles.js";
 import { charactersScreen } from "./screens/characters.js";
 import { characterScreen } from "./screens/character.js";
@@ -41,6 +43,9 @@ Object.assign(screens, {
   bugs: bugsScreen,
   titles: titlesScreen,
   ranks: ranksScreen,
+  outfits: outfitsScreen,
+  shops: shopsScreen,
+  shop: shopScreen,
   characters: charactersScreen,
   character: characterScreen,
   backup: backupScreen,
@@ -53,6 +58,8 @@ document.addEventListener("click", onPricesClick);
 document.addEventListener("change", onBrandChange);
 document.addEventListener("click", openAtTop);
 document.addEventListener("click", leaveSearch);
+document.addEventListener("click", onMenu);
+document.addEventListener("keydown", onMenu);
 
 Promise.all([
   fetch("data/data.json").then(r => r.json()),
@@ -62,9 +69,10 @@ Promise.all([
   fetch("data/goods.json").then(r => r.json()).catch(() => ({ goods: [], windmill: [], trends: {} })),
   fetch("data/titles.json").then(r => r.json()).catch(() => ({ titles: [] })),
   fetch("data/ranks.json").then(r => r.json()).catch(() => ({ ranks: [] })),
+  fetch("data/shops.json").then(r => r.json()).catch(() => ({ shops: [], outfits: [] })),
 ])
-  .then(([data, people, bugs, goods, titles, ranks]) => {
-    index(data, people, bugs, goods, titles, ranks); render();
+  .then(([data, people, bugs, goods, titles, ranks, shops]) => {
+    index(data, people, bugs, goods, titles, ranks, shops); render();
     // the app can be open twice (two tabs, or two windows on iPad): pick up what the other one saved
     const sync = () => { if (syncState()) render(true); };
     addEventListener("storage", sync);

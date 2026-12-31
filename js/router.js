@@ -7,13 +7,14 @@ import { searchBar, bindSearchBar } from "./screens/search.js";
 
 export const screens = {};
 
-// bottom tabs, each with the screens inside it (shown as sub-tabs under the title), and its icon if it isn't named after the tab
+// bottom tabs, each with the screens inside it (shown as sub-tabs under the title), and its icon if it isn't named after the tab.
+// More opens a menu with its screens instead.
 const TABS = [
   ["trends", "Trends", [["trends", "This month"], ["alltrends", "All trends"]]],
-  ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["windmill", "Windmill"], ["ingredients", "Pantry"]]],
+  ["recipes", "Recipes", [["recipes", "Recipes"], ["cook", "What can I cook?"], ["ingredients", "Pantry"]]],
   ["crops", "Crops", [["crops", "Crops"]]],
-  ["fish", "Collection", [["fish", "Fish"], ["bugs", "Bugs & critters"], ["titles", "Titles"], ["ranks", "Bazaar ranks"]], "collection"],
-  ["characters", "Characters", [["characters", "Characters"]]],
+  ["fish", "Collection", [["fish", "Fish"], ["bugs", "Bugs"], ["titles", "Titles"], ["ranks", "Bazaar ranks"], ["outfits", "Outfits"]], "collection"],
+  ["more", "More", [["characters", "Characters"], ["windmill", "Windmill recipes"], ["shops", "Shops"]], "menu"],
 ];
 
 // old addresses that may still be saved on a device
@@ -35,10 +36,9 @@ export function render(keepScroll = false) {
   const name = MOVED[link] || link;
   const screen = screens[name] ? screens[name](decodeURIComponent(arg || "")) : notFound();
   const tab = name === "item" && isCatch(I.get(decodeURIComponent(arg || ""))) ? "fish"
-    : { recipe: "recipes", crop: "crops", item: "recipes", character: "characters", trend: "trends", credits: null, backup: null }[name] ?? TABS.find(([, , subs]) => subs.some(([k]) => k === name))?.[0];
+    : { recipe: "recipes", crop: "crops", item: "recipes", character: "more", shop: "more", trend: "trends", credits: null, backup: null }[name] ?? TABS.find(([, , subs]) => subs.some(([k]) => k === name))?.[0];
   const subs = TABS.find(([k]) => k === tab)?.[2] || [];
-  const isMain = subs.some(([k]) => k === name); // a page from the menus, not one you opened from a list
-  const isSub = subs.length > 1 && subs.some(([k]) => k === name);
+  const isSub = tab !== "more" && subs.length > 1 && subs.some(([k]) => k === name);
   if (isSub && state.sub[tab] !== name) { state.sub[tab] = name; save(); }
 
   if (!keepScroll && currentHash) scrollMemory[currentHash] = scrollY;
@@ -49,24 +49,37 @@ export function render(keepScroll = false) {
   $("#app").innerHTML = `
     <header class="topbar">${screen.back ? `<button class="back" aria-label="Back" onclick="history.length > 1 ? history.back() : location.hash = '#/trends'">${ICON.back}</button>` : ""}<h1>${esc(screen.title)}</h1>${
       screen.rows ? `<button class="topbtn${state.showIng ? " on" : ""}" id="showIng" aria-pressed="${state.showIng}">${ICON.ings}<span>Show ingredients</span></button>` : ""}${
-      isSub ? `<nav class="subtabs">${subs.map(([k, label]) => `<a href="#/${k}" class="${k === name ? "on" : ""}">${label}</a>`).join("")}</nav>` : ""}${isMain ? searchBar() : ""}</header>
+      isSub ? `<nav class="subtabs">${subs.map(([k, label]) => `<a href="#/${k}" class="${k === name ? "on" : ""}">${label}</a>`).join("")}</nav>` : ""}</header>
     <main>${screen.html}</main>
     <main id="found" hidden></main>
-    <nav class="tabbar">${TABS.map(([k, label, , icon]) => `<a href="#/${state.sub[k] || k}" class="${k === tab ? "on" : ""}">${ICON[icon || k]}${esc(label)}</a>`).join("")}</nav>`;
+    <div class="menu" id="menu" hidden>${TABS.find(([k]) => k === "more")[2].map(([k, label]) => `<a href="#/${k}" class="${k === name ? "on" : ""}">${ICON[k]}${label}</a>`).join("")}</div>
+    <div class="dock"><nav class="tabbar">${TABS.map(([k, label, subs, icon]) => {
+      const inner = `${ICON[icon || k]}${esc(label)}`, on = k === tab ? "on" : "";
+      // the sub-tab used last, unless it has moved to another tab since
+      return k === "more" ? `<button id="more" class="${on}" aria-expanded="false" aria-controls="menu">${inner}</button>`
+        : `<a href="#/${subs.some(([s]) => s === state.sub[k]) ? state.sub[k] : k}" class="${on}">${inner}</a>`;
+    }).join("")}</nav>${searchBar(hash)}</div>`;
   screen.bind?.($("main"));
-  if (isMain) bindSearchBar($("#find"), $("main"), $("#found"));
+  bindSearchBar(hash, $("#find"), $("main"), $("#found"));
   $("#showIng")?.addEventListener("click", () => { state.showIng = !state.showIng; save(); render(true); });
   scrollTo(0, y);
 }
 
-/** Going to a page from the menus ends the search; opening a result keeps it, so Back returns to the results. */
+/** A link always shows the page itself. Going Back to a page you searched from shows the results again. */
 export function leaveSearch(e) {
-  const href = ui.searchQuery && e.target.closest?.('a[href^="#/"]')?.getAttribute("href");
-  if (!href || !TABS.some(([, , subs]) => subs.some(([k]) => href === "#/" + k))) return;
-  ui.searchQuery = "";
-  scrollTo(0, 0);
+  const href = e.target.closest?.('a[href^="#/"]')?.getAttribute("href");
+  if (!href || !ui.queries[href]) return;
+  delete ui.queries[href];
+  if (href === (location.hash || "#/trends")) { render(true); scrollTo(0, 0); } // already there, so the address won't change
   delete scrollMemory[href];
-  if (href === (location.hash || "#/trends")) render(true); // already there, so the address won't change
+}
+
+/** The More menu: its button opens and closes it, and so does tapping anywhere else, or Escape. */
+export function onMenu(e) {
+  const menu = $("#menu"), button = $("#more");
+  if (!menu || (e.type === "keydown" && e.key !== "Escape")) return;
+  menu.hidden = e.type === "keydown" || !(menu.hidden && e.target.closest?.("#more"));
+  button.setAttribute("aria-expanded", !menu.hidden);
 }
 
 /** Links inside a page open at the top; Back and the tabs return to where you were. */

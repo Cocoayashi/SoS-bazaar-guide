@@ -1,13 +1,15 @@
-// The search bar on every main page. It looks through everything at once: recipes, crops, items, fish, bugs, windmill products, characters, trends, titles and bazaar ranks.
+// The search bar on every page. It looks through everything at once: recipes, crops, items, fish, bugs, windmill products, characters, trends, titles, bazaar ranks, shops and outfits.
 import { esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { ui } from "../state.js";
-import { D, C, I, R, T, V, FISH, BUGS, MILLED, TITLES, RANKS, fact, isCatch, nameOf, searchText, words } from "../data.js";
+import { D, C, I, R, T, V, FISH, BUGS, MILLED, TITLES, RANKS, SHOPS, OUTFITS, fact, isCatch, nameOf, searchText, words } from "../data.js";
 import { face, foot } from "../ui/parts.js";
 import { recipeRow, cropRow, catchRow, goodRow, milledRow } from "../ui/rows.js";
 import { tapCraft } from "../ui/craft-button.js";
 import { storeButton } from "../ui/storage-button.js";
 import { trendRow } from "./all-trends.js";
+import { outfitRow, tapOutfit } from "./outfits.js";
+import { shopRow } from "./shops.js";
 import { rankRow } from "./ranks.js";
 import { titleRow, tapTitle } from "./titles.js";
 
@@ -24,11 +26,13 @@ function personRow(v, ws) {
 }
 
 /** what the + buttons in a group are for */
-const TICKS = [["data-store", "tap + if it's in your storage"], ["data-craft", "tap + when crafted"], ["data-title", "tap + when earned"]];
+const TICKS = [["data-store", "tap + if it's in your storage"], ["data-craft", "tap + when crafted"], ["data-title", "tap + when earned"], ["data-outfit", "tap + when collected"]];
 
 /** the same row, with a storage button if it's something recipes use */
 const withStore = (html, id) => html.replace(/<\/a>$/, `${storeButton(id, true)}</a>`);
 const STORABLE = new Set([recipeRow, cropRow, goodRow, catchRow]);
+
+const sold = s => [...new Set(s.sections.flatMap(x => x.rows).map(r => r.name).filter(Boolean))];
 
 let groups; // [{ label, row, items: [{ x, name, text }] }], made on the first search
 
@@ -51,6 +55,9 @@ function build() {
     group("Characters", [...V.values()], personRow, v => [v.birthday, v.job, ...v.gifts.favorite.map(nameOf), ...v.requests.map(requestText)]),
     group("Trends", D.trends, trendRow, t => [t.group || ""]),
     group("Titles", TITLES, titleRow, () => []),
+    group("Shops", SHOPS, (s, ws) => shopRow(s, ws.every(w => searchText(s.name).includes(w)) ? [] : sold(s).filter(n => ws.every(w => searchText(n).includes(w)))),
+      s => [s.owner, s.sells, s.stall ? "stall" : "", ...sold(s)]),
+    group("Outfits", OUTFITS, outfitRow, o => [o.color, o.kind, ...o.needs]),
     group("Bazaar ranks", RANKS, (r, ws) => rankRow(r, text => ws.some(w => searchText(text).includes(w))), r =>
       ["bazaar rank", r.reward?.text || "", ...r.unlocks.flatMap(u => [u.name, u.kind === "stall" ? "stall" : "", u.note, u.task])]),
   ];
@@ -64,14 +71,14 @@ function rank(item, q, ws) {
   return ws.every(w => item.name.includes(w)) ? 3 : 4;
 }
 
-function results() {
-  const ws = words(ui.searchQuery), q = ws.join(" ");
+function results(query) {
+  const ws = words(query), q = ws.join(" ");
   groups ||= build();
   const found = groups.map(g => {
     const hits = g.items.filter(i => ws.every(w => i.text.includes(w))).map(i => ({ x: i.x, rank: rank(i, q, ws) })).sort((a, b) => a.rank - b.rank);
     return { ...g, hits };
   }).filter(g => g.hits.length).sort((a, b) => a.hits[0].rank - b.hits[0].rank); // the best match's group comes first
-  if (!found.length) return `<div class="list"><div class="empty">Nothing matches “${esc(ui.searchQuery.trim())}”. Check the spelling, or try a shorter word.</div></div>`;
+  if (!found.length) return `<div class="list"><div class="empty">Nothing matches “${esc(query)}”. Check the spelling, or try a shorter word.</div></div>`;
   return found.map(({ label, row, hits }) => {
     const shown = ui.searchOpen[label] ? hits : hits.slice(0, FEW);
     const rows = shown.map(({ x }) => STORABLE.has(row) ? withStore(row(x), x.id) : row(x, ws)).join("");
@@ -82,23 +89,38 @@ function results() {
   }).join("");
 }
 
-export const searchBar = () => `<div class="search find">${ICON.search}<input id="find" type="search" placeholder="Search everything" aria-label="Search everything" value="${esc(ui.searchQuery)}" autocomplete="off" autocapitalize="off" enterkeyhint="search"></div>`;
+// The bar sits at the very bottom, under the tabs. What was searched is remembered per page (ui.queries, by address).
+export const searchBar = hash => `<div class="search find">${ICON.search}<input id="find" type="search" placeholder="Search everything" aria-label="Search everything" value="${esc(ui.queries[hash] || "")}" autocomplete="off" autocapitalize="off" enterkeyhint="search"></div>`;
 
 /** While there's something in the bar, the results take the place of the page. */
-export function bindSearchBar(input, page, box) {
+export function bindSearchBar(hash, input, page, box) {
   const update = () => {
-    const on = !!ui.searchQuery.trim();
-    box.innerHTML = on ? results() + foot() : "";
-    box.hidden = !on;
-    page.hidden = on;
+    const query = (ui.queries[hash] || "").trim();
+    box.innerHTML = query ? results(query) + foot() : "";
+    box.hidden = !query;
+    page.hidden = !!query;
   };
-  input.oninput = e => { ui.searchQuery = e.target.value; ui.searchOpen = {}; update(); scrollTo(0, 0); };
+  input.oninput = e => { ui.queries[hash] = e.target.value; ui.searchOpen = {}; update(); scrollTo(0, 0); };
   input.onkeydown = e => { if (e.key === "Enter") e.target.blur(); }; // puts the keyboard away
+  // while typing, the tabs make room and the bar sits on top of the keyboard
+  const dock = input.closest(".dock");
+  input.onfocus = () => { dock.classList.add("typing"); liftDock(); };
+  input.onblur = () => { dock.classList.remove("typing"); liftDock(); };
   // the storage buttons are handled in storage-button.js
   box.addEventListener("click", e => {
     const all = e.target.closest("[data-all]");
     if (all) { ui.searchOpen[all.dataset.all] = true; update(); }
-    else tapTitle(e) || tapCraft(e);
+    else tapTitle(e) || tapCraft(e) || tapOutfit(e);
   });
   update();
 }
+
+/** On a phone the keyboard covers the bottom of the page, so move the bar up by as much as is covered. */
+function liftDock() {
+  const dock = document.querySelector(".dock"), view = window.visualViewport;
+  if (!dock || !view) return;
+  const covered = dock.classList.contains("typing") && view.scale === 1 ? Math.max(0, innerHeight - view.height - view.offsetTop) : 0;
+  dock.style.marginBottom = covered ? `${Math.round(covered)}px` : "";
+}
+window.visualViewport?.addEventListener("resize", liftDock);
+window.visualViewport?.addEventListener("scroll", liftDock);

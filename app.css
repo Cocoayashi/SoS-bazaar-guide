@@ -19,7 +19,7 @@
   --any: #9a7bc0;
   --shadow: 0 1px 2px rgba(80, 50, 20, .06), 0 4px 14px rgba(80, 50, 20, .06);
   --radius: 16px;
-  --tabbar: 64px;
+  --tabbar: 116px; /* the tabs and the search bar under them */
   font-family: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
@@ -63,9 +63,6 @@ button, select, input { font: inherit; color: inherit; }
 .subtabs::-webkit-scrollbar { display: none; }
 .subtabs a { flex: none; padding: .3rem 0 .55rem; font-size: .92rem; font-weight: 700; color: var(--muted); border-bottom: 3px solid transparent; }
 .subtabs a.on { color: var(--accent); border-color: var(--accent); }
-.search.find { flex: 0 0 100%; margin: .1rem 0 0; }
-.subtabs + .search.find { margin-top: .75rem; }
-.search.find input { padding-block: .5rem; }
 main[hidden] { display: none; }
 @media (max-width: 480px) { .subtabs:has(a:nth-child(4)) { gap: .95rem; } } /* four sub-tabs on a phone */
 .back {
@@ -77,20 +74,33 @@ main[hidden] { display: none; }
 main { max-width: 640px; margin: 0 auto; padding: .9rem 1rem 0; }
 
 /* ----- bottom tab bar ----- */
-.tabbar {
+.tabbar { display: flex; justify-content: space-around; }
+.dock.typing .tabbar { display: none; }
+.dock {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
-  display: flex; justify-content: space-around;
-  padding: .35rem .5rem calc(env(safe-area-inset-bottom) + .35rem);
+  padding: .35rem .5rem calc(env(safe-area-inset-bottom) + .5rem);
   background: color-mix(in srgb, var(--card) 92%, transparent);
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
   border-top: 1px solid var(--line);
 }
-.tabbar a {
+.tabbar a, .tabbar button {
+  border: 0; background: none; cursor: pointer;
   flex: 1; max-width: 120px; display: flex; flex-direction: column; align-items: center; gap: 2px;
   font-size: .72rem; font-weight: 600; color: var(--muted); padding: .3rem 0; border-radius: 12px;
 }
 .tabbar svg { width: 1.55rem; height: 1.55rem; }
-.tabbar a.on { color: var(--accent); }
+.tabbar .on { color: var(--accent); }
+.search.find { margin: .15rem .5rem 0; }
+.search.find input { padding-block: .5rem; background: var(--bg); box-shadow: none; }
+.menu {
+  position: fixed; right: .6rem; bottom: calc(var(--tabbar) + env(safe-area-inset-bottom) + .6rem); z-index: 21; min-width: 15rem;
+  background: var(--card); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 10px 34px rgba(0, 0, 0, .28); overflow: hidden;
+}
+.menu[hidden] { display: none; }
+.menu a { display: flex; align-items: center; gap: .8rem; padding: .95rem 1.1rem; font-weight: 650; border-bottom: 1px solid var(--line); }
+.menu a:last-child { border-bottom: 0; }
+.menu a.on { color: var(--accent); }
+.menu svg { width: 1.5rem; height: 1.5rem; }
 
 /* ----- cards & sections ----- */
 .card {
@@ -399,6 +409,14 @@ textarea.code {
 .mill-group + .mill-group { margin-top: .9rem; }
 .mill-group .picker-label { margin-top: 0; gap: 0; }
 .needs { font-size: .84rem; margin: .05rem 0 .1rem; }
+/* shops and outfits */
+.shop-pic, .outfit-pic { width: 64px; height: 64px; }
+.shop-pic img, .outfit-pic img { width: 100%; height: 100%; object-fit: cover; }
+.shop-hero img { width: 100%; max-height: 260px; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); }
+.shop-name { margin: .7rem .2rem .8rem; font-size: 1.4rem; }
+.outfit { margin-bottom: .9rem; }
+.outfit-head { background: var(--card-2); }
+.outfit-head .count { color: var(--muted); font-size: .85rem; font-weight: 600; white-space: nowrap; }
 /* bazaar ranks */
 .rank { margin-bottom: 1.3rem; }
 .rank-head { display: flex; align-items: center; gap: .7rem; margin: 0 .2rem .55rem; }
@@ -464,16 +482,17 @@ main, .col { container-type: inline-size; }
   .cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
   .cols.wide-left { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
   .cols > .col > .section-title:first-child { margin-top: .2rem; }
-  .sticky-col { position: sticky; top: 10rem; }
+  .sticky-col { position: sticky; top: 7.5rem; }
 }
 
 @media (min-width: 744px) { /* 744 is an upright iPad mini */
-  :root { --tabbar: 70px; }
+  :root { --tabbar: 124px; }
   body { font-size: 17px; }
   main { max-width: 1120px; padding: 1.4rem 2rem 0; }
   .topbar { padding-inline: max(2rem, calc((100% - 1120px) / 2 + 2rem)); }
   .topbar h1 { font-size: 1.3rem; }
-  .tabbar {
+  .menu { right: max(1rem, calc(50% - 280px)); bottom: calc(var(--tabbar) + env(safe-area-inset-bottom) + 30px); }
+  .dock {
     left: 50%; right: auto; bottom: calc(env(safe-area-inset-bottom) + 14px);
     width: min(560px, calc(100% - 4rem)); transform: translateX(-50%);
     border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 8px 30px rgba(60, 35, 10, .16);

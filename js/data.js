@@ -4,6 +4,8 @@ import { state } from "./state.js";
 
 export let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS, BUGS, INGS;
 export let TITLES = [];        // the game's achievements
+export let SHOPS = [];
+export let OUTFITS = [];
 export let RANKS = [];         // the 99 bazaar ranks
 export let MILLED = [];        // everything the windmills make, one entry per windmill
 export let V = new Map();       // villager id -> villager
@@ -31,7 +33,9 @@ function originTags(learn) {
   return [...tags];
 }
 
-export function index(data, people, bugs, goods, titles, ranks) {
+export function index(data, people, bugs, goods, titles, ranks, shops) {
+  SHOPS = shops.shops;
+  OUTFITS = shops.outfits;
   RANKS = ranks.ranks.map(r => ({ ...r, name: `Rank ${r.rank}: ${r.title}` }));
   TITLES = titles.titles.map(t => ({ ...t, _search: searchText([t.name, t.group, t.how, t.reward].join(" ")) }));
   D = data;

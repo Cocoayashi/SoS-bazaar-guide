@@ -2,9 +2,9 @@
 import { $, esc } from "../util.js";
 import { ICON } from "../icons.js";
 import { state, save, setCaught, setFav, setCooked } from "../state.js";
-import { R, C, I, TITLES, MILLED, isCatch, canBrand } from "../data.js";
+import { R, C, I, TITLES, MILLED, OUTFITS, isCatch, canBrand } from "../data.js";
 
-const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught), branded: Object.keys(state.branded), titles: Object.keys(state.titles), crafted: Object.keys(state.crafted) });
+const backupCode = () => JSON.stringify({ cooked: Object.keys(state.cooked), favs: Object.keys(state.favs), caught: Object.keys(state.caught), branded: Object.keys(state.branded), titles: Object.keys(state.titles), crafted: Object.keys(state.crafted), outfits: Object.keys(state.outfits) });
 
 /** Merge a backup (code text or file contents) into this device. Returns a message. */
 function restoreBackup(textIn) {
@@ -15,15 +15,17 @@ function restoreBackup(textIn) {
   const branded = (data.branded || []).filter(id => canBrand(C.get(id) || I.get(id) || {}));
   const titles = (data.titles || []).filter(id => TITLES.some(t => t.id === id));
   const crafted = (data.crafted || []).filter(key => MILLED.some(x => x.key === key));
-  if (!cooked.length && !favs.length && !caught.length && !branded.length && !titles.length && !crafted.length) throw new Error("empty");
+  const outfits = (data.outfits || []).filter(id => OUTFITS.some(o => o.id === id));
+  if (!cooked.length && !favs.length && !caught.length && !branded.length && !titles.length && !crafted.length && !outfits.length) throw new Error("empty");
   cooked.forEach(id => setCooked(id, true));
   favs.forEach(id => setFav(id, true));
   caught.forEach(id => setCaught(id, true));
   branded.forEach(id => { state.branded[id] = true; });
   titles.forEach(id => { state.titles[id] = true; });
   crafted.forEach(key => { state.crafted[key] = true; });
+  outfits.forEach(id => { state.outfits[id] = true; });
   save();
-  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes, ${caught.length} caught fish and bugs, ${titles.length} titles, ${crafted.length} crafted windmill items and ${branded.length} brands.`;
+  return `Restored ${cooked.length} cooked, ${favs.length} favorite recipes, ${caught.length} caught fish and bugs, ${titles.length} titles, ${crafted.length} crafted windmill items, ${outfits.length} outfits and ${branded.length} brands.`;
 }
 
 function backupFile() {
@@ -35,7 +37,7 @@ export const backupScreen = () => ({
   title: "Back up progress",
   back: true,
   html: `
-    <p class="hint">Your cooked recipes, favorites, caught fish and bugs, titles, crafted windmill items and brands are saved on this device only. To move them to another device (for example from your iPhone to your iPad), share a backup file and restore it on the other device. Restoring only <b>adds</b> ticks; it never removes any.</p>
+    <p class="hint">Your cooked recipes, favorites, caught fish and bugs, titles, crafted windmill items, outfits and brands are saved on this device only. To move them to another device (for example from your iPhone to your iPad), share a backup file and restore it on the other device. Restoring only <b>adds</b> ticks; it never removes any.</p>
     <div class="section-title">Easiest: backup file</div>
     <div class="card">
       <p class="hint" style="margin:0 0 .8rem"><b>On this device:</b> tap Share and choose AirDrop (to your other device) or Save to Files.<br><b>On the other device:</b> open Back up here, tap Restore from file and pick it.</p>

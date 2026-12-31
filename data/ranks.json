@@ -13,8 +13,8 @@
      "note": "Isaac’s request “Windmill Materials”, from Spring 6 of year 1",
      "price": null,
      "villager": "isaac",
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     }
    ]
   },
@@ -29,8 +29,8 @@
      "note": "Rebecca’s request “Bazaar Décor for Sale?”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Give the décor materials to Rebecca: Iron ×10, Stone ×10, Lumber ×10"
+     "task": "Give the décor materials to Rebecca: Iron ×10, Stone ×10, Lumber ×10",
+     "shop": "rebeccas-decor"
     },
     {
      "kind": "stall",
@@ -38,8 +38,8 @@
      "note": "Karina’s request “Bringing Fashion to the Bazaar”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Give the clothing materials to Karina: Any accessory (Necklace, Brooch, Bracelet), Any Dye ×15"
+     "task": "Give the clothing materials to Karina: Any accessory (Necklace, Brooch, Bracelet), Any Dye ×15",
+     "shop": "ailes-dange-boutique"
     },
     {
      "kind": "stall",
@@ -47,8 +47,8 @@
      "note": "Kat’s request “SOS! Runaway Birds!”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Find the escaped animals: Catch the 3 escaped chickens, Behind the waterfall right outside the farm, In front of Mayor’s House, South of Gabriel’s House near the wooden bridge"
+     "task": "Find the escaped animals: Catch the 3 escaped chickens, Behind the waterfall right outside the farm, In front of Mayor’s House, South of Gabriel’s House near the wooden bridge",
+     "shop": "fuzzy-friends-shelter"
     },
     {
      "kind": "other",
@@ -56,8 +56,8 @@
      "note": "A new area with lots of ore",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
      "kind": "other",
@@ -65,8 +65,8 @@
      "note": "Helps open the path to the mountains",
      "price": null,
      "villager": "arata",
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
      "kind": "other",
@@ -74,8 +74,8 @@
      "note": "Oversees the bazaar’s growth",
      "price": null,
      "villager": "diana",
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
      "kind": "other",
@@ -83,17 +83,62 @@
      "note": "The Nature Sprites’ shop, after a story event",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
+    },
+    {
+     "kind": "shop",
+     "name": "Café Madeleine",
+     "note": "Mashed Potatoes, Gazpacho Soup, Poached Egg, Fried Egg, Potato Pancakes, Sautéed Turnips, Rice Porridge, Omelet and 4 more",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "cafe-madeleine"
+    },
+    {
+     "kind": "shop",
+     "name": "Miguel’s Mercantile: Bazaar Branch",
+     "note": "Potato Seeds",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "miguels-mercantile-bazaar-branch"
     },
     {
      "kind": "buy",
      "name": "Field Expansion",
-     "note": "Adds a 2nd field to your farm. Wilbur’s Workshop",
+     "note": "Adds a second field to the farm. Wilbur’s Workshop",
      "price": 20000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "buy",
+     "name": "Bigger Bag Expansion",
+     "note": "Upgrades bag from 32 slots to 40 slots. Wilbur’s Workshop",
+     "price": 30000,
+     "villager": null,
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "buy",
+     "name": "Minor Storage Expansion",
+     "note": "Upgrades home storage from 48 slots to 72 slots. Wilbur’s Workshop",
+     "price": 20000,
+     "villager": null,
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "shop",
+     "name": "Ramon’s Critters",
+     "note": "Brown Calf (Baby Brown Cow), Brown Cow, Suffolk Lamb (Baby Suffolk Sheep), Suffolk Sheep, Brown Cria (Baby Brown Alpaca), Brown Alpaca, Silkie Chick (Baby Silkie Chicken), Silkie Chicken",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "ramons-critters"
     }
    ]
   },
@@ -108,8 +153,8 @@
      "note": "Isaac’s request “Seen Anything Lying Around?”",
      "price": null,
      "villager": "isaac",
-     "item": null,
-     "task": "Find and return Isaac’s lost item: Southwest of the Bazaar area, beside the bench"
+     "task": "Find and return Isaac’s lost item: Southwest of the Bazaar area, beside the bench",
+     "shop": null
     },
     {
      "kind": "stall",
@@ -117,8 +162,8 @@
      "note": "Joy’s request “A Giftwrap Stall at the Bazaar”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Give a total of 20 presents to residents"
+     "task": "Give a total of 20 presents to residents",
+     "shop": "thats-a-wrap"
     },
     {
      "kind": "stall",
@@ -126,8 +171,8 @@
      "note": "Lloyd’s request “Ore You Ready to Sell?”",
      "price": null,
      "villager": "lloyd",
-     "item": null,
-     "task": "Give ore and gemstones to Lloyd: Copper ×3, Silver ×1, Any Gemstone ×1"
+     "task": "Give ore and gemstones to Lloyd: Copper ×3, Silver ×1, Any Gemstone ×1",
+     "shop": "the-emp-ore-ium"
     },
     {
      "kind": "stall",
@@ -135,8 +180,8 @@
      "note": "Arata’s request “Prepping for Some Heavy Lifting”",
      "price": null,
      "villager": "arata",
-     "item": null,
-     "task": "Give Arata a high-quality meal: 1★ Egg Over Rice, 1★ Grilled Fish"
+     "task": "Give Arata a high-quality meal: 1★ Egg Over Rice, 1★ Grilled Fish",
+     "shop": "heavy-lifters"
     },
     {
      "kind": "stall",
@@ -144,8 +189,8 @@
      "note": "Garon’s request “Garon Aims to Set Up Shop”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Own a total of 4 animals"
+     "task": "Own a total of 4 animals",
+     "shop": "garons-construction"
     },
     {
      "kind": "other",
@@ -153,8 +198,8 @@
      "note": "Lives at a hidden shrine in the mountains",
      "price": null,
      "villager": "kagetsu",
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
      "kind": "other",
@@ -162,8 +207,8 @@
      "note": "Sold at Heavy Lifters, once Arata’s stall is open",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
      "kind": "other",
@@ -171,17 +216,26 @@
      "note": "Once Arata’s stall is open",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
-     "kind": "buy",
-     "name": "Good-Quality Soil",
-     "note": "Results in higher quality crops. Garon’s Construction",
-     "price": 50000,
+     "kind": "shop",
+     "name": "Café Madeleine",
+     "note": "Buttered Roll, Scones, Jam-Filled Bun, Mushroom Pasta, Risotto, Spaghetti Soup, Pancakes, Strawberry Pie",
+     "price": null,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": "cafe-madeleine"
+    },
+    {
+     "kind": "shop",
+     "name": "Miguel’s Mercantile: Bazaar Branch",
+     "note": "Pineapple Seeds, Green Bell Pepper Seeds, Cauliflower Seeds, Broccoli Seeds",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "miguels-mercantile-bazaar-branch"
     },
     {
      "kind": "buy",
@@ -189,8 +243,53 @@
      "note": "Expands the pasture, unlocking the ability to build a second barn. Wilbur’s Workshop",
      "price": 50000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "buy",
+     "name": "Small Storage Expansion",
+     "note": "Upgrades home storage from 72 slots to 96 slots. Wilbur’s Workshop",
+     "price": 40000,
+     "villager": null,
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "buy",
+     "name": "Extra Field Expansion",
+     "note": "Adds a third field to the farm. Wilbur’s Workshop",
+     "price": 100000,
+     "villager": null,
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "shop",
+     "name": "Ramon’s Critters",
+     "note": "Black Calf (Baby Black Cow), Black Cow",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "ramons-critters"
+    },
+    {
+     "kind": "shop",
+     "name": "Rebecca’s Decor",
+     "note": "Good Farmer Counter, Good Florist Counter, Good Rancher Counter, Good Bug Counter, Good Forager Counter, Good Fish Counter, Good Chef Counter, Good Windmill Counter and 7 more",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "rebeccas-decor"
+    },
+    {
+     "kind": "shop",
+     "name": "The Happy Shoppe",
+     "note": "Sprite Box: Blue Windmill, Sprite Box: Equestrian Park, Sprite Box: Yellow Windmill, Blossom Glider, Drifter Glider, Bumble Glider, Signal Glider, Fortune Glider and 5 more",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "happy-shoppe"
     }
    ]
   },
@@ -205,8 +304,8 @@
      "note": "Isaac’s request “Working Windmills”",
      "price": null,
      "villager": "isaac",
-     "item": null,
-     "task": "Craft items in the Windmills 100 times"
+     "task": "Craft items in the Windmills 100 times",
+     "shop": null
     },
     {
      "kind": "stall",
@@ -214,8 +313,8 @@
      "note": "Madeleine’s request “Café Madeleine’s Expanding”",
      "price": null,
      "villager": "madeleine",
-     "item": null,
-     "task": "Give the ingredients to Madeleine: Any 2★ Field Crops ×10, Any 2★ Medium Fish ×5"
+     "task": "Give the ingredients to Madeleine: Any 2★ Field Crops ×10, Any 2★ Medium Fish ×5",
+     "shop": "mini-madeleines"
     },
     {
      "kind": "stall",
@@ -223,8 +322,8 @@
      "note": "Ronaldo’s request “Ronaldo Wants to Open a Stall”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Harvest crops 200 times"
+     "task": "Harvest crops 200 times",
+     "shop": "paradise-sundries"
     },
     {
      "kind": "stall",
@@ -232,8 +331,8 @@
      "note": "Charles’s request “Charles Has Plans”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Give the materials to Charles: 2★ Iron ×99, Sturdy Stone ×5, Sturdy Lumber ×5"
+     "task": "Give the materials to Charles: 2★ Iron ×99, Sturdy Stone ×5, Sturdy Lumber ×5",
+     "shop": "treasureland"
     },
     {
      "kind": "stall",
@@ -241,8 +340,8 @@
      "note": "Sophie’s request “Sophie’s Choice”",
      "price": null,
      "villager": "sophie",
-     "item": null,
-     "task": "Any 3★ Cookies (Cookies, Herb Cookies, Walnut Cookies, or Chocolate Cookies)"
+     "task": "Any 3★ Cookies (Cookies, Herb Cookies, Walnut Cookies, or Chocolate Cookies)",
+     "shop": "fruitopia"
     },
     {
      "kind": "other",
@@ -250,62 +349,125 @@
      "note": "Stays at the Sunnywood Hotel",
      "price": null,
      "villager": "samir",
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
      "kind": "buy",
-     "name": "Extra Field Expansion",
-     "note": "Adds a 3rd field to your farm. Wilbur’s Workshop",
-     "price": 100000,
+     "name": "Double Bed Upgrade",
+     "note": "Increases the size of your bed (required for marriage). Wilbur’s Workshop",
+     "price": 10000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": "wilburs-workshop"
     },
     {
      "kind": "buy",
-     "name": "High-Quality Soil",
-     "note": "Results in higher quality crops. Garon’s Construction",
-     "price": 100000,
+     "name": "Modest Storage Expansion",
+     "note": "Upgrades home storage from 96 slots to 120 slots. Wilbur’s Workshop",
+     "price": 80000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": "wilburs-workshop"
     },
     {
      "kind": "buy",
-     "name": "Extra Barn",
-     "note": "Builds an additional barn, holding up to six large animals and six chickens. Garon’s Construction",
+     "name": "Moderate Storage Expansion",
+     "note": "Upgrades home storage from 120 slots to 144 slots. Wilbur’s Workshop",
      "price": 100000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": "wilburs-workshop"
     },
     {
-     "kind": "stock",
-     "name": "Amethyst",
-     "note": "",
-     "price": 2800,
+     "kind": "shop",
+     "name": "Ramon’s Critters",
+     "note": "Buffalo Calf (Baby Buffalo), Buffalo",
+     "price": null,
      "villager": null,
-     "item": "amethyst",
-     "task": ""
+     "task": "",
+     "shop": "ramons-critters"
     },
     {
-     "kind": "stock",
-     "name": "Gold",
-     "note": "",
-     "price": 2800,
+     "kind": "shop",
+     "name": "Rebecca’s Decor",
+     "note": "Good Farmer Tent, Good Florist Tent, Good Rancher Tent, Good Bug Tent, Good Forager Tent, Good Fish Tent, Good Chef Tent, Fruit Tree and 6 more",
+     "price": null,
      "villager": null,
-     "item": "gold",
-     "task": ""
+     "task": "",
+     "shop": "rebeccas-decor"
     },
     {
-     "kind": "stock",
-     "name": "Topaz",
-     "note": "",
-     "price": 3500,
+     "kind": "shop",
+     "name": "The Happy Shoppe",
+     "note": "Happy Box: Bazaar, Happy Box: Zephyr Town, Happy Box: Red Windmill, Happy Box: Blue Windmill, Happy Box: Mountains, Happy Box: Equestrian Park, Happy Chef Salad",
+     "price": null,
      "villager": null,
-     "item": "topaz",
-     "task": ""
+     "task": "",
+     "shop": "happy-shoppe"
+    },
+    {
+     "kind": "shop",
+     "name": "Ailes D’ange Boutique",
+     "note": "Straw Boater Hat, Knit Hat, Circle Glasses, Knit Vest, Apron Dress, Festival Attire",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "ailes-dange-boutique"
+    },
+    {
+     "kind": "buy",
+     "name": "Minor Storage Power-Up",
+     "note": "Keeps items in storage fresh longer. Garon’s Construction",
+     "price": 50000,
+     "villager": null,
+     "task": "",
+     "shop": "garons-construction"
+    },
+    {
+     "kind": "buy",
+     "name": "Decent Storage Power-Up",
+     "note": "Keeps items in storage fresh longer. Garon’s Construction. Purchase Minor Storage Power-up",
+     "price": 100000,
+     "villager": null,
+     "task": "",
+     "shop": "garons-construction"
+    },
+    {
+     "kind": "buy",
+     "name": "Bathtub Power-Up",
+     "note": "Makes baths recover more stamina. Garon’s Construction",
+     "price": 112600,
+     "villager": null,
+     "task": "",
+     "shop": "garons-construction"
+    },
+    {
+     "kind": "buy",
+     "name": "Beekeeping Expansion",
+     "note": "Heavy Lifters",
+     "price": 50000,
+     "villager": null,
+     "task": "",
+     "shop": "heavy-lifters"
+    },
+    {
+     "kind": "buy",
+     "name": "Second Mushroom Log",
+     "note": "Heavy Lifters",
+     "price": 50000,
+     "villager": null,
+     "task": "",
+     "shop": "heavy-lifters"
+    },
+    {
+     "kind": "shop",
+     "name": "The Emp-ore-ium",
+     "note": "Gold, Peridot, Amethyst, Topaz",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "the-emp-ore-ium"
     }
    ]
   },
@@ -320,8 +482,8 @@
      "note": "Isaac’s request “Accessory to Love”",
      "price": null,
      "villager": "isaac",
-     "item": null,
-     "task": "4★ Gem ×5"
+     "task": "4★ Gem ×5",
+     "shop": null
     },
     {
      "kind": "stall",
@@ -329,8 +491,8 @@
      "note": "Clara’s request “Clara’s Got a Dream”",
      "price": null,
      "villager": "clara",
-     "item": null,
-     "task": "Cook a total of 100 food"
+     "task": "Cook a total of 100 food",
+     "shop": "claras-diner"
     },
     {
      "kind": "stall",
@@ -338,8 +500,8 @@
      "note": "Felipe’s request “Felipe Issues a Challenge”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Earn a total of 200,000 G in a single bazaar day"
+     "task": "Earn a total of 200,000 G in a single bazaar day",
+     "shop": "felipes-fineries"
     },
     {
      "kind": "stall",
@@ -347,8 +509,8 @@
      "note": "Rich’s request “A Prize Stall at the Bazaar”",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Give the materials to Rich: Medal ×50, Ultimate Stone ×5, Ultimate Lumber ×5"
+     "task": "Give the materials to Rich: Medal ×50, Ultimate Stone ×5, Ultimate Lumber ×5",
+     "shop": "prize-palooza"
     },
     {
      "kind": "other",
@@ -356,8 +518,8 @@
      "note": "Stays at the Sunnywood Hotel",
      "price": null,
      "villager": "sherene",
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
      "kind": "other",
@@ -365,26 +527,116 @@
      "note": "Unlocks special windmill recipes. Sold at Felipe’s Fineries",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     },
     {
-     "kind": "stock",
-     "name": "Emerald",
-     "note": "",
-     "price": 4200,
+     "kind": "shop",
+     "name": "Café Madeleine",
+     "note": "Autumn Blend Tea, Spring Blend Tea, Summer Blend Tea",
+     "price": null,
      "villager": null,
-     "item": "emerald",
-     "task": ""
+     "task": "",
+     "shop": "cafe-madeleine"
     },
     {
-     "kind": "stock",
-     "name": "Ruby",
-     "note": "",
-     "price": 5600,
+     "kind": "shop",
+     "name": "Miguel’s Mercantile: Bazaar Branch",
+     "note": "Cabbage Seeds, Melon Seeds",
+     "price": null,
      "villager": null,
-     "item": "ruby",
-     "task": ""
+     "task": "",
+     "shop": "miguels-mercantile-bazaar-branch"
+    },
+    {
+     "kind": "shop",
+     "name": "Rebecca’s Decor",
+     "note": "Excellent Farmer Counter, Excellent Florist Counter, Excellent Rancher Counter, Excellent Bug Counter, Excellent Forager Counter, Excellent Fish Counter, Excellent Chef Counter, Excellent Windmill Counter and 7 more",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "rebeccas-decor"
+    },
+    {
+     "kind": "shop",
+     "name": "The Happy Shoppe",
+     "note": "Happy Fruit Platter, Flourishing Leaf Counter, Flourishing Leaf Tent, Happy Nature Sprite Gift, Cozy Tree Stump House",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "happy-shoppe"
+    },
+    {
+     "kind": "shop",
+     "name": "Ailes D’ange Boutique",
+     "note": "Mini-Hat, Round Sunglasses, Casual Sweater, Sweater & Tights, Peacoat, Glossy Jacket",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "ailes-dange-boutique"
+    },
+    {
+     "kind": "buy",
+     "name": "Extra Barn",
+     "note": "Builds an additional barn, holding up to six large animals and six chickens. Garon’s Construction. Purchase Pasture Expansion from Wilbur",
+     "price": 100000,
+     "villager": null,
+     "task": "",
+     "shop": "garons-construction"
+    },
+    {
+     "kind": "buy",
+     "name": "Good Storage Power-Up",
+     "note": "Keeps items in storage fresh longer. Garon’s Construction. Purchase Decent Storage Power-up",
+     "price": 500000,
+     "villager": null,
+     "task": "",
+     "shop": "garons-construction"
+    },
+    {
+     "kind": "buy",
+     "name": "Bigger Beekeeping Expansion",
+     "note": "Heavy Lifters",
+     "price": 200000,
+     "villager": null,
+     "task": "",
+     "shop": "heavy-lifters"
+    },
+    {
+     "kind": "buy",
+     "name": "Third Mushroom Log",
+     "note": "Heavy Lifters",
+     "price": 200000,
+     "villager": null,
+     "task": "",
+     "shop": "heavy-lifters"
+    },
+    {
+     "kind": "shop",
+     "name": "The Emp-ore-ium",
+     "note": "Emerald, Ruby",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "the-emp-ore-ium"
+    },
+    {
+     "kind": "shop",
+     "name": "Fruitopia",
+     "note": "Mango Seedling, Cacao Seedling, Olive Seedling",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "fruitopia"
+    },
+    {
+     "kind": "shop",
+     "name": "Mini Madeleine’s",
+     "note": "Poke, Corn Soup, Onion Soup, Cheese Bun, Galette, Steamed Bun, Fish & Chips, Meunière Fish and 15 more",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "mini-madeleines"
     }
    ]
   },
@@ -399,8 +651,8 @@
      "note": "Nadine’s request “Sharing Nadine’s Cooking”, after you choose to progress the story",
      "price": null,
      "villager": "nadine",
-     "item": null,
-     "task": "Give high-quality ingredients to Nadine: Any 3★ Large Fish ×5, Any 3★ Mushroom ×20, Any 3★ Honey ×20"
+     "task": "Give high-quality ingredients to Nadine: Any 3★ Large Fish ×5, Any 3★ Mushroom ×20, Any 3★ Honey ×20",
+     "shop": "nadines-bistro"
     },
     {
      "kind": "stall",
@@ -408,17 +660,89 @@
      "note": "Destiny’s request “Telling Fortunes at the Bazaar”, after you choose to progress the story",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": "Earn a total of 1,000,000 G at the bazaar"
+     "task": "Earn a total of 1,000,000 G at the bazaar",
+     "shop": "fortunes-favor"
     },
     {
      "kind": "buy",
      "name": "Cellar Construction",
-     "note": "Adds a cellar to your home with a field for growing out-of-season crops. Wilbur’s Workshop",
+     "note": "Adds a cellar to the home with a field for growing out-of-season crops. Wilbur’s Workshop",
      "price": 1000000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "buy",
+     "name": "Big Storage Expansion",
+     "note": "Upgrades home storage from 144 slots to 168 slots. Wilbur’s Workshop",
+     "price": 150000,
+     "villager": null,
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "buy",
+     "name": "Huge Storage Expansion",
+     "note": "Upgrades home storage from 168 slots to 192 slots. Wilbur’s Workshop",
+     "price": 200000,
+     "villager": null,
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "buy",
+     "name": "Grand Storage Expansion",
+     "note": "Upgrades home storage from 192 slots to 216 slots. Wilbur’s Workshop",
+     "price": 300000,
+     "villager": null,
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "buy",
+     "name": "Massive Storage Expansion",
+     "note": "Upgrades home storage from 216 slots to 240 slots. Wilbur’s Workshop",
+     "price": 500000,
+     "villager": null,
+     "task": "",
+     "shop": "wilburs-workshop"
+    },
+    {
+     "kind": "shop",
+     "name": "Rebecca’s Decor",
+     "note": "Excellent Farmer Tent, Excellent Florist Tent, Excellent Rancher Tent, Excellent Bug Tent, Excellent Forager Tent, Excellent Fish Tent, Excellent Chef Tent, Speedy Crops Cart and 6 more",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "rebeccas-decor"
+    },
+    {
+     "kind": "shop",
+     "name": "Ailes D’ange Boutique",
+     "note": "Alpine Hat, Aviator Sunglasses, Suit & Tie, Pantsuit, Trendy Hoodie",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "ailes-dange-boutique"
+    },
+    {
+     "kind": "shop",
+     "name": "The Emp-ore-ium",
+     "note": "Orichalcum, Adamantite",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "the-emp-ore-ium"
+    },
+    {
+     "kind": "shop",
+     "name": "Clara’s Diner",
+     "note": "Kinpira Gobo, Asparagus Soup, Curry Bun, Soy Okara, Rolled Egg, Lightly Fried Tofu, Freeze-Dried Tofu, Stir-Fried Vegetables and 18 more",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "claras-diner"
     },
     {
      "kind": "buy",
@@ -426,26 +750,8 @@
      "note": "Forage while riding your horse",
      "price": 500000,
      "villager": null,
-     "item": null,
-     "task": ""
-    },
-    {
-     "kind": "stock",
-     "name": "Adamantite",
-     "note": "",
-     "price": 280000,
-     "villager": null,
-     "item": "adamantite",
-     "task": ""
-    },
-    {
-     "kind": "stock",
-     "name": "Orichalcum",
-     "note": "",
-     "price": 7000,
-     "villager": null,
-     "item": "orichalcum",
-     "task": ""
+     "task": "",
+     "shop": null
     }
    ]
   },
@@ -460,8 +766,35 @@
      "note": "From here you raise the rank by donating at the Town Bulletin Board",
      "price": null,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
+    },
+    {
+     "kind": "shop",
+     "name": "Ramon’s Critters",
+     "note": "Little Wolf",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "ramons-critters"
+    },
+    {
+     "kind": "shop",
+     "name": "The Happy Shoppe",
+     "note": "Comfy Tree Stump House, Power Berry, Finley’s Rosette, Honey’s Rosette, Ivy’s Rosette, Penny’s Rosette, Webby’s Rosette",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "happy-shoppe"
+    },
+    {
+     "kind": "shop",
+     "name": "Ailes D’ange Boutique",
+     "note": "Fashion Sunglasses, Gothic Suspenders, Duffle Coat, Down Jacket",
+     "price": null,
+     "villager": null,
+     "task": "",
+     "shop": "ailes-dange-boutique"
     }
    ]
   },
@@ -498,8 +831,8 @@
      "note": "Wilbur’s Workshop",
      "price": 1000000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     }
    ],
    "reward": {
@@ -618,8 +951,8 @@
      "note": "Garon’s Construction",
      "price": 1000000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     }
    ],
    "reward": {
@@ -738,8 +1071,8 @@
      "note": "Wilbur’s Workshop",
      "price": 2000000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     }
    ],
    "reward": {
@@ -968,8 +1301,8 @@
      "note": "Wilbur’s Workshop",
      "price": 3000000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     }
    ],
    "reward": {
@@ -1088,8 +1421,8 @@
      "note": "Garon’s Construction",
      "price": 5000000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     }
    ],
    "reward": {
@@ -1208,8 +1541,8 @@
      "note": "Felix’s Fixings",
      "price": 12000000,
      "villager": null,
-     "item": null,
-     "task": ""
+     "task": "",
+     "shop": null
     }
    ],
    "reward": {

@@ -60,10 +60,18 @@ py -3.13 -I tools\fetch.py $cache "$b/guides/titles/"
 py -3.13 -I -X utf8 tools\parse_titles.py $cache .
 ```
 
+Shops and outfits (before the bazaar ranks, which use them):
+
+```powershell
+py -3.13 -I tools\fetch.py $cache "$b/shops/"      # then every shop page linked from it
+py -3.13 -I -X utf8 tools\parse_shops.py $cache .
+py -3.13 -I tools\fetch.py img --images tools\shops-images.txt
+```
+
 Bazaar ranks (also uses the character and ore pages from the steps above):
 
 ```powershell
-py -3.13 -I tools\fetch.py $cache "$b/guides/bazaar-ranks/" "$b/requests/" "$b/guides/farm-upgrades/" "$b/guides/techniques/" "$b/guides/red-windmill/" "$b/guides/zephyr-town-bazaar-support-fund/" "$b/game-mechanics/foraging/" "$b/game-mechanics/beekeeping/" "$b/game-mechanics/mushroom-logs/" "$b/game-mechanics/crops-care/"
+py -3.13 -I tools\fetch.py $cache "$b/guides/bazaar-ranks/" "$b/requests/" "$b/guides/techniques/" "$b/guides/red-windmill/" "$b/guides/zephyr-town-bazaar-support-fund/" "$b/game-mechanics/foraging/" "$b/game-mechanics/beekeeping/" "$b/game-mechanics/mushroom-logs/" "$b/game-mechanics/crops-care/"
 py -3.13 -I -X utf8 tools\parse_ranks.py $cache .
 ```
 

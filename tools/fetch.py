@@ -1,4 +1,4 @@
-"""Download StratsWiki pages into a local cache (one request per second).
+"""Download StratsWiki and fogu.com pages into a local cache (one request per second; fogu.com asks for 10 seconds).
 
 Usage: py -3.13 -I fetch.py <cache_dir> <url> [<url> ...]
        py -3.13 -I fetch.py <cache_dir> --list <file_with_urls>
@@ -8,6 +8,7 @@ Usage: py -3.13 -I fetch.py <cache_dir> <url> [<url> ...]
 Files already downloaded are skipped.
 """
 import hashlib
+import re
 import sys
 import time
 import urllib.request
@@ -16,8 +17,12 @@ from pathlib import Path
 UA = "python-urllib (polite, 1 request per second)"
 
 
+def wait(url, seconds):
+    time.sleep(10 if "fogu" in url else seconds)  # fogu.com's robots.txt: Crawl-delay: 10
+
+
 def cache_path(cache: Path, url: str) -> Path:
-    slug = url.rstrip("/").split("/sos-gb/")[-1].replace("/", "__") or "index"
+    slug = re.sub(r"[/:?*]+", "__", url.rstrip("/").split("/sos-gb/")[-1].split("://")[-1]) or "index"
     return cache / (slug + "_" + hashlib.md5(url.encode()).hexdigest()[:6] + ".html")
 
 
@@ -36,7 +41,7 @@ def fetch_all(cache: Path, urls):
         except Exception as e:  # noqa: BLE001
             failed.append(url)
             print(f"[{i}/{len(urls)}] FAIL {url}: {e}")
-        time.sleep(1)
+        wait(url, 1)
     return failed
 
 
@@ -58,7 +63,7 @@ def fetch_images(out: Path, listfile: Path):
         except Exception as e:  # noqa: BLE001
             failed.append(url)
             print(f"[{i}/{len(rows)}] FAIL {url}: {e}")
-        time.sleep(0.5)
+        wait(url, 0.5)
     return failed
 
 
@@ -71,7 +76,6 @@ if __name__ == "__main__":
         sys.exit()
     if args and args[0] == "--detail":
         # build detail-page URLs from list pages already in the cache
-        import re
         urls = set()
         for sec in ("recipes", "crops", "trees-fruits", "rare-crops"):
             for p in cache.glob(f"items__{sec}_*.html"):

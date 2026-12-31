@@ -1,7 +1,7 @@
 // Bazaar ranks: what each one costs and unlocks.
 import { esc, fmt } from "../util.js";
 import { ICON } from "../icons.js";
-import { RANKS, V, imgOf, hrefOf } from "../data.js";
+import { RANKS, SHOPS, V, imgOf, hrefOf } from "../data.js";
 import { face, foot, thumb } from "../ui/parts.js";
 
 const STORY = 7; // the ranks you reach by selling; after that you donate
@@ -10,7 +10,7 @@ const KINDS = [
   [["request", "stall"], "Requests that open something"],
   [["other"], "Also new"],
   [["buy"], "Upgrades you can buy"],
-  [["stock"], "New at the Emp-ore-ium, once it's open"],
+  [["shop"], "New in shops, once they're open"],
 ];
 
 const cost = r => r.rank === 1 ? "Where you start" : r.rank <= STORY ? `${fmt(r.cost)} G in sales` : `Donate ${fmt(r.cost)} G`;
@@ -18,9 +18,10 @@ const cost = r => r.rank === 1 ? "Where you start" : r.rank <= STORY ? `${fmt(r.
 /** one thing a rank unlocks; a link when it has a page in the app */
 function unlockRow(u) {
   const who = u.villager && V.get(u.villager);
-  const href = u.item ? hrefOf(u.item) : who ? `#/character/${who.id}` : "";
+  const shop = u.shop && SHOPS.find(s => s.id === u.shop);
+  const href = shop ? `#/shop/${shop.id}` : who ? `#/character/${who.id}` : "";
   const tag = href ? "a" : "div";
-  return `<${tag} class="row unlock"${href ? ` href="${href}"` : ""} data-unlock="${esc(u.name)}">${u.item ? thumb(imgOf(u.item)) : who ? face(who) : ""}
+  return `<${tag} class="row unlock"${href ? ` href="${href}"` : ""} data-unlock="${esc(u.name)}">${shop && u.kind !== "buy" ? `<div class="thumb shop-pic"><img src="img/${esc(shop.img)}" alt="" loading="lazy"></div>` : who ? face(who) : ""}
     <div class="row-main"><div class="row-title">${esc(u.name)}${u.kind === "stall" ? ` <small>stall</small>` : ""}</div>
     ${u.task ? `<div class="needs">${esc(u.task)}</div>` : ""}${u.note ? `<div class="note">${esc(u.note)}</div>` : ""}</div>
     ${u.price ? `<div class="row-price">${fmt(u.price)} G</div>` : ""}</${tag}>`;

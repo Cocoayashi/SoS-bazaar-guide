@@ -4,6 +4,7 @@ Usage: py -3.13 -I -X utf8 parse_shops.py <cache_dir> <project_dir>   (after dat
 Also writes tools/shops-images.txt (lines: "<image url>\t<local file name>").
 """
 import datetime
+import difflib
 import json
 import re
 import sys
@@ -61,6 +62,7 @@ def main():
     villagers = {v["name"]: v["id"] for v in load("villagers.json")["villagers"]}
     crops = {x["name"]: x["id"] for x in data["crops"]}
     ids = {x["name"]: x["id"] for x in [*data["recipes"], *data["ingredients"], *goods["goods"], *data["crops"]]}
+    dishes = [x["name"] for x in data["recipes"]]
     pictures = {x["name"]: x["img"] for x in goods["windmill"]}
     problems, images, shops, outfits = [], {}, [], []
 
@@ -69,6 +71,9 @@ def main():
         name = P.text(cell).replace("Study Lumber", "Sturdy Lumber").replace("Matcah", "Matcha")
         star = re.search(r" \(☆([\d.]+)\)$", name)
         name = name[:star.start()] if star else name
+        if name not in ids:  # the shop pages misspell a few dishes ("Hash Brown", "Cappucchino")
+            close = difflib.get_close_matches(name, dishes, 1, 0.87)
+            name = close[0] if close else name
         page = ids.get(name) or crops.get(re.sub(r" (Seeds|Seedling)$", "", name))
         return {"name": name, "id": page, "img": pictures.get(name) if name not in ids else None, "star": star and star[1].removesuffix(".0")}
 
@@ -89,9 +94,11 @@ def main():
         for row in rows[1:]:
             cells = dict(zip(head, map(P.text, row)))
             entry, bits = {**item(row[0]), "bits": []}, []
+            if head[0] in ("Ball Color", "Effect", "Favorite Giftwrap Color"):  # not things you can look up
+                entry.update(id=None, img=None, name=entry["name"] + (" ball" if head[0] == "Ball Color" else ""))
             for key, value in list(cells.items())[1:]:
                 if key in PRICE:
-                    entry["price"] = money(value) + (" medals" if key == "Cost Per Entry" else "")
+                    entry["price"] = money(value).replace("Item", "recyclable") + (" medal" + "s" * (value != "1") if key == "Cost Per Entry" else "")
                 elif key in GROUP:
                     if value != group:
                         group = value
@@ -144,9 +151,12 @@ def main():
         unlock = [P.text(x) for x in re.split(r"<br\s*/?>|</p>|\n", cells[4]) if P.text(x)]
         shop = {"id": sid, "name": P.h1(page), "owner": P.text(cells[1]), "villager": villagers.get(P.text(cells[1])), "sells": P.text(cells[2]),
                 "hours": facts["Hours"], "days": facts["Days Open"], "stall": "(Stall)" in body, "img": images[icon],
-                "unlock": "" if unlock == ["Unlocked by default"] else ", then ".join(need(u) for u in unlock).replace("then Complete", "then complete"),
+                "unlock": "" if unlock == ["Unlocked by default"] else ", then ".join(re.sub(r"^Complete “(.*)” Request$", r"the request “\1”", need(u)) for u in unlock),
                 "about": [], "sections": []}
         body = re.sub(r"<table[^>]*>.*?</table>", "", body, count=1, flags=S)
+        own = re.search(r"Bazaar Rank (\d)", P.text(body))  # the list says 5 for Nadine's Bistro, but its page and the requests page say 6
+        if shop["unlock"] and own:
+            shop["unlock"] = re.sub(r"(?<=Bazaar rank )\d", own[1], shop["unlock"])
         section = None
         for m in re.finditer(r"<h[23][^>]*>(.*?)</h[23]>|<table[^>]*>(.*?)</table>|<p[^>]*>(.*?)</p>|<li[^>]*>(.*?)</li>", body, S):
             if m[1]:
