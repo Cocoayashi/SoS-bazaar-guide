@@ -393,7 +393,7 @@ textarea.code {
 .chip.kind { cursor: default; background: var(--card-2); border-color: transparent; }
 .chip.have img { margin-right: -.1rem; }
 #mine .chips { margin-bottom: .7rem; }
-.gift-list { max-height: 22rem; overflow-y: auto; }
+.chips.wrap.gift-list { max-height: 22rem; overflow-y: auto; }
 
 /* ===== tablets (iPad) ===== */
 main, .col { container-type: inline-size; }
