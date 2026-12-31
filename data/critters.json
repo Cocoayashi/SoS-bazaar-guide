@@ -6,7 +6,7 @@
    "name": "Bagworm Moth",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-bagworm-moth.png",
+   "img": "b-bagworm-moth.webp",
    "facts": [
     [
      "Category",
@@ -56,7 +56,7 @@
     {
      "area": "Zephyr Town",
      "where": "Tree at point (d)",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 200,
@@ -70,7 +70,7 @@
    "name": "Bee",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-bee.png",
+   "img": "b-bee.webp",
    "facts": [
     [
      "Category",
@@ -123,7 +123,7 @@
     {
      "area": "Mountain Area",
      "where": "Near Beehives",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 180,
@@ -137,7 +137,7 @@
    "name": "Bell Cricket",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-bell-cricket.png",
+   "img": "b-bell-cricket.webp",
    "facts": [
     [
      "Category",
@@ -186,7 +186,7 @@
     {
      "area": "Farm",
      "where": "Near Your Home and Red Windmill",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 90,
@@ -200,7 +200,7 @@
    "name": "Black Firefly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-black-firefly.png",
+   "img": "b-black-firefly.webp",
    "facts": [
     [
      "Category",
@@ -249,7 +249,7 @@
     {
      "area": "Zephyr Town",
      "where": "Near East Stream",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 150,
@@ -265,7 +265,7 @@
    "name": "Black Swallowtail Butterfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-black-swallowtail-butterfly.png",
+   "img": "b-black-swallowtail-butterfly.webp",
    "facts": [
     [
      "Category",
@@ -313,7 +313,7 @@
     {
      "area": "Mountain Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 600,
@@ -329,7 +329,7 @@
    "name": "Brown Cicada",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-brown-cicada.png",
+   "img": "b-brown-cicada.webp",
    "facts": [
     [
      "Category",
@@ -378,7 +378,7 @@
     {
      "area": "Farm",
      "where": "Tree at Point C",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 100,
@@ -394,7 +394,7 @@
    "name": "Brown Firefly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-brown-firefly.png",
+   "img": "b-brown-firefly.webp",
    "facts": [
     [
      "Category",
@@ -443,7 +443,7 @@
     {
      "area": "Zephyr Town",
      "where": "Near Riverside and Point D",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 180,
@@ -459,7 +459,7 @@
    "name": "Cabbage White Butterfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-cabbage-white-butterfly.png",
+   "img": "b-cabbage-white-butterfly.webp",
    "facts": [
     [
      "Category",
@@ -510,17 +510,17 @@
     {
      "area": "Farm",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     },
     {
      "area": "Zephyr Town",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     },
     {
      "area": "Mountain Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 50,
@@ -536,7 +536,7 @@
    "name": "Cricket",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-cricket.png",
+   "img": "b-cricket.webp",
    "facts": [
     [
      "Category",
@@ -586,7 +586,7 @@
     {
      "area": "Mountain Area",
      "where": "Near Entrance and slope the summit",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 1600,
@@ -600,7 +600,7 @@
    "name": "Elephant Beetle",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-elephant-beetle.png",
+   "img": "b-elephant-beetle.webp",
    "facts": [
     [
      "Category",
@@ -649,7 +649,7 @@
     {
      "area": "Zephyr Town",
      "where": "Trees labeled (b)",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 150,
@@ -665,7 +665,7 @@
    "name": "Emperor Butterfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-emperor-butterfly.png",
+   "img": "b-emperor-butterfly.webp",
    "facts": [
     [
      "Category",
@@ -714,7 +714,7 @@
     {
      "area": "Farm",
      "where": "Near Field 3",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 500,
@@ -730,7 +730,7 @@
    "name": "Emperor Dragonfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-emperor-dragonfly.png",
+   "img": "b-emperor-dragonfly.webp",
    "facts": [
     [
      "Category",
@@ -779,7 +779,7 @@
     {
      "area": "Mountain Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 1800,
@@ -795,7 +795,7 @@
    "name": "Evening Cicada",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-evening-cicada.png",
+   "img": "b-evening-cicada.webp",
    "facts": [
     [
      "Category",
@@ -844,7 +844,7 @@
     {
      "area": "Zephyr Town",
      "where": "Trees or points marked (a)",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 800,
@@ -860,7 +860,7 @@
    "name": "Ezo Cicada",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-ezo-cicada.png",
+   "img": "b-ezo-cicada.webp",
    "facts": [
     [
      "Category",
@@ -909,7 +909,7 @@
     {
      "area": "Farm",
      "where": "Tree at point (d)",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 600,
@@ -925,7 +925,7 @@
    "name": "Genji Firefly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-genji-firefly.png",
+   "img": "b-genji-firefly.webp",
    "facts": [
     [
      "Category",
@@ -975,7 +975,7 @@
     {
      "area": "Mountain Area",
      "where": "Near Upstream Pond and Warp Portal",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 70,
@@ -991,7 +991,7 @@
    "name": "Giant Stag Beetle",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-giant-stag-beetle.png",
+   "img": "b-giant-stag-beetle.webp",
    "facts": [
     [
      "Category",
@@ -1040,7 +1040,7 @@
     {
      "area": "Mountain Area",
      "where": "Trees at points marked (b)",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 200,
@@ -1056,7 +1056,7 @@
    "name": "Glossy Stag Beetle",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-glossy-stag-beetle.png",
+   "img": "b-glossy-stag-beetle.webp",
    "facts": [
     [
      "Category",
@@ -1105,7 +1105,7 @@
     {
      "area": "Farm",
      "where": "Tree marked at point (a)",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 2000,
@@ -1121,7 +1121,7 @@
    "name": "Granti Beetle",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-granti-beetle.png",
+   "img": "b-granti-beetle.webp",
    "facts": [
     [
      "Category",
@@ -1170,7 +1170,7 @@
     {
      "area": "Mountain Area",
      "where": "Tree at point (a)",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 2800,
@@ -1186,7 +1186,7 @@
    "name": "Grass Cicada",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-grass-cicada.png",
+   "img": "b-grass-cicada.webp",
    "facts": [
     [
      "Category",
@@ -1235,7 +1235,7 @@
     {
      "area": "Mountain Area",
      "where": "Point marked (c)",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 2000,
@@ -1251,7 +1251,7 @@
    "name": "Green Tree Frog",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-green-tree-frog.png",
+   "img": "b-green-tree-frog.webp",
    "facts": [
     [
      "Category",
@@ -1302,7 +1302,7 @@
     {
      "area": "Farm",
      "where": "Near Field 2",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 180,
@@ -1316,7 +1316,7 @@
    "name": "Heike Firefly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-heike-firefly.png",
+   "img": "b-heike-firefly.webp",
    "facts": [
     [
      "Category",
@@ -1365,7 +1365,7 @@
     {
      "area": "Equestrian Park",
      "where": "Near Left/Right Ponds and near the Entrance",
-     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+     "map": "map-sosgb-map-bugs-equestrian-park.webp"
     }
    ],
    "basePrice": 90,
@@ -1381,7 +1381,7 @@
    "name": "Helena Morpho Butterfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-helena-morpho-butterfly.png",
+   "img": "b-helena-morpho-butterfly.webp",
    "facts": [
     [
      "Category",
@@ -1430,7 +1430,7 @@
     {
      "area": "Mountain Area",
      "where": "Near Beekeeping Field",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 1000,
@@ -1446,7 +1446,7 @@
    "name": "Hercules Beetle",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-hercules-beetle.png",
+   "img": "b-hercules-beetle.webp",
    "facts": [
     [
      "Category",
@@ -1495,7 +1495,7 @@
     {
      "area": "Mountain Area",
      "where": "Tree at point (e)",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 800,
@@ -1511,7 +1511,7 @@
    "name": "Hermit Crab",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-hermit-crab.png",
+   "img": "b-hermit-crab.webp",
    "facts": [
     [
      "Category",
@@ -1562,7 +1562,7 @@
     {
      "area": "Mountain Area",
      "where": "Mid-level path and near the Upstream Pond",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 150,
@@ -1576,7 +1576,7 @@
    "name": "Jumbo Dragonfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-jumbo-dragonfly.png",
+   "img": "b-jumbo-dragonfly.webp",
    "facts": [
     [
      "Category",
@@ -1625,7 +1625,7 @@
     {
      "area": "Equestrian Park",
      "where": "Near both ponds",
-     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+     "map": "map-sosgb-map-bugs-equestrian-park.webp"
     }
    ],
    "basePrice": 700,
@@ -1641,7 +1641,7 @@
    "name": "Large Dotted Firefly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-large-dotted-firefly.png",
+   "img": "b-large-dotted-firefly.webp",
    "facts": [
     [
      "Category",
@@ -1691,7 +1691,7 @@
     {
      "area": "Mountain Area",
      "where": "Near Upstream Pond",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 1100,
@@ -1707,7 +1707,7 @@
    "name": "Maya Beetle",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-maya-beetle.png",
+   "img": "b-maya-beetle.webp",
    "facts": [
     [
      "Category",
@@ -1755,7 +1755,7 @@
     {
      "area": "Farm",
      "where": "Tree at point (e)",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 900,
@@ -1771,7 +1771,7 @@
    "name": "Migratory Locust",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-migratory-locust.png",
+   "img": "b-migratory-locust.webp",
    "facts": [
     [
      "Category",
@@ -1821,7 +1821,7 @@
     {
      "area": "Equestrian Park",
      "where": "Near the Winners Podium",
-     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+     "map": "map-sosgb-map-bugs-equestrian-park.webp"
     }
    ],
    "basePrice": 90,
@@ -1837,7 +1837,7 @@
    "name": "Opal Cicada",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-opal-cicada.png",
+   "img": "b-opal-cicada.webp",
    "facts": [
     [
      "Category",
@@ -1886,7 +1886,7 @@
     {
      "area": "Zephyr Town",
      "where": "Trees marked as (c)",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 110,
@@ -1902,7 +1902,7 @@
    "name": "Pale Clouded Butterfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-pale-clouded-butterfly.png",
+   "img": "b-pale-clouded-butterfly.webp",
    "facts": [
     [
      "Category",
@@ -1952,12 +1952,12 @@
     {
      "area": "Zephyr Town",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     },
     {
      "area": "Bazaar Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-bazaar.jpg"
+     "map": "map-sosgb-map-bugs-bazaar.webp"
     }
    ],
    "basePrice": 80,
@@ -1973,7 +1973,7 @@
    "name": "Pine Cricket",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-pine-cricket.png",
+   "img": "b-pine-cricket.webp",
    "facts": [
     [
      "Category",
@@ -2022,7 +2022,7 @@
     {
      "area": "Zephyr Town",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 80,
@@ -2036,7 +2036,7 @@
    "name": "Princess Firefly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-princess-firefly.png",
+   "img": "b-princess-firefly.webp",
    "facts": [
     [
      "Category",
@@ -2086,7 +2086,7 @@
     {
      "area": "Bazaar Area",
      "where": "Near the Bazaar Pond",
-     "map": "map-sosgb-map-bugs-bazaar.jpg"
+     "map": "map-sosgb-map-bugs-bazaar.webp"
     }
    ],
    "basePrice": 500,
@@ -2102,7 +2102,7 @@
    "name": "Pygmy Grasshopper",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-pygmy-grasshopper.png",
+   "img": "b-pygmy-grasshopper.webp",
    "facts": [
     [
      "Category",
@@ -2153,7 +2153,7 @@
     {
      "area": "Zephyr Town",
      "where": "Near Café Madeleine, Elevated area north of Diana’s house, Near point (d)",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 400,
@@ -2169,7 +2169,7 @@
    "name": "Red Dragonfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-red-dragonfly.png",
+   "img": "b-red-dragonfly.webp",
    "facts": [
     [
      "Category",
@@ -2220,17 +2220,17 @@
     {
      "area": "Farm",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     },
     {
      "area": "Mountain Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     },
     {
      "area": "Equestrian Park",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+     "map": "map-sosgb-map-bugs-equestrian-park.webp"
     }
    ],
    "basePrice": 80,
@@ -2246,7 +2246,7 @@
    "name": "Rhinoceros Beetle",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-rhinoceros-beetle.png",
+   "img": "b-rhinoceros-beetle.webp",
    "facts": [
     [
      "Category",
@@ -2295,7 +2295,7 @@
     {
      "area": "Farm",
      "where": "Tree at point (f)",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 120,
@@ -2311,7 +2311,7 @@
    "name": "Robust Cicada",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-robust-cicada.png",
+   "img": "b-robust-cicada.webp",
    "facts": [
     [
      "Category",
@@ -2360,7 +2360,7 @@
     {
      "area": "Mountain Area",
      "where": "Trees marked (d)",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 140,
@@ -2376,7 +2376,7 @@
    "name": "Ruby Ladybug",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-ruby-ladybug.png",
+   "img": "b-ruby-ladybug.webp",
    "facts": [
     [
      "Category",
@@ -2429,12 +2429,12 @@
     {
      "area": "Zephyr Town",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     },
     {
      "area": "Bazaar Area",
      "where": "Near Vacant Lot and Pond",
-     "map": "map-sosgb-map-bugs-bazaar.jpg"
+     "map": "map-sosgb-map-bugs-bazaar.webp"
     }
    ],
    "basePrice": 60,
@@ -2450,7 +2450,7 @@
    "name": "Seven-Spotted Ladybug",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-seven-spotted-ladybug.png",
+   "img": "b-seven-spotted-ladybug.webp",
    "facts": [
     [
      "Category",
@@ -2503,12 +2503,12 @@
     {
      "area": "Farm",
      "where": "Near Your House and Field 2",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     },
     {
      "area": "Equestrian Park",
      "where": "Near both Ponds and the Entrance",
-     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+     "map": "map-sosgb-map-bugs-equestrian-park.webp"
     }
    ],
    "basePrice": 70,
@@ -2524,7 +2524,7 @@
    "name": "Smallheaded Locust",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-smallheaded-locust.png",
+   "img": "b-smallheaded-locust.webp",
    "facts": [
     [
      "Category",
@@ -2579,22 +2579,22 @@
     {
      "area": "Farm",
      "where": "Near Your Home and the Red Windmill",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     },
     {
      "area": "Zephyr Town",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     },
     {
      "area": "Bazaar Area",
      "where": "Near Vacant Lot",
-     "map": "map-sosgb-map-bugs-bazaar.jpg"
+     "map": "map-sosgb-map-bugs-bazaar.webp"
     },
     {
      "area": "Equestrian Park",
      "where": "Near Winners Podium",
-     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+     "map": "map-sosgb-map-bugs-equestrian-park.webp"
     }
    ],
    "basePrice": 40,
@@ -2610,7 +2610,7 @@
    "name": "Spotted Frog",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-spotted-frog.png",
+   "img": "b-spotted-frog.webp",
    "facts": [
     [
      "Category",
@@ -2660,7 +2660,7 @@
     {
      "area": "Mountain Area",
      "where": "Near Upstream Pond",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 2500,
@@ -2674,7 +2674,7 @@
    "name": "Stag Beetle",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-stag-beetle.png",
+   "img": "b-stag-beetle.webp",
    "facts": [
     [
      "Category",
@@ -2723,7 +2723,7 @@
     {
      "area": "Farm",
      "where": "Tree at point (b)",
-     "map": "map-sosgb-map-bugs-farm.jpg"
+     "map": "map-sosgb-map-bugs-farm.webp"
     }
    ],
    "basePrice": 150,
@@ -2739,7 +2739,7 @@
    "name": "Swallowtail Butterfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-swallowtail-butterfly.png",
+   "img": "b-swallowtail-butterfly.webp",
    "facts": [
     [
      "Category",
@@ -2789,12 +2789,12 @@
     {
      "area": "Mountain Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     },
     {
      "area": "Bazaar Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-bazaar.jpg"
+     "map": "map-sosgb-map-bugs-bazaar.webp"
     }
    ],
    "basePrice": 100,
@@ -2810,7 +2810,7 @@
    "name": "Thorny Grasshopper",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-thorny-grasshopper.png",
+   "img": "b-thorny-grasshopper.webp",
    "facts": [
     [
      "Category",
@@ -2861,7 +2861,7 @@
     {
      "area": "Mountain Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 1800,
@@ -2877,7 +2877,7 @@
    "name": "Tree Frog",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-tree-frog.png",
+   "img": "b-tree-frog.webp",
    "facts": [
     [
      "Category",
@@ -2930,12 +2930,12 @@
     {
      "area": "Zephyr Town",
      "where": "Near the river",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     },
     {
      "area": "Equestrian Park",
      "where": "Near both ponds",
-     "map": "map-sosgb-map-bugs-equestrian-park.jpg"
+     "map": "map-sosgb-map-bugs-equestrian-park.webp"
     }
    ],
    "basePrice": 80,
@@ -2949,7 +2949,7 @@
    "name": "White-Lipped Tree Frog",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-white-lipped-tree-frog.png",
+   "img": "b-white-lipped-tree-frog.webp",
    "facts": [
     [
      "Category",
@@ -3001,7 +3001,7 @@
     {
      "area": "Mountain Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 120,
@@ -3015,7 +3015,7 @@
    "name": "Yellow Damselfly",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-yellow-damselfly.png",
+   "img": "b-yellow-damselfly.webp",
    "facts": [
     [
      "Category",
@@ -3064,7 +3064,7 @@
     {
      "area": "Zephyr Town",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-zephyr-town.jpg"
+     "map": "map-sosgb-map-bugs-zephyr-town.webp"
     }
    ],
    "basePrice": 90,
@@ -3080,7 +3080,7 @@
    "name": "Yellow Ladybug",
    "section": "bugs-critters",
    "isBug": true,
-   "img": "b-yellow-ladybug.png",
+   "img": "b-yellow-ladybug.webp",
    "facts": [
     [
      "Category",
@@ -3131,7 +3131,7 @@
     {
      "area": "Mountain Area",
      "where": "Entire Area",
-     "map": "map-sosgb-map-bugs-mountain.jpg"
+     "map": "map-sosgb-map-bugs-mountain.webp"
     }
    ],
    "basePrice": 1000,

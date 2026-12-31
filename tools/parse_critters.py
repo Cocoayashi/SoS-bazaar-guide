@@ -74,7 +74,7 @@ def main():
         facts = dict(info["facts"])
         c = {
             "id": cid, "name": P.h1(page), "section": "bugs-critters", "isBug": True,
-            "img": images.setdefault(img, f"b-{cid}.png") if img else None,
+            "img": images.setdefault(img, f"b-{cid}.webp") if img else None,
             "facts": [[k, v] for k, v in (
                 ("Category", field.get("Category")), ("Season", season), ("Days", field.get("Days")),
                 ("Time", field.get("Time")), ("Weather", facts.get("Weather")),
@@ -84,7 +84,7 @@ def main():
             [P.SEASON_MAP[w.lower()] for w in re.findall(r"[A-Za-z]+", season) if w.lower() in P.SEASON_MAP],
             "when": day_or_night(field.get("Time", "")),
             "areas": list(dict.fromkeys(a for a, _, _ in where)),
-            "places": [{"area": a, "where": w, "map": images.setdefault(u, "map-" + u.rsplit("/", 1)[-1]) if u else None}
+            "places": [{"area": a, "where": w, "map": images.setdefault(u, f"map-{Path(u).stem}.webp") if u else None}
                        for a, w, u in where],
             "basePrice": P.num(prices.get("0.5", "")),
             "trends": in_trend.get(cid, []),

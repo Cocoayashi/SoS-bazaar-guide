@@ -430,7 +430,7 @@ def main():
         for x in coll:
             if x.get("img"):
                 # several items can share one picture: keep the first file name for it
-                fn = images.setdefault(x["img"], f"{prefix}-{x['id']}.png")
+                fn = images.setdefault(x["img"], f"{prefix}-{x['id']}.webp")
                 x["img"] = fn
     for r in recipes:
         r.pop("wikiPrices", None)

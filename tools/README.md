@@ -1,6 +1,6 @@
 # Data tools
 
-These rebuild `data/data.json` and `img/` from StratsWiki. You only need them if the wiki changes. They need Python 3 (`py -3.13`); the commands below are for PowerShell.
+These rebuild `data/data.json` and `img/` from StratsWiki. You only need them if the wiki changes. They need Python 3 (`py -3.13`) and, for the pictures, Pillow (`py -3.13 -m pip install Pillow`); the commands below are for PowerShell.
 
 ```powershell
 $cache = "$env:TEMP\sos-wiki-cache"   # downloaded pages (not committed)
@@ -40,7 +40,6 @@ $html = Get-Content "$cache\items__bugs-critters_*.html" -Raw
 py -3.13 -I tools\fetch.py $cache --list "$env:TEMP\critters.txt"
 py -3.13 -I -X utf8 tools\parse_critters.py $cache .
 py -3.13 -I tools\fetch.py img --images tools\critter-images.txt
-powershell -ExecutionPolicy Bypass -File tools\trim-images.ps1
 ```
 
 Windmill products and trend goods (after the two above):
@@ -77,4 +76,4 @@ py -3.13 -I tools\fetch.py $cache "$b/guides/bazaar-ranks/" "$b/requests/" "$b/g
 py -3.13 -I -X utf8 tools\parse_ranks.py $cache .
 ```
 
-`fetch.py` waits 1 second between pages (0.5 s between images) and skips files it already has. Check `data/validation.txt` after parsing: it should say `problems: 0`.
+`fetch.py` waits 1 second between pages (0.5 s between images) and skips files it already has. It saves pictures as WebP. Check `data/validation.txt` after parsing: it should say `problems: 0`.

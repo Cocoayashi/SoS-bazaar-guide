@@ -132,7 +132,7 @@ def main():
             continue  # Nature Sprites: no gifts, colors or requests
         name = text(re.search(r'<img[^>]*alt="([^"]*)"', info).group(1)) or vid.title()
         img = re.search(r'<img[^>]*src="([^"]+)"', info).group(1)
-        images[img] = f"v-{vid}.png"
+        images[img] = f"v-{vid}.webp"
         after = c[c.find("</table>"):]
         about = [text(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", after[:after.find("<h2")], S)]
         gifts = {}
@@ -199,7 +199,7 @@ def main():
         if known_img.get(iid):
             it["img"] = known_img[iid]
         elif iid in favs and url:
-            it["img"] = images.setdefault(url, f"g-{iid}.png")
+            it["img"] = images.setdefault(url, f"g-{iid}.webp")
 
     out = {"scraped": datetime.date.today().isoformat(), "villagers": villagers, "items": items}
     (proj / "data" / "villagers.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

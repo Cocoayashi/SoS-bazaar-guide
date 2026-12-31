@@ -31,7 +31,7 @@ Price = floor(base × star multiplier × 1.3 if trending). The star multipliers 
 - `data/shops.json`: shops, what they sell, and outfits.
 - `data/ranks.json`: the bazaar ranks.
 - `data/titles.json`: every title, how to earn it and its reward.
-- `img/`: pictures. `icons/`: home-screen icons.
+- `img/`: pictures (WebP). `icons/`: home-screen icons.
 - `sw.js`, `manifest.webmanifest`: offline support and installing
 - `tools/`: scripts that rebuild the data from StratsWiki (see `tools/README.md`)
 - `CREDITS.md`: where the data comes from

@@ -61,7 +61,7 @@
    ],
    "stamina": 143,
    "wikiTrendText": "Autumn Flavor",
-   "img": "r-apple-jam.png",
+   "img": "r-apple-jam.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -100,7 +100,7 @@
    ],
    "stamina": 72,
    "wikiTrendText": "Sweet Drink, Yellow Dish, Cold Juice, Autumn Flavor",
-   "img": "r-apple-juice.png",
+   "img": "r-apple-juice.webp",
    "trends": [
     "refreshing-juice",
     "autumn-flavors",
@@ -156,7 +156,7 @@
    ],
    "stamina": 296,
    "wikiTrendText": "Sweet Dessert, Yellow Dish, Autumn Flavor",
-   "img": "r-apple-pie.png",
+   "img": "r-apple-pie.webp",
    "trends": [
     "autumn-flavors",
     "yellow-colored-recipes",
@@ -194,7 +194,7 @@
    ],
    "stamina": 124,
    "wikiTrendText": "Sweet Drink, Tea, Yellow Dish, Autumn Flavor, Warming Dish",
-   "img": "r-apple-tea.png",
+   "img": "r-apple-tea.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -258,7 +258,7 @@
    ],
    "stamina": 273,
    "wikiTrendText": "Green Dish, Heartwarming Dish",
-   "img": "r-asparagus-soup.png",
+   "img": "r-asparagus-soup.webp",
    "trends": [
     "warm-recipes",
     "green-colored-recipes"
@@ -295,7 +295,7 @@
    ],
    "stamina": 195,
    "wikiTrendText": "Tea, Red Dish, Autumn Flavor, Warming Dish",
-   "img": "r-autumn-blend-tea.png",
+   "img": "r-autumn-blend-tea.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -346,7 +346,7 @@
    ],
    "stamina": 151,
    "wikiTrendText": "Sweet Drink, Red Dish, Cold Juice, Autumn Flavor",
-   "img": "r-autumn-juice.png",
+   "img": "r-autumn-juice.webp",
    "trends": [
     "refreshing-juice",
     "autumn-flavors",
@@ -409,7 +409,7 @@
    ],
    "stamina": 351,
    "wikiTrendText": "Green Dish",
-   "img": "r-babaocai.png",
+   "img": "r-babaocai.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -445,7 +445,7 @@
    ],
    "stamina": 266,
    "wikiTrendText": "—",
-   "img": "r-baguettes.png",
+   "img": "r-baguettes.webp",
    "trends": []
   },
   {
@@ -482,7 +482,7 @@
    ],
    "stamina": 234,
    "wikiTrendText": "Sweet Dessert, Red Dish, Autumn Flavors",
-   "img": "r-baked-apple.png",
+   "img": "r-baked-apple.webp",
    "trends": [
     "autumn-flavors",
     "red-colored-recipes",
@@ -520,7 +520,7 @@
    ],
    "stamina": 220,
    "wikiTrendText": "Yellow Dish, Autumn Flavors",
-   "img": "r-baked-sweet-potato.png",
+   "img": "r-baked-sweet-potato.webp",
    "trends": [
     "autumn-flavors",
     "yellow-colored-recipes"
@@ -560,7 +560,7 @@
    ],
    "stamina": 76,
    "wikiTrendText": "Sweet Drink, Yellow Dish, Cold Juice",
-   "img": "r-banana-juice.png",
+   "img": "r-banana-juice.webp",
    "trends": [
     "refreshing-juice",
     "yellow-colored-recipes",
@@ -598,7 +598,7 @@
    ],
    "stamina": 133,
    "wikiTrendText": "Sweet Drink, Tea, Yellow Dish, Warming Dish",
-   "img": "r-banana-tea.png",
+   "img": "r-banana-tea.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes",
@@ -657,7 +657,7 @@
    ],
    "stamina": 274,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-baumkuchen.png",
+   "img": "r-baumkuchen.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -693,7 +693,7 @@
    ],
    "stamina": 90,
    "wikiTrendText": "Tea, Warming Dish",
-   "img": "r-black-tea.png",
+   "img": "r-black-tea.webp",
    "trends": [
     "warm-recipes",
     "tea"
@@ -737,7 +737,7 @@
    ],
    "stamina": 136,
    "wikiTrendText": "Autumn Flavor",
-   "img": "r-blueberry-jam.png",
+   "img": "r-blueberry-jam.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -776,7 +776,7 @@
    ],
    "stamina": 66,
    "wikiTrendText": "Sweet Drink, Cold Juice, Autumn Flavor",
-   "img": "r-blueberry-juice.png",
+   "img": "r-blueberry-juice.webp",
    "trends": [
     "refreshing-juice",
     "autumn-flavors",
@@ -831,7 +831,7 @@
    ],
    "stamina": 288,
    "wikiTrendText": "Sweet Dessert, Autumn Flavors",
-   "img": "r-blueberry-pie.png",
+   "img": "r-blueberry-pie.webp",
    "trends": [
     "autumn-flavors",
     "sweet-desserts"
@@ -868,7 +868,7 @@
    ],
    "stamina": 110,
    "wikiTrendText": "Sweet Drink, Tea, Autumn Flavor, Warming Dish",
-   "img": "r-blueberry-tea.png",
+   "img": "r-blueberry-tea.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -905,7 +905,7 @@
    ],
    "stamina": 212,
    "wikiTrendText": "Yellow Dish, White Dish",
-   "img": "r-boiled-egg.png",
+   "img": "r-boiled-egg.webp",
    "trends": [
     "yellow-colored-recipes",
     "white-colored-recipes"
@@ -958,7 +958,7 @@
    ],
    "stamina": 874,
    "wikiTrendText": "Green Dish, White Dish, Taste of Autumn, Heartwarming Dish",
-   "img": "r-boiled-tofu.png",
+   "img": "r-boiled-tofu.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -1006,7 +1006,7 @@
    ],
    "stamina": 866,
    "wikiTrendText": "Green Dish, White Dish, Heartwarming Dish",
-   "img": "r-bok-choy-soy-cream-stew.png",
+   "img": "r-bok-choy-soy-cream-stew.webp",
    "trends": [
     "warm-recipes",
     "green-colored-recipes",
@@ -1069,7 +1069,7 @@
    ],
    "stamina": 718,
    "wikiTrendText": "Red Dish, Heartwarming Dish",
-   "img": "r-bouillabaisse.png",
+   "img": "r-bouillabaisse.webp",
    "trends": [
     "warm-recipes",
     "red-colored-recipes"
@@ -1104,7 +1104,7 @@
    ],
    "stamina": 220,
    "wikiTrendText": "—",
-   "img": "r-bread.png",
+   "img": "r-bread.webp",
    "trends": []
   },
   {
@@ -1153,7 +1153,7 @@
    ],
    "stamina": 256,
    "wikiTrendText": "Green Dish",
-   "img": "r-broccoli-and-garlic-saute.png",
+   "img": "r-broccoli-and-garlic-saute.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -1209,7 +1209,7 @@
    ],
    "stamina": 963,
    "wikiTrendText": "Taste of Autumn",
-   "img": "r-burgundy-fondue.png",
+   "img": "r-burgundy-fondue.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -1251,7 +1251,7 @@
    ],
    "stamina": 268,
    "wikiTrendText": "White Dish",
-   "img": "r-buttered-potato.png",
+   "img": "r-buttered-potato.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -1299,7 +1299,7 @@
    ],
    "stamina": 306,
    "wikiTrendText": "—",
-   "img": "r-buttered-roll.png",
+   "img": "r-buttered-roll.webp",
    "trends": []
   },
   {
@@ -1338,7 +1338,7 @@
    ],
    "stamina": 128,
    "wikiTrendText": "Warming Dish",
-   "img": "r-cafe-au-lait.png",
+   "img": "r-cafe-au-lait.webp",
    "trends": [
     "warm-recipes"
    ]
@@ -1393,7 +1393,7 @@
    ],
    "stamina": 210,
    "wikiTrendText": "Sweet Dessert, Yellow Dish",
-   "img": "r-cake.png",
+   "img": "r-cake.webp",
    "trends": [
     "yellow-colored-recipes",
     "sweet-desserts"
@@ -1431,7 +1431,7 @@
    ],
    "stamina": 128,
    "wikiTrendText": "Sweet Drink, Warming Dish",
-   "img": "r-cappuccino.png",
+   "img": "r-cappuccino.webp",
    "trends": [
     "warm-recipes",
     "sweet-drinks"
@@ -1487,7 +1487,7 @@
    ],
    "stamina": 343,
    "wikiTrendText": "Red Dish, White Dish",
-   "img": "r-caprese-salad.png",
+   "img": "r-caprese-salad.webp",
    "trends": [
     "white-colored-recipes",
     "red-colored-recipes"
@@ -1534,7 +1534,7 @@
    ],
    "stamina": 1035,
    "wikiTrendText": "Red Dish, Taste of Autumn",
-   "img": "r-carpaccio.png",
+   "img": "r-carpaccio.webp",
    "trends": [
     "autumn-flavors",
     "red-colored-recipes"
@@ -1582,7 +1582,7 @@
    ],
    "stamina": 230,
    "wikiTrendText": "Sweet Dessert, Yellow Dish",
-   "img": "r-castella.png",
+   "img": "r-castella.webp",
    "trends": [
     "yellow-colored-recipes",
     "sweet-desserts"
@@ -1615,7 +1615,7 @@
    ],
    "stamina": 84,
    "wikiTrendText": "Tea, Warming Dish",
-   "img": "r-chamomile-tea.png",
+   "img": "r-chamomile-tea.webp",
    "trends": [
     "warm-recipes",
     "tea"
@@ -1666,7 +1666,7 @@
    ],
    "stamina": 332,
    "wikiTrendText": "—",
-   "img": "r-cheese-bun.png",
+   "img": "r-cheese-bun.webp",
    "trends": []
   },
   {
@@ -1726,7 +1726,7 @@
    ],
    "stamina": 384,
    "wikiTrendText": "—",
-   "img": "r-cheese-croquettes.png",
+   "img": "r-cheese-croquettes.webp",
    "trends": []
   },
   {
@@ -1782,7 +1782,7 @@
    ],
    "stamina": 1026,
    "wikiTrendText": "—",
-   "img": "r-cheese-fondue.png",
+   "img": "r-cheese-fondue.webp",
    "trends": []
   },
   {
@@ -1835,7 +1835,7 @@
    ],
    "stamina": 310,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-cheesecake.png",
+   "img": "r-cheesecake.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -1874,7 +1874,7 @@
    ],
    "stamina": 68,
    "wikiTrendText": "Sweet Drink, Red Dish, Pink Dish, Cold Juice",
-   "img": "r-cherry-juice.png",
+   "img": "r-cherry-juice.webp",
    "trends": [
     "pink-things",
     "refreshing-juice",
@@ -1930,7 +1930,7 @@
    ],
    "stamina": 290,
    "wikiTrendText": "Sweet Dessert, Red Dish",
-   "img": "r-cherry-pie.png",
+   "img": "r-cherry-pie.webp",
    "trends": [
     "red-colored-recipes",
     "sweet-desserts"
@@ -1967,7 +1967,7 @@
    ],
    "stamina": 115,
    "wikiTrendText": "Sweet Drink, Tea, Red Dish, Cherry Blossom Color, Warming Dish",
-   "img": "r-cherry-tea.png",
+   "img": "r-cherry-tea.webp",
    "trends": [
     "pink-things",
     "warm-recipes",
@@ -2003,7 +2003,7 @@
    ],
    "stamina": 89,
    "wikiTrendText": "Sweet Drink, White Dish, Cold Juice, Fall Flavor",
-   "img": "r-chestnut-juice.png",
+   "img": "r-chestnut-juice.webp",
    "trends": [
     "refreshing-juice",
     "autumn-flavors",
@@ -2035,7 +2035,7 @@
    ],
    "stamina": 189,
    "wikiTrendText": "Sweet Dessert, Yellow Dish, Autumn Flavor",
-   "img": "r-chestnut-paste.png",
+   "img": "r-chestnut-paste.webp",
    "trends": [
     "autumn-flavors",
     "yellow-colored-recipes",
@@ -2072,7 +2072,7 @@
    ],
    "stamina": 465,
    "wikiTrendText": "Yellow Dish, Autumn Flavors",
-   "img": "r-chestnut-rice.png",
+   "img": "r-chestnut-rice.webp",
    "trends": [
     "autumn-flavors",
     "yellow-colored-recipes"
@@ -2121,7 +2121,7 @@
    ],
    "stamina": 291,
    "wikiTrendText": "Red Dish, Heartwarming Dish",
-   "img": "r-chili-con-carne.png",
+   "img": "r-chili-con-carne.webp",
    "trends": [
     "warm-recipes",
     "red-colored-recipes"
@@ -2159,7 +2159,7 @@
    ],
    "stamina": 246,
    "wikiTrendText": "White Dish",
-   "img": "r-chilled-tofu.png",
+   "img": "r-chilled-tofu.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -2213,7 +2213,7 @@
    ],
    "stamina": 734,
    "wikiTrendText": "Yellow Dish, Pink Things",
-   "img": "r-chirashi-sushi.png",
+   "img": "r-chirashi-sushi.webp",
    "trends": [
     "pink-things",
     "yellow-colored-recipes"
@@ -2269,7 +2269,7 @@
    ],
    "stamina": 274,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-chocolate-cake.png",
+   "img": "r-chocolate-cake.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -2317,7 +2317,7 @@
    ],
    "stamina": 233,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-chocolate-cookies.png",
+   "img": "r-chocolate-cookies.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -2351,7 +2351,7 @@
    ],
    "stamina": 224,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-chocolate-covered-banana.png",
+   "img": "r-chocolate-covered-banana.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -2415,7 +2415,7 @@
    ],
    "stamina": 242,
    "wikiTrendText": "Sweet Dessert, Red Dish",
-   "img": "r-chocolate-fondue.png",
+   "img": "r-chocolate-fondue.webp",
    "trends": [
     "red-colored-recipes",
     "sweet-desserts"
@@ -2474,7 +2474,7 @@
    ],
    "stamina": 283,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-churros.png",
+   "img": "r-churros.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -2501,7 +2501,7 @@
    ],
    "stamina": 209,
    "wikiTrendText": "White Dish",
-   "img": "r-cooked-rice.png",
+   "img": "r-cooked-rice.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -2543,7 +2543,7 @@
    ],
    "stamina": 183,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-cookies.png",
+   "img": "r-cookies.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -2589,7 +2589,7 @@
    ],
    "stamina": 240,
    "wikiTrendText": "—",
-   "img": "r-corn-flakes-cereal.png",
+   "img": "r-corn-flakes-cereal.webp",
    "trends": []
   },
   {
@@ -2644,7 +2644,7 @@
    ],
    "stamina": 282,
    "wikiTrendText": "Yellow Dish, Heartwarming Dish",
-   "img": "r-corn-soup.png",
+   "img": "r-corn-soup.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes"
@@ -2708,7 +2708,7 @@
    ],
    "stamina": 310,
    "wikiTrendText": "—",
-   "img": "r-cream-croquettes.png",
+   "img": "r-cream-croquettes.webp",
    "trends": []
   },
   {
@@ -2760,7 +2760,7 @@
    ],
    "stamina": 271,
    "wikiTrendText": "—",
-   "img": "r-croquettes.png",
+   "img": "r-croquettes.webp",
    "trends": []
   },
   {
@@ -2805,7 +2805,7 @@
    ],
    "stamina": 837,
    "wikiTrendText": "—",
-   "img": "r-curry-bread.png",
+   "img": "r-curry-bread.webp",
    "trends": []
   },
   {
@@ -2858,7 +2858,7 @@
    ],
    "stamina": 392,
    "wikiTrendText": "Yellow Dish",
-   "img": "r-curry-bun.png",
+   "img": "r-curry-bun.webp",
    "trends": [
     "yellow-colored-recipes"
    ]
@@ -2906,7 +2906,7 @@
    ],
    "stamina": 756,
    "wikiTrendText": "—",
-   "img": "r-curry-rice.png",
+   "img": "r-curry-rice.webp",
    "trends": []
   },
   {
@@ -2932,7 +2932,7 @@
    ],
    "stamina": 209,
    "wikiTrendText": "Sweet Dessert, White Dish, Autumn Flavors",
-   "img": "r-dango.png",
+   "img": "r-dango.webp",
    "trends": [
     "autumn-flavors",
     "white-colored-recipes",
@@ -2980,7 +2980,7 @@
    ],
    "stamina": 632,
    "wikiTrendText": "Yellow Dish",
-   "img": "r-donburi-rice-bowl.png",
+   "img": "r-donburi-rice-bowl.webp",
    "trends": [
     "yellow-colored-recipes"
    ]
@@ -3037,7 +3037,7 @@
    ],
    "stamina": 283,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-donuts.png",
+   "img": "r-donuts.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -3090,7 +3090,7 @@
    ],
    "stamina": 719,
    "wikiTrendText": "Red Dish",
-   "img": "r-dry-curry.png",
+   "img": "r-dry-curry.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -3124,7 +3124,7 @@
    ],
    "stamina": 112,
    "wikiTrendText": "Yellow Dish, Heartwarming Dish",
-   "img": "r-egg-drop-soup.png",
+   "img": "r-egg-drop-soup.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes"
@@ -3167,7 +3167,7 @@
    ],
    "stamina": 424,
    "wikiTrendText": "Yellow Dish",
-   "img": "r-egg-over-rice.png",
+   "img": "r-egg-over-rice.webp",
    "trends": [
     "yellow-colored-recipes"
    ]
@@ -3216,7 +3216,7 @@
    ],
    "stamina": 210,
    "wikiTrendText": "Sweet Dessert, Yellow Dish",
-   "img": "r-egg-tart.png",
+   "img": "r-egg-tart.webp",
    "trends": [
     "yellow-colored-recipes",
     "sweet-desserts"
@@ -3272,7 +3272,7 @@
    ],
    "stamina": 271,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-engadiner-nusstorte.png",
+   "img": "r-engadiner-nusstorte.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -3321,7 +3321,7 @@
    ],
    "stamina": 3779,
    "wikiTrendText": "—",
-   "img": "r-farmers-breakfast.png",
+   "img": "r-farmers-breakfast.webp",
    "trends": []
   },
   {
@@ -3380,7 +3380,7 @@
    ],
    "stamina": 358,
    "wikiTrendText": "—",
-   "img": "r-fish-and-chips.png",
+   "img": "r-fish-and-chips.webp",
    "trends": []
   },
   {
@@ -3416,7 +3416,7 @@
    ],
    "stamina": 220,
    "wikiTrendText": "White Dish, Cherry-colored things",
-   "img": "r-fish-cake.png",
+   "img": "r-fish-cake.webp",
    "trends": [
     "pink-things",
     "white-colored-recipes"
@@ -3455,7 +3455,7 @@
    ],
    "stamina": 284,
    "wikiTrendText": "—",
-   "img": "r-focaccia-bread.png",
+   "img": "r-focaccia-bread.webp",
    "trends": []
   },
   {
@@ -3498,7 +3498,7 @@
    ],
    "stamina": 282,
    "wikiTrendText": "—",
-   "img": "r-freeze-dried-tofu.png",
+   "img": "r-freeze-dried-tofu.webp",
    "trends": []
   },
   {
@@ -3540,7 +3540,7 @@
    ],
    "stamina": 236,
    "wikiTrendText": "—",
-   "img": "r-french-fries.png",
+   "img": "r-french-fries.webp",
    "trends": []
   },
   {
@@ -3590,7 +3590,7 @@
    ],
    "stamina": 265,
    "wikiTrendText": "—",
-   "img": "r-french-toast.png",
+   "img": "r-french-toast.webp",
    "trends": []
   },
   {
@@ -3634,7 +3634,7 @@
    ],
    "stamina": 240,
    "wikiTrendText": "Yellow Dish, White Dish",
-   "img": "r-fried-egg.png",
+   "img": "r-fried-egg.webp",
    "trends": [
     "yellow-colored-recipes",
     "white-colored-recipes"
@@ -3675,7 +3675,7 @@
    ],
    "stamina": 471,
    "wikiTrendText": "—",
-   "img": "r-fried-eggplant.png",
+   "img": "r-fried-eggplant.webp",
    "trends": []
   },
   {
@@ -3702,7 +3702,7 @@
    ],
    "stamina": 900,
    "wikiTrendText": "Taste of Autumn",
-   "img": "r-fried-matsutake-mushrooms.png",
+   "img": "r-fried-matsutake-mushrooms.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -3736,7 +3736,7 @@
    ],
    "stamina": 220,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-fried-mushrooms.png",
+   "img": "r-fried-mushrooms.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -3770,7 +3770,7 @@
    ],
    "stamina": 668,
    "wikiTrendText": "—",
-   "img": "r-fried-onigiri.png",
+   "img": "r-fried-onigiri.webp",
    "trends": []
   },
   {
@@ -3825,7 +3825,7 @@
    ],
    "stamina": 958,
    "wikiTrendText": "Yellow Dish",
-   "img": "r-fried-rice.png",
+   "img": "r-fried-rice.webp",
    "trends": [
     "yellow-colored-recipes"
    ]
@@ -3877,7 +3877,7 @@
    ],
    "stamina": 4054,
    "wikiTrendText": "—",
-   "img": "r-fried-rice-noodles.png",
+   "img": "r-fried-rice-noodles.webp",
    "trends": []
   },
   {
@@ -3907,7 +3907,7 @@
    ],
    "stamina": 227,
    "wikiTrendText": "—",
-   "img": "r-fried-tofu.png",
+   "img": "r-fried-tofu.webp",
    "trends": []
   },
   {
@@ -3958,7 +3958,7 @@
    ],
    "stamina": 1019,
    "wikiTrendText": "Green Dish",
-   "img": "r-fried-udon.png",
+   "img": "r-fried-udon.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -4035,7 +4035,7 @@
    ],
    "stamina": 259,
    "wikiTrendText": "Sweet Dessert, Red Dish, White Dish",
-   "img": "r-fruit-dumplings.png",
+   "img": "r-fruit-dumplings.webp",
    "trends": [
     "white-colored-recipes",
     "red-colored-recipes",
@@ -4084,7 +4084,7 @@
    ],
    "stamina": 133,
    "wikiTrendText": "Sweet Drink, Red Dish, Cold Juice",
-   "img": "r-fruit-juice.png",
+   "img": "r-fruit-juice.webp",
    "trends": [
     "refreshing-juice",
     "red-colored-recipes",
@@ -4171,7 +4171,7 @@
    ],
    "stamina": 624,
    "wikiTrendText": "Green Dish, Red Dish, White Dish",
-   "img": "r-fruit-sandwich.png",
+   "img": "r-fruit-sandwich.webp",
    "trends": [
     "green-colored-recipes",
     "white-colored-recipes",
@@ -4227,7 +4227,7 @@
    ],
    "stamina": 312,
    "wikiTrendText": "—",
-   "img": "r-galette.png",
+   "img": "r-galette.webp",
    "trends": []
   },
   {
@@ -4275,7 +4275,7 @@
    ],
    "stamina": 149,
    "wikiTrendText": "Red Dish",
-   "img": "r-gazpacho-soup.png",
+   "img": "r-gazpacho-soup.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -4303,7 +4303,7 @@
    ],
    "stamina": 1353,
    "wikiTrendText": "Tea, Yellow Dish, Warming Dish",
-   "img": "r-golden-blend-tea.png",
+   "img": "r-golden-blend-tea.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes",
@@ -4348,7 +4348,7 @@
    ],
    "stamina": 151,
    "wikiTrendText": "Autumn Flavor",
-   "img": "r-grape-jam.png",
+   "img": "r-grape-jam.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -4387,7 +4387,7 @@
    ],
    "stamina": 73,
    "wikiTrendText": "Sweet Drink, Cold Juice, Autumn Flavor",
-   "img": "r-grape-juice.png",
+   "img": "r-grape-juice.webp",
    "trends": [
     "refreshing-juice",
     "autumn-flavors",
@@ -4439,7 +4439,7 @@
    ],
    "stamina": 1084,
    "wikiTrendText": "—",
-   "img": "r-gratin.png",
+   "img": "r-gratin.webp",
    "trends": []
   },
   {
@@ -4473,7 +4473,7 @@
    ],
    "stamina": 128,
    "wikiTrendText": "Sweet Drink, Tea, Autumn Flavor, Warming Dish",
-   "img": "r-green-grape-tea.png",
+   "img": "r-green-grape-tea.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -4506,7 +4506,7 @@
    ],
    "stamina": 68,
    "wikiTrendText": "Tea, Warming Dish",
-   "img": "r-green-tea.png",
+   "img": "r-green-tea.webp",
    "trends": [
     "warm-recipes",
     "tea"
@@ -4551,7 +4551,7 @@
    ],
    "stamina": 289,
    "wikiTrendText": "Yellow Dish",
-   "img": "r-grilled-corn.png",
+   "img": "r-grilled-corn.webp",
    "trends": [
     "yellow-colored-recipes"
    ]
@@ -4586,7 +4586,7 @@
    ],
    "stamina": 398,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-grilled-fish.png",
+   "img": "r-grilled-fish.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -4636,7 +4636,7 @@
    ],
    "stamina": 231,
    "wikiTrendText": "Green Dish",
-   "img": "r-guacamole-salad.png",
+   "img": "r-guacamole-salad.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -4686,7 +4686,7 @@
    ],
    "stamina": 335,
    "wikiTrendText": "—",
-   "img": "r-gyoza.png",
+   "img": "r-gyoza.webp",
    "trends": []
   },
   {
@@ -4762,7 +4762,7 @@
    ],
    "stamina": 173,
    "wikiTrendText": "—",
-   "img": "r-happy-chef-salad.png",
+   "img": "r-happy-chef-salad.webp",
    "trends": []
   },
   {
@@ -4796,7 +4796,7 @@
    ],
    "stamina": 63,
    "wikiTrendText": "—",
-   "img": "r-happy-forest-mix.png",
+   "img": "r-happy-forest-mix.webp",
    "trends": []
   },
   {
@@ -4876,7 +4876,7 @@
    ],
    "stamina": 377,
    "wikiTrendText": "Red Dish",
-   "img": "r-happy-fruit-platter.png",
+   "img": "r-happy-fruit-platter.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -4922,7 +4922,7 @@
    ],
    "stamina": 116,
    "wikiTrendText": "—",
-   "img": "r-happy-mushroom-fry.png",
+   "img": "r-happy-mushroom-fry.webp",
    "trends": []
   },
   {
@@ -4970,7 +4970,7 @@
    ],
    "stamina": 263,
    "wikiTrendText": "—",
-   "img": "r-hash-browns.png",
+   "img": "r-hash-browns.webp",
    "trends": []
   },
   {
@@ -5008,7 +5008,7 @@
    ],
    "stamina": 891,
    "wikiTrendText": "—",
-   "img": "r-herb-bread.png",
+   "img": "r-herb-bread.webp",
    "trends": []
   },
   {
@@ -5056,7 +5056,7 @@
    ],
    "stamina": 192,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-herb-cookies.png",
+   "img": "r-herb-cookies.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -5110,7 +5110,7 @@
    ],
    "stamina": 608,
    "wikiTrendText": "Green Dish",
-   "img": "r-herb-pasta.png",
+   "img": "r-herb-pasta.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -5155,7 +5155,7 @@
    ],
    "stamina": 624,
    "wikiTrendText": "Green Dish",
-   "img": "r-herb-rice-porridge.png",
+   "img": "r-herb-rice-porridge.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -5198,7 +5198,7 @@
    ],
    "stamina": 114,
    "wikiTrendText": "Green Dish",
-   "img": "r-herb-salad.png",
+   "img": "r-herb-salad.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -5252,7 +5252,7 @@
    ],
    "stamina": 709,
    "wikiTrendText": "White Dish",
-   "img": "r-herb-sandwich.png",
+   "img": "r-herb-sandwich.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -5297,7 +5297,7 @@
    ],
    "stamina": 114,
    "wikiTrendText": "Heartwarming Dish",
-   "img": "r-herb-soup.png",
+   "img": "r-herb-soup.webp",
    "trends": [
     "warm-recipes"
    ]
@@ -5345,7 +5345,7 @@
    ],
    "stamina": 226,
    "wikiTrendText": "Sweet Dessert, Yellow Dish",
-   "img": "r-honey-cake.png",
+   "img": "r-honey-cake.webp",
    "trends": [
     "yellow-colored-recipes",
     "sweet-desserts"
@@ -5383,7 +5383,7 @@
    ],
    "stamina": 83,
    "wikiTrendText": "Sweet Drink, Yellow Dish, Cold Juice",
-   "img": "r-honey-juice.png",
+   "img": "r-honey-juice.webp",
    "trends": [
     "refreshing-juice",
     "yellow-colored-recipes",
@@ -5417,7 +5417,7 @@
    ],
    "stamina": 88,
    "wikiTrendText": "Warming Dish",
-   "img": "r-hot-coffee.png",
+   "img": "r-hot-coffee.webp",
    "trends": [
     "warm-recipes"
    ]
@@ -5477,7 +5477,7 @@
    ],
    "stamina": 1544,
    "wikiTrendText": "Heartwarming Dish",
-   "img": "r-hot-pot.png",
+   "img": "r-hot-pot.webp",
    "trends": [
     "warm-recipes"
    ]
@@ -5523,7 +5523,7 @@
    ],
    "stamina": 233,
    "wikiTrendText": "Sweet Dessert, White Dish",
-   "img": "r-ice-cream.png",
+   "img": "r-ice-cream.webp",
    "trends": [
     "white-colored-recipes",
     "sweet-desserts"
@@ -5574,7 +5574,7 @@
    ],
    "stamina": 1019,
    "wikiTrendText": "—",
-   "img": "r-inari-sushi.png",
+   "img": "r-inari-sushi.webp",
    "trends": []
   },
   {
@@ -5625,7 +5625,7 @@
    ],
    "stamina": 970,
    "wikiTrendText": "—",
-   "img": "r-jam-filled-bun.png",
+   "img": "r-jam-filled-bun.webp",
    "trends": []
   },
   {
@@ -5660,7 +5660,7 @@
    ],
    "stamina": 235,
    "wikiTrendText": "Tea, Red Dish, Warming Dish",
-   "img": "r-jam-tea.png",
+   "img": "r-jam-tea.webp",
    "trends": [
     "warm-recipes",
     "red-colored-recipes",
@@ -5715,7 +5715,7 @@
    ],
    "stamina": 1210,
    "wikiTrendText": "Yellow Dish",
-   "img": "r-khachapuri.png",
+   "img": "r-khachapuri.webp",
    "trends": [
     "yellow-colored-recipes"
    ]
@@ -5758,7 +5758,7 @@
    ],
    "stamina": 191,
    "wikiTrendText": "—",
-   "img": "r-kinpira-gobo.png",
+   "img": "r-kinpira-gobo.webp",
    "trends": []
   },
   {
@@ -5788,7 +5788,7 @@
    ],
    "stamina": 84,
    "wikiTrendText": "Tea, Warming Dish",
-   "img": "r-lavender-tea.png",
+   "img": "r-lavender-tea.webp",
    "trends": [
     "warm-recipes",
     "tea"
@@ -5828,7 +5828,7 @@
    ],
    "stamina": 68,
    "wikiTrendText": "Yellow Dish, Cold Juice",
-   "img": "r-lemon-juice.png",
+   "img": "r-lemon-juice.webp",
    "trends": [
     "refreshing-juice",
     "yellow-colored-recipes"
@@ -5865,7 +5865,7 @@
    ],
    "stamina": 113,
    "wikiTrendText": "Tea, Yellow Dish, Warming Dish",
-   "img": "r-lemon-tea.png",
+   "img": "r-lemon-tea.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes",
@@ -5914,7 +5914,7 @@
    ],
    "stamina": 281,
    "wikiTrendText": "—",
-   "img": "r-lightly-fried-tofu.png",
+   "img": "r-lightly-fried-tofu.webp",
    "trends": []
   },
   {
@@ -5973,7 +5973,7 @@
    ],
    "stamina": 1596,
    "wikiTrendText": "—",
-   "img": "r-macaroni-and-cheese.png",
+   "img": "r-macaroni-and-cheese.webp",
    "trends": []
   },
   {
@@ -6024,7 +6024,7 @@
    ],
    "stamina": 286,
    "wikiTrendText": "Green Dish",
-   "img": "r-macaroni-salad.png",
+   "img": "r-macaroni-salad.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -6063,7 +6063,7 @@
    ],
    "stamina": 76,
    "wikiTrendText": "Sweet Drink, Yellow Dish, Cold Juice",
-   "img": "r-mango-juice.png",
+   "img": "r-mango-juice.webp",
    "trends": [
     "refreshing-juice",
     "yellow-colored-recipes",
@@ -6101,7 +6101,7 @@
    ],
    "stamina": 133,
    "wikiTrendText": "Sweet Drink, Tea, Warming Dish",
-   "img": "r-mango-tea.png",
+   "img": "r-mango-tea.webp",
    "trends": [
     "warm-recipes",
     "sweet-drinks",
@@ -6156,7 +6156,7 @@
    ],
    "stamina": 1380,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-marinated-fish.png",
+   "img": "r-marinated-fish.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -6208,7 +6208,7 @@
    ],
    "stamina": 160,
    "wikiTrendText": "Yellow Dish, Red Dish",
-   "img": "r-marinated-peppers.png",
+   "img": "r-marinated-peppers.webp",
    "trends": [
     "yellow-colored-recipes",
     "red-colored-recipes"
@@ -6250,7 +6250,7 @@
    ],
    "stamina": 168,
    "wikiTrendText": "White Dish",
-   "img": "r-mashed-potatoes.png",
+   "img": "r-mashed-potatoes.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -6280,7 +6280,7 @@
    ],
    "stamina": 86,
    "wikiTrendText": "Tea, Green Dish, Warming Dish",
-   "img": "r-matcha-tea.png",
+   "img": "r-matcha-tea.webp",
    "trends": [
     "warm-recipes",
     "green-colored-recipes",
@@ -6325,7 +6325,7 @@
    ],
    "stamina": 1180,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-matsutake-rice.png",
+   "img": "r-matsutake-rice.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -6364,7 +6364,7 @@
    ],
    "stamina": 116,
    "wikiTrendText": "Sweet Drink, Green Dish, Cold Juice",
-   "img": "r-melon-juice.png",
+   "img": "r-melon-juice.webp",
    "trends": [
     "refreshing-juice",
     "green-colored-recipes",
@@ -6402,7 +6402,7 @@
    ],
    "stamina": 240,
    "wikiTrendText": "Sweet Drink, Tea, Green Dish, Warming Dish",
-   "img": "r-melon-tea.png",
+   "img": "r-melon-tea.webp",
    "trends": [
     "warm-recipes",
     "green-colored-recipes",
@@ -6462,7 +6462,7 @@
    ],
    "stamina": 837,
    "wikiTrendText": "Red Dish, Taste of Autumn",
-   "img": "r-meuniere-fish.png",
+   "img": "r-meuniere-fish.webp",
    "trends": [
     "autumn-flavors",
     "red-colored-recipes"
@@ -6526,7 +6526,7 @@
    ],
    "stamina": 967,
    "wikiTrendText": "—",
-   "img": "r-milk-curry.png",
+   "img": "r-milk-curry.webp",
    "trends": []
   },
   {
@@ -6581,7 +6581,7 @@
    ],
    "stamina": 1620,
    "wikiTrendText": "Green Dish, Autumn Flavors, Heartwarming Dish",
-   "img": "r-milk-hot-pot.png",
+   "img": "r-milk-hot-pot.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -6632,7 +6632,7 @@
    ],
    "stamina": 701,
    "wikiTrendText": "—",
-   "img": "r-milk-rice-porridge.png",
+   "img": "r-milk-rice-porridge.webp",
    "trends": []
   },
   {
@@ -6669,7 +6669,7 @@
    ],
    "stamina": 117,
    "wikiTrendText": "Tea, Pink Things, Warm Recipes",
-   "img": "r-milk-tea.png",
+   "img": "r-milk-tea.webp",
    "trends": [
     "pink-things",
     "warm-recipes",
@@ -6703,7 +6703,7 @@
    ],
    "stamina": 84,
    "wikiTrendText": "Tea, Yellow Dish, Green Dish, Warming Dish",
-   "img": "r-mint-tea.png",
+   "img": "r-mint-tea.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes",
@@ -6741,7 +6741,7 @@
    ],
    "stamina": 225,
    "wikiTrendText": "—",
-   "img": "r-miso-glazed-eggplant.png",
+   "img": "r-miso-glazed-eggplant.webp",
    "trends": []
   },
   {
@@ -6785,7 +6785,7 @@
    ],
    "stamina": 126,
    "wikiTrendText": "White Dish, Heartwarming Dish",
-   "img": "r-miso-soup.png",
+   "img": "r-miso-soup.webp",
    "trends": [
     "warm-recipes",
     "white-colored-recipes"
@@ -6851,7 +6851,7 @@
    ],
    "stamina": 140,
    "wikiTrendText": "Green Dish, Red Dish",
-   "img": "r-mixed-salad.png",
+   "img": "r-mixed-salad.webp",
    "trends": [
     "green-colored-recipes",
     "red-colored-recipes"
@@ -6905,7 +6905,7 @@
    ],
    "stamina": 274,
    "wikiTrendText": "Sweet Dessert, Autumn Flavor",
-   "img": "r-mont-blanc-cake.png",
+   "img": "r-mont-blanc-cake.webp",
    "trends": [
     "autumn-flavors",
     "sweet-desserts"
@@ -6961,7 +6961,7 @@
    ],
    "stamina": 459,
    "wikiTrendText": "Autumn Flavors, Heartwarming Dish",
-   "img": "r-morel-cream-stew.png",
+   "img": "r-morel-cream-stew.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes"
@@ -7016,7 +7016,7 @@
    ],
    "stamina": 1025,
    "wikiTrendText": "Taste of Autumn",
-   "img": "r-mushroom-pasta.png",
+   "img": "r-mushroom-pasta.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -7076,7 +7076,7 @@
    ],
    "stamina": 1448,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-mushroom-polenta.png",
+   "img": "r-mushroom-polenta.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -7136,7 +7136,7 @@
    ],
    "stamina": 737,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-mushroom-rice.png",
+   "img": "r-mushroom-rice.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -7186,7 +7186,7 @@
    ],
    "stamina": 886,
    "wikiTrendText": "—",
-   "img": "r-okonomiyaki.png",
+   "img": "r-okonomiyaki.webp",
    "trends": []
   },
   {
@@ -7220,7 +7220,7 @@
    ],
    "stamina": 109,
    "wikiTrendText": "Tea, Green Dish, Autumn Flavor, Warming Dish",
-   "img": "r-olive-tea.png",
+   "img": "r-olive-tea.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -7269,7 +7269,7 @@
    ],
    "stamina": 661,
    "wikiTrendText": "Yellow Dish",
-   "img": "r-omelet.png",
+   "img": "r-omelet.webp",
    "trends": [
     "yellow-colored-recipes"
    ]
@@ -7314,7 +7314,7 @@
    ],
    "stamina": 1005,
    "wikiTrendText": "Yellow Dish, Red Dish",
-   "img": "r-omelet-rice.png",
+   "img": "r-omelet-rice.webp",
    "trends": [
     "yellow-colored-recipes",
     "red-colored-recipes"
@@ -7351,7 +7351,7 @@
    ],
    "stamina": 485,
    "wikiTrendText": "White Dish",
-   "img": "r-onigiri.png",
+   "img": "r-onigiri.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -7383,7 +7383,7 @@
    ],
    "stamina": 133,
    "wikiTrendText": "White Dish",
-   "img": "r-onion-salad.png",
+   "img": "r-onion-salad.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -7422,7 +7422,7 @@
    ],
    "stamina": 202,
    "wikiTrendText": "Yellow Dish, Heartwarming Dish",
-   "img": "r-onion-soup.png",
+   "img": "r-onion-soup.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes"
@@ -7455,7 +7455,7 @@
    ],
    "stamina": 90,
    "wikiTrendText": "Tea, Warming Dish",
-   "img": "r-oolong-tea.png",
+   "img": "r-oolong-tea.webp",
    "trends": [
     "warm-recipes",
     "tea"
@@ -7495,7 +7495,7 @@
    ],
    "stamina": 68,
    "wikiTrendText": "Sweet Drink, Cold Juice",
-   "img": "r-orange-juice.png",
+   "img": "r-orange-juice.webp",
    "trends": [
     "refreshing-juice",
     "sweet-drinks"
@@ -7532,7 +7532,7 @@
    ],
    "stamina": 114,
    "wikiTrendText": "Sweet Drink, Tea, Warming Dish",
-   "img": "r-orange-tea.png",
+   "img": "r-orange-tea.webp",
    "trends": [
     "warm-recipes",
     "sweet-drinks",
@@ -7596,7 +7596,7 @@
    ],
    "stamina": 876,
    "wikiTrendText": "Red Dish",
-   "img": "r-paella.png",
+   "img": "r-paella.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -7652,7 +7652,7 @@
    ],
    "stamina": 265,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-pancakes.png",
+   "img": "r-pancakes.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -7697,7 +7697,7 @@
    ],
    "stamina": 464,
    "wikiTrendText": "—",
-   "img": "r-pasta.png",
+   "img": "r-pasta.webp",
    "trends": []
   },
   {
@@ -7745,7 +7745,7 @@
    ],
    "stamina": 1209,
    "wikiTrendText": "Green Dish, Red Dish",
-   "img": "r-pasta-salad.png",
+   "img": "r-pasta-salad.webp",
    "trends": [
     "green-colored-recipes",
     "red-colored-recipes"
@@ -7785,7 +7785,7 @@
    ],
    "stamina": 68,
    "wikiTrendText": "Sweet Drink, Pink Dish, Cold Juice",
-   "img": "r-peach-juice.png",
+   "img": "r-peach-juice.webp",
    "trends": [
     "pink-things",
     "refreshing-juice",
@@ -7823,7 +7823,7 @@
    ],
    "stamina": 115,
    "wikiTrendText": "Sweet Drink, Tea, Cherry Blossom Color, Warming Dish",
-   "img": "r-peach-tea.png",
+   "img": "r-peach-tea.webp",
    "trends": [
     "pink-things",
     "warm-recipes",
@@ -7873,7 +7873,7 @@
    ],
    "stamina": 602,
    "wikiTrendText": "Red Dish",
-   "img": "r-penne-pasta.png",
+   "img": "r-penne-pasta.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -7912,7 +7912,7 @@
    ],
    "stamina": 93,
    "wikiTrendText": "Sweet Drink, Yellow Dish, Cold Juice",
-   "img": "r-pineapple-juice.png",
+   "img": "r-pineapple-juice.webp",
    "trends": [
     "refreshing-juice",
     "yellow-colored-recipes",
@@ -7966,7 +7966,7 @@
    ],
    "stamina": 463,
    "wikiTrendText": "Sweet Dessert, Yellow Dish",
-   "img": "r-pineapple-pie.png",
+   "img": "r-pineapple-pie.webp",
    "trends": [
     "yellow-colored-recipes",
     "sweet-desserts"
@@ -8003,7 +8003,7 @@
    ],
    "stamina": 182,
    "wikiTrendText": "Sweet Drink, Tea, Yellow Dish, Warming Dish",
-   "img": "r-pineapple-tea.png",
+   "img": "r-pineapple-tea.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes",
@@ -8062,7 +8062,7 @@
    ],
    "stamina": 769,
    "wikiTrendText": "Pink Things",
-   "img": "r-pink-fondue.png",
+   "img": "r-pink-fondue.webp",
    "trends": [
     "pink-things"
    ]
@@ -8112,7 +8112,7 @@
    ],
    "stamina": 871,
    "wikiTrendText": "Red Dish",
-   "img": "r-pizza.png",
+   "img": "r-pizza.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -8165,7 +8165,7 @@
    ],
    "stamina": 1692,
    "wikiTrendText": "—",
-   "img": "r-pizzoccheri.png",
+   "img": "r-pizzoccheri.webp",
    "trends": []
   },
   {
@@ -8203,7 +8203,7 @@
    ],
    "stamina": 230,
    "wikiTrendText": "White Dish",
-   "img": "r-poached-egg.png",
+   "img": "r-poached-egg.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -8246,7 +8246,7 @@
    ],
    "stamina": 220,
    "wikiTrendText": "Green Dish, Red Dish",
-   "img": "r-poke.png",
+   "img": "r-poke.webp",
    "trends": [
     "green-colored-recipes",
     "red-colored-recipes"
@@ -8293,7 +8293,7 @@
    ],
    "stamina": 251,
    "wikiTrendText": "—",
-   "img": "r-popcorn.png",
+   "img": "r-popcorn.webp",
    "trends": []
   },
   {
@@ -8339,7 +8339,7 @@
    ],
    "stamina": 243,
    "wikiTrendText": "—",
-   "img": "r-potato-pancakes.png",
+   "img": "r-potato-pancakes.webp",
    "trends": []
   },
   {
@@ -8378,7 +8378,7 @@
    ],
    "stamina": 183,
    "wikiTrendText": "Sweet Dessert, Yellow Dish",
-   "img": "r-pudding.png",
+   "img": "r-pudding.webp",
    "trends": [
     "yellow-colored-recipes",
     "sweet-desserts"
@@ -8409,7 +8409,7 @@
    ],
    "stamina": 90,
    "wikiTrendText": "Tea, Warming Dish",
-   "img": "r-puer-tea.png",
+   "img": "r-puer-tea.webp",
    "trends": [
     "warm-recipes",
     "tea"
@@ -8459,7 +8459,7 @@
    ],
    "stamina": 249,
    "wikiTrendText": "Sweet Dessert, Yellow Dish",
-   "img": "r-pumpkin-pudding.png",
+   "img": "r-pumpkin-pudding.webp",
    "trends": [
     "yellow-colored-recipes",
     "sweet-desserts"
@@ -8507,7 +8507,7 @@
    ],
    "stamina": 232,
    "wikiTrendText": "Yellow Dish, Heartwarming Dish",
-   "img": "r-pumpkin-soup.png",
+   "img": "r-pumpkin-soup.webp",
    "trends": [
     "warm-recipes",
     "yellow-colored-recipes"
@@ -8566,7 +8566,7 @@
    ],
    "stamina": 389,
    "wikiTrendText": "—",
-   "img": "r-quiche.png",
+   "img": "r-quiche.webp",
    "trends": []
   },
   {
@@ -8623,7 +8623,7 @@
    ],
    "stamina": 1251,
    "wikiTrendText": "—",
-   "img": "r-raclette-cheese.png",
+   "img": "r-raclette-cheese.webp",
    "trends": []
   },
   {
@@ -8668,7 +8668,7 @@
    ],
    "stamina": 177,
    "wikiTrendText": "Pink Dish, Heartwarming Dish",
-   "img": "r-radish-soup.png",
+   "img": "r-radish-soup.webp",
    "trends": [
     "pink-things",
     "warm-recipes"
@@ -8720,7 +8720,7 @@
    ],
    "stamina": 952,
    "wikiTrendText": "Yellow Dish, Green Dish, Red Dish",
-   "img": "r-rainbow-curry.png",
+   "img": "r-rainbow-curry.webp",
    "trends": [
     "yellow-colored-recipes",
     "green-colored-recipes",
@@ -8763,7 +8763,7 @@
    ],
    "stamina": 522,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-raisin-bread.png",
+   "img": "r-raisin-bread.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -8799,7 +8799,7 @@
    ],
    "stamina": 126,
    "wikiTrendText": "Sweet Drink, Tea, Autumn Flavor, Warming Dish",
-   "img": "r-red-grape-tea.png",
+   "img": "r-red-grape-tea.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -8848,7 +8848,7 @@
    ],
    "stamina": 826,
    "wikiTrendText": "—",
-   "img": "r-rice-and-mixed-vegetables.png",
+   "img": "r-rice-and-mixed-vegetables.webp",
    "trends": []
   },
   {
@@ -8897,7 +8897,7 @@
    ],
    "stamina": 894,
    "wikiTrendText": "—",
-   "img": "r-rice-gratin.png",
+   "img": "r-rice-gratin.webp",
    "trends": []
   },
   {
@@ -8932,7 +8932,7 @@
    ],
    "stamina": 572,
    "wikiTrendText": "Red Dish, White Dish",
-   "img": "r-rice-porridge.png",
+   "img": "r-rice-porridge.webp",
    "trends": [
     "white-colored-recipes",
     "red-colored-recipes"
@@ -8992,7 +8992,7 @@
    ],
    "stamina": 1076,
    "wikiTrendText": "Red Dish",
-   "img": "r-risotto.png",
+   "img": "r-risotto.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -9036,7 +9036,7 @@
    ],
    "stamina": 280,
    "wikiTrendText": "Yellow Dish",
-   "img": "r-rolled-egg.png",
+   "img": "r-rolled-egg.webp",
    "trends": [
     "yellow-colored-recipes"
    ]
@@ -9069,7 +9069,7 @@
    ],
    "stamina": 169,
    "wikiTrendText": "Tea, Warming Dish",
-   "img": "r-royal-milk-tea.png",
+   "img": "r-royal-milk-tea.webp",
    "trends": [
     "warm-recipes",
     "tea"
@@ -9122,7 +9122,7 @@
    ],
    "stamina": 401,
    "wikiTrendText": "Sweet Dessert, Green Dish",
-   "img": "r-rueblitorte.png",
+   "img": "r-rueblitorte.webp",
    "trends": [
     "green-colored-recipes",
     "sweet-desserts"
@@ -9175,7 +9175,7 @@
    ],
    "stamina": 488,
    "wikiTrendText": "Green Dish, Red Dish",
-   "img": "r-sandwich.png",
+   "img": "r-sandwich.webp",
    "trends": [
     "green-colored-recipes",
     "red-colored-recipes"
@@ -9213,7 +9213,7 @@
    ],
    "stamina": 220,
    "wikiTrendText": "Red Dish",
-   "img": "r-sashimi.png",
+   "img": "r-sashimi.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -9246,7 +9246,7 @@
    ],
    "stamina": 260,
    "wikiTrendText": "White Dish, Autumn Flavors",
-   "img": "r-sauteed-cauliflower.png",
+   "img": "r-sauteed-cauliflower.webp",
    "trends": [
     "autumn-flavors",
     "white-colored-recipes"
@@ -9290,7 +9290,7 @@
    ],
    "stamina": 288,
    "wikiTrendText": "White Dish",
-   "img": "r-sauteed-turnips.png",
+   "img": "r-sauteed-turnips.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -9336,7 +9336,7 @@
    ],
    "stamina": 316,
    "wikiTrendText": "—",
-   "img": "r-scones.png",
+   "img": "r-scones.webp",
    "trends": []
   },
   {
@@ -9388,7 +9388,7 @@
    ],
    "stamina": 994,
    "wikiTrendText": "—",
-   "img": "r-seaweed-curry.png",
+   "img": "r-seaweed-curry.webp",
    "trends": []
   },
   {
@@ -9416,7 +9416,7 @@
    ],
    "stamina": 90,
    "wikiTrendText": "Tea, Green Dish, Warming Dish",
-   "img": "r-sencha-tea.png",
+   "img": "r-sencha-tea.webp",
    "trends": [
     "warm-recipes",
     "green-colored-recipes",
@@ -9467,7 +9467,7 @@
    ],
    "stamina": 292,
    "wikiTrendText": "—",
-   "img": "r-shumai-dumplings.png",
+   "img": "r-shumai-dumplings.webp",
    "trends": []
   },
   {
@@ -9507,7 +9507,7 @@
    ],
    "stamina": 526,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-simmered-fish.png",
+   "img": "r-simmered-fish.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -9541,7 +9541,7 @@
    ],
    "stamina": 92,
    "wikiTrendText": "—",
-   "img": "r-simmered-seaweed.png",
+   "img": "r-simmered-seaweed.webp",
    "trends": []
   },
   {
@@ -9573,7 +9573,7 @@
    ],
    "stamina": 59,
    "wikiTrendText": "White Dish",
-   "img": "r-soy-milk.png",
+   "img": "r-soy-milk.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -9621,7 +9621,7 @@
    ],
    "stamina": 200,
    "wikiTrendText": "Sweet Dessert, White Dish",
-   "img": "r-soy-milk-pudding.png",
+   "img": "r-soy-milk-pudding.webp",
    "trends": [
     "white-colored-recipes",
     "sweet-desserts"
@@ -9662,7 +9662,7 @@
    ],
    "stamina": 274,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-soy-okara.png",
+   "img": "r-soy-okara.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -9719,7 +9719,7 @@
    ],
    "stamina": 1005,
    "wikiTrendText": "Red Dish, Taste of Autumn",
-   "img": "r-spaghetti-peperoncino.png",
+   "img": "r-spaghetti-peperoncino.webp",
    "trends": [
     "autumn-flavors",
     "red-colored-recipes"
@@ -9788,7 +9788,7 @@
    ],
    "stamina": 1083,
    "wikiTrendText": "Red Dish, Heartwarming Dish",
-   "img": "r-spaghetti-soup.png",
+   "img": "r-spaghetti-soup.webp",
    "trends": [
     "warm-recipes",
     "red-colored-recipes"
@@ -9835,7 +9835,7 @@
    ],
    "stamina": 1001,
    "wikiTrendText": "Sweet Drink, Cold Juice",
-   "img": "r-specialty-juice.png",
+   "img": "r-specialty-juice.webp",
    "trends": [
     "refreshing-juice",
     "sweet-drinks"
@@ -9890,7 +9890,7 @@
    ],
    "stamina": 1012,
    "wikiTrendText": "Red Dish",
-   "img": "r-spicy-curry.png",
+   "img": "r-spicy-curry.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -9926,7 +9926,7 @@
    ],
    "stamina": 179,
    "wikiTrendText": "Tea, Yellow Dish, Pink Dish, Warming Dish",
-   "img": "r-spring-blend-tea.png",
+   "img": "r-spring-blend-tea.webp",
    "trends": [
     "pink-things",
     "warm-recipes",
@@ -9977,7 +9977,7 @@
    ],
    "stamina": 144,
    "wikiTrendText": "Sweet Drink, Pink Dish, Cold Juice",
-   "img": "r-spring-juice.png",
+   "img": "r-spring-juice.webp",
    "trends": [
     "pink-things",
     "refreshing-juice",
@@ -10034,7 +10034,7 @@
    ],
    "stamina": 353,
    "wikiTrendText": "—",
-   "img": "r-spring-rolls.png",
+   "img": "r-spring-rolls.webp",
    "trends": []
   },
   {
@@ -10081,7 +10081,7 @@
    ],
    "stamina": 338,
    "wikiTrendText": "White Dish",
-   "img": "r-steamed-bun.png",
+   "img": "r-steamed-bun.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -10138,7 +10138,7 @@
    ],
    "stamina": 292,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-steamed-cake.png",
+   "img": "r-steamed-cake.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -10187,7 +10187,7 @@
    ],
    "stamina": 275,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-steamed-egg-custard.png",
+   "img": "r-steamed-egg-custard.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -10234,7 +10234,7 @@
    ],
    "stamina": 261,
    "wikiTrendText": "—",
-   "img": "r-steamed-muffin.png",
+   "img": "r-steamed-muffin.webp",
    "trends": []
   },
   {
@@ -10274,7 +10274,7 @@
    ],
    "stamina": 705,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-steamed-mushrooms.png",
+   "img": "r-steamed-mushrooms.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -10333,7 +10333,7 @@
    ],
    "stamina": 277,
    "wikiTrendText": "Green Dish, Heartwarming Dish",
-   "img": "r-stew.png",
+   "img": "r-stew.webp",
    "trends": [
     "warm-recipes",
     "green-colored-recipes"
@@ -10377,7 +10377,7 @@
    ],
    "stamina": 328,
    "wikiTrendText": "Green Dish",
-   "img": "r-stir-fried-vegetables.png",
+   "img": "r-stir-fried-vegetables.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -10420,7 +10420,7 @@
    ],
    "stamina": 136,
    "wikiTrendText": "Red Dish",
-   "img": "r-strawberry-jam.png",
+   "img": "r-strawberry-jam.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -10459,7 +10459,7 @@
    ],
    "stamina": 66,
    "wikiTrendText": "Sweet Drink, Red Dish, Cold Juice",
-   "img": "r-strawberry-juice.png",
+   "img": "r-strawberry-juice.webp",
    "trends": [
     "refreshing-juice",
     "red-colored-recipes",
@@ -10495,7 +10495,7 @@
    ],
    "stamina": 212,
    "wikiTrendText": "Sweet Dessert, Red Dish, White Dish",
-   "img": "r-strawberry-mochi.png",
+   "img": "r-strawberry-mochi.webp",
    "trends": [
     "white-colored-recipes",
     "red-colored-recipes",
@@ -10550,7 +10550,7 @@
    ],
    "stamina": 287,
    "wikiTrendText": "Sweet Dessert, Red Dish",
-   "img": "r-strawberry-pie.png",
+   "img": "r-strawberry-pie.webp",
    "trends": [
     "red-colored-recipes",
     "sweet-desserts"
@@ -10587,7 +10587,7 @@
    ],
    "stamina": 109,
    "wikiTrendText": "Sweet Drink, Tea, Red Dish, Warming Dish",
-   "img": "r-strawberry-tea.png",
+   "img": "r-strawberry-tea.webp",
    "trends": [
     "warm-recipes",
     "red-colored-recipes",
@@ -10630,7 +10630,7 @@
    ],
    "stamina": 321,
    "wikiTrendText": "Green Dish",
-   "img": "r-stuffed-cabbage.png",
+   "img": "r-stuffed-cabbage.webp",
    "trends": [
     "green-colored-recipes"
    ]
@@ -10666,7 +10666,7 @@
    ],
    "stamina": 179,
    "wikiTrendText": "Tea, Warming Dish",
-   "img": "r-summer-blend-tea.png",
+   "img": "r-summer-blend-tea.webp",
    "trends": [
     "warm-recipes",
     "tea"
@@ -10715,7 +10715,7 @@
    ],
    "stamina": 152,
    "wikiTrendText": "Sweet Drink, Cold Juice",
-   "img": "r-summer-juice.png",
+   "img": "r-summer-juice.webp",
    "trends": [
     "refreshing-juice",
     "sweet-drinks"
@@ -10758,7 +10758,7 @@
    ],
    "stamina": 2162,
    "wikiTrendText": "—",
-   "img": "r-supreme-curry.png",
+   "img": "r-supreme-curry.webp",
    "trends": []
   },
   {
@@ -10799,7 +10799,7 @@
    ],
    "stamina": 629,
    "wikiTrendText": "Red Dish",
-   "img": "r-sushi.png",
+   "img": "r-sushi.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -10848,7 +10848,7 @@
    ],
    "stamina": 243,
    "wikiTrendText": "Sweet Dessert, Autumn Flavors",
-   "img": "r-sweet-potato-cakes.png",
+   "img": "r-sweet-potato-cakes.webp",
    "trends": [
     "autumn-flavors",
     "sweet-desserts"
@@ -10910,7 +10910,7 @@
    ],
    "stamina": 876,
    "wikiTrendText": "Taste of Autumn",
-   "img": "r-tempura.png",
+   "img": "r-tempura.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -10948,7 +10948,7 @@
    ],
    "stamina": 1345,
    "wikiTrendText": "Autumn Flavors",
-   "img": "r-tempura-rice-bowl.png",
+   "img": "r-tempura-rice-bowl.webp",
    "trends": [
     "autumn-flavors"
    ]
@@ -10988,7 +10988,7 @@
    ],
    "stamina": 1621,
    "wikiTrendText": "Autumn Flavors, Heartwarming Dish",
-   "img": "r-tempura-soba.png",
+   "img": "r-tempura-soba.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes"
@@ -11027,7 +11027,7 @@
    ],
    "stamina": 1394,
    "wikiTrendText": "White Dish, Autumn Flavors, Heartwarming Dish",
-   "img": "r-tempura-udon.png",
+   "img": "r-tempura-udon.webp",
    "trends": [
     "autumn-flavors",
     "warm-recipes",
@@ -11065,7 +11065,7 @@
    ],
    "stamina": 223,
    "wikiTrendText": "—",
-   "img": "r-toast.png",
+   "img": "r-toast.webp",
    "trends": []
   },
   {
@@ -11092,7 +11092,7 @@
    ],
    "stamina": 189,
    "wikiTrendText": "White Dish",
-   "img": "r-toasted-mochi.png",
+   "img": "r-toasted-mochi.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -11130,7 +11130,7 @@
    ],
    "stamina": 221,
    "wikiTrendText": "White Dish",
-   "img": "r-tofu.png",
+   "img": "r-tofu.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -11159,7 +11159,7 @@
    ],
    "stamina": 211,
    "wikiTrendText": "—",
-   "img": "r-tofu-skin.png",
+   "img": "r-tofu-skin.webp",
    "trends": []
   },
   {
@@ -11203,7 +11203,7 @@
    ],
    "stamina": 705,
    "wikiTrendText": "—",
-   "img": "r-tofu-steak.png",
+   "img": "r-tofu-steak.webp",
    "trends": []
   },
   {
@@ -11258,7 +11258,7 @@
    ],
    "stamina": 625,
    "wikiTrendText": "Red Dish",
-   "img": "r-tomato-fondue.png",
+   "img": "r-tomato-fondue.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -11288,7 +11288,7 @@
    ],
    "stamina": 56,
    "wikiTrendText": "Red Dish, Cold Juice",
-   "img": "r-tomato-juice.png",
+   "img": "r-tomato-juice.webp",
    "trends": [
     "refreshing-juice",
     "red-colored-recipes"
@@ -11330,7 +11330,7 @@
    ],
    "stamina": 113,
    "wikiTrendText": "Red Dish",
-   "img": "r-tomato-salad.png",
+   "img": "r-tomato-salad.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -11396,7 +11396,7 @@
    ],
    "stamina": 769,
    "wikiTrendText": "Sweet Dessert, Red Dish, White Dish",
-   "img": "r-trifle.png",
+   "img": "r-trifle.webp",
    "trends": [
     "white-colored-recipes",
     "red-colored-recipes",
@@ -11430,7 +11430,7 @@
    ],
    "stamina": 126,
    "wikiTrendText": "Green Dish, White Dish",
-   "img": "r-turnip-salad.png",
+   "img": "r-turnip-salad.webp",
    "trends": [
     "green-colored-recipes",
     "white-colored-recipes"
@@ -11477,7 +11477,7 @@
    ],
    "stamina": 624,
    "wikiTrendText": "White Dish, Cherry-colored Things, Heartwarming Dish",
-   "img": "r-udon.png",
+   "img": "r-udon.webp",
    "trends": [
     "pink-things",
     "warm-recipes",
@@ -11537,7 +11537,7 @@
    ],
    "stamina": 1462,
    "wikiTrendText": "Heartwarming Dish",
-   "img": "r-ukha.png",
+   "img": "r-ukha.webp",
    "trends": [
     "warm-recipes"
    ]
@@ -11584,7 +11584,7 @@
    ],
    "stamina": 6477,
    "wikiTrendText": "—",
-   "img": "r-ultimate-curry.png",
+   "img": "r-ultimate-curry.webp",
    "trends": []
   },
   {
@@ -11630,7 +11630,7 @@
    ],
    "stamina": 931,
    "wikiTrendText": "—",
-   "img": "r-unadon.png",
+   "img": "r-unadon.webp",
    "trends": []
   },
   {
@@ -11688,7 +11688,7 @@
    ],
    "stamina": 756,
    "wikiTrendText": "Red Dish",
-   "img": "r-vegetable-curry.png",
+   "img": "r-vegetable-curry.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -11735,7 +11735,7 @@
    ],
    "stamina": 171,
    "wikiTrendText": "White Dish",
-   "img": "r-vichyssoise-soup.png",
+   "img": "r-vichyssoise-soup.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -11783,7 +11783,7 @@
    ],
    "stamina": 202,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-walnut-cookies.png",
+   "img": "r-walnut-cookies.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -11819,7 +11819,7 @@
    ],
    "stamina": 76,
    "wikiTrendText": "White Dish, Cold Juice",
-   "img": "r-walnut-juice.png",
+   "img": "r-walnut-juice.webp",
    "trends": [
     "refreshing-juice",
     "white-colored-recipes"
@@ -11856,7 +11856,7 @@
    ],
    "stamina": 70,
    "wikiTrendText": "White Dish, Warming Dish",
-   "img": "r-warm-milk.png",
+   "img": "r-warm-milk.webp",
    "trends": [
     "warm-recipes",
     "white-colored-recipes"
@@ -11896,7 +11896,7 @@
    ],
    "stamina": 126,
    "wikiTrendText": "Sweet Drink, Red Dish, Cold Juice",
-   "img": "r-watermelon-juice.png",
+   "img": "r-watermelon-juice.webp",
    "trends": [
     "refreshing-juice",
     "red-colored-recipes",
@@ -11934,7 +11934,7 @@
    ],
    "stamina": 265,
    "wikiTrendText": "Sweet Drink, Tea, Red Dish, Warming Dish",
-   "img": "r-watermelon-tea.png",
+   "img": "r-watermelon-tea.webp",
    "trends": [
     "warm-recipes",
     "red-colored-recipes",
@@ -11971,7 +11971,7 @@
    ],
    "stamina": 218,
    "wikiTrendText": "White Dish",
-   "img": "r-white-bread.png",
+   "img": "r-white-bread.webp",
    "trends": [
     "white-colored-recipes"
    ]
@@ -12022,7 +12022,7 @@
    ],
    "stamina": 285,
    "wikiTrendText": "Sweet Dessert, Red Dish, White Dish",
-   "img": "r-whole-cake.png",
+   "img": "r-whole-cake.webp",
    "trends": [
     "white-colored-recipes",
     "red-colored-recipes",
@@ -12081,7 +12081,7 @@
    ],
    "stamina": 425,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-whole-cheesecake.png",
+   "img": "r-whole-cheesecake.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -12131,7 +12131,7 @@
    ],
    "stamina": 329,
    "wikiTrendText": "Sweet Dessert",
-   "img": "r-whole-chocolate-cake.png",
+   "img": "r-whole-chocolate-cake.webp",
    "trends": [
     "sweet-desserts"
    ]
@@ -12171,7 +12171,7 @@
    ],
    "stamina": 204,
    "wikiTrendText": "Sweet Dessert, Green Dish",
-   "img": "r-wrapped-rice-cakes.png",
+   "img": "r-wrapped-rice-cakes.webp",
    "trends": [
     "green-colored-recipes",
     "sweet-desserts"
@@ -12223,7 +12223,7 @@
    ],
    "stamina": 936,
    "wikiTrendText": "Red Dish",
-   "img": "r-yakisoba.png",
+   "img": "r-yakisoba.webp",
    "trends": [
     "red-colored-recipes"
    ]
@@ -12259,7 +12259,7 @@
    ],
    "stamina": 719,
    "wikiTrendText": "—",
-   "img": "r-zaru-soba.png",
+   "img": "r-zaru-soba.webp",
    "trends": []
   }
  ],
@@ -12281,7 +12281,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "twisted-asparagus",
    "variantOf": null,
-   "img": "c-asparagus.png",
+   "img": "c-asparagus.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Spring",
@@ -12339,7 +12339,7 @@
    "yield": "5 per plot",
    "rareVariant": null,
    "variantOf": null,
-   "img": "c-autumn-tea-leaves.png",
+   "img": "c-autumn-tea-leaves.webp",
    "wikiTrendText": "Red Things",
    "fields": {
     "Season": "Autumn",
@@ -12520,7 +12520,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "golden-bok-choy",
    "variantOf": null,
-   "img": "c-bok-choy.png",
+   "img": "c-bok-choy.webp",
    "wikiTrendText": "Green Things, White Things",
    "fields": {
     "Season": "Fall, Winter",
@@ -12572,7 +12572,7 @@
    "yield": "3 per plot",
    "rareVariant": "pom-pom-broccoli",
    "variantOf": null,
-   "img": "c-broccoli.png",
+   "img": "c-broccoli.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Spring, Winter",
@@ -12628,7 +12628,7 @@
    "yield": "3 per plot",
    "rareVariant": "twisted-burdock",
    "variantOf": null,
-   "img": "c-burdock.png",
+   "img": "c-burdock.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Winter",
@@ -12679,7 +12679,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "giant-cabbage",
    "variantOf": null,
-   "img": "c-cabbage.png",
+   "img": "c-cabbage.webp",
    "wikiTrendText": "Round Things, Green Things",
    "fields": {
     "Season": "Spring, Winter",
@@ -12745,7 +12745,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "three-forked-carrot",
    "variantOf": null,
-   "img": "c-carrot.png",
+   "img": "c-carrot.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Fall, Winter",
@@ -12826,7 +12826,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "purple-cauliflower",
    "variantOf": null,
-   "img": "c-cauliflower.png",
+   "img": "c-cauliflower.webp",
    "wikiTrendText": "White Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -12874,7 +12874,7 @@
    "yield": "3 per plot",
    "rareVariant": "curled-chili-pepper",
    "variantOf": null,
-   "img": "c-chili-pepper.png",
+   "img": "c-chili-pepper.webp",
    "wikiTrendText": "Red Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -12934,7 +12934,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "mosaic-corn",
    "variantOf": null,
-   "img": "c-corn.png",
+   "img": "c-corn.webp",
    "wikiTrendText": "Sweet Things, Yellow Things",
    "fields": {
     "Season": "Summer",
@@ -12992,7 +12992,7 @@
    "yield": "3 per plot",
    "rareVariant": "wavy-cucumber",
    "variantOf": null,
-   "img": "c-cucumber.png",
+   "img": "c-cucumber.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Summer, Fall",
@@ -13051,7 +13051,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "fork-root-daikon",
    "variantOf": null,
-   "img": "c-daikon-radish.png",
+   "img": "c-daikon-radish.webp",
    "wikiTrendText": "White Things",
    "fields": {
     "Season": "Spring, Winter",
@@ -13107,7 +13107,7 @@
    "yield": "3 per plot",
    "rareVariant": "ball-eggplant",
    "variantOf": null,
-   "img": "c-eggplant.png",
+   "img": "c-eggplant.webp",
    "wikiTrendText": "N/A",
    "fields": {
     "Season": "Summer, Fall",
@@ -13160,7 +13160,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "golden-garlic",
    "variantOf": null,
-   "img": "c-garlic.png",
+   "img": "c-garlic.webp",
    "wikiTrendText": "White Things",
    "fields": {
     "Season": "Spring",
@@ -13235,7 +13235,7 @@
    "yield": "4 per plot",
    "rareVariant": "dancing-green-bell-pepper",
    "variantOf": null,
-   "img": "c-green-bell-pepper.png",
+   "img": "c-green-bell-pepper.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Summer, Fall",
@@ -13289,7 +13289,7 @@
    "yield": "4 per plot",
    "rareVariant": "brawny-green-onion",
    "variantOf": null,
-   "img": "c-green-onion.png",
+   "img": "c-green-onion.webp",
    "wikiTrendText": "Green Things, White Things",
    "fields": {
     "Season": "Winter",
@@ -13367,7 +13367,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "jewel-melon",
    "variantOf": null,
-   "img": "c-melon.png",
+   "img": "c-melon.webp",
    "wikiTrendText": "Round Things, Sweet Things, Green Things",
    "fields": {
     "Season": "Summer, Fall",
@@ -13422,7 +13422,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "golden-napa-cabbage",
    "variantOf": null,
-   "img": "c-napa-cabbage.png",
+   "img": "c-napa-cabbage.webp",
    "wikiTrendText": "Green Things, White Things",
    "fields": {
     "Season": "Winter",
@@ -13477,7 +13477,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "brawny-onion",
    "variantOf": null,
-   "img": "c-onion.png",
+   "img": "c-onion.webp",
    "wikiTrendText": "Round Things",
    "fields": {
     "Season": "Spring, Summer",
@@ -13572,7 +13572,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "jewel-pineapple",
    "variantOf": null,
-   "img": "c-pineapple.png",
+   "img": "c-pineapple.webp",
    "wikiTrendText": "Round Things, Sweet Things, Yellow Things",
    "fields": {
     "Season": "Summer",
@@ -13636,7 +13636,7 @@
    "yield": "4 per plot",
    "rareVariant": "star-potato",
    "variantOf": null,
-   "img": "c-potato.png",
+   "img": "c-potato.webp",
    "wikiTrendText": "Round Things",
    "fields": {
     "Season": "Spring, Summer, Winter",
@@ -13708,7 +13708,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "giant-pumpkin",
    "variantOf": null,
-   "img": "c-pumpkin.png",
+   "img": "c-pumpkin.webp",
    "wikiTrendText": "Round Things, Green Things",
    "fields": {
     "Season": "Summer",
@@ -13771,7 +13771,7 @@
    "yield": "4 per plot",
    "rareVariant": "calabash-radish",
    "variantOf": null,
-   "img": "c-radish.png",
+   "img": "c-radish.webp",
    "wikiTrendText": "Round Things, Red Things",
    "fields": {
     "Season": "Spring, Summer, Fall",
@@ -13820,7 +13820,7 @@
    "yield": "3 per plot",
    "rareVariant": "dancing-red-bell-pepper",
    "variantOf": null,
-   "img": "c-red-bell-pepper.png",
+   "img": "c-red-bell-pepper.webp",
    "wikiTrendText": "Red Things",
    "fields": {
     "Season": "Summer",
@@ -13881,7 +13881,7 @@
    "yield": "5 per plot",
    "rareVariant": null,
    "variantOf": null,
-   "img": "c-rice.png",
+   "img": "c-rice.webp",
    "wikiTrendText": "Yellow Things",
    "fields": {
     "Season": "Spring, Summer, Fall",
@@ -13954,7 +13954,7 @@
    "yield": "5 per plot",
    "rareVariant": null,
    "variantOf": null,
-   "img": "c-soybean.png",
+   "img": "c-soybean.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Spring, Summer, Fall",
@@ -14036,7 +14036,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "heart-spinach",
    "variantOf": null,
-   "img": "c-spinach.png",
+   "img": "c-spinach.webp",
    "wikiTrendText": "Green Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -14091,7 +14091,7 @@
    "yield": "5 per plot",
    "rareVariant": null,
    "variantOf": null,
-   "img": "c-spring-tea-leaves.png",
+   "img": "c-spring-tea-leaves.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Spring",
@@ -14143,7 +14143,7 @@
    "yield": "3 per plot",
    "rareVariant": "golden-strawberry",
    "variantOf": null,
-   "img": "c-strawberry.png",
+   "img": "c-strawberry.webp",
    "wikiTrendText": "Sweet Things, Red Things",
    "fields": {
     "Season": "Spring",
@@ -14210,7 +14210,7 @@
    "yield": "5 per plot",
    "rareVariant": null,
    "variantOf": null,
-   "img": "c-summer-tea-leaves.png",
+   "img": "c-summer-tea-leaves.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Summer",
@@ -14270,7 +14270,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "giant-sweet-potato",
    "variantOf": null,
-   "img": "c-sweet-potato.png",
+   "img": "c-sweet-potato.webp",
    "wikiTrendText": "Sweet Things, Autumn Flavor",
    "fields": {
     "Season": "Fall",
@@ -14328,7 +14328,7 @@
    "yield": "3 per plot",
    "rareVariant": "giant-tomato",
    "variantOf": null,
-   "img": "c-tomato.png",
+   "img": "c-tomato.webp",
    "wikiTrendText": "Round Things, Red Things",
    "fields": {
     "Season": "Summer, Fall",
@@ -14404,7 +14404,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "giant-turnip",
    "variantOf": null,
-   "img": "c-turnip.png",
+   "img": "c-turnip.webp",
    "wikiTrendText": "Round Things, White Things",
    "fields": {
     "Season": "Spring",
@@ -14458,7 +14458,7 @@
    "yield": "1-2 per plot",
    "rareVariant": "heart-watermelon",
    "variantOf": null,
-   "img": "c-watermelon.png",
+   "img": "c-watermelon.webp",
    "wikiTrendText": "Round Things, Sweet Things, Green Things",
    "fields": {
     "Season": "Summer",
@@ -14510,7 +14510,7 @@
    "yield": "5 per plot",
    "rareVariant": null,
    "variantOf": null,
-   "img": "c-wheat.png",
+   "img": "c-wheat.webp",
    "wikiTrendText": "Yellow Things",
    "fields": {
     "Season": "Spring, Summer, Fall",
@@ -14620,7 +14620,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "eggplant",
-   "img": "c-ball-eggplant.png",
+   "img": "c-ball-eggplant.webp",
    "wikiTrendText": "Round Things",
    "fields": {
     "Season": "Summer, Fall",
@@ -14671,7 +14671,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "green-onion",
-   "img": "c-brawny-green-onion.png",
+   "img": "c-brawny-green-onion.webp",
    "wikiTrendText": "Green Things, White Things",
    "fields": {
     "Season": "Winter",
@@ -14745,7 +14745,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "onion",
-   "img": "c-brawny-onion.png",
+   "img": "c-brawny-onion.webp",
    "wikiTrendText": "White Things",
    "fields": {
     "Season": "Spring, Summer",
@@ -14840,7 +14840,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "radish",
-   "img": "c-calabash-radish.png",
+   "img": "c-calabash-radish.webp",
    "wikiTrendText": "Round Things, Red Things",
    "fields": {
     "Season": "Spring, Summer, Fall",
@@ -14885,7 +14885,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "mango",
-   "img": "c-chicken-mango.png",
+   "img": "c-chicken-mango.webp",
    "wikiTrendText": "Sweet Things, Red Things",
    "fields": {
     "Season": "Summer",
@@ -14937,7 +14937,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "chili-pepper",
-   "img": "c-curled-chili-pepper.png",
+   "img": "c-curled-chili-pepper.webp",
    "wikiTrendText": "Red Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -14995,7 +14995,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "green-bell-pepper",
-   "img": "c-dancing-green-bell-pepper.png",
+   "img": "c-dancing-green-bell-pepper.webp",
    "wikiTrendText": "Green Crops",
    "fields": {
     "Season": "Summer, Fall",
@@ -15045,7 +15045,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "red-bell-pepper",
-   "img": "c-dancing-red-bell-pepper.png",
+   "img": "c-dancing-red-bell-pepper.webp",
    "wikiTrendText": "Red Crops",
    "fields": {
     "Season": "Summer",
@@ -15100,7 +15100,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "green-grapes",
-   "img": "c-finger-green-grapes.png",
+   "img": "c-finger-green-grapes.webp",
    "wikiTrendText": "Sweet Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -15156,7 +15156,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "red-grapes",
-   "img": "c-finger-red-grapes.png",
+   "img": "c-finger-red-grapes.webp",
    "wikiTrendText": "Sweet Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -15238,7 +15238,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "blueberry",
-   "img": "c-flower-blueberry.png",
+   "img": "c-flower-blueberry.webp",
    "wikiTrendText": "Sweet Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -15293,7 +15293,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "daikon-radish",
-   "img": "c-fork-root-daikon.png",
+   "img": "c-fork-root-daikon.webp",
    "wikiTrendText": "White Crops",
    "fields": {
     "Season": "Spring, Winter",
@@ -15344,7 +15344,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "avocado",
-   "img": "c-giant-avocado.png",
+   "img": "c-giant-avocado.webp",
    "wikiTrendText": "Round Things",
    "fields": {
     "Season": "Spring",
@@ -15388,7 +15388,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "cabbage",
-   "img": "c-giant-cabbage.png",
+   "img": "c-giant-cabbage.webp",
    "wikiTrendText": "Round Things, Green Things",
    "fields": {
     "Season": "Spring, Winter",
@@ -15449,7 +15449,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "pumpkin",
-   "img": "c-giant-pumpkin.png",
+   "img": "c-giant-pumpkin.webp",
    "wikiTrendText": "Round Things",
    "fields": {
     "Season": "Summer",
@@ -15505,7 +15505,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "sweet-potato",
-   "img": "c-giant-sweet-potato.png",
+   "img": "c-giant-sweet-potato.webp",
    "wikiTrendText": "Round Things, Sweet Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -15560,7 +15560,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "tomato",
-   "img": "c-giant-tomato.png",
+   "img": "c-giant-tomato.webp",
    "wikiTrendText": "Round Things, Red Things",
    "fields": {
     "Season": "Summer, Fall",
@@ -15634,7 +15634,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "turnip",
-   "img": "c-giant-turnip.png",
+   "img": "c-giant-turnip.webp",
    "wikiTrendText": "Round Things, White Things",
    "fields": {
     "Season": "Spring",
@@ -15684,7 +15684,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "apple",
-   "img": "c-golden-apple.png",
+   "img": "c-golden-apple.webp",
    "wikiTrendText": "Round Things, Sweet Things, Yellow Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -15746,7 +15746,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "banana",
-   "img": "c-golden-banana.png",
+   "img": "c-golden-banana.webp",
    "wikiTrendText": "Sweet Things, Yellow Things",
    "fields": {
     "Season": "Summer",
@@ -15803,7 +15803,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "bok-choy",
-   "img": "c-golden-bok-choy.png",
+   "img": "c-golden-bok-choy.webp",
    "wikiTrendText": "Yellow Crops",
    "fields": {
     "Season": "Fall, Winter",
@@ -15849,7 +15849,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "cacao-bean",
-   "img": "c-golden-cacao-bean.png",
+   "img": "c-golden-cacao-bean.webp",
    "wikiTrendText": "Yellow Things",
    "fields": {
     "Season": "Summer",
@@ -15898,7 +15898,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "coffee-bean",
-   "img": "c-golden-coffee-bean.png",
+   "img": "c-golden-coffee-bean.webp",
    "wikiTrendText": "Yellow Things",
    "fields": {
     "Season": "Spring",
@@ -15940,7 +15940,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "garlic",
-   "img": "c-golden-garlic.png",
+   "img": "c-golden-garlic.webp",
    "wikiTrendText": "Yellow Things",
    "fields": {
     "Season": "Spring",
@@ -16010,7 +16010,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "napa-cabbage",
-   "img": "c-golden-napa-cabbage.png",
+   "img": "c-golden-napa-cabbage.webp",
    "wikiTrendText": "Yellow Things",
    "fields": {
     "Season": "Winter",
@@ -16059,7 +16059,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "olive",
-   "img": "c-golden-olive.png",
+   "img": "c-golden-olive.webp",
    "wikiTrendText": "Round Things, Yellow Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -16103,7 +16103,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "peach",
-   "img": "c-golden-peach.png",
+   "img": "c-golden-peach.webp",
    "wikiTrendText": "Round Things, Sweet Things, Yellow Things",
    "fields": {
     "Season": "Summer",
@@ -16162,7 +16162,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "strawberry",
-   "img": "c-golden-strawberry.png",
+   "img": "c-golden-strawberry.webp",
    "wikiTrendText": "Sweet Things, Yellow Things",
    "fields": {
     "Season": "Spring",
@@ -16224,7 +16224,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "cherry",
-   "img": "c-heart-cherry.png",
+   "img": "c-heart-cherry.webp",
    "wikiTrendText": "Round Things, Sweet Things, Red Things",
    "fields": {
     "Season": "Spring",
@@ -16284,7 +16284,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "lemon",
-   "img": "c-heart-lemon.png",
+   "img": "c-heart-lemon.webp",
    "wikiTrendText": "Yellow Things",
    "fields": {
     "Season": "Summer, Winter",
@@ -16383,7 +16383,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "spinach",
-   "img": "c-heart-spinach.png",
+   "img": "c-heart-spinach.webp",
    "wikiTrendText": "Green Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -16434,7 +16434,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "watermelon",
-   "img": "c-heart-watermelon.png",
+   "img": "c-heart-watermelon.webp",
    "wikiTrendText": "Sweet Things, Green Things",
    "fields": {
     "Season": "Summer",
@@ -16480,7 +16480,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "almond",
-   "img": "c-jewel-almond.png",
+   "img": "c-jewel-almond.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Summer",
@@ -16516,7 +16516,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "melon",
-   "img": "c-jewel-melon.png",
+   "img": "c-jewel-melon.webp",
    "wikiTrendText": "Sweet Things, Green Things",
    "fields": {
     "Season": "Summer, Fall",
@@ -16566,7 +16566,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "pineapple",
-   "img": "c-jewel-pineapple.png",
+   "img": "c-jewel-pineapple.webp",
    "wikiTrendText": "Sweet Things, Yellow Things",
    "fields": {
     "Season": "Summer",
@@ -16625,7 +16625,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "orange",
-   "img": "c-lumpy-orange.png",
+   "img": "c-lumpy-orange.webp",
    "wikiTrendText": "Round Things, Sweet Things",
    "fields": {
     "Season": "Spring, Winter",
@@ -16681,7 +16681,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "corn",
-   "img": "c-mosaic-corn.png",
+   "img": "c-mosaic-corn.webp",
    "wikiTrendText": "Sweet Things, Yellow Things",
    "fields": {
     "Season": "Summer",
@@ -16735,7 +16735,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "broccoli",
-   "img": "c-pom-pom-broccoli.png",
+   "img": "c-pom-pom-broccoli.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Spring, Winter",
@@ -16787,7 +16787,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "cauliflower",
-   "img": "c-purple-cauliflower.png",
+   "img": "c-purple-cauliflower.webp",
    "wikiTrendText": "Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -16832,7 +16832,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "potato",
-   "img": "c-star-potato.png",
+   "img": "c-star-potato.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Spring, Summer, Winter",
@@ -16901,7 +16901,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "carrot",
-   "img": "c-three-forked-carrot.png",
+   "img": "c-three-forked-carrot.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Fall, Winter",
@@ -16981,7 +16981,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "asparagus",
-   "img": "c-twisted-asparagus.png",
+   "img": "c-twisted-asparagus.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Spring",
@@ -17035,7 +17035,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "burdock",
-   "img": "c-twisted-burdock.png",
+   "img": "c-twisted-burdock.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Winter",
@@ -17082,7 +17082,7 @@
    "yield": null,
    "rareVariant": null,
    "variantOf": "cucumber",
-   "img": "c-wavy-cucumber.png",
+   "img": "c-wavy-cucumber.webp",
    "wikiTrendText": "Green Things",
    "fields": {
     "Season": "Summer, Fall",
@@ -17136,7 +17136,7 @@
    "yield": "5 per harvest",
    "rareVariant": "jewel-almond",
    "variantOf": null,
-   "img": "c-almond.png",
+   "img": "c-almond.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Summer",
@@ -17176,7 +17176,7 @@
    "yield": "4 per harvest",
    "rareVariant": "golden-apple",
    "variantOf": null,
-   "img": "c-apple.png",
+   "img": "c-apple.webp",
    "wikiTrendText": "Round Things, Sweet Things, Red Things, Autumn Flavors",
    "fields": {
     "Season": "Fall, Winter",
@@ -17240,7 +17240,7 @@
    "yield": "5 per harvest",
    "rareVariant": "giant-avocado",
    "variantOf": null,
-   "img": "c-avocado.png",
+   "img": "c-avocado.webp",
    "wikiTrendText": "Round Things",
    "fields": {
     "Season": "Spring",
@@ -17287,7 +17287,7 @@
    "yield": "3 per harvest",
    "rareVariant": "golden-banana",
    "variantOf": null,
-   "img": "c-banana.png",
+   "img": "c-banana.webp",
    "wikiTrendText": "Sweet Things, Yellow Things",
    "fields": {
     "Season": "Summer",
@@ -17347,7 +17347,7 @@
    "yield": "4 per harvest",
    "rareVariant": "flower-blueberry",
    "variantOf": null,
-   "img": "c-blueberry.png",
+   "img": "c-blueberry.webp",
    "wikiTrendText": "Round Things, Sweet Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -17406,7 +17406,7 @@
    "yield": "5 per harvest",
    "rareVariant": "golden-cacao-bean",
    "variantOf": null,
-   "img": "c-cacao-bean.png",
+   "img": "c-cacao-bean.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Summer",
@@ -17457,7 +17457,7 @@
    "yield": "4 per harvest",
    "rareVariant": "heart-cherry",
    "variantOf": null,
-   "img": "c-cherry.png",
+   "img": "c-cherry.webp",
    "wikiTrendText": "Round Things, Sweet Things, Red Things",
    "fields": {
     "Season": "Spring",
@@ -17520,7 +17520,7 @@
    "yield": "4 per tree",
    "rareVariant": "golden-coffee-bean",
    "variantOf": null,
-   "img": "c-coffee-bean.png",
+   "img": "c-coffee-bean.webp",
    "wikiTrendText": "—",
    "fields": {
     "Season": "Spring",
@@ -17564,7 +17564,7 @@
    "yield": "4 per harvest",
    "rareVariant": "finger-green-grapes",
    "variantOf": null,
-   "img": "c-green-grapes.png",
+   "img": "c-green-grapes.webp",
    "wikiTrendText": "Round Things, Sweet Things, Green Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -17626,7 +17626,7 @@
    "yield": "5 per harvest",
    "rareVariant": "heart-lemon",
    "variantOf": null,
-   "img": "c-lemon.png",
+   "img": "c-lemon.webp",
    "wikiTrendText": "Round Things, Yellow Things",
    "fields": {
     "Season": "Summer, Winter",
@@ -17729,7 +17729,7 @@
    "yield": "5 per harvest",
    "rareVariant": "chicken-mango",
    "variantOf": null,
-   "img": "c-mango.png",
+   "img": "c-mango.webp",
    "wikiTrendText": "Round Things, Sweet Things, Red Things",
    "fields": {
     "Season": "Summer",
@@ -17786,7 +17786,7 @@
    "yield": "5 per harvest",
    "rareVariant": "golden-olive",
    "variantOf": null,
-   "img": "c-olive.png",
+   "img": "c-olive.webp",
    "wikiTrendText": "Round Things, Green Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -17871,7 +17871,7 @@
    "yield": "5 per harvest",
    "rareVariant": "lumpy-orange",
    "variantOf": null,
-   "img": "c-orange.png",
+   "img": "c-orange.webp",
    "wikiTrendText": "Round Things, Sweet Things",
    "fields": {
     "Season": "Spring, Winter",
@@ -17931,7 +17931,7 @@
    "yield": "5 per harvest",
    "rareVariant": "golden-peach",
    "variantOf": null,
-   "img": "c-peach.png",
+   "img": "c-peach.webp",
    "wikiTrendText": "Round Things, Sweet Things, Pink-colored Things",
    "fields": {
     "Season": "Summer",
@@ -17994,7 +17994,7 @@
    "yield": "4 per harvest",
    "rareVariant": "finger-red-grapes",
    "variantOf": null,
-   "img": "c-red-grapes.png",
+   "img": "c-red-grapes.webp",
    "wikiTrendText": "Round Things, Sweet Things, Autumn Flavors",
    "fields": {
     "Season": "Fall",
@@ -18070,7 +18070,7 @@
    "id": "amur-minnow",
    "name": "Amur Minnow",
    "section": "fishing-items",
-   "img": "i-amur-minnow.png",
+   "img": "i-amur-minnow.webp",
    "isFish": true,
    "facts": [
     [
@@ -18128,7 +18128,7 @@
    "id": "apple-jam",
    "name": "Apple Jam",
    "section": "recipes",
-   "img": "r-apple-jam.png",
+   "img": "r-apple-jam.webp",
    "usedIn": [
     "jam-filled-bun",
     "jam-tea"
@@ -18141,7 +18141,7 @@
    "id": "apple-juice",
    "name": "Apple Juice",
    "section": "recipes",
-   "img": "r-apple-juice.png",
+   "img": "r-apple-juice.webp",
    "usedIn": [
     "autumn-juice"
    ],
@@ -18151,7 +18151,7 @@
    "id": "apple-tea-tin",
    "name": "Apple Tea Tin",
    "section": "processed-goods",
-   "img": "i-apple-tea-tin.png",
+   "img": "i-apple-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -18196,7 +18196,7 @@
    "id": "autumn-blend-tea-tin",
    "name": "Autumn Blend Tea Tin",
    "section": "processed-goods",
-   "img": "i-autumn-blend-tea-tin.png",
+   "img": "i-autumn-blend-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -18249,7 +18249,7 @@
    "id": "autumn-juice",
    "name": "Autumn Juice",
    "section": "recipes",
-   "img": "r-autumn-juice.png",
+   "img": "r-autumn-juice.webp",
    "usedIn": [
     "specialty-juice"
    ],
@@ -18259,7 +18259,7 @@
    "id": "baguettes",
    "name": "Baguettes",
    "section": "recipes",
-   "img": "r-baguettes.png",
+   "img": "r-baguettes.webp",
    "usedIn": [
     "burgundy-fondue",
     "cheese-fondue",
@@ -18280,7 +18280,7 @@
    "id": "banana-juice",
    "name": "Banana Juice",
    "section": "recipes",
-   "img": "r-banana-juice.png",
+   "img": "r-banana-juice.webp",
    "usedIn": [
     "summer-juice"
    ],
@@ -18290,7 +18290,7 @@
    "id": "banana-tea-tin",
    "name": "Banana Tea Tin",
    "section": "processed-goods",
-   "img": "i-banana-tea-tin.png",
+   "img": "i-banana-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -18335,7 +18335,7 @@
    "id": "barbel-steed",
    "name": "Barbel Steed",
    "section": "fishing-items",
-   "img": "i-barbel-steed.png",
+   "img": "i-barbel-steed.webp",
    "isFish": true,
    "facts": [
     [
@@ -18395,7 +18395,7 @@
    "id": "basa",
    "name": "Basa",
    "section": "fishing-items",
-   "img": "i-basa.png",
+   "img": "i-basa.webp",
    "isFish": true,
    "facts": [
     [
@@ -18456,7 +18456,7 @@
    "id": "bighead-carp",
    "name": "Bighead Carp",
    "section": "fishing-items",
-   "img": "i-bighead-carp.png",
+   "img": "i-bighead-carp.webp",
    "isFish": true,
    "facts": [
     [
@@ -18520,7 +18520,7 @@
    "id": "bitterling",
    "name": "Bitterling",
    "section": "fishing-items",
-   "img": "i-bitterling.png",
+   "img": "i-bitterling.webp",
    "isFish": true,
    "facts": [
     [
@@ -18576,7 +18576,7 @@
    "id": "black-bass",
    "name": "Black Bass",
    "section": "fishing-items",
-   "img": "i-black-bass.png",
+   "img": "i-black-bass.webp",
    "isFish": true,
    "facts": [
     [
@@ -18643,7 +18643,7 @@
    "id": "black-carp",
    "name": "Black Carp",
    "section": "fishing-items",
-   "img": "i-black-carp.png",
+   "img": "i-black-carp.webp",
    "isFish": true,
    "facts": [
     [
@@ -18698,7 +18698,7 @@
    "id": "black-tea",
    "name": "Black Tea",
    "section": "recipes",
-   "img": "r-black-tea.png",
+   "img": "r-black-tea.webp",
    "usedIn": [
     "jam-tea"
    ],
@@ -18710,7 +18710,7 @@
    "id": "black-tea-tin",
    "name": "Black Tea Tin",
    "section": "processed-goods",
-   "img": "i-black-tea-tin.png",
+   "img": "i-black-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -18752,7 +18752,7 @@
    "id": "blueberry-jam",
    "name": "Blueberry Jam",
    "section": "recipes",
-   "img": "r-blueberry-jam.png",
+   "img": "r-blueberry-jam.webp",
    "usedIn": [
     "jam-filled-bun",
     "jam-tea"
@@ -18765,7 +18765,7 @@
    "id": "blueberry-juice",
    "name": "Blueberry Juice",
    "section": "recipes",
-   "img": "r-blueberry-juice.png",
+   "img": "r-blueberry-juice.webp",
    "usedIn": [
     "autumn-juice"
    ],
@@ -18775,7 +18775,7 @@
    "id": "blueberry-tea-tin",
    "name": "Blueberry Tea Tin",
    "section": "processed-goods",
-   "img": "i-blueberry-tea-tin.png",
+   "img": "i-blueberry-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -18820,7 +18820,7 @@
    "id": "bluegill",
    "name": "Bluegill",
    "section": "fishing-items",
-   "img": "i-bluegill.png",
+   "img": "i-bluegill.webp",
    "isFish": true,
    "facts": [
     [
@@ -18881,7 +18881,7 @@
    "id": "boiled-egg",
    "name": "Boiled Egg",
    "section": "recipes",
-   "img": "r-boiled-egg.png",
+   "img": "r-boiled-egg.webp",
    "usedIn": [],
    "usedInOptional": [
     "dry-curry",
@@ -18893,7 +18893,7 @@
    "id": "bottled-chestnuts",
    "name": "Bottled Chestnuts",
    "section": "processed-goods",
-   "img": "i-bottled-chestnuts.png",
+   "img": "i-bottled-chestnuts.webp",
    "facts": [
     [
      "Category",
@@ -18936,7 +18936,7 @@
    "id": "bottled-walnuts",
    "name": "Bottled Walnuts",
    "section": "processed-goods",
-   "img": "i-bottled-walnuts.png",
+   "img": "i-bottled-walnuts.webp",
    "facts": [
     [
      "Category",
@@ -18975,7 +18975,7 @@
    "id": "bread",
    "name": "Bread",
    "section": "recipes",
-   "img": "r-bread.png",
+   "img": "r-bread.webp",
    "usedIn": [
     "burgundy-fondue",
     "cheese-fondue",
@@ -18995,7 +18995,7 @@
    "id": "breadcrumbs",
    "name": "Breadcrumbs",
    "section": "processed-goods",
-   "img": "i-breadcrumbs.png",
+   "img": "i-breadcrumbs.webp",
    "facts": [
     [
      "Category",
@@ -19038,7 +19038,7 @@
    "id": "brown-trout",
    "name": "Brown Trout",
    "section": "fishing-items",
-   "img": "i-brown-trout.png",
+   "img": "i-brown-trout.webp",
    "isFish": true,
    "facts": [
     [
@@ -19104,7 +19104,7 @@
    "id": "buckwheat",
    "name": "Buckwheat",
    "section": "seasonings",
-   "img": "i-buckwheat.png",
+   "img": "i-buckwheat.webp",
    "extra": true,
    "facts": [
     [
@@ -19135,7 +19135,7 @@
    "id": "buckwheat-flour",
    "name": "Buckwheat Flour",
    "section": "processed-goods",
-   "img": "i-buckwheat-flour.png",
+   "img": "i-buckwheat-flour.webp",
    "facts": [
     [
      "Category",
@@ -19177,7 +19177,7 @@
    "id": "buffalo-milk",
    "name": "Buffalo Milk",
    "section": "animal-products",
-   "img": "i-buffalo-milk.png",
+   "img": "i-buffalo-milk.webp",
    "facts": [
     [
      "Category",
@@ -19310,7 +19310,7 @@
    "id": "buffalo-milk-plus",
    "name": "Buffalo Milk +",
    "section": "animal-products",
-   "img": "i-buffalo-milk-plus.png",
+   "img": "i-buffalo-milk-plus.webp",
    "facts": [
     [
      "Category",
@@ -19450,7 +19450,7 @@
    "id": "butter",
    "name": "Butter",
    "section": "processed-goods",
-   "img": "i-butter.png",
+   "img": "i-butter.webp",
    "facts": [
     [
      "Category",
@@ -19561,7 +19561,7 @@
    "id": "butter-plus",
    "name": "Butter +",
    "section": "processed-goods",
-   "img": "i-butter-plus.png",
+   "img": "i-butter-plus.webp",
    "facts": [
     [
      "Category",
@@ -19669,7 +19669,7 @@
    "id": "castella",
    "name": "Castella",
    "section": "recipes",
-   "img": "r-castella.png",
+   "img": "r-castella.webp",
    "usedIn": [
     "trifle"
    ],
@@ -19679,7 +19679,7 @@
    "id": "catfish",
    "name": "Catfish",
    "section": "fishing-items",
-   "img": "i-catfish.png",
+   "img": "i-catfish.webp",
    "isFish": true,
    "facts": [
     [
@@ -19733,7 +19733,7 @@
    "id": "chamomile",
    "name": "Chamomile",
    "section": "forageables",
-   "img": "i-chamomile.png",
+   "img": "i-chamomile.webp",
    "facts": [
     [
      "Category",
@@ -19770,7 +19770,7 @@
    "id": "chamomile-tea-tin",
    "name": "Chamomile Tea Tin",
    "section": "processed-goods",
-   "img": "i-chamomile-tea-tin.png",
+   "img": "i-chamomile-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -19814,7 +19814,7 @@
    "id": "char",
    "name": "Char",
    "section": "fishing-items",
-   "img": "i-char.png",
+   "img": "i-char.webp",
    "isFish": true,
    "facts": [
     [
@@ -19878,7 +19878,7 @@
    "id": "cheese",
    "name": "Cheese",
    "section": "processed-goods",
-   "img": "i-cheese.png",
+   "img": "i-cheese.webp",
    "facts": [
     [
      "Category",
@@ -19951,7 +19951,7 @@
    "id": "cheese-plus",
    "name": "Cheese +",
    "section": "processed-goods",
-   "img": "i-cheese-plus.png",
+   "img": "i-cheese-plus.webp",
    "facts": [
     [
      "Category",
@@ -20023,7 +20023,7 @@
    "id": "cherry-juice",
    "name": "Cherry Juice",
    "section": "recipes",
-   "img": "r-cherry-juice.png",
+   "img": "r-cherry-juice.webp",
    "usedIn": [
     "spring-juice"
    ],
@@ -20033,7 +20033,7 @@
    "id": "cherry-salmon",
    "name": "Cherry Salmon",
    "section": "fishing-items",
-   "img": "i-cherry-salmon.png",
+   "img": "i-cherry-salmon.webp",
    "isFish": true,
    "facts": [
     [
@@ -20092,7 +20092,7 @@
    "id": "cherry-tea-tin",
    "name": "Cherry Tea Tin",
    "section": "processed-goods",
-   "img": "i-cherry-tea-tin.png",
+   "img": "i-cherry-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -20137,7 +20137,7 @@
    "id": "chestnut",
    "name": "Chestnut",
    "section": "forageables",
-   "img": "i-chestnut.png",
+   "img": "i-chestnut.webp",
    "facts": [
     [
      "Category",
@@ -20165,7 +20165,7 @@
    "id": "chocolate",
    "name": "Chocolate",
    "section": "processed-goods",
-   "img": "i-chocolate.png",
+   "img": "i-chocolate.webp",
    "facts": [
     [
      "Category",
@@ -20220,7 +20220,7 @@
    "id": "chocolate-cookies",
    "name": "Chocolate Cookies",
    "section": "recipes",
-   "img": "r-chocolate-cookies.png",
+   "img": "r-chocolate-cookies.webp",
    "usedIn": [],
    "usedInOptional": [
     "trifle",
@@ -20231,7 +20231,7 @@
    "id": "coffee-pack",
    "name": "Coffee Pack",
    "section": "processed-goods",
-   "img": "i-coffee-pack.png",
+   "img": "i-coffee-pack.webp",
    "facts": [
     [
      "Category",
@@ -20271,7 +20271,7 @@
    "id": "common-mushroom",
    "name": "Common Mushroom",
    "section": "mushrooms",
-   "img": "i-common-mushroom.png",
+   "img": "i-common-mushroom.webp",
    "facts": [
     [
      "Season",
@@ -20321,7 +20321,7 @@
    "id": "cooked-rice",
    "name": "Cooked Rice",
    "section": "recipes",
-   "img": "r-cooked-rice.png",
+   "img": "r-cooked-rice.webp",
    "usedIn": [
     "chestnut-rice",
     "chirashi-sushi",
@@ -20349,7 +20349,7 @@
    "id": "cookies",
    "name": "Cookies",
    "section": "recipes",
-   "img": "r-cookies.png",
+   "img": "r-cookies.webp",
    "usedIn": [],
    "usedInOptional": [
     "trifle",
@@ -20360,7 +20360,7 @@
    "id": "crucian-carp",
    "name": "Crucian Carp",
    "section": "fishing-items",
-   "img": "i-crucian-carp.png",
+   "img": "i-crucian-carp.webp",
    "isFish": true,
    "facts": [
     [
@@ -20417,7 +20417,7 @@
    "id": "curry-powder",
    "name": "Curry Powder",
    "section": "seasonings",
-   "img": "i-curry-powder.png",
+   "img": "i-curry-powder.webp",
    "facts": [
     [
      "Category",
@@ -20458,7 +20458,7 @@
    "id": "curry-rice",
    "name": "Curry Rice",
    "section": "recipes",
-   "img": "r-curry-rice.png",
+   "img": "r-curry-rice.webp",
    "usedIn": [
     "supreme-curry"
    ],
@@ -20468,7 +20468,7 @@
    "id": "dace",
    "name": "Dace",
    "section": "fishing-items",
-   "img": "i-dace.png",
+   "img": "i-dace.webp",
    "isFish": true,
    "facts": [
     [
@@ -20524,7 +20524,7 @@
    "id": "dark-chub",
    "name": "Dark Chub",
    "section": "fishing-items",
-   "img": "i-dark-chub.png",
+   "img": "i-dark-chub.webp",
    "isFish": true,
    "facts": [
     [
@@ -20579,7 +20579,7 @@
    "id": "dark-sleeper",
    "name": "Dark Sleeper",
    "section": "fishing-items",
-   "img": "i-dark-sleeper.png",
+   "img": "i-dark-sleeper.webp",
    "isFish": true,
    "facts": [
     [
@@ -20634,7 +20634,7 @@
    "id": "eel",
    "name": "Eel",
    "section": "fishing-items",
-   "img": "i-eel.png",
+   "img": "i-eel.webp",
    "isFish": true,
    "facts": [
     [
@@ -20694,7 +20694,7 @@
    "id": "egg",
    "name": "Egg",
    "section": "animal-products",
-   "img": "i-egg.png",
+   "img": "i-egg.webp",
    "facts": [
     [
      "Category",
@@ -20784,7 +20784,7 @@
    "id": "egg-plus",
    "name": "Egg +",
    "section": "animal-products",
-   "img": "i-egg-plus.png",
+   "img": "i-egg-plus.webp",
    "facts": [
     [
      "Category",
@@ -20877,7 +20877,7 @@
    "id": "fish-cake",
    "name": "Fish Cake",
    "section": "recipes",
-   "img": "r-fish-cake.png",
+   "img": "r-fish-cake.webp",
    "usedIn": [
     "steamed-egg-custard",
     "udon"
@@ -20890,7 +20890,7 @@
    "id": "focaccia-bread",
    "name": "Focaccia Bread",
    "section": "recipes",
-   "img": "r-focaccia-bread.png",
+   "img": "r-focaccia-bread.webp",
    "usedIn": [
     "burgundy-fondue",
     "cheese-fondue",
@@ -20908,7 +20908,7 @@
    "id": "french-fries",
    "name": "French Fries",
    "section": "recipes",
-   "img": "r-french-fries.png",
+   "img": "r-french-fries.webp",
    "usedIn": [],
    "usedInOptional": [
     "raclette-cheese"
@@ -20918,7 +20918,7 @@
    "id": "fried-egg",
    "name": "Fried Egg",
    "section": "recipes",
-   "img": "r-fried-egg.png",
+   "img": "r-fried-egg.webp",
    "usedIn": [],
    "usedInOptional": [
     "okonomiyaki"
@@ -20928,7 +20928,7 @@
    "id": "fried-tofu",
    "name": "Fried Tofu",
    "section": "recipes",
-   "img": "r-fried-tofu.png",
+   "img": "r-fried-tofu.webp",
    "usedIn": [
     "inari-sushi",
     "miso-soup",
@@ -20946,7 +20946,7 @@
    "id": "fruit-yogurt",
    "name": "Fruit Yogurt",
    "section": "processed-goods",
-   "img": "i-fruit-yogurt.png",
+   "img": "i-fruit-yogurt.webp",
    "facts": [
     [
      "Category",
@@ -21015,7 +21015,7 @@
    "id": "golden-blend-tea-tin",
    "name": "Golden Blend Tea Tin",
    "section": "processed-goods",
-   "img": "i-golden-blend-tea-tin.png",
+   "img": "i-golden-blend-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -21073,7 +21073,7 @@
    "id": "goldfish",
    "name": "Goldfish",
    "section": "fishing-items",
-   "img": "i-goldfish.png",
+   "img": "i-goldfish.webp",
    "isFish": true,
    "facts": [
     [
@@ -21131,7 +21131,7 @@
    "id": "grape-jam",
    "name": "Grape Jam",
    "section": "recipes",
-   "img": "r-grape-jam.png",
+   "img": "r-grape-jam.webp",
    "usedIn": [
     "jam-filled-bun",
     "jam-tea"
@@ -21144,7 +21144,7 @@
    "id": "grape-juice",
    "name": "Grape Juice",
    "section": "recipes",
-   "img": "r-grape-juice.png",
+   "img": "r-grape-juice.webp",
    "usedIn": [
     "autumn-juice",
     "fruit-juice",
@@ -21156,7 +21156,7 @@
    "id": "grape-oil",
    "name": "Grape Oil",
    "section": "processed-goods",
-   "img": "i-grape-oil.png",
+   "img": "i-grape-oil.webp",
    "facts": [
     [
      "Category",
@@ -21239,7 +21239,7 @@
    "id": "grass-carp",
    "name": "Grass Carp",
    "section": "fishing-items",
-   "img": "i-grass-carp.png",
+   "img": "i-grass-carp.webp",
    "isFish": true,
    "facts": [
     [
@@ -21293,7 +21293,7 @@
    "id": "grayling",
    "name": "Grayling",
    "section": "fishing-items",
-   "img": "i-grayling.png",
+   "img": "i-grayling.webp",
    "isFish": true,
    "facts": [
     [
@@ -21354,7 +21354,7 @@
    "id": "green-grape-tea-tin",
    "name": "Green Grape Tea Tin",
    "section": "processed-goods",
-   "img": "i-green-grape-tea-tin.png",
+   "img": "i-green-grape-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -21399,7 +21399,7 @@
    "id": "green-tea",
    "name": "Green Tea",
    "section": "recipes",
-   "img": "r-green-tea.png",
+   "img": "r-green-tea.webp",
    "usedIn": [],
    "usedInOptional": [
     "fried-onigiri"
@@ -21409,7 +21409,7 @@
    "id": "green-tea-tin",
    "name": "Green Tea Tin",
    "section": "processed-goods",
-   "img": "i-green-tea-tin.png",
+   "img": "i-green-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -21447,7 +21447,7 @@
    "id": "herb-butter",
    "name": "Herb Butter",
    "section": "processed-goods",
-   "img": "i-herb-butter.png",
+   "img": "i-herb-butter.webp",
    "facts": [
     [
      "Category",
@@ -21566,7 +21566,7 @@
    "id": "herb-cheese",
    "name": "Herb Cheese",
    "section": "processed-goods",
-   "img": "i-herb-cheese.png",
+   "img": "i-herb-cheese.webp",
    "facts": [
     [
      "Category",
@@ -21646,7 +21646,7 @@
    "id": "herb-cookies",
    "name": "Herb Cookies",
    "section": "recipes",
-   "img": "r-herb-cookies.png",
+   "img": "r-herb-cookies.webp",
    "usedIn": [],
    "usedInOptional": [
     "trifle"
@@ -21656,7 +21656,7 @@
    "id": "herb-mayonnaise",
    "name": "Herb Mayonnaise",
    "section": "processed-goods",
-   "img": "i-herb-mayonnaise.png",
+   "img": "i-herb-mayonnaise.webp",
    "facts": [
     [
      "Category",
@@ -21715,7 +21715,7 @@
    "id": "herb-oil",
    "name": "Herb Oil",
    "section": "processed-goods",
-   "img": "i-herb-oil.png",
+   "img": "i-herb-oil.webp",
    "facts": [
     [
      "Category",
@@ -21805,7 +21805,7 @@
    "id": "herb-pasta",
    "name": "Herb Pasta",
    "section": "recipes",
-   "img": "r-herb-pasta.png",
+   "img": "r-herb-pasta.webp",
    "usedIn": [],
    "usedInOptional": [
     "macaroni-salad",
@@ -21816,7 +21816,7 @@
    "id": "honey",
    "name": "Honey",
    "section": "bee-items",
-   "img": "i-honey.png",
+   "img": "i-honey.webp",
    "facts": [
     [
      "Category",
@@ -21920,7 +21920,7 @@
    "id": "honeycomb",
    "name": "Honeycomb",
    "section": "bee-items",
-   "img": "i-honeycomb.png",
+   "img": "i-honeycomb.webp",
    "extra": true,
    "facts": [
     [
@@ -21944,7 +21944,7 @@
    "id": "hot-coffee",
    "name": "Hot Coffee",
    "section": "recipes",
-   "img": "r-hot-coffee.png",
+   "img": "r-hot-coffee.webp",
    "usedIn": [
     "cafe-au-lait",
     "cappuccino"
@@ -21955,7 +21955,7 @@
    "id": "ice-cream",
    "name": "Ice Cream",
    "section": "recipes",
-   "img": "r-ice-cream.png",
+   "img": "r-ice-cream.webp",
    "usedIn": [],
    "usedInOptional": [
     "cafe-au-lait",
@@ -21966,7 +21966,7 @@
    "id": "icefish",
    "name": "Icefish",
    "section": "fishing-items",
-   "img": "i-icefish.png",
+   "img": "i-icefish.webp",
    "isFish": true,
    "facts": [
     [
@@ -22025,7 +22025,7 @@
    "id": "invigorating-honey",
    "name": "Invigorating Honey",
    "section": "bee-items",
-   "img": "i-invigorating-honey.png",
+   "img": "i-invigorating-honey.webp",
    "facts": [
     [
      "Category",
@@ -22128,7 +22128,7 @@
    "id": "invigorating-honeycomb",
    "name": "Invigorating Honeycomb",
    "section": "bee-items",
-   "img": "i-invigorating-honeycomb.png",
+   "img": "i-invigorating-honeycomb.webp",
    "extra": true,
    "facts": [
     [
@@ -22152,7 +22152,7 @@
    "id": "killifish",
    "name": "Killifish",
    "section": "fishing-items",
-   "img": "i-killifish.png",
+   "img": "i-killifish.webp",
    "isFish": true,
    "facts": [
     [
@@ -22211,7 +22211,7 @@
    "id": "koi",
    "name": "Koi",
    "section": "fishing-items",
-   "img": "i-koi.png",
+   "img": "i-koi.webp",
    "isFish": true,
    "facts": [
     [
@@ -22263,7 +22263,7 @@
    "id": "lavender",
    "name": "Lavender",
    "section": "forageables",
-   "img": "i-lavender.png",
+   "img": "i-lavender.webp",
    "facts": [
     [
      "Category",
@@ -22297,7 +22297,7 @@
    "id": "lavender-tea-tin",
    "name": "Lavender Tea Tin",
    "section": "processed-goods",
-   "img": "i-lavender-tea-tin.png",
+   "img": "i-lavender-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -22341,7 +22341,7 @@
    "id": "lemon-juice",
    "name": "Lemon Juice",
    "section": "recipes",
-   "img": "r-lemon-juice.png",
+   "img": "r-lemon-juice.webp",
    "usedIn": [
     "summer-juice"
    ],
@@ -22351,7 +22351,7 @@
    "id": "lemon-tea-tin",
    "name": "Lemon Tea Tin",
    "section": "processed-goods",
-   "img": "i-lemon-tea-tin.png",
+   "img": "i-lemon-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -22396,7 +22396,7 @@
    "id": "loach",
    "name": "Loach",
    "section": "fishing-items",
-   "img": "i-loach.png",
+   "img": "i-loach.webp",
    "isFish": true,
    "facts": [
     [
@@ -22452,7 +22452,7 @@
    "id": "mango-tea-tin",
    "name": "Mango Tea Tin",
    "section": "processed-goods",
-   "img": "i-mango-tea-tin.png",
+   "img": "i-mango-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -22497,7 +22497,7 @@
    "id": "marbled-eel",
    "name": "Marbled Eel",
    "section": "fishing-items",
-   "img": "i-marbled-eel.png",
+   "img": "i-marbled-eel.webp",
    "isFish": true,
    "facts": [
     [
@@ -22556,7 +22556,7 @@
    "id": "masu-trout",
    "name": "Masu Trout",
    "section": "fishing-items",
-   "img": "i-masu-trout.png",
+   "img": "i-masu-trout.webp",
    "isFish": true,
    "facts": [
     [
@@ -22617,7 +22617,7 @@
    "id": "matcha-tea",
    "name": "Matcha Tea",
    "section": "recipes",
-   "img": "r-matcha-tea.png",
+   "img": "r-matcha-tea.webp",
    "usedIn": [],
    "usedInOptional": [
     "chocolate-cake"
@@ -22627,7 +22627,7 @@
    "id": "matcha-tea-tin",
    "name": "Matcha Tea Tin",
    "section": "processed-goods",
-   "img": "i-matcha-tea-tin.png",
+   "img": "i-matcha-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -22666,7 +22666,7 @@
    "id": "matsutake-mushroom",
    "name": "Matsutake Mushroom",
    "section": "mushrooms",
-   "img": "i-matsutake-mushroom.png",
+   "img": "i-matsutake-mushroom.webp",
    "facts": [
     [
      "Season",
@@ -22704,7 +22704,7 @@
    "id": "mayonnaise",
    "name": "Mayonnaise",
    "section": "processed-goods",
-   "img": "i-mayonnaise.png",
+   "img": "i-mayonnaise.webp",
    "facts": [
     [
      "Category",
@@ -22759,7 +22759,7 @@
    "id": "mayonnaise-plus",
    "name": "Mayonnaise +",
    "section": "processed-goods",
-   "img": "i-mayonnaise-plus.png",
+   "img": "i-mayonnaise-plus.webp",
    "facts": [
     [
      "Category",
@@ -22813,7 +22813,7 @@
    "id": "mellow-honey",
    "name": "Mellow Honey",
    "section": "bee-items",
-   "img": "i-mellow-honey.png",
+   "img": "i-mellow-honey.webp",
    "facts": [
     [
      "Category",
@@ -22916,7 +22916,7 @@
    "id": "mellow-honeycomb",
    "name": "Mellow Honeycomb",
    "section": "bee-items",
-   "img": "i-mellow-honeycomb.png",
+   "img": "i-mellow-honeycomb.webp",
    "extra": true,
    "facts": [
     [
@@ -22940,7 +22940,7 @@
    "id": "melon-tea-tin",
    "name": "Melon Tea Tin",
    "section": "processed-goods",
-   "img": "i-melon-tea-tin.png",
+   "img": "i-melon-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -22985,7 +22985,7 @@
    "id": "milk",
    "name": "Milk",
    "section": "animal-products",
-   "img": "i-milk.png",
+   "img": "i-milk.webp",
    "facts": [
     [
      "Category",
@@ -23115,7 +23115,7 @@
    "id": "milk-plus",
    "name": "Milk +",
    "section": "animal-products",
-   "img": "i-milk-plus.png",
+   "img": "i-milk-plus.webp",
    "facts": [
     [
      "Category",
@@ -23252,7 +23252,7 @@
    "id": "mint",
    "name": "Mint",
    "section": "forageables",
-   "img": "i-mint.png",
+   "img": "i-mint.webp",
    "facts": [
     [
      "Category",
@@ -23295,7 +23295,7 @@
    "id": "mint-tea-tin",
    "name": "Mint Tea Tin",
    "section": "processed-goods",
-   "img": "i-mint-tea-tin.png",
+   "img": "i-mint-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -23339,7 +23339,7 @@
    "id": "miso",
    "name": "Miso",
    "section": "processed-goods",
-   "img": "i-miso.png",
+   "img": "i-miso.webp",
    "facts": [
     [
      "Category",
@@ -23382,7 +23382,7 @@
    "id": "mixed-salad",
    "name": "Mixed Salad",
    "section": "recipes",
-   "img": "r-mixed-salad.png",
+   "img": "r-mixed-salad.webp",
    "usedIn": [
     "pasta-salad"
    ],
@@ -23392,7 +23392,7 @@
    "id": "mochi",
    "name": "Mochi",
    "section": "processed-goods",
-   "img": "i-mochi.png",
+   "img": "i-mochi.webp",
    "facts": [
     [
      "Category",
@@ -23436,7 +23436,7 @@
    "id": "monarch-mushroom",
    "name": "Monarch Mushroom",
    "section": "mushrooms",
-   "img": "i-monarch-mushroom.png",
+   "img": "i-monarch-mushroom.webp",
    "facts": [
     [
      "Season",
@@ -23459,7 +23459,7 @@
    "id": "morel-mushroom",
    "name": "Morel Mushroom",
    "section": "mushrooms",
-   "img": "i-morel-mushroom.png",
+   "img": "i-morel-mushroom.webp",
    "facts": [
     [
      "Season",
@@ -23506,7 +23506,7 @@
    "id": "mugitsuku",
    "name": "Mugitsuku",
    "section": "fishing-items",
-   "img": "i-mugitsuku.png",
+   "img": "i-mugitsuku.webp",
    "isFish": true,
    "facts": [
     [
@@ -23563,7 +23563,7 @@
    "id": "nile-perch",
    "name": "Nile Perch",
    "section": "fishing-items",
-   "img": "i-nile-perch.png",
+   "img": "i-nile-perch.webp",
    "isFish": true,
    "facts": [
     [
@@ -23626,7 +23626,7 @@
    "id": "northern-pike",
    "name": "Northern Pike",
    "section": "fishing-items",
-   "img": "i-northern-pike.png",
+   "img": "i-northern-pike.webp",
    "isFish": true,
    "facts": [
     [
@@ -23677,7 +23677,7 @@
    "id": "nut-oil",
    "name": "Nut Oil",
    "section": "processed-goods",
-   "img": "i-nut-oil.png",
+   "img": "i-nut-oil.webp",
    "facts": [
     [
      "Category",
@@ -23762,7 +23762,7 @@
    "id": "oil",
    "name": "Oil",
    "section": "seasonings",
-   "img": "i-oil.png",
+   "img": "i-oil.webp",
    "facts": [
     [
      "Category",
@@ -23842,7 +23842,7 @@
    "id": "olive-oil",
    "name": "Olive Oil",
    "section": "processed-goods",
-   "img": "i-olive-oil.png",
+   "img": "i-olive-oil.webp",
    "facts": [
     [
      "Category",
@@ -23938,7 +23938,7 @@
    "id": "olive-tea-tin",
    "name": "Olive Tea Tin",
    "section": "processed-goods",
-   "img": "i-olive-tea-tin.png",
+   "img": "i-olive-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -23983,7 +23983,7 @@
    "id": "omelet",
    "name": "Omelet",
    "section": "recipes",
-   "img": "r-omelet.png",
+   "img": "r-omelet.webp",
    "usedIn": [
     "omelet-rice"
    ],
@@ -23993,7 +23993,7 @@
    "id": "onigiri",
    "name": "Onigiri",
    "section": "recipes",
-   "img": "r-onigiri.png",
+   "img": "r-onigiri.webp",
    "usedIn": [
     "fried-onigiri"
    ],
@@ -24003,7 +24003,7 @@
    "id": "oolong-tea-tin",
    "name": "Oolong Tea Tin",
    "section": "processed-goods",
-   "img": "i-oolong-tea-tin.png",
+   "img": "i-oolong-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -24047,7 +24047,7 @@
    "id": "orange-juice",
    "name": "Orange Juice",
    "section": "recipes",
-   "img": "r-orange-juice.png",
+   "img": "r-orange-juice.webp",
    "usedIn": [
     "spring-juice"
    ],
@@ -24057,7 +24057,7 @@
    "id": "orange-tea-tin",
    "name": "Orange Tea Tin",
    "section": "processed-goods",
-   "img": "i-orange-tea-tin.png",
+   "img": "i-orange-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -24102,7 +24102,7 @@
    "id": "pale-chub",
    "name": "Pale Chub",
    "section": "fishing-items",
-   "img": "i-pale-chub.png",
+   "img": "i-pale-chub.webp",
    "isFish": true,
    "facts": [
     [
@@ -24162,7 +24162,7 @@
    "id": "pasta",
    "name": "Pasta",
    "section": "recipes",
-   "img": "r-pasta.png",
+   "img": "r-pasta.webp",
    "usedIn": [
     "macaroni-salad",
     "mushroom-pasta",
@@ -24180,7 +24180,7 @@
    "id": "peach-juice",
    "name": "Peach Juice",
    "section": "recipes",
-   "img": "r-peach-juice.png",
+   "img": "r-peach-juice.webp",
    "usedIn": [
     "summer-juice"
    ],
@@ -24190,7 +24190,7 @@
    "id": "peach-tea-tin",
    "name": "Peach Tea Tin",
    "section": "processed-goods",
-   "img": "i-peach-tea-tin.png",
+   "img": "i-peach-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -24235,7 +24235,7 @@
    "id": "peacock-bass",
    "name": "Peacock Bass",
    "section": "fishing-items",
-   "img": "i-peacock-bass.png",
+   "img": "i-peacock-bass.webp",
    "isFish": true,
    "facts": [
     [
@@ -24286,7 +24286,7 @@
    "id": "penne-pasta",
    "name": "Penne Pasta",
    "section": "recipes",
-   "img": "r-penne-pasta.png",
+   "img": "r-penne-pasta.webp",
    "usedIn": [],
    "usedInOptional": [
     "macaroni-salad",
@@ -24297,7 +24297,7 @@
    "id": "pepper",
    "name": "Pepper",
    "section": "processed-goods",
-   "img": "i-pepper.png",
+   "img": "i-pepper.webp",
    "facts": [
     [
      "Category",
@@ -24396,7 +24396,7 @@
    "id": "peppercorn",
    "name": "Peppercorn",
    "section": "seasonings",
-   "img": "i-peppercorn.png",
+   "img": "i-peppercorn.webp",
    "extra": true,
    "facts": [
     [
@@ -24427,7 +24427,7 @@
    "id": "pineapple-tea-tin",
    "name": "Pineapple Tea Tin",
    "section": "processed-goods",
-   "img": "i-pineapple-tea-tin.png",
+   "img": "i-pineapple-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -24472,7 +24472,7 @@
    "id": "poached-egg",
    "name": "Poached Egg",
    "section": "recipes",
-   "img": "r-poached-egg.png",
+   "img": "r-poached-egg.webp",
    "usedIn": [],
    "usedInOptional": [
     "pasta-salad"
@@ -24482,7 +24482,7 @@
    "id": "pond-smelt",
    "name": "Pond Smelt",
    "section": "fishing-items",
-   "img": "i-pond-smelt.png",
+   "img": "i-pond-smelt.webp",
    "isFish": true,
    "facts": [
     [
@@ -24538,7 +24538,7 @@
    "id": "porcini-mushroom",
    "name": "Porcini Mushroom",
    "section": "mushrooms",
-   "img": "i-porcini-mushroom.png",
+   "img": "i-porcini-mushroom.webp",
    "facts": [
     [
      "Season",
@@ -24584,7 +24584,7 @@
    "id": "puer-tea-tin",
    "name": "Pu’er Tea Tin",
    "section": "processed-goods",
-   "img": "i-puer-tea-tin.png",
+   "img": "i-puer-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -24622,7 +24622,7 @@
    "id": "pumpkin-oil",
    "name": "Pumpkin Oil",
    "section": "processed-goods",
-   "img": "i-pumpkin-oil.png",
+   "img": "i-pumpkin-oil.webp",
    "facts": [
     [
      "Category",
@@ -24680,7 +24680,7 @@
    "id": "rainbow-trout",
    "name": "Rainbow Trout",
    "section": "fishing-items",
-   "img": "i-rainbow-trout.png",
+   "img": "i-rainbow-trout.webp",
    "isFish": true,
    "facts": [
     [
@@ -24741,7 +24741,7 @@
    "id": "red-grape-tea-tin",
    "name": "Red Grape Tea Tin",
    "section": "processed-goods",
-   "img": "i-red-grape-tea-tin.png",
+   "img": "i-red-grape-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -24786,7 +24786,7 @@
    "id": "refined-rice-flour",
    "name": "Refined Rice Flour",
    "section": "processed-goods",
-   "img": "i-refined-rice-flour.png",
+   "img": "i-refined-rice-flour.webp",
    "facts": [
     [
      "Category",
@@ -24829,7 +24829,7 @@
    "id": "rice-flour",
    "name": "Rice Flour",
    "section": "processed-goods",
-   "img": "i-rice-flour.png",
+   "img": "i-rice-flour.webp",
    "facts": [
     [
      "Category",
@@ -24877,7 +24877,7 @@
    "id": "rock-salt",
    "name": "Rock Salt",
    "section": "seasonings",
-   "img": "i-rock-salt.png",
+   "img": "i-rock-salt.webp",
    "extra": true,
    "facts": [
     [
@@ -24908,7 +24908,7 @@
    "id": "royal-honey",
    "name": "Royal Honey",
    "section": "bee-items",
-   "img": "i-royal-honey.png",
+   "img": "i-royal-honey.webp",
    "facts": [
     [
      "Category",
@@ -25015,7 +25015,7 @@
    "id": "royal-honeycomb",
    "name": "Royal Honeycomb",
    "section": "bee-items",
-   "img": "i-royal-honeycomb.png",
+   "img": "i-royal-honeycomb.webp",
    "extra": true,
    "facts": [
     [
@@ -25039,7 +25039,7 @@
    "id": "salmon",
    "name": "Salmon",
    "section": "fishing-items",
-   "img": "i-salmon.png",
+   "img": "i-salmon.webp",
    "isFish": true,
    "facts": [
     [
@@ -25101,7 +25101,7 @@
    "id": "salt",
    "name": "Salt",
    "section": "processed-goods",
-   "img": "i-salt.png",
+   "img": "i-salt.webp",
    "facts": [
     [
      "Category",
@@ -25254,7 +25254,7 @@
    "id": "sashimi",
    "name": "Sashimi",
    "section": "recipes",
-   "img": "r-sashimi.png",
+   "img": "r-sashimi.webp",
    "usedIn": [
     "chirashi-sushi",
     "sushi"
@@ -25265,7 +25265,7 @@
    "id": "sculpin",
    "name": "Sculpin",
    "section": "fishing-items",
-   "img": "i-sculpin.png",
+   "img": "i-sculpin.webp",
    "isFish": true,
    "facts": [
     [
@@ -25324,7 +25324,7 @@
    "id": "seaweed",
    "name": "Seaweed",
    "section": "seasonings",
-   "img": "i-seaweed.png",
+   "img": "i-seaweed.webp",
    "facts": [
     [
      "Category",
@@ -25372,7 +25372,7 @@
    "id": "sencha-tea",
    "name": "Sencha Tea",
    "section": "recipes",
-   "img": "r-sencha-tea.png",
+   "img": "r-sencha-tea.webp",
    "usedIn": [],
    "usedInOptional": [
     "fried-onigiri",
@@ -25383,7 +25383,7 @@
    "id": "sencha-tea-tin",
    "name": "Sencha Tea Tin",
    "section": "processed-goods",
-   "img": "i-sencha-tea-tin.png",
+   "img": "i-sencha-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -25427,7 +25427,7 @@
    "id": "shiitake-mushroom",
    "name": "Shiitake Mushroom",
    "section": "mushrooms",
-   "img": "i-shiitake-mushroom.png",
+   "img": "i-shiitake-mushroom.webp",
    "facts": [
     [
      "Season",
@@ -25475,7 +25475,7 @@
    "id": "shimeji-mushroom",
    "name": "Shimeji Mushroom",
    "section": "mushrooms",
-   "img": "i-shimeji-mushroom.png",
+   "img": "i-shimeji-mushroom.webp",
    "facts": [
     [
      "Season",
@@ -25528,7 +25528,7 @@
    "id": "shining-fish",
    "name": "Shining Fish",
    "section": "fishing-items",
-   "img": "i-shining-fish.png",
+   "img": "i-shining-fish.webp",
    "isFish": true,
    "facts": [
     [
@@ -25578,7 +25578,7 @@
    "id": "silkie-egg",
    "name": "Silkie Egg",
    "section": "animal-products",
-   "img": "i-silkie-egg.png",
+   "img": "i-silkie-egg.webp",
    "facts": [
     [
      "Category",
@@ -25672,7 +25672,7 @@
    "id": "silkie-egg-plus",
    "name": "Silkie Egg +",
    "section": "animal-products",
-   "img": "i-silkie-egg-plus.png",
+   "img": "i-silkie-egg-plus.webp",
    "facts": [
     [
      "Category",
@@ -25769,7 +25769,7 @@
    "id": "silver-carp",
    "name": "Silver Carp",
    "section": "fishing-items",
-   "img": "i-silver-carp.png",
+   "img": "i-silver-carp.webp",
    "isFish": true,
    "facts": [
     [
@@ -25833,7 +25833,7 @@
    "id": "simmered-seaweed",
    "name": "Simmered Seaweed",
    "section": "recipes",
-   "img": "r-simmered-seaweed.png",
+   "img": "r-simmered-seaweed.webp",
    "usedIn": [],
    "usedInOptional": [
     "cooked-rice"
@@ -25843,7 +25843,7 @@
    "id": "snakehead",
    "name": "Snakehead",
    "section": "fishing-items",
-   "img": "i-snakehead.png",
+   "img": "i-snakehead.webp",
    "isFish": true,
    "facts": [
     [
@@ -25901,7 +25901,7 @@
    "id": "soy-milk",
    "name": "Soy Milk",
    "section": "recipes",
-   "img": "r-soy-milk.png",
+   "img": "r-soy-milk.webp",
    "usedIn": [
     "bok-choy-soy-cream-stew",
     "soy-milk-pudding",
@@ -25918,7 +25918,7 @@
    "id": "soy-sauce",
    "name": "Soy Sauce",
    "section": "processed-goods",
-   "img": "i-soy-sauce.png",
+   "img": "i-soy-sauce.webp",
    "facts": [
     [
      "Category",
@@ -26012,7 +26012,7 @@
    "id": "soybean-flour",
    "name": "Soybean Flour",
    "section": "processed-goods",
-   "img": "i-soybean-flour.png",
+   "img": "i-soybean-flour.webp",
    "facts": [
     [
      "Category",
@@ -26055,7 +26055,7 @@
    "id": "spice",
    "name": "Spice",
    "section": "processed-goods",
-   "img": "i-spice.png",
+   "img": "i-spice.webp",
    "facts": [
     [
      "Category",
@@ -26096,7 +26096,7 @@
    "id": "spring-blend-tea-tin",
    "name": "Spring Blend Tea Tin",
    "section": "processed-goods",
-   "img": "i-spring-blend-tea-tin.png",
+   "img": "i-spring-blend-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -26149,7 +26149,7 @@
    "id": "spring-juice",
    "name": "Spring Juice",
    "section": "recipes",
-   "img": "r-spring-juice.png",
+   "img": "r-spring-juice.webp",
    "usedIn": [
     "specialty-juice"
    ],
@@ -26159,7 +26159,7 @@
    "id": "stone-moroko",
    "name": "Stone Moroko",
    "section": "fishing-items",
-   "img": "i-stone-moroko.png",
+   "img": "i-stone-moroko.webp",
    "isFish": true,
    "facts": [
     [
@@ -26219,7 +26219,7 @@
    "id": "strawberry-jam",
    "name": "Strawberry Jam",
    "section": "recipes",
-   "img": "r-strawberry-jam.png",
+   "img": "r-strawberry-jam.webp",
    "usedIn": [
     "jam-filled-bun",
     "jam-tea"
@@ -26232,7 +26232,7 @@
    "id": "strawberry-juice",
    "name": "Strawberry Juice",
    "section": "recipes",
-   "img": "r-strawberry-juice.png",
+   "img": "r-strawberry-juice.webp",
    "usedIn": [
     "spring-juice"
    ],
@@ -26242,7 +26242,7 @@
    "id": "strawberry-tea-tin",
    "name": "Strawberry Tea Tin",
    "section": "processed-goods",
-   "img": "i-strawberry-tea-tin.png",
+   "img": "i-strawberry-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -26287,7 +26287,7 @@
    "id": "sugar",
    "name": "Sugar",
    "section": "processed-goods",
-   "img": "i-sugar.png",
+   "img": "i-sugar.webp",
    "facts": [
     [
      "Category",
@@ -26447,7 +26447,7 @@
    "id": "sugarcane",
    "name": "Sugarcane",
    "section": "seasonings",
-   "img": "i-sugarcane.png",
+   "img": "i-sugarcane.webp",
    "extra": true,
    "facts": [
     [
@@ -26478,7 +26478,7 @@
    "id": "summer-blend-tea-tin",
    "name": "Summer Blend Tea Tin",
    "section": "processed-goods",
-   "img": "i-summer-blend-tea-tin.png",
+   "img": "i-summer-blend-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -26531,7 +26531,7 @@
    "id": "summer-juice",
    "name": "Summer Juice",
    "section": "recipes",
-   "img": "r-summer-juice.png",
+   "img": "r-summer-juice.webp",
    "usedIn": [
     "specialty-juice"
    ],
@@ -26541,7 +26541,7 @@
    "id": "supreme-curry",
    "name": "Supreme Curry",
    "section": "recipes",
-   "img": "r-supreme-curry.png",
+   "img": "r-supreme-curry.webp",
    "usedIn": [
     "ultimate-curry"
    ],
@@ -26551,7 +26551,7 @@
    "id": "sweetfish",
    "name": "Sweetfish",
    "section": "fishing-items",
-   "img": "i-sweetfish.png",
+   "img": "i-sweetfish.webp",
    "isFish": true,
    "facts": [
     [
@@ -26614,7 +26614,7 @@
    "id": "tamoroko",
    "name": "Tamoroko",
    "section": "fishing-items",
-   "img": "i-tamoroko.png",
+   "img": "i-tamoroko.webp",
    "isFish": true,
    "facts": [
     [
@@ -26672,7 +26672,7 @@
    "id": "tempura",
    "name": "Tempura",
    "section": "recipes",
-   "img": "r-tempura.png",
+   "img": "r-tempura.webp",
    "usedIn": [
     "tempura-rice-bowl",
     "tempura-soba",
@@ -26684,7 +26684,7 @@
    "id": "three-lips-carp",
    "name": "Three-Lips Carp",
    "section": "fishing-items",
-   "img": "i-three-lips-carp.png",
+   "img": "i-three-lips-carp.webp",
    "isFish": true,
    "facts": [
     [
@@ -26741,7 +26741,7 @@
    "id": "toast",
    "name": "Toast",
    "section": "recipes",
-   "img": "r-toast.png",
+   "img": "r-toast.webp",
    "usedIn": [],
    "usedInOptional": [
     "raclette-cheese"
@@ -26751,7 +26751,7 @@
    "id": "tofu",
    "name": "Tofu",
    "section": "recipes",
-   "img": "r-tofu.png",
+   "img": "r-tofu.webp",
    "usedIn": [
     "boiled-tofu",
     "chilled-tofu",
@@ -26770,7 +26770,7 @@
    "id": "urchin",
    "name": "Urchin",
    "section": "seasonings",
-   "img": "i-urchin.png",
+   "img": "i-urchin.webp",
    "facts": [
     [
      "Category",
@@ -26805,7 +26805,7 @@
    "id": "vinegar",
    "name": "Vinegar",
    "section": "processed-goods",
-   "img": "i-vinegar.png",
+   "img": "i-vinegar.webp",
    "facts": [
     [
      "Category",
@@ -26854,7 +26854,7 @@
    "id": "walnut",
    "name": "Walnut",
    "section": "forageables",
-   "img": "i-walnut.png",
+   "img": "i-walnut.webp",
    "facts": [
     [
      "Category",
@@ -26889,7 +26889,7 @@
    "id": "walnut-cookies",
    "name": "Walnut Cookies",
    "section": "recipes",
-   "img": "r-walnut-cookies.png",
+   "img": "r-walnut-cookies.webp",
    "usedIn": [],
    "usedInOptional": [
     "trifle"
@@ -26899,7 +26899,7 @@
    "id": "watermelon-tea-tin",
    "name": "Watermelon Tea Tin",
    "section": "processed-goods",
-   "img": "i-watermelon-tea-tin.png",
+   "img": "i-watermelon-tea-tin.webp",
    "facts": [
     [
      "Category",
@@ -26944,7 +26944,7 @@
    "id": "wels-catfish",
    "name": "Wels Catfish",
    "section": "fishing-items",
-   "img": "i-wels-catfish.png",
+   "img": "i-wels-catfish.webp",
    "isFish": true,
    "facts": [
     [
@@ -26996,7 +26996,7 @@
    "id": "wheat-flour",
    "name": "Wheat Flour",
    "section": "processed-goods",
-   "img": "i-wheat-flour.png",
+   "img": "i-wheat-flour.webp",
    "facts": [
     [
      "Category",
@@ -27100,7 +27100,7 @@
    "id": "white-bread",
    "name": "White Bread",
    "section": "recipes",
-   "img": "r-white-bread.png",
+   "img": "r-white-bread.webp",
    "usedIn": [
     "burgundy-fondue",
     "cheese-fondue",
@@ -27120,7 +27120,7 @@
    "id": "white-breadcrumbs",
    "name": "White Breadcrumbs",
    "section": "processed-goods",
-   "img": "i-white-breadcrumbs.png",
+   "img": "i-white-breadcrumbs.webp",
    "facts": [
     [
      "Category",
@@ -27162,7 +27162,7 @@
    "id": "willow-shiner",
    "name": "Willow Shiner",
    "section": "fishing-items",
-   "img": "i-willow-shiner.png",
+   "img": "i-willow-shiner.webp",
    "isFish": true,
    "facts": [
     [
@@ -27217,7 +27217,7 @@
    "id": "yellow-perch",
    "name": "Yellow Perch",
    "section": "fishing-items",
-   "img": "i-yellow-perch.png",
+   "img": "i-yellow-perch.webp",
    "isFish": true,
    "facts": [
     [
@@ -27281,7 +27281,7 @@
    "id": "yogurt",
    "name": "Yogurt",
    "section": "processed-goods",
-   "img": "i-yogurt.png",
+   "img": "i-yogurt.webp",
    "facts": [
     [
      "Category",
@@ -27340,7 +27340,7 @@
    "id": "yogurt-plus",
    "name": "Yogurt +",
    "section": "processed-goods",
-   "img": "i-yogurt-plus.png",
+   "img": "i-yogurt-plus.webp",
    "facts": [
     [
      "Category",

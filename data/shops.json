@@ -10,7 +10,7 @@
    "hours": "8:00AM – 10:00PM",
    "days": "Monday – Thursday, Sunday (Closed Fridays & Saturdays)",
    "stall": false,
-   "img": "s-miguels-mercantile.jpg",
+   "img": "s-miguels-mercantile.webp",
    "unlock": "",
    "about": [
     "In Story of Seasons: Grand Bazaar, Miguel’s Mercantile is one of two permanent shops in Zephyr Town.",
@@ -24,7 +24,7 @@
       {
        "name": "Turnip Seeds",
        "id": "turnip",
-       "img": "w-turnip-seeds.png",
+       "img": "w-turnip-seeds.webp",
        "star": "0.5",
        "bits": [
         "Spring"
@@ -34,7 +34,7 @@
       {
        "name": "Baby Blue Seeds",
        "id": null,
-       "img": "w-baby-blue-seeds.png",
+       "img": "w-baby-blue-seeds.webp",
        "star": "0.5",
        "bits": [
         "Spring"
@@ -44,7 +44,7 @@
       {
        "name": "Radish Seeds",
        "id": "radish",
-       "img": "w-radish-seeds.png",
+       "img": "w-radish-seeds.webp",
        "star": "0.5",
        "bits": [
         "Spring, Summer, Autumn"
@@ -54,7 +54,7 @@
       {
        "name": "Daikon Radish Seeds",
        "id": "daikon-radish",
-       "img": "w-daikon-radish-seeds.png",
+       "img": "w-daikon-radish-seeds.webp",
        "star": "0.5",
        "bits": [
         "Spring, Winter"
@@ -64,7 +64,7 @@
       {
        "name": "Pumpkin Seeds",
        "id": "pumpkin",
-       "img": "w-pumpkin-seeds.png",
+       "img": "w-pumpkin-seeds.webp",
        "star": "0.5",
        "bits": [
         "Summer"
@@ -74,7 +74,7 @@
       {
        "name": "Hibiscus Seeds",
        "id": null,
-       "img": "w-hibiscus-seeds.png",
+       "img": "w-hibiscus-seeds.webp",
        "star": "0.5",
        "bits": [
         "Summer"
@@ -84,7 +84,7 @@
       {
        "name": "Tomato Seeds",
        "id": "tomato",
-       "img": "w-tomato-seeds.png",
+       "img": "w-tomato-seeds.webp",
        "star": "0.5",
        "bits": [
         "Summer, Autumn"
@@ -94,7 +94,7 @@
       {
        "name": "Spinach Seeds",
        "id": "spinach",
-       "img": "w-spinach-seeds.png",
+       "img": "w-spinach-seeds.webp",
        "star": "0.5",
        "bits": [
         "Autumn"
@@ -104,7 +104,7 @@
       {
        "name": "Rose Seeds",
        "id": null,
-       "img": "w-rose-seeds.png",
+       "img": "w-rose-seeds.webp",
        "star": "0.5",
        "bits": [
         "Autumn"
@@ -114,7 +114,7 @@
       {
        "name": "Burdock Seeds",
        "id": "burdock",
-       "img": "w-burdock-seeds.png",
+       "img": "w-burdock-seeds.webp",
        "star": "0.5",
        "bits": [
         "Winter"
@@ -124,7 +124,7 @@
       {
        "name": "Primrose Seeds",
        "id": null,
-       "img": "w-primrose-seeds.png",
+       "img": "w-primrose-seeds.webp",
        "star": "0.5",
        "bits": [
         "Winter"
@@ -198,7 +198,7 @@
       {
        "name": "Shimeji Spores",
        "id": null,
-       "img": "w-shimeji-spores.png",
+       "img": "w-shimeji-spores.webp",
        "star": "0.5",
        "bits": [],
        "price": "168 G"
@@ -294,7 +294,7 @@
    "hours": "9:00AM – 10:00PM",
    "days": "Monday – Wednesday, Friday, Sunday (Closed Thursdays & Saturdays)",
    "stall": false,
-   "img": "s-cafe-madeleine.jpg",
+   "img": "s-cafe-madeleine.webp",
    "unlock": "",
    "about": [
     "Café Madeleine is one of two permanent shops in Zephyr Town. It is run by Madeleine and the shop sells various cooked dishes.",
@@ -738,7 +738,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-miguels-mercantile-bazaar-branch.jpg",
+   "img": "s-miguels-mercantile-bazaar-branch.webp",
    "unlock": "",
    "about": [
     "In Story of Seasons: Grand Bazaar, Miguel’s Mercantile: Bazaar Branch is one of 21 stalls available at the weekly bazaar. It’s also one of the four stalls that are unlocked by default.",
@@ -815,7 +815,7 @@
       {
        "name": "Strawberry Seeds",
        "id": "strawberry",
-       "img": "w-strawberry-seeds.png",
+       "img": "w-strawberry-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -826,7 +826,7 @@
       {
        "name": "Rice Seeds",
        "id": "rice",
-       "img": "w-rice-seeds.png",
+       "img": "w-rice-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -837,7 +837,7 @@
       {
        "name": "Soybean Seeds",
        "id": "soybean",
-       "img": "w-soybean-seeds.png",
+       "img": "w-soybean-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -848,7 +848,7 @@
       {
        "name": "Wheat Seeds",
        "id": "wheat",
-       "img": "w-wheat-seeds.png",
+       "img": "w-wheat-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -859,7 +859,7 @@
       {
        "name": "Tea Seeds",
        "id": null,
-       "img": "w-tea-seeds.png",
+       "img": "w-tea-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -870,7 +870,7 @@
       {
        "name": "Potato Seeds",
        "id": "potato",
-       "img": "w-potato-seeds.png",
+       "img": "w-potato-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -882,7 +882,7 @@
       {
        "name": "Onion Seeds",
        "id": "onion",
-       "img": "w-onion-seeds.png",
+       "img": "w-onion-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -893,7 +893,7 @@
       {
        "name": "Cabbage Seeds",
        "id": "cabbage",
-       "img": "w-cabbage-seeds.png",
+       "img": "w-cabbage-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -905,7 +905,7 @@
       {
        "name": "Baby Blue Seeds",
        "id": null,
-       "img": "w-baby-blue-seeds.png",
+       "img": "w-baby-blue-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -916,7 +916,7 @@
       {
        "name": "Pansy Seeds",
        "id": null,
-       "img": "w-pansy-seeds.png",
+       "img": "w-pansy-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -927,7 +927,7 @@
       {
        "name": "Buttercup Seeds",
        "id": null,
-       "img": "w-buttercup-seeds.png",
+       "img": "w-buttercup-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -938,7 +938,7 @@
       {
        "name": "Cherry Seedling",
        "id": "cherry",
-       "img": "w-cherry-seedling.png",
+       "img": "w-cherry-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -949,7 +949,7 @@
       {
        "name": "Watermelon Seeds",
        "id": "watermelon",
-       "img": "w-watermelon-seeds.png",
+       "img": "w-watermelon-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -960,7 +960,7 @@
       {
        "name": "Cucumber Seeds",
        "id": "cucumber",
-       "img": "w-cucumber-seeds.png",
+       "img": "w-cucumber-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -971,7 +971,7 @@
       {
        "name": "Pineapple Seeds",
        "id": "pineapple",
-       "img": "w-pineapple-seeds.png",
+       "img": "w-pineapple-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -983,7 +983,7 @@
       {
        "name": "Green Bell Pepper Seeds",
        "id": "green-bell-pepper",
-       "img": "w-green-bell-pepper-seeds.png",
+       "img": "w-green-bell-pepper-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -995,7 +995,7 @@
       {
        "name": "Melon Seeds",
        "id": "melon",
-       "img": "w-melon-seeds.png",
+       "img": "w-melon-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1007,7 +1007,7 @@
       {
        "name": "Hibiscus Seeds",
        "id": null,
-       "img": "w-hibiscus-seeds.png",
+       "img": "w-hibiscus-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1018,7 +1018,7 @@
       {
        "name": "Petunia Seeds",
        "id": null,
-       "img": "w-petunia-seeds.png",
+       "img": "w-petunia-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1029,7 +1029,7 @@
       {
        "name": "Marigold Seeds",
        "id": null,
-       "img": "w-marigold-seeds.png",
+       "img": "w-marigold-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1040,7 +1040,7 @@
       {
        "name": "Almond Seedling",
        "id": "almond",
-       "img": "w-almond-seedling.png",
+       "img": "w-almond-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -1051,7 +1051,7 @@
       {
        "name": "Chili Pepper Seeds",
        "id": "chili-pepper",
-       "img": "w-chili-pepper-seeds.png",
+       "img": "w-chili-pepper-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1062,7 +1062,7 @@
       {
        "name": "Sweet Potato Seeds",
        "id": "sweet-potato",
-       "img": "w-sweet-potato-seeds.png",
+       "img": "w-sweet-potato-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1073,7 +1073,7 @@
       {
        "name": "Rose Seeds",
        "id": null,
-       "img": "w-rose-seeds.png",
+       "img": "w-rose-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1084,7 +1084,7 @@
       {
        "name": "Clematis Seeds",
        "id": null,
-       "img": "w-clematis-seeds.png",
+       "img": "w-clematis-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1095,7 +1095,7 @@
       {
        "name": "Daisy Seeds",
        "id": null,
-       "img": "w-daisy-seeds.png",
+       "img": "w-daisy-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1106,7 +1106,7 @@
       {
        "name": "Cauliflower Seeds",
        "id": "cauliflower",
-       "img": "w-cauliflower-seeds.png",
+       "img": "w-cauliflower-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1118,7 +1118,7 @@
       {
        "name": "Blueberry Seedling",
        "id": "blueberry",
-       "img": "w-blueberry-seedling.png",
+       "img": "w-blueberry-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -1129,7 +1129,7 @@
       {
        "name": "Broccoli Seeds",
        "id": "broccoli",
-       "img": "w-broccoli-seeds.png",
+       "img": "w-broccoli-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1141,7 +1141,7 @@
       {
        "name": "Primrose Seeds",
        "id": null,
-       "img": "w-primrose-seeds.png",
+       "img": "w-primrose-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1152,7 +1152,7 @@
       {
        "name": "Begonia Seeds",
        "id": null,
-       "img": "w-begonia-seeds.png",
+       "img": "w-begonia-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1163,7 +1163,7 @@
       {
        "name": "Bellflower Seeds",
        "id": null,
-       "img": "w-bellflower-seeds.png",
+       "img": "w-bellflower-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -1184,7 +1184,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-wilburs-workshop.jpg",
+   "img": "s-wilburs-workshop.webp",
    "unlock": "",
    "about": [
     "Wilbur’s Workshop is one of 21 stalls available at the weekly bazaar, and it is one of four stalls that are unlocked by default.",
@@ -1406,7 +1406,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-ramons-critters.jpg",
+   "img": "s-ramons-critters.webp",
    "unlock": "",
    "about": [
     "Ramon’s Critters is one of 21 stalls at the weekly bazaar, and one of the four that are unlocked by default.",
@@ -1897,7 +1897,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-felixs-fixings.jpg",
+   "img": "s-felixs-fixings.webp",
    "unlock": "",
    "about": [
     "Felix’s Fixings is one of the 21 bazaar stalls operating each week, and is one of four stalls that get unlocked automatically.",
@@ -2160,7 +2160,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-rebeccas-decor.jpg",
+   "img": "s-rebeccas-decor.webp",
    "unlock": "Bazaar rank 2, then the request “Bazaar Decor for Sale?”",
    "about": [
     "Rebecca’s Decor is one of the 21 stalls at the bazaar.",
@@ -3125,7 +3125,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-fuzzy-friends-shelter.jpg",
+   "img": "s-fuzzy-friends-shelter.webp",
    "unlock": "Bazaar rank 2, then the request “SOS! Runaway Birds!”",
    "about": [
     "Fuzzy Friends Shelter is one of 21 unlockable stalls at the bazaar. It offers free animal rehoming services for unwanted barn animals and pets.",
@@ -3145,7 +3145,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-happy-shoppe.jpg",
+   "img": "s-happy-shoppe.webp",
    "unlock": "Bazaar rank 2",
    "about": [
     "In Story of Seasons: Grand Bazaar, the Happy Shoppe is one of 21 stalls available at the bazaar each week. It will be unlocked automatically after you reach Bazaar Rank 2.",
@@ -3258,7 +3258,7 @@
       {
        "name": "Turnip Seeds",
        "id": "turnip",
-       "img": "w-turnip-seeds.png",
+       "img": "w-turnip-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3266,7 +3266,7 @@
       {
        "name": "Strawberry Seeds",
        "id": "strawberry",
-       "img": "w-strawberry-seeds.png",
+       "img": "w-strawberry-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3274,7 +3274,7 @@
       {
        "name": "Watermelon Seeds",
        "id": "watermelon",
-       "img": "w-watermelon-seeds.png",
+       "img": "w-watermelon-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3282,7 +3282,7 @@
       {
        "name": "Red Bell Pepper Seeds",
        "id": "red-bell-pepper",
-       "img": "w-red-bell-pepper-seeds.png",
+       "img": "w-red-bell-pepper-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3290,7 +3290,7 @@
       {
        "name": "Cauliflower Seeds",
        "id": "cauliflower",
-       "img": "w-cauliflower-seeds.png",
+       "img": "w-cauliflower-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3298,7 +3298,7 @@
       {
        "name": "Sweet Potato Seeds",
        "id": "sweet-potato",
-       "img": "w-sweet-potato-seeds.png",
+       "img": "w-sweet-potato-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3306,7 +3306,7 @@
       {
        "name": "Napa Cabbage Seeds",
        "id": "napa-cabbage",
-       "img": "w-napa-cabbage-seeds.png",
+       "img": "w-napa-cabbage-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3322,7 +3322,7 @@
       {
        "name": "Rice Seeds",
        "id": "rice",
-       "img": "w-rice-seeds.png",
+       "img": "w-rice-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3330,7 +3330,7 @@
       {
        "name": "Soybean Seeds",
        "id": "soybean",
-       "img": "w-soybean-seeds.png",
+       "img": "w-soybean-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3338,7 +3338,7 @@
       {
        "name": "Wheat Seeds",
        "id": "wheat",
-       "img": "w-wheat-seeds.png",
+       "img": "w-wheat-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3346,7 +3346,7 @@
       {
        "name": "Tea Seeds",
        "id": null,
-       "img": "w-tea-seeds.png",
+       "img": "w-tea-seeds.webp",
        "star": "0.5",
        "bits": [],
        "price": "1,000 HE"
@@ -3652,7 +3652,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-ailes-dange-boutique.jpg",
+   "img": "s-ailes-dange-boutique.webp",
    "unlock": "Bazaar rank 2, then the request “Bringing Fashion to the Bazaar”",
    "about": [
     "Ailes D’ange Boutique is one of 21 unlockable stalls at the bazaar. It is unlocked after you reach Bazaar Rank 2 and after you complete the request “Bring Fashion to the Bazaar”.",
@@ -3671,7 +3671,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-thats-a-wrap.jpg",
+   "img": "s-thats-a-wrap.webp",
    "unlock": "Bazaar rank 3, then the request “A Giftwrap Stall at the Bazaar”",
    "about": [
     "That’s a Wrap is one of 21 stalls available at the bazaar each week.",
@@ -3722,7 +3722,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-garons-construction.jpg",
+   "img": "s-garons-construction.webp",
    "unlock": "Bazaar rank 3, then the request “Garon Aims to Set Up Shop”",
    "about": [
     "Garon’s Construction is one of 21 stalls at the bazaar each week, run by Garon.",
@@ -3864,7 +3864,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-heavy-lifters.jpg",
+   "img": "s-heavy-lifters.webp",
    "unlock": "Bazaar rank 3, then the request “Prepping for Some Heavy Lifting”",
    "about": [
     "Heavy Lifters is one of 21 stalls available at the bazaar each week. It gets unlocked after you reach Bazaar Rank 3 and after you complete the request “Prepping for Some Heavy Lifting”.",
@@ -3942,7 +3942,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-the-emp-ore-ium.jpg",
+   "img": "s-the-emp-ore-ium.webp",
    "unlock": "Bazaar rank 3, then the request “Ore You Ready to Sell?”",
    "about": [
     "The Emp-ore-ium is one of the 21 stalls available at the weekly bazaar. It is run by Lloyd, who sells rocks, ores, and gems.",
@@ -4106,7 +4106,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-treasureland.jpg",
+   "img": "s-treasureland.webp",
    "unlock": "Bazaar rank 4, then the request “Charles Has Plans”",
    "about": [
     "Treasureland is a stall at the weekly bazaar that’s run by Charles.",
@@ -4163,7 +4163,7 @@
       {
        "name": "Small Fish Bait",
        "id": null,
-       "img": "w-small-fish-bait.png",
+       "img": "w-small-fish-bait.webp",
        "star": null,
        "bits": [],
        "price": "1 recyclable"
@@ -4171,7 +4171,7 @@
       {
        "name": "Medium Fish Bait",
        "id": null,
-       "img": "w-medium-fish-bait.png",
+       "img": "w-medium-fish-bait.webp",
        "star": null,
        "bits": [],
        "price": "1 recyclable"
@@ -4179,7 +4179,7 @@
       {
        "name": "Large Fish Bait",
        "id": null,
-       "img": "w-large-fish-bait.png",
+       "img": "w-large-fish-bait.webp",
        "star": null,
        "bits": [],
        "price": "2 recyclables"
@@ -4187,7 +4187,7 @@
       {
        "name": "Guardian Bait",
        "id": null,
-       "img": "w-guardian-bait.png",
+       "img": "w-guardian-bait.webp",
        "star": null,
        "bits": [],
        "price": "5 recyclables"
@@ -4401,7 +4401,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-fruitopia.jpg",
+   "img": "s-fruitopia.webp",
    "unlock": "Bazaar rank 4, then the request “Sophie’s Choice”",
    "about": [
     "Fruitopia is one of the stalls available at the bazaar each week, offering all varieties of fruit tree seedlings.",
@@ -4428,7 +4428,7 @@
       {
        "name": "Cherry Seedling",
        "id": "cherry",
-       "img": "w-cherry-seedling.png",
+       "img": "w-cherry-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4439,7 +4439,7 @@
       {
        "name": "Coffee Seedling",
        "id": null,
-       "img": "w-coffee-seedling.png",
+       "img": "w-coffee-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4450,7 +4450,7 @@
       {
        "name": "Avocado Seedling",
        "id": "avocado",
-       "img": "w-avocado-seedling.png",
+       "img": "w-avocado-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4461,7 +4461,7 @@
       {
        "name": "Orange Seedling",
        "id": "orange",
-       "img": "w-orange-seedling.png",
+       "img": "w-orange-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4472,7 +4472,7 @@
       {
        "name": "Almond Seedling",
        "id": "almond",
-       "img": "w-almond-seedling.png",
+       "img": "w-almond-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4483,7 +4483,7 @@
       {
        "name": "Banana Seedling",
        "id": "banana",
-       "img": "w-banana-seedling.png",
+       "img": "w-banana-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4494,7 +4494,7 @@
       {
        "name": "Peach Seedling",
        "id": "peach",
-       "img": "w-peach-seedling.png",
+       "img": "w-peach-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4505,7 +4505,7 @@
       {
        "name": "Lemon Seedling",
        "id": "lemon",
-       "img": "w-lemon-seedling.png",
+       "img": "w-lemon-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4516,7 +4516,7 @@
       {
        "name": "Blueberry Seedling",
        "id": "blueberry",
-       "img": "w-blueberry-seedling.png",
+       "img": "w-blueberry-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4527,7 +4527,7 @@
       {
        "name": "Red Grape Seedling",
        "id": null,
-       "img": "w-red-grape-seedling.png",
+       "img": "w-red-grape-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4538,7 +4538,7 @@
       {
        "name": "Green Grape Seedling",
        "id": null,
-       "img": "w-green-grape-seedling.png",
+       "img": "w-green-grape-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4549,7 +4549,7 @@
       {
        "name": "Apple Seedling",
        "id": "apple",
-       "img": "w-apple-seedling.png",
+       "img": "w-apple-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4560,7 +4560,7 @@
       {
        "name": "Mango Seedling",
        "id": "mango",
-       "img": "w-mango-seedling.png",
+       "img": "w-mango-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4572,7 +4572,7 @@
       {
        "name": "Cacao Seedling",
        "id": null,
-       "img": "w-cacao-seedling.png",
+       "img": "w-cacao-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4584,7 +4584,7 @@
       {
        "name": "Olive Seedling",
        "id": "olive",
-       "img": "w-olive-seedling.png",
+       "img": "w-olive-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -4606,7 +4606,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-mini-madeleines.jpg",
+   "img": "s-mini-madeleines.webp",
    "unlock": "Bazaar rank 4, then the request “Café Madeleine’s Expanding”",
    "about": [
     "Mini Madeleine’s is one of the 21 available stalls at the bazaar each week.",
@@ -5208,7 +5208,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-paradise-sundries.jpg",
+   "img": "s-paradise-sundries.webp",
    "unlock": "Bazaar rank 4, then the request “Ronaldo Wants to Open a Stall”",
    "about": [
     "Paradise Sundries is one of 21 stalls available at the bazaar each week. It sells rare seeds and cooking ingredients.",
@@ -5224,7 +5224,7 @@
       {
        "name": "Asparagus Seeds",
        "id": "asparagus",
-       "img": "w-asparagus-seeds.png",
+       "img": "w-asparagus-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5235,7 +5235,7 @@
       {
        "name": "Garlic Seeds",
        "id": "garlic",
-       "img": "w-garlic-seeds.png",
+       "img": "w-garlic-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5246,7 +5246,7 @@
       {
        "name": "Corn Seeds",
        "id": "corn",
-       "img": "w-corn-seeds.png",
+       "img": "w-corn-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5257,7 +5257,7 @@
       {
        "name": "Eggplant Seeds",
        "id": "eggplant",
-       "img": "w-eggplant-seeds.png",
+       "img": "w-eggplant-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5268,7 +5268,7 @@
       {
        "name": "Red Bell Pepper Seeds",
        "id": "red-bell-pepper",
-       "img": "w-red-bell-pepper-seeds.png",
+       "img": "w-red-bell-pepper-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5279,7 +5279,7 @@
       {
        "name": "Sunflower Seeds",
        "id": null,
-       "img": "w-sunflower-seeds.png",
+       "img": "w-sunflower-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5290,7 +5290,7 @@
       {
        "name": "Carrot Seeds",
        "id": "carrot",
-       "img": "w-carrot-seeds.png",
+       "img": "w-carrot-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5301,7 +5301,7 @@
       {
        "name": "Chrysanthemum Seeds",
        "id": null,
-       "img": "w-chrysanthemum-seeds.png",
+       "img": "w-chrysanthemum-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5312,7 +5312,7 @@
       {
        "name": "Bok Choy Seeds",
        "id": "bok-choy",
-       "img": "w-bok-choy-seeds.png",
+       "img": "w-bok-choy-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5323,7 +5323,7 @@
       {
        "name": "Napa Cabbage Seeds",
        "id": "napa-cabbage",
-       "img": "w-napa-cabbage-seeds.png",
+       "img": "w-napa-cabbage-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5334,7 +5334,7 @@
       {
        "name": "Green Onion Seeds",
        "id": "green-onion",
-       "img": "w-green-onion-seeds.png",
+       "img": "w-green-onion-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5345,7 +5345,7 @@
       {
        "name": "Cineraria Seeds",
        "id": null,
-       "img": "w-cineraria-seeds.png",
+       "img": "w-cineraria-seeds.webp",
        "star": "0.5",
        "bits": [
         "99 in stock",
@@ -5356,7 +5356,7 @@
       {
        "name": "Shiitake Spores",
        "id": null,
-       "img": "w-shiitake-spores.png",
+       "img": "w-shiitake-spores.webp",
        "star": "0.5",
        "bits": [
         "10 in stock"
@@ -5366,7 +5366,7 @@
       {
        "name": "Shimeji Spores",
        "id": null,
-       "img": "w-shimeji-spores.png",
+       "img": "w-shimeji-spores.webp",
        "star": "0.5",
        "bits": [
         "10 in stock"
@@ -5376,7 +5376,7 @@
       {
        "name": "Common Spores",
        "id": null,
-       "img": "w-common-spores.png",
+       "img": "w-common-spores.webp",
        "star": "0.5",
        "bits": [
         "10 in stock"
@@ -5386,7 +5386,7 @@
       {
        "name": "Porcini Spores",
        "id": null,
-       "img": "w-porcini-spores.png",
+       "img": "w-porcini-spores.webp",
        "star": "0.5",
        "bits": [
         "10 in stock",
@@ -5397,7 +5397,7 @@
       {
        "name": "Morel Spores",
        "id": null,
-       "img": "w-morel-spores.png",
+       "img": "w-morel-spores.webp",
        "star": "0.5",
        "bits": [
         "10 in stock",
@@ -5528,7 +5528,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-felipes-fineries.jpg",
+   "img": "s-felipes-fineries.webp",
    "unlock": "Bazaar rank 5, then the request “Felipe Issues a Challenge”",
    "about": [
     "Felipe’s Fineries is one of 21 unlockable stalls operating at the bazaar each week.",
@@ -5643,7 +5643,7 @@
       {
        "name": "Cherry Seedling",
        "id": "cherry",
-       "img": "w-cherry-seedling.png",
+       "img": "w-cherry-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -5654,7 +5654,7 @@
       {
        "name": "Almond Seedling",
        "id": "almond",
-       "img": "w-almond-seedling.png",
+       "img": "w-almond-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -5665,7 +5665,7 @@
       {
        "name": "Blueberry Seedling",
        "id": "blueberry",
-       "img": "w-blueberry-seedling.png",
+       "img": "w-blueberry-seedling.webp",
        "star": "0.5",
        "bits": [
         "3 in stock",
@@ -5686,7 +5686,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-prize-palooza.jpg",
+   "img": "s-prize-palooza.webp",
    "unlock": "Bazaar rank 5, then the request “A Prize Stall at the Bazaar”",
    "about": [
     "Prize Palooza is one of 21 stalls available at the weekly bazaar.",
@@ -5858,7 +5858,7 @@
       {
        "name": "Matsutake Spores",
        "id": null,
-       "img": "w-matsutake-spores.png",
+       "img": "w-matsutake-spores.webp",
        "star": "4",
        "bits": [
         "★4"
@@ -6105,7 +6105,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-claras-diner.jpg",
+   "img": "s-claras-diner.webp",
    "unlock": "Bazaar rank 5, then the request “Clara’s Got a Dream”",
    "about": [
     "Clara’s Diner is one of 21 unlockable stalls operating at the bazaar each week.",
@@ -6656,7 +6656,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-nadines-bistro.jpg",
+   "img": "s-nadines-bistro.webp",
    "unlock": "Bazaar rank 6, then the request “Sharing Nadine’s Cooking”",
    "about": [
     "Nadine’s Bistro is a restaurant stall operating at the weekly bazaar. It is run by Nadine where she offers cooked dishes not available at other restaurants, giving you access to even more recipes .",
@@ -7273,7 +7273,7 @@
    "hours": "10:00AM – 6:59PM",
    "days": "Saturdays",
    "stall": true,
-   "img": "s-fortunes-favor.jpg",
+   "img": "s-fortunes-favor.webp",
    "unlock": "Bazaar rank 6, then the request “Telling Fortunes at the Bazaar”",
    "about": [
     "In Story of Seasons: Grand Bazaar, Fortune’s Favor is one of 21 unlockable stalls available at the bazaar each week.",
@@ -7325,7 +7325,7 @@
    "name": "Flat Cap",
    "color": "Black",
    "kind": "Headwear",
-   "img": "o-flat-cap.jpg",
+   "img": "o-flat-cap.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Noble Dye ×1"
@@ -7338,7 +7338,7 @@
    "name": "Flat Cap",
    "color": "Red",
    "kind": "Headwear",
-   "img": "o-flat-cap.jpg",
+   "img": "o-flat-cap.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Warm Dye ×1"
@@ -7351,7 +7351,7 @@
    "name": "Flat Cap",
    "color": "Green",
    "kind": "Headwear",
-   "img": "o-flat-cap.jpg",
+   "img": "o-flat-cap.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Natural Dye ×1"
@@ -7364,7 +7364,7 @@
    "name": "Ribbon Headband",
    "color": "Black",
    "kind": "Headwear",
-   "img": "o-ribbon-headband.jpg",
+   "img": "o-ribbon-headband.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Noble Dye ×1"
@@ -7377,7 +7377,7 @@
    "name": "Ribbon Headband",
    "color": "Pink",
    "kind": "Headwear",
-   "img": "o-ribbon-headband.jpg",
+   "img": "o-ribbon-headband.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Warm Dye ×1"
@@ -7390,7 +7390,7 @@
    "name": "Ribbon Headband",
    "color": "Yellow",
    "kind": "Headwear",
-   "img": "o-ribbon-headband.jpg",
+   "img": "o-ribbon-headband.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Warm Dye ×1",
@@ -7404,7 +7404,7 @@
    "name": "Straw Boater Hat",
    "color": "Red",
    "kind": "Headwear",
-   "img": "o-straw-boater-hat.jpg",
+   "img": "o-straw-boater-hat.webp",
    "needs": [
     "Wheat ×3",
     "Warm Dye ×1"
@@ -7417,7 +7417,7 @@
    "name": "Straw Boater Hat",
    "color": "Blue",
    "kind": "Headwear",
-   "img": "o-straw-boater-hat.jpg",
+   "img": "o-straw-boater-hat.webp",
    "needs": [
     "Wheat ×3",
     "Cool Dye ×1"
@@ -7430,7 +7430,7 @@
    "name": "Straw Boater Hat",
    "color": "Black",
    "kind": "Headwear",
-   "img": "o-straw-boater-hat.jpg",
+   "img": "o-straw-boater-hat.webp",
    "needs": [
     "Wheat ×3",
     "Noble Dye ×1"
@@ -7443,7 +7443,7 @@
    "name": "Knit Hat",
    "color": "Red",
    "kind": "Headwear",
-   "img": "o-knit-hat.jpg",
+   "img": "o-knit-hat.webp",
    "needs": [
     "Suffolk Yarn ×1",
     "Warm Dye ×1"
@@ -7456,7 +7456,7 @@
    "name": "Knit Hat",
    "color": "Yellow",
    "kind": "Headwear",
-   "img": "o-knit-hat.jpg",
+   "img": "o-knit-hat.webp",
    "needs": [
     "Suffolk Yarn ×1",
     "Warm Dye ×1",
@@ -7470,7 +7470,7 @@
    "name": "Knit Hat",
    "color": "Black",
    "kind": "Headwear",
-   "img": "o-knit-hat.jpg",
+   "img": "o-knit-hat.webp",
    "needs": [
     "Suffolk Yarn ×1",
     "Noble Dye ×1"
@@ -7483,7 +7483,7 @@
    "name": "Mini-Hat",
    "color": "Purple",
    "kind": "Headwear",
-   "img": "o-mini-hat.jpg",
+   "img": "o-mini-hat.webp",
    "needs": [
     "Brown Alpaca Yarn ×2",
     "Noble Dye ×1"
@@ -7496,7 +7496,7 @@
    "name": "Mini-Hat",
    "color": "Green",
    "kind": "Headwear",
-   "img": "o-mini-hat.jpg",
+   "img": "o-mini-hat.webp",
    "needs": [
     "Brown Alpaca Yarn ×2",
     "Natural Dye ×1"
@@ -7509,7 +7509,7 @@
    "name": "Mini-Hat",
    "color": "Blue",
    "kind": "Headwear",
-   "img": "o-mini-hat.jpg",
+   "img": "o-mini-hat.webp",
    "needs": [
     "Brown Alpaca Yarn ×2",
     "Cool Dye ×1"
@@ -7522,7 +7522,7 @@
    "name": "Alpine Hat",
    "color": "Green",
    "kind": "Headwear",
-   "img": "o-alpine-hat.jpg",
+   "img": "o-alpine-hat.webp",
    "needs": [
     "Brown Alpaca Yarn ×3",
     "Suffolk Yarn ×3",
@@ -7536,7 +7536,7 @@
    "name": "Alpine Hat",
    "color": "White",
    "kind": "Headwear",
-   "img": "o-alpine-hat.jpg",
+   "img": "o-alpine-hat.webp",
    "needs": [
     "Brown Alpaca Yarn ×3",
     "Suffolk Yarn ×3",
@@ -7550,7 +7550,7 @@
    "name": "Alpine Hat",
    "color": "Blue",
    "kind": "Headwear",
-   "img": "o-alpine-hat.jpg",
+   "img": "o-alpine-hat.webp",
    "needs": [
     "Brown Alpaca Yarn ×3",
     "Suffolk Yarn ×3",
@@ -7564,7 +7564,7 @@
    "name": "Fashion Sunglasses",
    "color": "Black",
    "kind": "Headwear",
-   "img": "o-fashion-sunglasses.jpg",
+   "img": "o-fashion-sunglasses.webp",
    "needs": [
     "Iron ×30"
    ],
@@ -7576,7 +7576,7 @@
    "name": "Fashion Sunglasses",
    "color": "Silver",
    "kind": "Headwear",
-   "img": "o-fashion-sunglasses.jpg",
+   "img": "o-fashion-sunglasses.webp",
    "needs": [
     "Silver ×30"
    ],
@@ -7588,7 +7588,7 @@
    "name": "Fashion Sunglasses",
    "color": "Gold",
    "kind": "Headwear",
-   "img": "o-fashion-sunglasses.jpg",
+   "img": "o-fashion-sunglasses.webp",
    "needs": [
     "Gold ×30"
    ],
@@ -7600,7 +7600,7 @@
    "name": "Rectangle Glasses",
    "color": "Black",
    "kind": "Eyewear",
-   "img": "o-rectangle-glasses.jpg",
+   "img": "o-rectangle-glasses.webp",
    "needs": [
     "Iron ×3"
    ],
@@ -7612,7 +7612,7 @@
    "name": "Rectangle Glasses",
    "color": "Red",
    "kind": "Eyewear",
-   "img": "o-rectangle-glasses.jpg",
+   "img": "o-rectangle-glasses.webp",
    "needs": [
     "Iron ×3",
     "Warm Dye ×2"
@@ -7625,7 +7625,7 @@
    "name": "Rectangle Glasses",
    "color": "Purple",
    "kind": "Eyewear",
-   "img": "o-rectangle-glasses.jpg",
+   "img": "o-rectangle-glasses.webp",
    "needs": [
     "Iron ×3",
     "Noble Dye ×2"
@@ -7638,7 +7638,7 @@
    "name": "Oval Glasses",
    "color": "Black",
    "kind": "Eyewear",
-   "img": "o-oval-glasses.jpg",
+   "img": "o-oval-glasses.webp",
    "needs": [
     "Iron ×3"
    ],
@@ -7650,7 +7650,7 @@
    "name": "Oval Glasses",
    "color": "Green",
    "kind": "Eyewear",
-   "img": "o-oval-glasses.jpg",
+   "img": "o-oval-glasses.webp",
    "needs": [
     "Iron ×3",
     "Natural Dye ×2"
@@ -7663,7 +7663,7 @@
    "name": "Oval Glasses",
    "color": "Yellow",
    "kind": "Eyewear",
-   "img": "o-oval-glasses.jpg",
+   "img": "o-oval-glasses.webp",
    "needs": [
     "Iron ×3",
     "Warm Dye ×1",
@@ -7677,7 +7677,7 @@
    "name": "Circle Glasses",
    "color": "Black",
    "kind": "Eyewear",
-   "img": "o-circle-glasses.jpg",
+   "img": "o-circle-glasses.webp",
    "needs": [
     "Iron ×5"
    ],
@@ -7689,7 +7689,7 @@
    "name": "Circle Glasses",
    "color": "Silver",
    "kind": "Eyewear",
-   "img": "o-circle-glasses.jpg",
+   "img": "o-circle-glasses.webp",
    "needs": [
     "Silver ×5"
    ],
@@ -7701,7 +7701,7 @@
    "name": "Circle Glasses",
    "color": "Blue",
    "kind": "Eyewear",
-   "img": "o-circle-glasses.jpg",
+   "img": "o-circle-glasses.webp",
    "needs": [
     "Iron ×5",
     "Cool Dye ×2"
@@ -7714,7 +7714,7 @@
    "name": "Round Sunglasses",
    "color": "Silver",
    "kind": "Eyewear",
-   "img": "o-round-sunglasses.jpg",
+   "img": "o-round-sunglasses.webp",
    "needs": [
     "Silver ×10"
    ],
@@ -7726,7 +7726,7 @@
    "name": "Round Sunglasses",
    "color": "Gold",
    "kind": "Eyewear",
-   "img": "o-round-sunglasses.jpg",
+   "img": "o-round-sunglasses.webp",
    "needs": [
     "Gold ×10"
    ],
@@ -7738,7 +7738,7 @@
    "name": "Round Sunglasses",
    "color": "Blue",
    "kind": "Eyewear",
-   "img": "o-round-sunglasses.jpg",
+   "img": "o-round-sunglasses.webp",
    "needs": [
     "Iron ×10",
     "Cool Dye ×2"
@@ -7751,7 +7751,7 @@
    "name": "Aviator Sunglasses",
    "color": "Gold",
    "kind": "Eyewear",
-   "img": "o-aviator-sunglasses.jpg",
+   "img": "o-aviator-sunglasses.webp",
    "needs": [
     "Gold ×20"
    ],
@@ -7763,7 +7763,7 @@
    "name": "Aviator Sunglasses",
    "color": "Silver",
    "kind": "Eyewear",
-   "img": "o-aviator-sunglasses.jpg",
+   "img": "o-aviator-sunglasses.webp",
    "needs": [
     "Silver ×20"
    ],
@@ -7775,7 +7775,7 @@
    "name": "Aviator Sunglasses",
    "color": "Pink",
    "kind": "Eyewear",
-   "img": "o-aviator-sunglasses.jpg",
+   "img": "o-aviator-sunglasses.webp",
    "needs": [
     "Iron ×20",
     "Warm Dye ×2"
@@ -7788,7 +7788,7 @@
    "name": "Casual Shirt",
    "color": "Teal",
    "kind": "Clothing",
-   "img": "o-casual-shirt.jpg",
+   "img": "o-casual-shirt.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Natural Dye ×1",
@@ -7802,7 +7802,7 @@
    "name": "Casual Shirt",
    "color": "Orange",
    "kind": "Clothing",
-   "img": "o-casual-shirt.jpg",
+   "img": "o-casual-shirt.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Warm Dye ×1"
@@ -7815,7 +7815,7 @@
    "name": "Casual Shirt",
    "color": "Black",
    "kind": "Clothing",
-   "img": "o-casual-shirt.jpg",
+   "img": "o-casual-shirt.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Natural Dye ×1",
@@ -7829,7 +7829,7 @@
    "name": "Casual Shirt",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-casual-shirt.jpg",
+   "img": "o-casual-shirt.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Natural Dye ×1",
@@ -7844,7 +7844,7 @@
    "name": "Casual Shirt",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-casual-shirt.jpg",
+   "img": "o-casual-shirt.webp",
    "needs": [
     "Woolen Yarn ×2",
     "Natural Dye ×2",
@@ -7858,7 +7858,7 @@
    "name": "Bazaar Attire",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-bazaar-attire.jpg",
+   "img": "o-bazaar-attire.webp",
    "needs": [
     "Reward from Felix’s 4-Heart Request"
    ],
@@ -7870,7 +7870,7 @@
    "name": "Bazaar Attire",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-bazaar-attire.jpg",
+   "img": "o-bazaar-attire.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Warm Dye ×1"
@@ -7883,7 +7883,7 @@
    "name": "Bazaar Attire",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-bazaar-attire.jpg",
+   "img": "o-bazaar-attire.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Natural Dye ×1"
@@ -7896,7 +7896,7 @@
    "name": "Bazaar Attire",
    "color": "Purple",
    "kind": "Clothing",
-   "img": "o-bazaar-attire.jpg",
+   "img": "o-bazaar-attire.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Noble Dye ×1"
@@ -7909,7 +7909,7 @@
    "name": "Bazaar Attire",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-bazaar-attire.jpg",
+   "img": "o-bazaar-attire.webp",
    "needs": [
     "Alpaca Yarn ×2",
     "Warm Dye ×2",
@@ -7923,7 +7923,7 @@
    "name": "Overalls",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-overalls.jpg",
+   "img": "o-overalls.webp",
    "needs": [
     "Reward from Wilbur’s 8-Heart Request"
    ],
@@ -7935,7 +7935,7 @@
    "name": "Overalls",
    "color": "Red",
    "kind": "Clothing",
-   "img": "o-overalls.jpg",
+   "img": "o-overalls.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Warm Dye ×1",
@@ -7949,7 +7949,7 @@
    "name": "Overalls",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-overalls.jpg",
+   "img": "o-overalls.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Natural Dye ×1",
@@ -7963,7 +7963,7 @@
    "name": "Overalls",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-overalls.jpg",
+   "img": "o-overalls.webp",
    "needs": [
     "Woolen Yarn ×1",
     "Warm Dye ×1",
@@ -7977,7 +7977,7 @@
    "name": "Overalls",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-overalls.jpg",
+   "img": "o-overalls.webp",
    "needs": [
     "Woolen Yarn ×2",
     "Noble Dye ×2",
@@ -7992,7 +7992,7 @@
    "name": "Mini Chiffon Skirt",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-mini-chiffon-skirt.jpg",
+   "img": "o-mini-chiffon-skirt.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Cool Dye ×1",
@@ -8007,7 +8007,7 @@
    "name": "Mini Chiffon Skirt",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-mini-chiffon-skirt.jpg",
+   "img": "o-mini-chiffon-skirt.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Cool Dye ×1",
@@ -8021,7 +8021,7 @@
    "name": "Mini Chiffon Skirt",
    "color": "Purple",
    "kind": "Clothing",
-   "img": "o-mini-chiffon-skirt.jpg",
+   "img": "o-mini-chiffon-skirt.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Noble Dye ×1"
@@ -8034,7 +8034,7 @@
    "name": "Mini Chiffon Skirt",
    "color": "Brown",
    "kind": "Clothing",
-   "img": "o-mini-chiffon-skirt.jpg",
+   "img": "o-mini-chiffon-skirt.webp",
    "needs": [
     "Alpaca Yarn ×1",
     "Warm Dye ×1"
@@ -8047,7 +8047,7 @@
    "name": "Mini Chiffon Skirt",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-mini-chiffon-skirt.jpg",
+   "img": "o-mini-chiffon-skirt.webp",
    "needs": [
     "Alpaca Yarn ×2",
     "Noble Dye ×2",
@@ -8061,7 +8061,7 @@
    "name": "Zephyr Town Attire",
    "color": "Brown",
    "kind": "Clothing",
-   "img": "o-zephyr-town-attire.jpg",
+   "img": "o-zephyr-town-attire.webp",
    "needs": [
     "Reward from Stuart’s 2-Heart Request"
    ],
@@ -8073,7 +8073,7 @@
    "name": "Zephyr Town Attire",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-zephyr-town-attire.jpg",
+   "img": "o-zephyr-town-attire.webp",
    "needs": [
     "Brown Alpaca Yarn ×2",
     "Cool Dye ×2"
@@ -8086,7 +8086,7 @@
    "name": "Zephyr Town Attire",
    "color": "Purple",
    "kind": "Clothing",
-   "img": "o-zephyr-town-attire.jpg",
+   "img": "o-zephyr-town-attire.webp",
    "needs": [
     "Brown Alpaca Yarn ×2",
     "Noble Dye ×2"
@@ -8099,7 +8099,7 @@
    "name": "Zephyr Town Attire",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-zephyr-town-attire.jpg",
+   "img": "o-zephyr-town-attire.webp",
    "needs": [
     "Brown Alpaca Yarn ×2",
     "Warm Dye ×2",
@@ -8113,7 +8113,7 @@
    "name": "Zephyr Town Attire",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-zephyr-town-attire.jpg",
+   "img": "o-zephyr-town-attire.webp",
    "needs": [
     "Brown Alpaca Yarn+ ×4",
     "Alpaca Yarn+ ×4",
@@ -8128,7 +8128,7 @@
    "name": "Knit Vest",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-knit-vest.jpg",
+   "img": "o-knit-vest.webp",
    "needs": [
     "Alpaca Yarn ×2",
     "Natural Dye ×2"
@@ -8141,7 +8141,7 @@
    "name": "Knit Vest",
    "color": "Purple",
    "kind": "Clothing",
-   "img": "o-knit-vest.jpg",
+   "img": "o-knit-vest.webp",
    "needs": [
     "Alpaca Yarn ×2",
     "Noble Dye ×2"
@@ -8154,7 +8154,7 @@
    "name": "Knit Vest",
    "color": "Red",
    "kind": "Clothing",
-   "img": "o-knit-vest.jpg",
+   "img": "o-knit-vest.webp",
    "needs": [
     "Alpaca Yarn ×2",
     "Warm Dye ×2"
@@ -8167,7 +8167,7 @@
    "name": "Knit Vest",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-knit-vest.jpg",
+   "img": "o-knit-vest.webp",
    "needs": [
     "Alpaca Yarn ×2",
     "Warm Dye ×2",
@@ -8181,7 +8181,7 @@
    "name": "Knit Vest",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-knit-vest.jpg",
+   "img": "o-knit-vest.webp",
    "needs": [
     "Alpaca Yarn+ ×4",
     "Brown Alpaca Yarn+ ×4",
@@ -8196,7 +8196,7 @@
    "name": "Apron Dress",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-apron-dress.jpg",
+   "img": "o-apron-dress.webp",
    "needs": [
     "Woolen Yarn ×2",
     "Cool Dye ×2"
@@ -8209,7 +8209,7 @@
    "name": "Apron Dress",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-apron-dress.jpg",
+   "img": "o-apron-dress.webp",
    "needs": [
     "Woolen Yarn ×2",
     "Warm Dye ×2",
@@ -8223,7 +8223,7 @@
    "name": "Apron Dress",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-apron-dress.jpg",
+   "img": "o-apron-dress.webp",
    "needs": [
     "Woolen Yarn ×2",
     "Natural Dye ×2"
@@ -8236,7 +8236,7 @@
    "name": "Apron Dress",
    "color": "Pink",
    "kind": "Clothing",
-   "img": "o-apron-dress.jpg",
+   "img": "o-apron-dress.webp",
    "needs": [
     "Woolen Yarn ×2",
     "Warm Dye ×2",
@@ -8250,7 +8250,7 @@
    "name": "Apron Dress",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-apron-dress.jpg",
+   "img": "o-apron-dress.webp",
    "needs": [
     "Woolen Yarn+ ×4",
     "Suffolk Yarn+ ×4",
@@ -8265,7 +8265,7 @@
    "name": "Festival Attire",
    "color": "Red",
    "kind": "Clothing",
-   "img": "o-festival-attire.jpg",
+   "img": "o-festival-attire.webp",
    "needs": [
     "Suffolk Yarn ×2",
     "Warm Dye ×2"
@@ -8278,7 +8278,7 @@
    "name": "Festival Attire",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-festival-attire.jpg",
+   "img": "o-festival-attire.webp",
    "needs": [
     "Suffolk Yarn ×2",
     "Warm Dye ×2",
@@ -8292,7 +8292,7 @@
    "name": "Festival Attire",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-festival-attire.jpg",
+   "img": "o-festival-attire.webp",
    "needs": [
     "Suffolk Yarn ×2",
     "Natural Dye ×2"
@@ -8305,7 +8305,7 @@
    "name": "Festival Attire",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-festival-attire.jpg",
+   "img": "o-festival-attire.webp",
    "needs": [
     "Suffolk Yarn ×2",
     "Cool Dye ×2"
@@ -8318,7 +8318,7 @@
    "name": "Festival Attire",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-festival-attire.jpg",
+   "img": "o-festival-attire.webp",
    "needs": [
     "Suffolk Yarn+ ×4",
     "Woolen Yarn+ ×4",
@@ -8333,7 +8333,7 @@
    "name": "Casual Sweater",
    "color": "Red",
    "kind": "Clothing",
-   "img": "o-casual-sweater.jpg",
+   "img": "o-casual-sweater.webp",
    "needs": [
     "Woolen Yarn ×3",
     "Warm Dye ×3"
@@ -8346,7 +8346,7 @@
    "name": "Casual Sweater",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-casual-sweater.jpg",
+   "img": "o-casual-sweater.webp",
    "needs": [
     "Woolen Yarn ×3",
     "Cool Dye ×3"
@@ -8359,7 +8359,7 @@
    "name": "Casual Sweater",
    "color": "Black",
    "kind": "Clothing",
-   "img": "o-casual-sweater.jpg",
+   "img": "o-casual-sweater.webp",
    "needs": [
     "Woolen Yarn ×3",
     "Noble Dye ×3"
@@ -8372,7 +8372,7 @@
    "name": "Casual Sweater",
    "color": "White",
    "kind": "Clothing",
-   "img": "o-casual-sweater.jpg",
+   "img": "o-casual-sweater.webp",
    "needs": [
     "Woolen Yarn ×3",
     "Elegant Dye ×3"
@@ -8385,7 +8385,7 @@
    "name": "Casual Sweater",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-casual-sweater.jpg",
+   "img": "o-casual-sweater.webp",
    "needs": [
     "Woolen Yarn+ ×6",
     "Suffolk Yarn+ ×6",
@@ -8400,7 +8400,7 @@
    "name": "Sweater & Tights",
    "color": "Gray",
    "kind": "Clothing",
-   "img": "o-sweater-tights.jpg",
+   "img": "o-sweater-tights.webp",
    "needs": [
     "Suffolk Yarn ×3",
     "Elegant Dye ×3"
@@ -8413,7 +8413,7 @@
    "name": "Sweater & Tights",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-sweater-tights.jpg",
+   "img": "o-sweater-tights.webp",
    "needs": [
     "Suffolk Yarn ×3",
     "Cool Dye ×3"
@@ -8426,7 +8426,7 @@
    "name": "Sweater & Tights",
    "color": "Pink",
    "kind": "Clothing",
-   "img": "o-sweater-tights.jpg",
+   "img": "o-sweater-tights.webp",
    "needs": [
     "Suffolk Yarn ×3",
     "Elegant Dye ×3",
@@ -8440,7 +8440,7 @@
    "name": "Sweater & Tights",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-sweater-tights.jpg",
+   "img": "o-sweater-tights.webp",
    "needs": [
     "Suffolk Yarn ×3",
     "Noble Dye ×3",
@@ -8454,7 +8454,7 @@
    "name": "Sweater & Tights",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-sweater-tights.jpg",
+   "img": "o-sweater-tights.webp",
    "needs": [
     "Suffolk Yarn+ ×6",
     "Woolen Yarn+ ×6",
@@ -8469,7 +8469,7 @@
    "name": "Peacoat",
    "color": "Brown",
    "kind": "Clothing",
-   "img": "o-peacoat.jpg",
+   "img": "o-peacoat.webp",
    "needs": [
     "Reward from Jules’ 5-Heart Request"
    ],
@@ -8481,7 +8481,7 @@
    "name": "Peacoat",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-peacoat.jpg",
+   "img": "o-peacoat.webp",
    "needs": [
     "Alpaca Yarn ×3",
     "Cool Dye ×3"
@@ -8494,7 +8494,7 @@
    "name": "Peacoat",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-peacoat.jpg",
+   "img": "o-peacoat.webp",
    "needs": [
     "Alpaca Yarn ×3",
     "Natural Dye ×3"
@@ -8507,7 +8507,7 @@
    "name": "Peacoat",
    "color": "White",
    "kind": "Clothing",
-   "img": "o-peacoat.jpg",
+   "img": "o-peacoat.webp",
    "needs": [
     "Alpaca Yarn ×3",
     "Elegant Dye ×3"
@@ -8520,7 +8520,7 @@
    "name": "Peacoat",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-peacoat.jpg",
+   "img": "o-peacoat.webp",
    "needs": [
     "Alpaca Yarn+ ×6",
     "Brown Alpaca Yarn+ ×6",
@@ -8534,7 +8534,7 @@
    "name": "Glossy Jacket",
    "color": "Brown",
    "kind": "Clothing",
-   "img": "o-glossy-jacket.jpg",
+   "img": "o-glossy-jacket.webp",
    "needs": [
     "Brown Alpaca Yarn ×3",
     "Warm Dye ×3",
@@ -8548,7 +8548,7 @@
    "name": "Glossy Jacket",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-glossy-jacket.jpg",
+   "img": "o-glossy-jacket.webp",
    "needs": [
     "Brown Alpaca Yarn ×3",
     "Cool Dye ×3"
@@ -8561,7 +8561,7 @@
    "name": "Glossy Jacket",
    "color": "Red",
    "kind": "Clothing",
-   "img": "o-glossy-jacket.jpg",
+   "img": "o-glossy-jacket.webp",
    "needs": [
     "Brown Alpaca Yarn ×3",
     "Warm Dye ×3"
@@ -8574,7 +8574,7 @@
    "name": "Glossy Jacket",
    "color": "Black",
    "kind": "Clothing",
-   "img": "o-glossy-jacket.jpg",
+   "img": "o-glossy-jacket.webp",
    "needs": [
     "Brown Alpaca Yarn ×3",
     "Noble Dye ×3"
@@ -8587,7 +8587,7 @@
    "name": "Glossy Jacket",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-glossy-jacket.jpg",
+   "img": "o-glossy-jacket.webp",
    "needs": [
     "Brown Alpaca Yarn+ ×6",
     "Alpaca Yarn+ ×6",
@@ -8602,7 +8602,7 @@
    "name": "Suit & Tie",
    "color": "Black",
    "kind": "Clothing",
-   "img": "o-suit-tie.jpg",
+   "img": "o-suit-tie.webp",
    "needs": [
     "Reward from Harold’s 2-Heart Request"
    ],
@@ -8614,7 +8614,7 @@
    "name": "Suit & Tie",
    "color": "Brown",
    "kind": "Clothing",
-   "img": "o-suit-tie.jpg",
+   "img": "o-suit-tie.webp",
    "needs": [
     "Brown Alpaca Yarn ×4",
     "Alpaca Yarn ×4",
@@ -8629,7 +8629,7 @@
    "name": "Suit & Tie",
    "color": "Gray",
    "kind": "Clothing",
-   "img": "o-suit-tie.jpg",
+   "img": "o-suit-tie.webp",
    "needs": [
     "Brown Alpaca Yarn ×4",
     "Alpaca Yarn ×4",
@@ -8643,7 +8643,7 @@
    "name": "Suit & Tie",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-suit-tie.jpg",
+   "img": "o-suit-tie.webp",
    "needs": [
     "Brown Alpaca Yarn ×4",
     "Alpaca Yarn ×4",
@@ -8657,7 +8657,7 @@
    "name": "Suit & Tie",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-suit-tie.jpg",
+   "img": "o-suit-tie.webp",
    "needs": [
     "Brown Alpaca Yarn+ ×8",
     "Alpaca Yarn+ ×8",
@@ -8672,7 +8672,7 @@
    "name": "Pantsuit",
    "color": "Black",
    "kind": "Clothing",
-   "img": "o-pantsuit.jpg",
+   "img": "o-pantsuit.webp",
    "needs": [
     "Reward from Sherene’s 2-Heart Request"
    ],
@@ -8684,7 +8684,7 @@
    "name": "Pantsuit",
    "color": "Pink",
    "kind": "Clothing",
-   "img": "o-pantsuit.jpg",
+   "img": "o-pantsuit.webp",
    "needs": [
     "Suffolk Yarn ×4",
     "Woolen Yarn ×4",
@@ -8698,7 +8698,7 @@
    "name": "Pantsuit",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-pantsuit.jpg",
+   "img": "o-pantsuit.webp",
    "needs": [
     "Suffolk Yarn ×4",
     "Woolen Yarn ×4",
@@ -8713,7 +8713,7 @@
    "name": "Pantsuit",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-pantsuit.jpg",
+   "img": "o-pantsuit.webp",
    "needs": [
     "Suffolk Yarn ×4",
     "Woolen Yarn ×4",
@@ -8727,7 +8727,7 @@
    "name": "Pantsuit",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-pantsuit.jpg",
+   "img": "o-pantsuit.webp",
    "needs": [
     "Suffolk Yarn+ ×8",
     "Woolen Yarn+ ×8",
@@ -8742,7 +8742,7 @@
    "name": "Trendy Hoodie",
    "color": "Purple",
    "kind": "Clothing",
-   "img": "o-trendy-hoodie.jpg",
+   "img": "o-trendy-hoodie.webp",
    "needs": [
     "Woolen Yarn ×4",
     "Noble Dye ×4"
@@ -8755,7 +8755,7 @@
    "name": "Trendy Hoodie",
    "color": "Black",
    "kind": "Clothing",
-   "img": "o-trendy-hoodie.jpg",
+   "img": "o-trendy-hoodie.webp",
    "needs": [
     "Woolen Yarn ×4",
     "Warm Dye ×4",
@@ -8770,7 +8770,7 @@
    "name": "Trendy Hoodie",
    "color": "Green",
    "kind": "Clothing",
-   "img": "o-trendy-hoodie.jpg",
+   "img": "o-trendy-hoodie.webp",
    "needs": [
     "Woolen Yarn ×4",
     "Natural Dye ×4",
@@ -8784,7 +8784,7 @@
    "name": "Trendy Hoodie",
    "color": "White",
    "kind": "Clothing",
-   "img": "o-trendy-hoodie.jpg",
+   "img": "o-trendy-hoodie.webp",
    "needs": [
     "Woolen Yarn ×4",
     "Elegant Dye ×4"
@@ -8797,7 +8797,7 @@
    "name": "Trendy Hoodie",
    "color": "Pink",
    "kind": "Clothing",
-   "img": "o-trendy-hoodie.jpg",
+   "img": "o-trendy-hoodie.webp",
    "needs": [
     "Woolen Yarn ×4",
     "Warm Dye ×4",
@@ -8811,7 +8811,7 @@
    "name": "Gothic Suspenders",
    "color": "Black",
    "kind": "Clothing",
-   "img": "o-gothic-suspenders.jpg",
+   "img": "o-gothic-suspenders.webp",
    "needs": [
     "Reward from June’s 5-Heart Request"
    ],
@@ -8823,7 +8823,7 @@
    "name": "Gothic Suspenders",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-gothic-suspenders.jpg",
+   "img": "o-gothic-suspenders.webp",
    "needs": [
     "Suffolk Yarn ×5",
     "Woolen Yarn ×5",
@@ -8837,7 +8837,7 @@
    "name": "Gothic Suspenders",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-gothic-suspenders.jpg",
+   "img": "o-gothic-suspenders.webp",
    "needs": [
     "Suffolk Yarn ×5",
     "Woolen Yarn ×5",
@@ -8852,7 +8852,7 @@
    "name": "Gothic Suspenders",
    "color": "Purple",
    "kind": "Clothing",
-   "img": "o-gothic-suspenders.jpg",
+   "img": "o-gothic-suspenders.webp",
    "needs": [
     "Suffolk Yarn ×5",
     "Woolen Yarn ×5",
@@ -8866,7 +8866,7 @@
    "name": "Gothic Suspenders",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-gothic-suspenders.jpg",
+   "img": "o-gothic-suspenders.webp",
    "needs": [
     "Suffolk Yarn+ ×10",
     "Woolen Yarn+ ×10",
@@ -8881,7 +8881,7 @@
    "name": "Duffle Coat",
    "color": "Brown",
    "kind": "Clothing",
-   "img": "o-duffle-coat.jpg",
+   "img": "o-duffle-coat.webp",
    "needs": [
     "Reward from Sherene’s 8-Heart Request"
    ],
@@ -8893,7 +8893,7 @@
    "name": "Duffle Coat",
    "color": "Black",
    "kind": "Clothing",
-   "img": "o-duffle-coat.jpg",
+   "img": "o-duffle-coat.webp",
    "needs": [
     "Brown Alpaca Yarn ×5",
     "Alpaca Yarn ×5",
@@ -8908,7 +8908,7 @@
    "name": "Duffle Coat",
    "color": "Yellow",
    "kind": "Clothing",
-   "img": "o-duffle-coat.jpg",
+   "img": "o-duffle-coat.webp",
    "needs": [
     "Brown Alpaca Yarn ×5",
     "Alpaca Yarn ×5",
@@ -8923,7 +8923,7 @@
    "name": "Duffle Coat",
    "color": "White",
    "kind": "Clothing",
-   "img": "o-duffle-coat.jpg",
+   "img": "o-duffle-coat.webp",
    "needs": [
     "Brown Alpaca Yarn ×5",
     "Alpaca Yarn ×5",
@@ -8938,7 +8938,7 @@
    "name": "Duffle Coat",
    "color": "Stylish",
    "kind": "Clothing",
-   "img": "o-duffle-coat.jpg",
+   "img": "o-duffle-coat.webp",
    "needs": [
     "Brown Alpaca Yarn+ ×10",
     "Alpaca Yarn+ ×10",
@@ -8953,7 +8953,7 @@
    "name": "Down Jacket",
    "color": "Blue",
    "kind": "Clothing",
-   "img": "o-down-jacket.jpg",
+   "img": "o-down-jacket.webp",
    "needs": [
     "Alpaca Yarn ×5",
     "Cool Dye ×5"
@@ -8966,7 +8966,7 @@
    "name": "Down Jacket",
    "color": "Red",
    "kind": "Clothing",
-   "img": "o-down-jacket.jpg",
+   "img": "o-down-jacket.webp",
    "needs": [
     "Alpaca Yarn ×5",
     "Warm Dye ×5",
@@ -8980,7 +8980,7 @@
    "name": "Down Jacket",
    "color": "Purple",
    "kind": "Clothing",
-   "img": "o-down-jacket.jpg",
+   "img": "o-down-jacket.webp",
    "needs": [
     "Alpaca Yarn ×5",
     "Noble Dye ×5",
@@ -8994,7 +8994,7 @@
    "name": "Down Jacket",
    "color": "Brown",
    "kind": "Clothing",
-   "img": "o-down-jacket.jpg",
+   "img": "o-down-jacket.webp",
    "needs": [
     "Alpaca Yarn ×5",
     "Warm Dye ×5"
@@ -9007,7 +9007,7 @@
    "name": "Down Jacket",
    "color": "Gray",
    "kind": "Clothing",
-   "img": "o-down-jacket.jpg",
+   "img": "o-down-jacket.webp",
    "needs": [
     "Alpaca Yarn ×5",
     "Elegant Dye ×5",

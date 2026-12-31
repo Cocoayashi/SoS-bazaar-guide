@@ -5,7 +5,7 @@
    "id": "adamantite",
    "name": "Adamantite",
    "section": "forageables",
-   "img": "i-adamantite.png",
+   "img": "i-adamantite.webp",
    "facts": [
     [
      "Category",
@@ -34,7 +34,7 @@
    "id": "agate",
    "name": "Agate",
    "section": "forageables",
-   "img": "i-agate.png",
+   "img": "i-agate.webp",
    "facts": [
     [
      "Category",
@@ -59,7 +59,7 @@
    "id": "alpaca-wool",
    "name": "Alpaca Wool",
    "section": "animal-products",
-   "img": "i-alpaca-wool.png",
+   "img": "i-alpaca-wool.webp",
    "facts": [
     [
      "Category",
@@ -88,7 +88,7 @@
    "id": "alpaca-wool-plus",
    "name": "Alpaca Wool +",
    "section": "animal-products",
-   "img": "i-alpaca-wool-plus.png",
+   "img": "i-alpaca-wool-plus.webp",
    "facts": [
     [
      "Category",
@@ -117,7 +117,7 @@
    "id": "alpaca-yarn",
    "name": "Alpaca Yarn",
    "section": "processed-goods",
-   "img": "i-alpaca-yarn.png",
+   "img": "i-alpaca-yarn.webp",
    "facts": [
     [
      "Category",
@@ -153,7 +153,7 @@
    "id": "alpaca-yarn-plus",
    "name": "Alpaca Yarn +",
    "section": "processed-goods",
-   "img": "i-alpaca-yarn-plus.png",
+   "img": "i-alpaca-yarn-plus.webp",
    "facts": [
     [
      "Category",
@@ -188,7 +188,7 @@
    "id": "amethyst",
    "name": "Amethyst",
    "section": "forageables",
-   "img": "i-amethyst.png",
+   "img": "i-amethyst.webp",
    "facts": [
     [
      "Category",
@@ -218,7 +218,7 @@
    "id": "ancient-fish-fossil",
    "name": "Ancient Fish Fossil",
    "section": "fishing-items",
-   "img": "i-ancient-fish-fossil.png",
+   "img": "i-ancient-fish-fossil.webp",
    "facts": [
     [
      "Category",
@@ -260,7 +260,7 @@
    "id": "autumn-bouquet",
    "name": "Autumn Bouquet",
    "section": "processed-goods",
-   "img": "i-autumn-bouquet.png",
+   "img": "i-autumn-bouquet.webp",
    "facts": [
     [
      "Category",
@@ -308,7 +308,7 @@
    "id": "autumn-sun-stone",
    "name": "Autumn Sun Stone",
    "section": "special-items",
-   "img": "i-autumn-sun-stone.png",
+   "img": "i-autumn-sun-stone.webp",
    "facts": [
     [
      "Category",
@@ -383,7 +383,7 @@
    "id": "baby-blue-flower",
    "name": "Baby Blue Flower",
    "section": "flowers",
-   "img": "i-baby-blue-flower.png",
+   "img": "i-baby-blue-flower.webp",
    "facts": [
     [
      "Season",
@@ -405,7 +405,7 @@
    "id": "begonia",
    "name": "Begonia",
    "section": "flowers",
-   "img": "i-begonia.png",
+   "img": "i-begonia.webp",
    "facts": [
     [
      "Season",
@@ -427,7 +427,7 @@
    "id": "bellflower",
    "name": "Bellflower",
    "section": "flowers",
-   "img": "i-bellflower.png",
+   "img": "i-bellflower.webp",
    "facts": [
     [
      "Season",
@@ -449,7 +449,7 @@
    "id": "black-necklace",
    "name": "Black Necklace",
    "section": "processed-goods",
-   "img": "i-black-necklace.png",
+   "img": "i-black-necklace.webp",
    "facts": [
     [
      "Category",
@@ -490,7 +490,7 @@
    "id": "blended-perfume",
    "name": "Blended Perfume",
    "section": "processed-goods",
-   "img": "i-blended-perfume.png",
+   "img": "i-blended-perfume.webp",
    "facts": [
     [
      "Category",
@@ -544,7 +544,7 @@
    "id": "blue-feather",
    "name": "Blue Feather",
    "section": "special-items",
-   "img": "i-blue-feather.png",
+   "img": "i-blue-feather.webp",
    "facts": [
     [
      "Category",
@@ -574,7 +574,7 @@
    "id": "blue-wonderstone",
    "name": "Blue Wonderstone",
    "section": "special-items",
-   "img": "i-blue-wonderstone.png",
+   "img": "i-blue-wonderstone.webp",
    "facts": [
     [
      "Category",
@@ -603,7 +603,7 @@
    "id": "bottle-of-starry-sand",
    "name": "Bottle of Starry Sand",
    "section": "fishing-items",
-   "img": "i-bottle-of-starry-sand.png",
+   "img": "i-bottle-of-starry-sand.webp",
    "facts": [
     [
      "Category",
@@ -644,7 +644,7 @@
    "id": "bronze-medal",
    "name": "Bronze Medal",
    "section": "special-items",
-   "img": "i-bronze-medal.png",
+   "img": "i-bronze-medal.webp",
    "facts": [
     [
      "Category",
@@ -691,7 +691,7 @@
    "id": "brown-alpaca-wool",
    "name": "Brown Alpaca Wool",
    "section": "animal-products",
-   "img": "i-brown-alpaca-wool.png",
+   "img": "i-brown-alpaca-wool.webp",
    "facts": [
     [
      "Category",
@@ -720,7 +720,7 @@
    "id": "brown-alpaca-wool-plus",
    "name": "Brown Alpaca Wool +",
    "section": "animal-products",
-   "img": "i-brown-alpaca-wool-plus.png",
+   "img": "i-brown-alpaca-wool-plus.webp",
    "facts": [
     [
      "Category",
@@ -749,7 +749,7 @@
    "id": "brown-alpaca-yarn",
    "name": "Brown Alpaca Yarn",
    "section": "processed-goods",
-   "img": "i-brown-alpaca-yarn.png",
+   "img": "i-brown-alpaca-yarn.webp",
    "facts": [
     [
      "Category",
@@ -785,7 +785,7 @@
    "id": "brown-alpaca-yarn-plus",
    "name": "Brown Alpaca Yarn +",
    "section": "processed-goods",
-   "img": "i-brown-alpaca-yarn-plus.png",
+   "img": "i-brown-alpaca-yarn-plus.webp",
    "facts": [
     [
      "Category",
@@ -820,7 +820,7 @@
    "id": "buttercup",
    "name": "Buttercup",
    "section": "flowers",
-   "img": "i-buttercup.png",
+   "img": "i-buttercup.webp",
    "facts": [
     [
      "Season",
@@ -842,7 +842,7 @@
    "id": "chartreuse-brooch",
    "name": "Chartreuse Brooch",
    "section": "processed-goods",
-   "img": "i-chartreuse-brooch.png",
+   "img": "i-chartreuse-brooch.webp",
    "facts": [
     [
      "Category",
@@ -883,7 +883,7 @@
    "id": "chicken-feed",
    "name": "Chicken Feed",
    "section": "processed-goods",
-   "img": "i-chicken-feed.png",
+   "img": "i-chicken-feed.webp",
    "facts": [
     [
      "Category",
@@ -923,7 +923,7 @@
    "id": "chrysanthemum",
    "name": "Chrysanthemum",
    "section": "flowers",
-   "img": "i-chrysanthemum.png",
+   "img": "i-chrysanthemum.webp",
    "facts": [
     [
      "Season",
@@ -945,7 +945,7 @@
    "id": "cineraria",
    "name": "Cineraria",
    "section": "flowers",
-   "img": "i-cineraria.png",
+   "img": "i-cineraria.webp",
    "facts": [
     [
      "Season",
@@ -967,7 +967,7 @@
    "id": "citrus-perfume",
    "name": "Citrus Perfume",
    "section": "processed-goods",
-   "img": "i-citrus-perfume.png",
+   "img": "i-citrus-perfume.webp",
    "facts": [
     [
      "Category",
@@ -1011,7 +1011,7 @@
    "id": "clematis",
    "name": "Clematis",
    "section": "flowers",
-   "img": "i-clematis.png",
+   "img": "i-clematis.webp",
    "facts": [
     [
      "Season",
@@ -1033,7 +1033,7 @@
    "id": "cool-dye",
    "name": "Cool Dye",
    "section": "processed-goods",
-   "img": "i-cool-dye.png",
+   "img": "i-cool-dye.webp",
    "facts": [
     [
      "Category",
@@ -1071,7 +1071,7 @@
    "id": "copper",
    "name": "Copper",
    "section": "forageables",
-   "img": "i-copper.png",
+   "img": "i-copper.webp",
    "facts": [
     [
      "Category",
@@ -1101,7 +1101,7 @@
    "id": "daisy",
    "name": "Daisy",
    "section": "flowers",
-   "img": "i-daisy.png",
+   "img": "i-daisy.webp",
    "facts": [
     [
      "Season",
@@ -1123,7 +1123,7 @@
    "id": "delicious-fodder-seeds",
    "name": "Delicious Fodder Seeds",
    "section": "animal-food",
-   "img": "i-delicious-fodder-seeds.png",
+   "img": "i-delicious-fodder-seeds.webp",
    "facts": [
     [
      "Category",
@@ -1161,7 +1161,7 @@
    "id": "diamond",
    "name": "Diamond",
    "section": "forageables",
-   "img": "i-diamond.png",
+   "img": "i-diamond.webp",
    "facts": [
     [
      "Category",
@@ -1187,7 +1187,7 @@
    "id": "elegant-dye",
    "name": "Elegant Dye",
    "section": "processed-goods",
-   "img": "i-elegant-dye.png",
+   "img": "i-elegant-dye.webp",
    "facts": [
     [
      "Category",
@@ -1224,7 +1224,7 @@
    "id": "emerald",
    "name": "Emerald",
    "section": "forageables",
-   "img": "i-emerald.png",
+   "img": "i-emerald.webp",
    "facts": [
     [
      "Category",
@@ -1254,7 +1254,7 @@
    "id": "fast-fodder-seeds",
    "name": "Fast Fodder Seeds",
    "section": "animal-food",
-   "img": "i-fast-fodder-seeds.png",
+   "img": "i-fast-fodder-seeds.webp",
    "facts": [
     [
      "Category",
@@ -1292,7 +1292,7 @@
    "id": "feather-jewel",
    "name": "Feather Jewel",
    "section": "special-items",
-   "img": "i-feather-jewel.png",
+   "img": "i-feather-jewel.webp",
    "facts": [
     [
      "Category",
@@ -1325,7 +1325,7 @@
    "id": "fertilizer",
    "name": "Fertilizer",
    "section": "processed-goods",
-   "img": "i-fertilizer.png",
+   "img": "i-fertilizer.webp",
    "facts": [
     [
      "Category",
@@ -1365,7 +1365,7 @@
    "id": "floral-perfume",
    "name": "Floral Perfume",
    "section": "processed-goods",
-   "img": "i-floral-perfume.png",
+   "img": "i-floral-perfume.webp",
    "facts": [
     [
      "Category",
@@ -1405,7 +1405,7 @@
    "id": "fluorite",
    "name": "Fluorite",
    "section": "forageables",
-   "img": "i-fluorite.png",
+   "img": "i-fluorite.webp",
    "facts": [
     [
      "Category",
@@ -1430,7 +1430,7 @@
    "id": "fodder",
    "name": "Fodder",
    "section": "animal-food",
-   "img": "i-fodder.png",
+   "img": "i-fodder.webp",
    "facts": [
     [
      "Category",
@@ -1460,7 +1460,7 @@
    "id": "fodder-seeds",
    "name": "Fodder Seeds",
    "section": "animal-food",
-   "img": "i-fodder-seeds.png",
+   "img": "i-fodder-seeds.webp",
    "facts": [
     [
      "Category",
@@ -1498,7 +1498,7 @@
    "id": "gold",
    "name": "Gold",
    "section": "forageables",
-   "img": "i-gold.png",
+   "img": "i-gold.webp",
    "facts": [
     [
      "Category",
@@ -1528,7 +1528,7 @@
    "id": "gold-medal",
    "name": "Gold Medal",
    "section": "special-items",
-   "img": "i-gold-medal.png",
+   "img": "i-gold-medal.webp",
    "facts": [
     [
      "Category",
@@ -1575,7 +1575,7 @@
    "id": "green-bracelet",
    "name": "Green Bracelet",
    "section": "processed-goods",
-   "img": "i-green-bracelet.png",
+   "img": "i-green-bracelet.webp",
    "facts": [
     [
      "Category",
@@ -1622,7 +1622,7 @@
    "id": "green-brooch",
    "name": "Green Brooch",
    "section": "processed-goods",
-   "img": "i-green-brooch.png",
+   "img": "i-green-brooch.webp",
    "facts": [
     [
      "Category",
@@ -1669,7 +1669,7 @@
    "id": "green-wonderstone",
    "name": "Green Wonderstone",
    "section": "special-items",
-   "img": "i-green-wonderstone.png",
+   "img": "i-green-wonderstone.webp",
    "facts": [
     [
      "Category",
@@ -1698,7 +1698,7 @@
    "id": "herbal-perfume",
    "name": "Herbal Perfume",
    "section": "processed-goods",
-   "img": "i-herbal-perfume.png",
+   "img": "i-herbal-perfume.webp",
    "facts": [
     [
      "Category",
@@ -1736,7 +1736,7 @@
    "id": "hibiscus",
    "name": "Hibiscus",
    "section": "flowers",
-   "img": "i-hibiscus.png",
+   "img": "i-hibiscus.webp",
    "facts": [
     [
      "Season",
@@ -1758,7 +1758,7 @@
    "id": "horse-treat",
    "name": "Horse Treat",
    "section": "processed-goods",
-   "img": "i-horse-treat.png",
+   "img": "i-horse-treat.webp",
    "facts": [
     [
      "Category",
@@ -1806,7 +1806,7 @@
    "id": "iron",
    "name": "Iron",
    "section": "forageables",
-   "img": "i-iron.png",
+   "img": "i-iron.webp",
    "facts": [
     [
      "Category",
@@ -1836,7 +1836,7 @@
    "id": "legendary-treasure-chest",
    "name": "Legendary Treasure Chest",
    "section": "fishing-items",
-   "img": "i-legendary-treasure-chest.png",
+   "img": "i-legendary-treasure-chest.webp",
    "facts": [
     [
      "Category",
@@ -1878,7 +1878,7 @@
    "id": "lumber",
    "name": "Lumber",
    "section": "processed-goods",
-   "img": "i-lumber.png",
+   "img": "i-lumber.webp",
    "facts": [
     [
      "Category",
@@ -1913,7 +1913,7 @@
    "id": "magic-blue-flower",
    "name": "Magic Blue Flower",
    "section": "forageables",
-   "img": "i-magic-blue-flower.png",
+   "img": "i-magic-blue-flower.webp",
    "facts": [
     [
      "Category",
@@ -1937,7 +1937,7 @@
    "id": "magic-red-flower",
    "name": "Magic Red Flower",
    "section": "forageables",
-   "img": "i-magic-red-flower.png",
+   "img": "i-magic-red-flower.webp",
    "facts": [
     [
      "Category",
@@ -1961,7 +1961,7 @@
    "id": "marigold",
    "name": "Marigold",
    "section": "flowers",
-   "img": "i-marigold.png",
+   "img": "i-marigold.webp",
    "facts": [
     [
      "Season",
@@ -1983,7 +1983,7 @@
    "id": "medal",
    "name": "Medal",
    "section": "special-items",
-   "img": "i-medal.png",
+   "img": "i-medal.webp",
    "facts": [
     [
      "Category",
@@ -2013,7 +2013,7 @@
    "id": "mithril",
    "name": "Mithril",
    "section": "forageables",
-   "img": "i-mithril.png",
+   "img": "i-mithril.webp",
    "facts": [
     [
      "Category",
@@ -2039,7 +2039,7 @@
    "id": "moondrop-flower",
    "name": "Moondrop Flower",
    "section": "forageables",
-   "img": "i-moondrop-flower.png",
+   "img": "i-moondrop-flower.webp",
    "facts": [
     [
      "Category",
@@ -2063,7 +2063,7 @@
    "id": "moonstone",
    "name": "Moonstone",
    "section": "forageables",
-   "img": "i-moonstone.png",
+   "img": "i-moonstone.webp",
    "facts": [
     [
      "Category",
@@ -2093,7 +2093,7 @@
    "id": "natural-dye",
    "name": "Natural Dye",
    "section": "processed-goods",
-   "img": "i-natural-dye.png",
+   "img": "i-natural-dye.webp",
    "facts": [
     [
      "Category",
@@ -2134,7 +2134,7 @@
    "id": "noble-dye",
    "name": "Noble Dye",
    "section": "processed-goods",
-   "img": "i-noble-dye.png",
+   "img": "i-noble-dye.webp",
    "facts": [
     [
      "Category",
@@ -2172,7 +2172,7 @@
    "id": "orange-wonderstone",
    "name": "Orange Wonderstone",
    "section": "special-items",
-   "img": "i-orange-wonderstone.png",
+   "img": "i-orange-wonderstone.webp",
    "facts": [
     [
      "Category",
@@ -2201,7 +2201,7 @@
    "id": "orichalcum",
    "name": "Orichalcum",
    "section": "forageables",
-   "img": "i-orichalcum.png",
+   "img": "i-orichalcum.webp",
    "facts": [
     [
      "Category",
@@ -2231,7 +2231,7 @@
    "id": "pansy",
    "name": "Pansy",
    "section": "flowers",
-   "img": "i-pansy.png",
+   "img": "i-pansy.webp",
    "facts": [
     [
      "Season",
@@ -2253,7 +2253,7 @@
    "id": "peridot",
    "name": "Peridot",
    "section": "forageables",
-   "img": "i-peridot.png",
+   "img": "i-peridot.webp",
    "facts": [
     [
      "Category",
@@ -2283,7 +2283,7 @@
    "id": "pet-food",
    "name": "Pet Food",
    "section": "processed-goods",
-   "img": "i-pet-food.png",
+   "img": "i-pet-food.webp",
    "facts": [
     [
      "Category",
@@ -2323,7 +2323,7 @@
    "id": "pet-treat",
    "name": "Pet Treat",
    "section": "processed-goods",
-   "img": "i-pet-treat.png",
+   "img": "i-pet-treat.webp",
    "facts": [
     [
      "Category",
@@ -2379,7 +2379,7 @@
    "id": "petunia",
    "name": "Petunia",
    "section": "flowers",
-   "img": "i-petunia.png",
+   "img": "i-petunia.webp",
    "facts": [
     [
      "Season",
@@ -2401,7 +2401,7 @@
    "id": "pickled-asparagus",
    "name": "Pickled Asparagus",
    "section": "processed-goods",
-   "img": "i-pickled-asparagus.png",
+   "img": "i-pickled-asparagus.webp",
    "facts": [
     [
      "Category",
@@ -2444,7 +2444,7 @@
    "id": "pickled-bok-choy",
    "name": "Pickled Bok Choy",
    "section": "processed-goods",
-   "img": "i-pickled-bok-choy.png",
+   "img": "i-pickled-bok-choy.webp",
    "facts": [
     [
      "Category",
@@ -2487,7 +2487,7 @@
    "id": "pickled-broccoli",
    "name": "Pickled Broccoli",
    "section": "processed-goods",
-   "img": "i-pickled-broccoli.png",
+   "img": "i-pickled-broccoli.webp",
    "facts": [
     [
      "Category",
@@ -2530,7 +2530,7 @@
    "id": "pickled-burdock",
    "name": "Pickled Burdock",
    "section": "processed-goods",
-   "img": "i-pickled-burdock.png",
+   "img": "i-pickled-burdock.webp",
    "facts": [
     [
      "Category",
@@ -2573,7 +2573,7 @@
    "id": "pickled-cabbage",
    "name": "Pickled Cabbage",
    "section": "processed-goods",
-   "img": "i-pickled-cabbage.png",
+   "img": "i-pickled-cabbage.webp",
    "facts": [
     [
      "Category",
@@ -2616,7 +2616,7 @@
    "id": "pickled-carrot",
    "name": "Pickled Carrot",
    "section": "processed-goods",
-   "img": "i-pickled-carrot.png",
+   "img": "i-pickled-carrot.webp",
    "facts": [
     [
      "Category",
@@ -2659,7 +2659,7 @@
    "id": "pickled-cauliflower",
    "name": "Pickled Cauliflower",
    "section": "processed-goods",
-   "img": "i-pickled-cauliflower.png",
+   "img": "i-pickled-cauliflower.webp",
    "facts": [
     [
      "Category",
@@ -2702,7 +2702,7 @@
    "id": "pickled-chili-pepper",
    "name": "Pickled Chili Pepper",
    "section": "processed-goods",
-   "img": "i-pickled-chili-pepper.png",
+   "img": "i-pickled-chili-pepper.webp",
    "facts": [
     [
      "Category",
@@ -2745,7 +2745,7 @@
    "id": "pickled-corn",
    "name": "Pickled Corn",
    "section": "processed-goods",
-   "img": "i-pickled-corn.png",
+   "img": "i-pickled-corn.webp",
    "facts": [
     [
      "Category",
@@ -2788,7 +2788,7 @@
    "id": "pickled-cucumber",
    "name": "Pickled Cucumber",
    "section": "processed-goods",
-   "img": "i-pickled-cucumber.png",
+   "img": "i-pickled-cucumber.webp",
    "facts": [
     [
      "Category",
@@ -2831,7 +2831,7 @@
    "id": "pickled-daikon-radish",
    "name": "Pickled Daikon Radish",
    "section": "processed-goods",
-   "img": "i-pickled-daikon-radish.png",
+   "img": "i-pickled-daikon-radish.webp",
    "facts": [
     [
      "Category",
@@ -2874,7 +2874,7 @@
    "id": "pickled-eggplant",
    "name": "Pickled Eggplant",
    "section": "processed-goods",
-   "img": "i-pickled-eggplant.png",
+   "img": "i-pickled-eggplant.webp",
    "facts": [
     [
      "Category",
@@ -2917,7 +2917,7 @@
    "id": "pickled-garlic",
    "name": "Pickled Garlic",
    "section": "processed-goods",
-   "img": "i-pickled-garlic.png",
+   "img": "i-pickled-garlic.webp",
    "facts": [
     [
      "Category",
@@ -2960,7 +2960,7 @@
    "id": "pickled-green-bell-pepper",
    "name": "Pickled Green Bell Pepper",
    "section": "processed-goods",
-   "img": "i-pickled-green-bell-pepper.png",
+   "img": "i-pickled-green-bell-pepper.webp",
    "facts": [
     [
      "Category",
@@ -3003,7 +3003,7 @@
    "id": "pickled-green-onion",
    "name": "Pickled Green Onion",
    "section": "processed-goods",
-   "img": "i-pickled-green-onion.png",
+   "img": "i-pickled-green-onion.webp",
    "facts": [
     [
      "Category",
@@ -3046,7 +3046,7 @@
    "id": "pickled-napa-cabbage",
    "name": "Pickled Napa Cabbage",
    "section": "processed-goods",
-   "img": "i-pickled-napa-cabbage.png",
+   "img": "i-pickled-napa-cabbage.webp",
    "facts": [
     [
      "Category",
@@ -3089,7 +3089,7 @@
    "id": "pickled-onion",
    "name": "Pickled Onion",
    "section": "processed-goods",
-   "img": "i-pickled-onion.png",
+   "img": "i-pickled-onion.webp",
    "facts": [
     [
      "Category",
@@ -3132,7 +3132,7 @@
    "id": "pickled-potato",
    "name": "Pickled Potato",
    "section": "processed-goods",
-   "img": "i-pickled-potato.png",
+   "img": "i-pickled-potato.webp",
    "facts": [
     [
      "Category",
@@ -3175,7 +3175,7 @@
    "id": "pickled-pumpkin",
    "name": "Pickled Pumpkin",
    "section": "processed-goods",
-   "img": "i-pickled-pumpkin.png",
+   "img": "i-pickled-pumpkin.webp",
    "facts": [
     [
      "Category",
@@ -3218,7 +3218,7 @@
    "id": "pickled-radish",
    "name": "Pickled Radish",
    "section": "processed-goods",
-   "img": "i-pickled-radish.png",
+   "img": "i-pickled-radish.webp",
    "facts": [
     [
      "Category",
@@ -3261,7 +3261,7 @@
    "id": "pickled-red-bell-pepper",
    "name": "Pickled Red Bell Pepper",
    "section": "processed-goods",
-   "img": "i-pickled-red-bell-pepper.png",
+   "img": "i-pickled-red-bell-pepper.webp",
    "facts": [
     [
      "Category",
@@ -3304,7 +3304,7 @@
    "id": "pickled-spinach",
    "name": "Pickled Spinach",
    "section": "processed-goods",
-   "img": "i-pickled-spinach.png",
+   "img": "i-pickled-spinach.webp",
    "facts": [
     [
      "Category",
@@ -3347,7 +3347,7 @@
    "id": "pickled-sweet-potato",
    "name": "Pickled Sweet Potato",
    "section": "processed-goods",
-   "img": "i-pickled-sweet-potato.png",
+   "img": "i-pickled-sweet-potato.webp",
    "facts": [
     [
      "Category",
@@ -3390,7 +3390,7 @@
    "id": "pickled-turnip",
    "name": "Pickled Turnip",
    "section": "processed-goods",
-   "img": "i-pickled-turnip.png",
+   "img": "i-pickled-turnip.webp",
    "facts": [
     [
      "Category",
@@ -3433,7 +3433,7 @@
    "id": "pickled-veggie-mix",
    "name": "Pickled Veggie Mix",
    "section": "processed-goods",
-   "img": "i-pickled-veggie-mix.png",
+   "img": "i-pickled-veggie-mix.webp",
    "facts": [
     [
      "Category",
@@ -3487,7 +3487,7 @@
    "id": "pink-brooch",
    "name": "Pink Brooch",
    "section": "processed-goods",
-   "img": "i-pink-brooch.png",
+   "img": "i-pink-brooch.webp",
    "facts": [
     [
      "Category",
@@ -3530,7 +3530,7 @@
    "id": "pink-cat-flower",
    "name": "Pink Cat Flower",
    "section": "forageables",
-   "img": "i-pink-cat-flower.png",
+   "img": "i-pink-cat-flower.webp",
    "facts": [
     [
      "Category",
@@ -3554,7 +3554,7 @@
    "id": "pink-diamond",
    "name": "Pink Diamond",
    "section": "forageables",
-   "img": "i-pink-diamond.png",
+   "img": "i-pink-diamond.webp",
    "facts": [
     [
      "Category",
@@ -3580,7 +3580,7 @@
    "id": "power-berry",
    "name": "Power Berry",
    "section": "special-items",
-   "img": "i-power-berry.png",
+   "img": "i-power-berry.webp",
    "facts": [
     [
      "Category",
@@ -3614,7 +3614,7 @@
    "id": "primrose",
    "name": "Primrose",
    "section": "flowers",
-   "img": "i-primrose.png",
+   "img": "i-primrose.webp",
    "facts": [
     [
      "Season",
@@ -3636,7 +3636,7 @@
    "id": "purple-bracelet",
    "name": "Purple Bracelet",
    "section": "processed-goods",
-   "img": "i-purple-bracelet.png",
+   "img": "i-purple-bracelet.webp",
    "facts": [
     [
      "Category",
@@ -3683,7 +3683,7 @@
    "id": "purple-brooch",
    "name": "Purple Brooch",
    "section": "processed-goods",
-   "img": "i-purple-brooch.png",
+   "img": "i-purple-brooch.webp",
    "facts": [
     [
      "Category",
@@ -3730,7 +3730,7 @@
    "id": "purple-necklace",
    "name": "Purple Necklace",
    "section": "processed-goods",
-   "img": "i-purple-necklace.png",
+   "img": "i-purple-necklace.webp",
    "facts": [
     [
      "Category",
@@ -3777,7 +3777,7 @@
    "id": "purple-wonderstone",
    "name": "Purple Wonderstone",
    "section": "special-items",
-   "img": "i-purple-wonderstone.png",
+   "img": "i-purple-wonderstone.webp",
    "facts": [
     [
      "Category",
@@ -3806,7 +3806,7 @@
    "id": "red-brooch",
    "name": "Red Brooch",
    "section": "processed-goods",
-   "img": "i-red-brooch.png",
+   "img": "i-red-brooch.webp",
    "facts": [
     [
      "Category",
@@ -3853,7 +3853,7 @@
    "id": "red-necklace",
    "name": "Red Necklace",
    "section": "processed-goods",
-   "img": "i-red-necklace.png",
+   "img": "i-red-necklace.webp",
    "facts": [
     [
      "Category",
@@ -3900,7 +3900,7 @@
    "id": "red-wonderstone",
    "name": "Red Wonderstone",
    "section": "special-items",
-   "img": "i-red-wonderstone.png",
+   "img": "i-red-wonderstone.webp",
    "facts": [
     [
      "Category",
@@ -3929,7 +3929,7 @@
    "id": "rock",
    "name": "Rock",
    "section": "forageables",
-   "img": "i-rock.png",
+   "img": "i-rock.webp",
    "facts": [
     [
      "Category",
@@ -3958,7 +3958,7 @@
    "id": "rose",
    "name": "Rose",
    "section": "flowers",
-   "img": "i-rose.png",
+   "img": "i-rose.webp",
    "facts": [
     [
      "Season",
@@ -3980,7 +3980,7 @@
    "id": "ruby",
    "name": "Ruby",
    "section": "forageables",
-   "img": "i-ruby.png",
+   "img": "i-ruby.webp",
    "facts": [
     [
      "Category",
@@ -4010,7 +4010,7 @@
    "id": "sandrose",
    "name": "Sandrose",
    "section": "forageables",
-   "img": "i-sandrose.png",
+   "img": "i-sandrose.webp",
    "facts": [
     [
      "Category",
@@ -4036,7 +4036,7 @@
    "id": "silver",
    "name": "Silver",
    "section": "forageables",
-   "img": "i-silver.png",
+   "img": "i-silver.webp",
    "facts": [
     [
      "Category",
@@ -4066,7 +4066,7 @@
    "id": "silver-medal",
    "name": "Silver Medal",
    "section": "special-items",
-   "img": "i-silver-medal.png",
+   "img": "i-silver-medal.webp",
    "facts": [
     [
      "Category",
@@ -4113,7 +4113,7 @@
    "id": "sky-jewel",
    "name": "Sky Jewel",
    "section": "special-items",
-   "img": "i-sky-jewel.png",
+   "img": "i-sky-jewel.webp",
    "facts": [
     [
      "Category",
@@ -4142,7 +4142,7 @@
    "id": "soothing-fodder-seeds",
    "name": "Soothing Fodder Seeds",
    "section": "animal-food",
-   "img": "i-soothing-fodder-seeds.png",
+   "img": "i-soothing-fodder-seeds.webp",
    "facts": [
     [
      "Category",
@@ -4180,7 +4180,7 @@
    "id": "sparkly-bracelet",
    "name": "Sparkly Bracelet",
    "section": "processed-goods",
-   "img": "i-sparkly-bracelet.png",
+   "img": "i-sparkly-bracelet.webp",
    "facts": [
     [
      "Category",
@@ -4223,7 +4223,7 @@
    "id": "spring-bouquet",
    "name": "Spring Bouquet",
    "section": "processed-goods",
-   "img": "i-spring-bouquet.png",
+   "img": "i-spring-bouquet.webp",
    "facts": [
     [
      "Category",
@@ -4271,7 +4271,7 @@
    "id": "spring-sun-stone",
    "name": "Spring Sun Stone",
    "section": "special-items",
-   "img": "i-spring-sun-stone.png",
+   "img": "i-spring-sun-stone.webp",
    "facts": [
     [
      "Category",
@@ -4301,7 +4301,7 @@
    "id": "sprinkler",
    "name": "Sprinkler",
    "section": "processed-goods",
-   "img": "i-sprinkler.png",
+   "img": "i-sprinkler.webp",
    "facts": [
     [
      "Category",
@@ -4355,7 +4355,7 @@
    "id": "stone",
    "name": "Stone",
    "section": "processed-goods",
-   "img": "i-stone.png",
+   "img": "i-stone.webp",
    "facts": [
     [
      "Category",
@@ -4391,7 +4391,7 @@
    "id": "sturdy-lumber",
    "name": "Sturdy Lumber",
    "section": "processed-goods",
-   "img": "i-sturdy-lumber.png",
+   "img": "i-sturdy-lumber.webp",
    "facts": [
     [
      "Category",
@@ -4427,7 +4427,7 @@
    "id": "sturdy-stone",
    "name": "Sturdy Stone",
    "section": "processed-goods",
-   "img": "i-sturdy-stone.png",
+   "img": "i-sturdy-stone.webp",
    "facts": [
     [
      "Category",
@@ -4463,7 +4463,7 @@
    "id": "suffolk-wool",
    "name": "Suffolk Wool",
    "section": "animal-products",
-   "img": "i-suffolk-wool.png",
+   "img": "i-suffolk-wool.webp",
    "facts": [
     [
      "Category",
@@ -4492,7 +4492,7 @@
    "id": "suffolk-wool-plus",
    "name": "Suffolk Wool +",
    "section": "animal-products",
-   "img": "i-suffolk-wool-plus.png",
+   "img": "i-suffolk-wool-plus.webp",
    "facts": [
     [
      "Category",
@@ -4521,7 +4521,7 @@
    "id": "suffolk-yarn",
    "name": "Suffolk Yarn",
    "section": "processed-goods",
-   "img": "i-suffolk-yarn.png",
+   "img": "i-suffolk-yarn.webp",
    "facts": [
     [
      "Category",
@@ -4557,7 +4557,7 @@
    "id": "suffolk-yarn-plus",
    "name": "Suffolk Yarn +",
    "section": "processed-goods",
-   "img": "i-suffolk-yarn-plus.png",
+   "img": "i-suffolk-yarn-plus.webp",
    "facts": [
     [
      "Category",
@@ -4592,7 +4592,7 @@
    "id": "summer-bouquet",
    "name": "Summer Bouquet",
    "section": "processed-goods",
-   "img": "i-summer-bouquet.png",
+   "img": "i-summer-bouquet.webp",
    "facts": [
     [
      "Category",
@@ -4640,7 +4640,7 @@
    "id": "summer-sun-stone",
    "name": "Summer Sun Stone",
    "section": "special-items",
-   "img": "i-summer-sun-stone.png",
+   "img": "i-summer-sun-stone.webp",
    "facts": [
     [
      "Category",
@@ -4705,7 +4705,7 @@
    "id": "sunflower",
    "name": "Sunflower",
    "section": "flowers",
-   "img": "i-sunflower.png",
+   "img": "i-sunflower.webp",
    "facts": [
     [
      "Season",
@@ -4727,7 +4727,7 @@
    "id": "tea-perfume",
    "name": "Tea Perfume",
    "section": "processed-goods",
-   "img": "i-tea-perfume.png",
+   "img": "i-tea-perfume.webp",
    "facts": [
     [
      "Category",
@@ -4769,7 +4769,7 @@
    "id": "topaz",
    "name": "Topaz",
    "section": "forageables",
-   "img": "i-topaz.png",
+   "img": "i-topaz.webp",
    "facts": [
     [
      "Category",
@@ -4799,7 +4799,7 @@
    "id": "toy-flower",
    "name": "Toy Flower",
    "section": "forageables",
-   "img": "i-toy-flower.png",
+   "img": "i-toy-flower.webp",
    "facts": [
     [
      "Category",
@@ -4823,7 +4823,7 @@
    "id": "travel-stone",
    "name": "Travel Stone",
    "section": "special-items",
-   "img": "i-travel-stone.png",
+   "img": "i-travel-stone.webp",
    "facts": [
     [
      "Category",
@@ -4876,7 +4876,7 @@
    "id": "ultimate-lumber",
    "name": "Ultimate Lumber",
    "section": "processed-goods",
-   "img": "i-ultimate-lumber.png",
+   "img": "i-ultimate-lumber.webp",
    "facts": [
     [
      "Category",
@@ -4912,7 +4912,7 @@
    "id": "ultimate-stone",
    "name": "Ultimate Stone",
    "section": "processed-goods",
-   "img": "i-ultimate-stone.png",
+   "img": "i-ultimate-stone.webp",
    "facts": [
     [
      "Category",
@@ -4948,7 +4948,7 @@
    "id": "warm-dye",
    "name": "Warm Dye",
    "section": "processed-goods",
-   "img": "i-warm-dye.png",
+   "img": "i-warm-dye.webp",
    "facts": [
     [
      "Category",
@@ -4988,7 +4988,7 @@
    "id": "weeds",
    "name": "Weeds (×2)",
    "section": "forageables",
-   "img": "i-weeds.png",
+   "img": "i-weeds.webp",
    "facts": [
     [
      "Category",
@@ -5018,7 +5018,7 @@
    "id": "white-wonderstone",
    "name": "White Wonderstone",
    "section": "special-items",
-   "img": "i-white-wonderstone.png",
+   "img": "i-white-wonderstone.webp",
    "facts": [
     [
      "Category",
@@ -5079,7 +5079,7 @@
    "id": "wind-jewel",
    "name": "Wind Jewel",
    "section": "special-items",
-   "img": "i-wind-jewel.png",
+   "img": "i-wind-jewel.webp",
    "facts": [
     [
      "Category",
@@ -5109,7 +5109,7 @@
    "id": "windscreen-kit",
    "name": "Windscreen Kit",
    "section": "processed-goods",
-   "img": "i-windscreen-kit.png",
+   "img": "i-windscreen-kit.webp",
    "facts": [
     [
      "Category",
@@ -5157,7 +5157,7 @@
    "id": "winter-bouquet",
    "name": "Winter Bouquet",
    "section": "processed-goods",
-   "img": "i-winter-bouquet.png",
+   "img": "i-winter-bouquet.webp",
    "facts": [
     [
      "Category",
@@ -5205,7 +5205,7 @@
    "id": "winter-sun-stone",
    "name": "Winter Sun Stone",
    "section": "special-items",
-   "img": "i-winter-sun-stone.png",
+   "img": "i-winter-sun-stone.webp",
    "facts": [
     [
      "Category",
@@ -5269,7 +5269,7 @@
    "id": "wood",
    "name": "Wood",
    "section": "forageables",
-   "img": "i-wood.png",
+   "img": "i-wood.webp",
    "facts": [
     [
      "Category",
@@ -5295,7 +5295,7 @@
    "id": "wool",
    "name": "Wool",
    "section": "animal-products",
-   "img": "i-wool.png",
+   "img": "i-wool.webp",
    "facts": [
     [
      "Category",
@@ -5324,7 +5324,7 @@
    "id": "wool-plus",
    "name": "Wool +",
    "section": "animal-products",
-   "img": "i-wool-plus.png",
+   "img": "i-wool-plus.webp",
    "facts": [
     [
      "Category",
@@ -5353,7 +5353,7 @@
    "id": "woolen-yarn",
    "name": "Woolen Yarn",
    "section": "processed-goods",
-   "img": "i-woolen-yarn.png",
+   "img": "i-woolen-yarn.webp",
    "facts": [
     [
      "Category",
@@ -5389,7 +5389,7 @@
    "id": "woolen-yarn-plus",
    "name": "Woolen Yarn +",
    "section": "processed-goods",
-   "img": "i-woolen-yarn-plus.png",
+   "img": "i-woolen-yarn-plus.webp",
    "facts": [
     [
      "Category",
@@ -5424,7 +5424,7 @@
    "id": "yellow-brooch",
    "name": "Yellow Brooch",
    "section": "processed-goods",
-   "img": "i-yellow-brooch.png",
+   "img": "i-yellow-brooch.webp",
    "facts": [
     [
      "Category",
@@ -5471,7 +5471,7 @@
    "id": "yellow-wonderstone",
    "name": "Yellow Wonderstone",
    "section": "special-items",
-   "img": "i-yellow-wonderstone.png",
+   "img": "i-yellow-wonderstone.webp",
    "facts": [
     [
      "Category",
@@ -5527,7 +5527,7 @@
    ],
    "basePrice": null,
    "time": "8h",
-   "img": "w-copper-watering-can.png"
+   "img": "w-copper-watering-can.webp"
   },
   {
    "id": null,
@@ -5558,7 +5558,7 @@
    ],
    "basePrice": null,
    "time": "10h",
-   "img": "w-copper-watering-can-plus.png"
+   "img": "w-copper-watering-can-plus.webp"
   },
   {
    "id": null,
@@ -5582,7 +5582,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-silver-watering-can.png"
+   "img": "w-silver-watering-can.webp"
   },
   {
    "id": null,
@@ -5620,7 +5620,7 @@
    ],
    "basePrice": null,
    "time": "8h",
-   "img": "w-copper-sickle.png"
+   "img": "w-copper-sickle.webp"
   },
   {
    "id": null,
@@ -5651,7 +5651,7 @@
    ],
    "basePrice": null,
    "time": "10h",
-   "img": "w-copper-sickle-plus.png"
+   "img": "w-copper-sickle-plus.webp"
   },
   {
    "id": null,
@@ -5682,7 +5682,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-silver-sickle.png"
+   "img": "w-silver-sickle.webp"
   },
   {
    "id": null,
@@ -5720,7 +5720,7 @@
    ],
    "basePrice": null,
    "time": "8h",
-   "img": "w-copper-hoe.png"
+   "img": "w-copper-hoe.webp"
   },
   {
    "id": null,
@@ -5751,7 +5751,7 @@
    ],
    "basePrice": null,
    "time": "10h",
-   "img": "w-copper-hoe-plus.png"
+   "img": "w-copper-hoe-plus.webp"
   },
   {
    "id": null,
@@ -5782,7 +5782,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-silver-hoe.png"
+   "img": "w-silver-hoe.webp"
   },
   {
    "id": null,
@@ -5820,7 +5820,7 @@
    ],
    "basePrice": null,
    "time": "8h",
-   "img": "w-copper-hatchet.png"
+   "img": "w-copper-hatchet.webp"
   },
   {
    "id": null,
@@ -5858,7 +5858,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-silver-hatchet.png"
+   "img": "w-silver-hatchet.webp"
   },
   {
    "id": null,
@@ -5889,7 +5889,7 @@
    ],
    "basePrice": null,
    "time": "8h",
-   "img": "w-copper-fishing-rod.png"
+   "img": "w-copper-fishing-rod.webp"
   },
   {
    "id": null,
@@ -5920,7 +5920,7 @@
    ],
    "basePrice": null,
    "time": "10h",
-   "img": "w-copper-fishing-rod-plus.png"
+   "img": "w-copper-fishing-rod-plus.webp"
   },
   {
    "id": null,
@@ -5951,7 +5951,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-silver-fishing-rod.png"
+   "img": "w-silver-fishing-rod.webp"
   },
   {
    "id": "fertilizer",
@@ -5968,7 +5968,7 @@
    ],
    "basePrice": 20,
    "time": "15m",
-   "img": "i-fertilizer.png"
+   "img": "i-fertilizer.webp"
   },
   {
    "id": "cheese",
@@ -5988,7 +5988,7 @@
    ],
    "basePrice": 500,
    "time": "2h, 30m",
-   "img": "i-cheese.png"
+   "img": "i-cheese.webp"
   },
   {
    "id": "butter",
@@ -6008,7 +6008,7 @@
    ],
    "basePrice": 400,
    "time": "2h",
-   "img": "i-butter.png"
+   "img": "i-butter.webp"
   },
   {
    "id": "yogurt",
@@ -6028,7 +6028,7 @@
    ],
    "basePrice": 600,
    "time": "3h",
-   "img": "i-yogurt.png"
+   "img": "i-yogurt.webp"
   },
   {
    "id": "mayonnaise",
@@ -6048,7 +6048,7 @@
    ],
    "basePrice": 300,
    "time": "1h",
-   "img": "i-mayonnaise.png"
+   "img": "i-mayonnaise.webp"
   },
   {
    "id": "stone",
@@ -6067,7 +6067,7 @@
    ],
    "basePrice": 100,
    "time": "5h",
-   "img": "i-stone.png"
+   "img": "i-stone.webp"
   },
   {
    "id": "lumber",
@@ -6086,7 +6086,7 @@
    ],
    "basePrice": 100,
    "time": "5h",
-   "img": "i-lumber.png"
+   "img": "i-lumber.webp"
   },
   {
    "id": null,
@@ -6126,7 +6126,7 @@
    ],
    "basePrice": null,
    "time": "1d",
-   "img": "w-windmill-tent.png"
+   "img": "w-windmill-tent.webp"
   },
   {
    "id": null,
@@ -6152,7 +6152,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-windmill-churn.png"
+   "img": "w-windmill-churn.webp"
   },
   {
    "id": null,
@@ -6185,7 +6185,7 @@
    ],
    "basePrice": null,
    "time": "8h",
-   "img": "w-jewelry-stand.png"
+   "img": "w-jewelry-stand.webp"
   },
   {
    "id": "black-necklace",
@@ -6211,7 +6211,7 @@
    ],
    "basePrice": 2376,
    "time": "1d",
-   "img": "i-black-necklace.png"
+   "img": "i-black-necklace.webp"
   },
   {
    "id": "chartreuse-brooch",
@@ -6237,7 +6237,7 @@
    ],
    "basePrice": 3036,
    "time": "1d, 12h",
-   "img": "i-chartreuse-brooch.png"
+   "img": "i-chartreuse-brooch.webp"
   },
   {
    "id": "woolen-yarn",
@@ -6256,7 +6256,7 @@
    ],
    "basePrice": 700,
    "time": "8h",
-   "img": "i-woolen-yarn.png"
+   "img": "i-woolen-yarn.webp"
   },
   {
    "id": "suffolk-yarn",
@@ -6275,7 +6275,7 @@
    ],
    "basePrice": 875,
    "time": "8h",
-   "img": "i-suffolk-yarn.png"
+   "img": "i-suffolk-yarn.webp"
   },
   {
    "id": "alpaca-yarn",
@@ -6294,7 +6294,7 @@
    ],
    "basePrice": 875,
    "time": "8h",
-   "img": "i-alpaca-yarn.png"
+   "img": "i-alpaca-yarn.webp"
   },
   {
    "id": "brown-alpaca-yarn",
@@ -6313,7 +6313,7 @@
    ],
    "basePrice": 1050,
    "time": "8h",
-   "img": "i-brown-alpaca-yarn.png"
+   "img": "i-brown-alpaca-yarn.webp"
   },
   {
    "id": "warm-dye",
@@ -6336,7 +6336,7 @@
    ],
    "basePrice": 360,
    "time": "3h",
-   "img": "i-warm-dye.png"
+   "img": "i-warm-dye.webp"
   },
   {
    "id": "cool-dye",
@@ -6357,7 +6357,7 @@
    ],
    "basePrice": 360,
    "time": "3h",
-   "img": "i-cool-dye.png"
+   "img": "i-cool-dye.webp"
   },
   {
    "id": "natural-dye",
@@ -6381,7 +6381,7 @@
    ],
    "basePrice": 300,
    "time": "3h",
-   "img": "i-natural-dye.png"
+   "img": "i-natural-dye.webp"
   },
   {
    "id": "noble-dye",
@@ -6402,7 +6402,7 @@
    ],
    "basePrice": 810,
    "time": "3h",
-   "img": "i-noble-dye.png"
+   "img": "i-noble-dye.webp"
   },
   {
    "id": "elegant-dye",
@@ -6422,7 +6422,7 @@
    ],
    "basePrice": 990,
    "time": "3h",
-   "img": "i-elegant-dye.png"
+   "img": "i-elegant-dye.webp"
   },
   {
    "id": "herbal-perfume",
@@ -6439,7 +6439,7 @@
    ],
    "basePrice": 176,
    "time": "3h",
-   "img": "i-herbal-perfume.png"
+   "img": "i-herbal-perfume.webp"
   },
   {
    "id": "floral-perfume",
@@ -6456,7 +6456,7 @@
    ],
    "basePrice": 384,
    "time": "3h",
-   "img": "i-floral-perfume.png"
+   "img": "i-floral-perfume.webp"
   },
   {
    "id": "citrus-perfume",
@@ -6482,7 +6482,7 @@
    ],
    "basePrice": 824,
    "time": "3h",
-   "img": "i-citrus-perfume.png"
+   "img": "i-citrus-perfume.webp"
   },
   {
    "id": "tea-perfume",
@@ -6508,7 +6508,7 @@
    ],
    "basePrice": 1709,
    "time": "3h",
-   "img": "i-tea-perfume.png"
+   "img": "i-tea-perfume.webp"
   },
   {
    "id": "spring-bouquet",
@@ -6541,7 +6541,7 @@
    ],
    "basePrice": 999,
    "time": "6h",
-   "img": "i-spring-bouquet.png"
+   "img": "i-spring-bouquet.webp"
   },
   {
    "id": "summer-bouquet",
@@ -6574,7 +6574,7 @@
    ],
    "basePrice": 1085,
    "time": "6h",
-   "img": "i-summer-bouquet.png"
+   "img": "i-summer-bouquet.webp"
   },
   {
    "id": "autumn-bouquet",
@@ -6607,7 +6607,7 @@
    ],
    "basePrice": 1239,
    "time": "6h",
-   "img": "i-autumn-bouquet.png"
+   "img": "i-autumn-bouquet.webp"
   },
   {
    "id": "winter-bouquet",
@@ -6640,7 +6640,7 @@
    ],
    "basePrice": 1344,
    "time": "6h",
-   "img": "i-winter-bouquet.png"
+   "img": "i-winter-bouquet.webp"
   },
   {
    "id": "pickled-turnip",
@@ -6666,7 +6666,7 @@
    ],
    "basePrice": 599,
    "time": "6h",
-   "img": "i-pickled-turnip.png"
+   "img": "i-pickled-turnip.webp"
   },
   {
    "id": "pickled-potato",
@@ -6692,7 +6692,7 @@
    ],
    "basePrice": 352,
    "time": "6h",
-   "img": "i-pickled-potato.png"
+   "img": "i-pickled-potato.webp"
   },
   {
    "id": "pickled-onion",
@@ -6718,7 +6718,7 @@
    ],
    "basePrice": 687,
    "time": "6h",
-   "img": "i-pickled-onion.png"
+   "img": "i-pickled-onion.webp"
   },
   {
    "id": "pickled-radish",
@@ -6744,7 +6744,7 @@
    ],
    "basePrice": 335,
    "time": "6h",
-   "img": "i-pickled-radish.png"
+   "img": "i-pickled-radish.webp"
   },
   {
    "id": "miso",
@@ -6763,7 +6763,7 @@
    ],
    "basePrice": 130,
    "time": "2h",
-   "img": "i-miso.png"
+   "img": "i-miso.webp"
   },
   {
    "id": "soy-sauce",
@@ -6782,7 +6782,7 @@
    ],
    "basePrice": 130,
    "time": "2h",
-   "img": "i-soy-sauce.png"
+   "img": "i-soy-sauce.webp"
   },
   {
    "id": "vinegar",
@@ -6801,7 +6801,7 @@
    ],
    "basePrice": 140,
    "time": "2h",
-   "img": "i-vinegar.png"
+   "img": "i-vinegar.webp"
   },
   {
    "id": "salt",
@@ -6820,7 +6820,7 @@
    ],
    "basePrice": 300,
    "time": "2h",
-   "img": "i-salt.png"
+   "img": "i-salt.webp"
   },
   {
    "id": "sugar",
@@ -6839,7 +6839,7 @@
    ],
    "basePrice": 300,
    "time": "2h",
-   "img": "i-sugar.png"
+   "img": "i-sugar.webp"
   },
   {
    "id": "pepper",
@@ -6858,7 +6858,7 @@
    ],
    "basePrice": 300,
    "time": "2h",
-   "img": "i-pepper.png"
+   "img": "i-pepper.webp"
   },
   {
    "id": "wheat-flour",
@@ -6877,7 +6877,7 @@
    ],
    "basePrice": 150,
    "time": "2h",
-   "img": "i-wheat-flour.png"
+   "img": "i-wheat-flour.webp"
   },
   {
    "id": "rice-flour",
@@ -6896,7 +6896,7 @@
    ],
    "basePrice": 140,
    "time": "2h",
-   "img": "i-rice-flour.png"
+   "img": "i-rice-flour.webp"
   },
   {
    "id": "soybean-flour",
@@ -6915,7 +6915,7 @@
    ],
    "basePrice": 130,
    "time": "2h",
-   "img": "i-soybean-flour.png"
+   "img": "i-soybean-flour.webp"
   },
   {
    "id": "breadcrumbs",
@@ -6934,7 +6934,7 @@
    ],
    "basePrice": 258,
    "time": "2h",
-   "img": "i-breadcrumbs.png"
+   "img": "i-breadcrumbs.webp"
   },
   {
    "id": "bottled-walnuts",
@@ -6953,7 +6953,7 @@
    ],
    "basePrice": 200,
    "time": "30m",
-   "img": "i-bottled-walnuts.png"
+   "img": "i-bottled-walnuts.webp"
   },
   {
    "id": "bottled-chestnuts",
@@ -6972,7 +6972,7 @@
    ],
    "basePrice": 300,
    "time": "30m",
-   "img": "i-bottled-chestnuts.png"
+   "img": "i-bottled-chestnuts.webp"
   },
   {
    "id": "chicken-feed",
@@ -6991,7 +6991,7 @@
    ],
    "basePrice": 100,
    "time": "1h",
-   "img": "i-chicken-feed.png"
+   "img": "i-chicken-feed.webp"
   },
   {
    "id": "pet-food",
@@ -7010,7 +7010,7 @@
    ],
    "basePrice": 90,
    "time": "30m",
-   "img": "i-pet-food.png"
+   "img": "i-pet-food.webp"
   },
   {
    "id": "horse-treat",
@@ -7036,7 +7036,7 @@
    ],
    "basePrice": 495,
    "time": "30m",
-   "img": "i-horse-treat.png"
+   "img": "i-horse-treat.webp"
   },
   {
    "id": "pet-treat",
@@ -7060,7 +7060,7 @@
    ],
    "basePrice": 284,
    "time": "30m",
-   "img": "i-pet-treat.png"
+   "img": "i-pet-treat.webp"
   },
   {
    "id": "windscreen-kit",
@@ -7093,7 +7093,7 @@
    ],
    "basePrice": 936,
    "time": "1h",
-   "img": "i-windscreen-kit.png"
+   "img": "i-windscreen-kit.webp"
   },
   {
    "id": "summer-sun-stone",
@@ -7140,7 +7140,7 @@
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "i-summer-sun-stone.png"
+   "img": "i-summer-sun-stone.webp"
   },
   {
    "id": "sprinkler",
@@ -7180,7 +7180,7 @@
    ],
    "basePrice": 10000,
    "time": "1d",
-   "img": "i-sprinkler.png"
+   "img": "i-sprinkler.webp"
   },
   {
    "id": "pickled-veggie-mix",
@@ -7220,7 +7220,7 @@
    ],
    "basePrice": 4104,
    "time": "2d, 12h",
-   "img": "i-pickled-veggie-mix.png"
+   "img": "i-pickled-veggie-mix.webp"
   },
   {
    "id": "blended-perfume",
@@ -7260,7 +7260,7 @@
    ],
    "basePrice": 6434,
    "time": "6h",
-   "img": "i-blended-perfume.png"
+   "img": "i-blended-perfume.webp"
   },
   {
    "id": "white-wonderstone",
@@ -7307,7 +7307,7 @@
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "i-white-wonderstone.png"
+   "img": "i-white-wonderstone.webp"
   },
   {
    "id": null,
@@ -7338,7 +7338,7 @@
    ],
    "basePrice": null,
    "time": "10h 30m",
-   "img": "w-silver-watering-can-plus.png"
+   "img": "w-silver-watering-can-plus.webp"
   },
   {
    "id": null,
@@ -7362,7 +7362,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-golden-watering-can.png"
+   "img": "w-golden-watering-can.webp"
   },
   {
    "id": null,
@@ -7393,7 +7393,7 @@
    ],
    "basePrice": null,
    "time": "15h",
-   "img": "w-golden-watering-can-plus.png"
+   "img": "w-golden-watering-can-plus.webp"
   },
   {
    "id": null,
@@ -7424,7 +7424,7 @@
    ],
    "basePrice": null,
    "time": "10h 30m",
-   "img": "w-silver-sickle-plus.png"
+   "img": "w-silver-sickle-plus.webp"
   },
   {
    "id": null,
@@ -7455,7 +7455,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-golden-sickle.png"
+   "img": "w-golden-sickle.webp"
   },
   {
    "id": null,
@@ -7486,7 +7486,7 @@
    ],
    "basePrice": null,
    "time": "15h",
-   "img": "w-golden-sickle-plus.png"
+   "img": "w-golden-sickle-plus.webp"
   },
   {
    "id": null,
@@ -7517,7 +7517,7 @@
    ],
    "basePrice": null,
    "time": "10h 30m",
-   "img": "w-silver-hoe-plus.png"
+   "img": "w-silver-hoe-plus.webp"
   },
   {
    "id": null,
@@ -7548,7 +7548,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-golden-hoe.png"
+   "img": "w-golden-hoe.webp"
   },
   {
    "id": null,
@@ -7579,7 +7579,7 @@
    ],
    "basePrice": null,
    "time": "15h",
-   "img": "w-golden-hoe-plus.png"
+   "img": "w-golden-hoe-plus.webp"
   },
   {
    "id": null,
@@ -7617,7 +7617,7 @@
    ],
    "basePrice": null,
    "time": "15h",
-   "img": "w-golden-hatchet.png"
+   "img": "w-golden-hatchet.webp"
   },
   {
    "id": null,
@@ -7648,7 +7648,7 @@
    ],
    "basePrice": null,
    "time": "10h 30m",
-   "img": "w-silver-fishing-rod-plus.png"
+   "img": "w-silver-fishing-rod-plus.webp"
   },
   {
    "id": null,
@@ -7679,7 +7679,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-golden-fishing-rod.png"
+   "img": "w-golden-fishing-rod.webp"
   },
   {
    "id": null,
@@ -7710,7 +7710,7 @@
    ],
    "basePrice": null,
    "time": "15h",
-   "img": "w-golden-fishing-rod-plus.png"
+   "img": "w-golden-fishing-rod-plus.webp"
   },
   {
    "id": "fertilizer",
@@ -7727,7 +7727,7 @@
    ],
    "basePrice": 20,
    "time": "15m",
-   "img": "i-fertilizer.png"
+   "img": "i-fertilizer.webp"
   },
   {
    "id": "herb-cheese",
@@ -7752,7 +7752,7 @@
    ],
    "basePrice": 750,
    "time": "2h, 30m",
-   "img": "i-herb-cheese.png"
+   "img": "i-herb-cheese.webp"
   },
   {
    "id": "herb-butter",
@@ -7777,7 +7777,7 @@
    ],
    "basePrice": 600,
    "time": "2h",
-   "img": "i-herb-butter.png"
+   "img": "i-herb-butter.webp"
   },
   {
    "id": "fruit-yogurt",
@@ -7810,7 +7810,7 @@
    ],
    "basePrice": 1200,
    "time": "3h",
-   "img": "i-fruit-yogurt.png"
+   "img": "i-fruit-yogurt.webp"
   },
   {
    "id": "herb-mayonnaise",
@@ -7834,7 +7834,7 @@
    ],
    "basePrice": 450,
    "time": "1h",
-   "img": "i-herb-mayonnaise.png"
+   "img": "i-herb-mayonnaise.webp"
   },
   {
    "id": "sturdy-stone",
@@ -7853,7 +7853,7 @@
    ],
    "basePrice": 500,
    "time": "10h",
-   "img": "i-sturdy-stone.png"
+   "img": "i-sturdy-stone.webp"
   },
   {
    "id": "sturdy-lumber",
@@ -7872,7 +7872,7 @@
    ],
    "basePrice": 500,
    "time": "10h",
-   "img": "i-sturdy-lumber.png"
+   "img": "i-sturdy-lumber.webp"
   },
   {
    "id": null,
@@ -7919,7 +7919,7 @@
    ],
    "basePrice": null,
    "time": "1d",
-   "img": "w-good-windmill-tent.png"
+   "img": "w-good-windmill-tent.webp"
   },
   {
    "id": null,
@@ -7945,7 +7945,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-white-windmill-churn.png"
+   "img": "w-white-windmill-churn.webp"
   },
   {
    "id": null,
@@ -7992,7 +7992,7 @@
    ],
    "basePrice": null,
    "time": "8h",
-   "img": "w-sparkling-jewelry-stand.png"
+   "img": "w-sparkling-jewelry-stand.webp"
   },
   {
    "id": "purple-necklace",
@@ -8025,7 +8025,7 @@
    ],
    "basePrice": 4752,
    "time": "2d",
-   "img": "i-purple-necklace.png"
+   "img": "i-purple-necklace.webp"
   },
   {
    "id": "yellow-brooch",
@@ -8058,7 +8058,7 @@
    ],
    "basePrice": 5472,
    "time": "2d",
-   "img": "i-yellow-brooch.png"
+   "img": "i-yellow-brooch.webp"
   },
   {
    "id": "green-brooch",
@@ -8091,7 +8091,7 @@
    ],
    "basePrice": 6192,
    "time": "2d",
-   "img": "i-green-brooch.png"
+   "img": "i-green-brooch.webp"
   },
   {
    "id": "purple-brooch",
@@ -8124,7 +8124,7 @@
    ],
    "basePrice": 4752,
    "time": "2d",
-   "img": "i-purple-brooch.png"
+   "img": "i-purple-brooch.webp"
   },
   {
    "id": "purple-bracelet",
@@ -8157,7 +8157,7 @@
    ],
    "basePrice": 6912,
    "time": "1d, 12h",
-   "img": "i-purple-bracelet.png"
+   "img": "i-purple-bracelet.webp"
   },
   {
    "id": "green-bracelet",
@@ -8190,7 +8190,7 @@
    ],
    "basePrice": 8352,
    "time": "2d, 12h",
-   "img": "i-green-bracelet.png"
+   "img": "i-green-bracelet.webp"
   },
   {
    "id": "honey",
@@ -8209,7 +8209,7 @@
    ],
    "basePrice": 300,
    "time": "2h",
-   "img": "i-honey.png"
+   "img": "i-honey.webp"
   },
   {
    "id": "invigorating-honey",
@@ -8228,7 +8228,7 @@
    ],
    "basePrice": 500,
    "time": "3h",
-   "img": "i-invigorating-honey.png"
+   "img": "i-invigorating-honey.webp"
   },
   {
    "id": "mellow-honey",
@@ -8247,7 +8247,7 @@
    ],
    "basePrice": 800,
    "time": "6h",
-   "img": "i-mellow-honey.png"
+   "img": "i-mellow-honey.webp"
   },
   {
    "id": "royal-honey",
@@ -8266,7 +8266,7 @@
    ],
    "basePrice": 1600,
    "time": "9h",
-   "img": "i-royal-honey.png"
+   "img": "i-royal-honey.webp"
   },
   {
    "id": null,
@@ -8288,7 +8288,7 @@
    ],
    "basePrice": 200,
    "time": "4h",
-   "img": "w-small-fish-bait.png"
+   "img": "w-small-fish-bait.webp"
   },
   {
    "id": null,
@@ -8317,7 +8317,7 @@
    ],
    "basePrice": 300,
    "time": "5h",
-   "img": "w-medium-fish-bait.png"
+   "img": "w-medium-fish-bait.webp"
   },
   {
    "id": null,
@@ -8346,7 +8346,7 @@
    ],
    "basePrice": 500,
    "time": "6h",
-   "img": "w-large-fish-bait.png"
+   "img": "w-large-fish-bait.webp"
   },
   {
    "id": "pickled-pumpkin",
@@ -8372,7 +8372,7 @@
    ],
    "basePrice": 951,
    "time": "6h",
-   "img": "i-pickled-pumpkin.png"
+   "img": "i-pickled-pumpkin.webp"
   },
   {
    "id": "pickled-corn",
@@ -8398,7 +8398,7 @@
    ],
    "basePrice": 502,
    "time": "6h",
-   "img": "i-pickled-corn.png"
+   "img": "i-pickled-corn.webp"
   },
   {
    "id": "pickled-cucumber",
@@ -8424,7 +8424,7 @@
    ],
    "basePrice": 317,
    "time": "6h",
-   "img": "i-pickled-cucumber.png"
+   "img": "i-pickled-cucumber.webp"
   },
   {
    "id": "pickled-eggplant",
@@ -8450,7 +8450,7 @@
    ],
    "basePrice": 335,
    "time": "6h",
-   "img": "i-pickled-eggplant.png"
+   "img": "i-pickled-eggplant.webp"
   },
   {
    "id": "pickled-red-bell-pepper",
@@ -8476,7 +8476,7 @@
    ],
    "basePrice": 331,
    "time": "6h",
-   "img": "i-pickled-red-bell-pepper.png"
+   "img": "i-pickled-red-bell-pepper.webp"
   },
   {
    "id": "pickled-green-bell-pepper",
@@ -8502,7 +8502,7 @@
    ],
    "basePrice": 331,
    "time": "6h",
-   "img": "i-pickled-green-bell-pepper.png"
+   "img": "i-pickled-green-bell-pepper.webp"
   },
   {
    "id": "nut-oil",
@@ -8528,7 +8528,7 @@
    ],
    "basePrice": 396,
    "time": "5h",
-   "img": "i-nut-oil.png"
+   "img": "i-nut-oil.webp"
   },
   {
    "id": "herb-oil",
@@ -8561,7 +8561,7 @@
    ],
    "basePrice": 432,
    "time": "5h",
-   "img": "i-herb-oil.png"
+   "img": "i-herb-oil.webp"
   },
   {
    "id": "olive-oil",
@@ -8587,7 +8587,7 @@
    ],
    "basePrice": 423,
    "time": "8h",
-   "img": "i-olive-oil.png"
+   "img": "i-olive-oil.webp"
   },
   {
    "id": "pumpkin-oil",
@@ -8611,7 +8611,7 @@
    ],
    "basePrice": 555,
    "time": "8h",
-   "img": "i-pumpkin-oil.png"
+   "img": "i-pumpkin-oil.webp"
   },
   {
    "id": "grape-oil",
@@ -8637,7 +8637,7 @@
    ],
    "basePrice": 495,
    "time": "8h",
-   "img": "i-grape-oil.png"
+   "img": "i-grape-oil.webp"
   },
   {
    "id": "refined-rice-flour",
@@ -8656,7 +8656,7 @@
    ],
    "basePrice": 420,
    "time": "2h",
-   "img": "i-refined-rice-flour.png"
+   "img": "i-refined-rice-flour.webp"
   },
   {
    "id": "white-breadcrumbs",
@@ -8675,7 +8675,7 @@
    ],
    "basePrice": 274,
    "time": "2h",
-   "img": "i-white-breadcrumbs.png"
+   "img": "i-white-breadcrumbs.webp"
   },
   {
    "id": "buckwheat-flour",
@@ -8694,7 +8694,7 @@
    ],
    "basePrice": 420,
    "time": "2h",
-   "img": "i-buckwheat-flour.png"
+   "img": "i-buckwheat-flour.webp"
   },
   {
    "id": "coffee-pack",
@@ -8713,7 +8713,7 @@
    ],
    "basePrice": 292,
    "time": "3h",
-   "img": "i-coffee-pack.png"
+   "img": "i-coffee-pack.webp"
   },
   {
    "id": "chocolate",
@@ -8732,7 +8732,7 @@
    ],
    "basePrice": 300,
    "time": "3h",
-   "img": "i-chocolate.png"
+   "img": "i-chocolate.webp"
   },
   {
    "id": "mochi",
@@ -8751,7 +8751,7 @@
    ],
    "basePrice": 300,
    "time": "1h",
-   "img": "i-mochi.png"
+   "img": "i-mochi.webp"
   },
   {
    "id": "spice",
@@ -8770,7 +8770,7 @@
    ],
    "basePrice": 200,
    "time": "3h",
-   "img": "i-spice.png"
+   "img": "i-spice.webp"
   },
   {
    "id": null,
@@ -8789,7 +8789,7 @@
    ],
    "basePrice": 110,
    "time": "6h",
-   "img": "w-turnip-seeds.png"
+   "img": "w-turnip-seeds.webp"
   },
   {
    "id": null,
@@ -8808,7 +8808,7 @@
    ],
    "basePrice": 150,
    "time": "6h",
-   "img": "w-asparagus-seeds.png"
+   "img": "w-asparagus-seeds.webp"
   },
   {
    "id": null,
@@ -8827,7 +8827,7 @@
    ],
    "basePrice": 220,
    "time": "6h",
-   "img": "w-cabbage-seeds.png"
+   "img": "w-cabbage-seeds.webp"
   },
   {
    "id": null,
@@ -8846,7 +8846,7 @@
    ],
    "basePrice": 100,
    "time": "6h",
-   "img": "w-potato-seeds.png"
+   "img": "w-potato-seeds.webp"
   },
   {
    "id": null,
@@ -8865,7 +8865,7 @@
    ],
    "basePrice": 220,
    "time": "6h",
-   "img": "w-pumpkin-seeds.png"
+   "img": "w-pumpkin-seeds.webp"
   },
   {
    "id": null,
@@ -8884,7 +8884,7 @@
    ],
    "basePrice": 120,
    "time": "6h",
-   "img": "w-onion-seeds.png"
+   "img": "w-onion-seeds.webp"
   },
   {
    "id": null,
@@ -8903,7 +8903,7 @@
    ],
    "basePrice": 90,
    "time": "6h",
-   "img": "w-radish-seeds.png"
+   "img": "w-radish-seeds.webp"
   },
   {
    "id": null,
@@ -8922,7 +8922,7 @@
    ],
    "basePrice": 220,
    "time": "6h",
-   "img": "w-watermelon-seeds.png"
+   "img": "w-watermelon-seeds.webp"
   },
   {
    "id": null,
@@ -8941,7 +8941,7 @@
    ],
    "basePrice": 220,
    "time": "6h",
-   "img": "w-melon-seeds.png"
+   "img": "w-melon-seeds.webp"
   },
   {
    "id": null,
@@ -8960,7 +8960,7 @@
    ],
    "basePrice": 220,
    "time": "6h",
-   "img": "w-cauliflower-seeds.png"
+   "img": "w-cauliflower-seeds.webp"
   },
   {
    "id": null,
@@ -8979,7 +8979,7 @@
    ],
    "basePrice": 170,
    "time": "6h",
-   "img": "w-carrot-seeds.png"
+   "img": "w-carrot-seeds.webp"
   },
   {
    "id": null,
@@ -8998,7 +8998,7 @@
    ],
    "basePrice": 180,
    "time": "6h",
-   "img": "w-spinach-seeds.png"
+   "img": "w-spinach-seeds.webp"
   },
   {
    "id": null,
@@ -9017,7 +9017,7 @@
    ],
    "basePrice": 170,
    "time": "6h",
-   "img": "w-chili-pepper-seeds.png"
+   "img": "w-chili-pepper-seeds.webp"
   },
   {
    "id": null,
@@ -9036,7 +9036,7 @@
    ],
    "basePrice": 160,
    "time": "6h",
-   "img": "w-bok-choy-seeds.png"
+   "img": "w-bok-choy-seeds.webp"
   },
   {
    "id": null,
@@ -9055,7 +9055,7 @@
    ],
    "basePrice": 180,
    "time": "6h",
-   "img": "w-daikon-radish-seeds.png"
+   "img": "w-daikon-radish-seeds.webp"
   },
   {
    "id": null,
@@ -9074,7 +9074,7 @@
    ],
    "basePrice": 160,
    "time": "6h",
-   "img": "w-napa-cabbage-seeds.png"
+   "img": "w-napa-cabbage-seeds.webp"
   },
   {
    "id": null,
@@ -9093,7 +9093,7 @@
    ],
    "basePrice": 180,
    "time": "6h",
-   "img": "w-green-onion-seeds.png"
+   "img": "w-green-onion-seeds.webp"
   },
   {
    "id": null,
@@ -9112,7 +9112,7 @@
    ],
    "basePrice": 220,
    "time": "6h",
-   "img": "w-burdock-seeds.png"
+   "img": "w-burdock-seeds.webp"
   },
   {
    "id": null,
@@ -9131,7 +9131,7 @@
    ],
    "basePrice": 180,
    "time": "6h",
-   "img": "w-strawberry-seeds.png"
+   "img": "w-strawberry-seeds.webp"
   },
   {
    "id": null,
@@ -9150,7 +9150,7 @@
    ],
    "basePrice": 220,
    "time": "6h",
-   "img": "w-cucumber-seeds.png"
+   "img": "w-cucumber-seeds.webp"
   },
   {
    "id": null,
@@ -9169,7 +9169,7 @@
    ],
    "basePrice": 240,
    "time": "6h",
-   "img": "w-garlic-seeds.png"
+   "img": "w-garlic-seeds.webp"
   },
   {
    "id": null,
@@ -9188,7 +9188,7 @@
    ],
    "basePrice": 220,
    "time": "6h",
-   "img": "w-corn-seeds.png"
+   "img": "w-corn-seeds.webp"
   },
   {
    "id": null,
@@ -9207,7 +9207,7 @@
    ],
    "basePrice": 200,
    "time": "6h",
-   "img": "w-tomato-seeds.png"
+   "img": "w-tomato-seeds.webp"
   },
   {
    "id": null,
@@ -9226,7 +9226,7 @@
    ],
    "basePrice": 180,
    "time": "6h",
-   "img": "w-pineapple-seeds.png"
+   "img": "w-pineapple-seeds.webp"
   },
   {
    "id": null,
@@ -9245,7 +9245,7 @@
    ],
    "basePrice": 260,
    "time": "6h",
-   "img": "w-sweet-potato-seeds.png"
+   "img": "w-sweet-potato-seeds.webp"
   },
   {
    "id": null,
@@ -9264,7 +9264,7 @@
    ],
    "basePrice": 240,
    "time": "6h",
-   "img": "w-eggplant-seeds.png"
+   "img": "w-eggplant-seeds.webp"
   },
   {
    "id": null,
@@ -9283,7 +9283,7 @@
    ],
    "basePrice": 240,
    "time": "6h",
-   "img": "w-red-bell-pepper-seeds.png"
+   "img": "w-red-bell-pepper-seeds.webp"
   },
   {
    "id": null,
@@ -9302,7 +9302,7 @@
    ],
    "basePrice": 240,
    "time": "6h",
-   "img": "w-green-bell-pepper-seeds.png"
+   "img": "w-green-bell-pepper-seeds.webp"
   },
   {
    "id": null,
@@ -9321,7 +9321,7 @@
    ],
    "basePrice": 280,
    "time": "6h",
-   "img": "w-broccoli-seeds.png"
+   "img": "w-broccoli-seeds.webp"
   },
   {
    "id": null,
@@ -9340,7 +9340,7 @@
    ],
    "basePrice": 90,
    "time": "6h",
-   "img": "w-baby-blue-seeds.png"
+   "img": "w-baby-blue-seeds.webp"
   },
   {
    "id": null,
@@ -9359,7 +9359,7 @@
    ],
    "basePrice": 100,
    "time": "6h",
-   "img": "w-pansy-seeds.png"
+   "img": "w-pansy-seeds.webp"
   },
   {
    "id": null,
@@ -9378,7 +9378,7 @@
    ],
    "basePrice": 100,
    "time": "6h",
-   "img": "w-buttercup-seeds.png"
+   "img": "w-buttercup-seeds.webp"
   },
   {
    "id": null,
@@ -9397,7 +9397,7 @@
    ],
    "basePrice": 110,
    "time": "6h",
-   "img": "w-hibiscus-seeds.png"
+   "img": "w-hibiscus-seeds.webp"
   },
   {
    "id": null,
@@ -9416,7 +9416,7 @@
    ],
    "basePrice": 110,
    "time": "6h",
-   "img": "w-petunia-seeds.png"
+   "img": "w-petunia-seeds.webp"
   },
   {
    "id": null,
@@ -9435,7 +9435,7 @@
    ],
    "basePrice": 170,
    "time": "6h",
-   "img": "w-marigold-seeds.png"
+   "img": "w-marigold-seeds.webp"
   },
   {
    "id": null,
@@ -9454,7 +9454,7 @@
    ],
    "basePrice": 200,
    "time": "6h",
-   "img": "w-sunflower-seeds.png"
+   "img": "w-sunflower-seeds.webp"
   },
   {
    "id": null,
@@ -9473,7 +9473,7 @@
    ],
    "basePrice": 125,
    "time": "6h",
-   "img": "w-rose-seeds.png"
+   "img": "w-rose-seeds.webp"
   },
   {
    "id": null,
@@ -9492,7 +9492,7 @@
    ],
    "basePrice": 160,
    "time": "6h",
-   "img": "w-chrysanthemum-seeds.png"
+   "img": "w-chrysanthemum-seeds.webp"
   },
   {
    "id": null,
@@ -9511,7 +9511,7 @@
    ],
    "basePrice": 120,
    "time": "6h",
-   "img": "w-clematis-seeds.png"
+   "img": "w-clematis-seeds.webp"
   },
   {
    "id": null,
@@ -9530,7 +9530,7 @@
    ],
    "basePrice": 145,
    "time": "6h",
-   "img": "w-daisy-seeds.png"
+   "img": "w-daisy-seeds.webp"
   },
   {
    "id": null,
@@ -9549,7 +9549,7 @@
    ],
    "basePrice": 200,
    "time": "6h",
-   "img": "w-cineraria-seeds.png"
+   "img": "w-cineraria-seeds.webp"
   },
   {
    "id": null,
@@ -9568,7 +9568,7 @@
    ],
    "basePrice": 80,
    "time": "6h",
-   "img": "w-primrose-seeds.png"
+   "img": "w-primrose-seeds.webp"
   },
   {
    "id": null,
@@ -9587,7 +9587,7 @@
    ],
    "basePrice": 120,
    "time": "6h",
-   "img": "w-begonia-seeds.png"
+   "img": "w-begonia-seeds.webp"
   },
   {
    "id": null,
@@ -9606,7 +9606,7 @@
    ],
    "basePrice": 150,
    "time": "6h",
-   "img": "w-bellflower-seeds.png"
+   "img": "w-bellflower-seeds.webp"
   },
   {
    "id": null,
@@ -9625,7 +9625,7 @@
    ],
    "basePrice": 110,
    "time": "6h",
-   "img": "w-rice-seeds.png"
+   "img": "w-rice-seeds.webp"
   },
   {
    "id": null,
@@ -9644,7 +9644,7 @@
    ],
    "basePrice": 100,
    "time": "6h",
-   "img": "w-soybean-seeds.png"
+   "img": "w-soybean-seeds.webp"
   },
   {
    "id": null,
@@ -9663,7 +9663,7 @@
    ],
    "basePrice": 110,
    "time": "6h",
-   "img": "w-wheat-seeds.png"
+   "img": "w-wheat-seeds.webp"
   },
   {
    "id": null,
@@ -9680,7 +9680,7 @@
    ],
    "basePrice": 100,
    "time": "6h",
-   "img": "w-tea-seeds.png"
+   "img": "w-tea-seeds.webp"
   },
   {
    "id": null,
@@ -9699,7 +9699,7 @@
    ],
    "basePrice": 160,
    "time": "6h",
-   "img": "w-shiitake-spores.png"
+   "img": "w-shiitake-spores.webp"
   },
   {
    "id": null,
@@ -9718,7 +9718,7 @@
    ],
    "basePrice": 120,
    "time": "6h",
-   "img": "w-shimeji-spores.png"
+   "img": "w-shimeji-spores.webp"
   },
   {
    "id": null,
@@ -9737,7 +9737,7 @@
    ],
    "basePrice": 200,
    "time": "6h",
-   "img": "w-common-spores.png"
+   "img": "w-common-spores.webp"
   },
   {
    "id": null,
@@ -9756,7 +9756,7 @@
    ],
    "basePrice": 240,
    "time": "6h",
-   "img": "w-porcini-spores.png"
+   "img": "w-porcini-spores.webp"
   },
   {
    "id": null,
@@ -9775,7 +9775,7 @@
    ],
    "basePrice": 240,
    "time": "6h",
-   "img": "w-morel-spores.png"
+   "img": "w-morel-spores.webp"
   },
   {
    "id": null,
@@ -9794,7 +9794,7 @@
    ],
    "basePrice": 640,
    "time": "6h",
-   "img": "w-matsutake-spores.png"
+   "img": "w-matsutake-spores.webp"
   },
   {
    "id": "autumn-sun-stone",
@@ -9841,7 +9841,7 @@
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "i-autumn-sun-stone.png"
+   "img": "i-autumn-sun-stone.webp"
   },
   {
    "id": "bronze-medal",
@@ -9867,7 +9867,7 @@
    ],
    "basePrice": 300,
    "time": "1h",
-   "img": "i-bronze-medal.png"
+   "img": "i-bronze-medal.webp"
   },
   {
    "id": "silver-medal",
@@ -9893,7 +9893,7 @@
    ],
    "basePrice": 500,
    "time": "2h",
-   "img": "i-silver-medal.png"
+   "img": "i-silver-medal.webp"
   },
   {
    "id": "gold-medal",
@@ -9919,7 +9919,7 @@
    ],
    "basePrice": 1500,
    "time": "3h",
-   "img": "i-gold-medal.png"
+   "img": "i-gold-medal.webp"
   },
   {
    "id": null,
@@ -9946,7 +9946,7 @@
    ],
    "basePrice": 1000,
    "time": "1d",
-   "img": "w-guardian-bait.png"
+   "img": "w-guardian-bait.webp"
   },
   {
    "id": null,
@@ -9970,7 +9970,7 @@
    ],
    "basePrice": null,
    "time": "1d 6h",
-   "img": "w-orichalcum-watering-can.png"
+   "img": "w-orichalcum-watering-can.webp"
   },
   {
    "id": null,
@@ -10001,7 +10001,7 @@
    ],
    "basePrice": null,
    "time": "1d 6h",
-   "img": "w-orichalcum-sickle.png"
+   "img": "w-orichalcum-sickle.webp"
   },
   {
    "id": null,
@@ -10032,7 +10032,7 @@
    ],
    "basePrice": null,
    "time": "1d 6h",
-   "img": "w-orichalcum-hoe.png"
+   "img": "w-orichalcum-hoe.webp"
   },
   {
    "id": null,
@@ -10070,7 +10070,7 @@
    ],
    "basePrice": null,
    "time": "1d 6h",
-   "img": "w-orichalcum-hatchet.png"
+   "img": "w-orichalcum-hatchet.webp"
   },
   {
    "id": null,
@@ -10101,7 +10101,7 @@
    ],
    "basePrice": null,
    "time": "1d 6h",
-   "img": "w-orichalcum-fishing-rod.png"
+   "img": "w-orichalcum-fishing-rod.webp"
   },
   {
    "id": "fertilizer",
@@ -10118,7 +10118,7 @@
    ],
    "basePrice": 20,
    "time": "7m",
-   "img": "i-fertilizer.png"
+   "img": "i-fertilizer.webp"
   },
   {
    "id": "cheese-plus",
@@ -10137,7 +10137,7 @@
    ],
    "basePrice": 1600,
    "time": "2h, 30m",
-   "img": "i-cheese-plus.png"
+   "img": "i-cheese-plus.webp"
   },
   {
    "id": "butter-plus",
@@ -10156,7 +10156,7 @@
    ],
    "basePrice": 1400,
    "time": "2h",
-   "img": "i-butter-plus.png"
+   "img": "i-butter-plus.webp"
   },
   {
    "id": "yogurt-plus",
@@ -10175,7 +10175,7 @@
    ],
    "basePrice": 1800,
    "time": "3h",
-   "img": "i-yogurt-plus.png"
+   "img": "i-yogurt-plus.webp"
   },
   {
    "id": "mayonnaise-plus",
@@ -10195,7 +10195,7 @@
    ],
    "basePrice": 1500,
    "time": "1h",
-   "img": "i-mayonnaise-plus.png"
+   "img": "i-mayonnaise-plus.webp"
   },
   {
    "id": "ultimate-stone",
@@ -10214,7 +10214,7 @@
    ],
    "basePrice": 2500,
    "time": "10h",
-   "img": "i-ultimate-stone.png"
+   "img": "i-ultimate-stone.webp"
   },
   {
    "id": "ultimate-lumber",
@@ -10233,7 +10233,7 @@
    ],
    "basePrice": 2500,
    "time": "10h",
-   "img": "i-ultimate-lumber.png"
+   "img": "i-ultimate-lumber.webp"
   },
   {
    "id": null,
@@ -10280,7 +10280,7 @@
    ],
    "basePrice": null,
    "time": "12h",
-   "img": "w-excellent-windmill-tent.png"
+   "img": "w-excellent-windmill-tent.webp"
   },
   {
    "id": null,
@@ -10313,7 +10313,7 @@
    ],
    "basePrice": null,
    "time": "6h",
-   "img": "w-glittering-windmill-churn.png"
+   "img": "w-glittering-windmill-churn.webp"
   },
   {
    "id": null,
@@ -10360,7 +10360,7 @@
    ],
    "basePrice": null,
    "time": "4h",
-   "img": "w-glittering-jewelry-stand.png"
+   "img": "w-glittering-jewelry-stand.webp"
   },
   {
    "id": "red-necklace",
@@ -10393,7 +10393,7 @@
    ],
    "basePrice": 10656,
    "time": "1d, 12h",
-   "img": "i-red-necklace.png"
+   "img": "i-red-necklace.webp"
   },
   {
    "id": "red-brooch",
@@ -10426,7 +10426,7 @@
    ],
    "basePrice": 10224,
    "time": "1d, 12h",
-   "img": "i-red-brooch.png"
+   "img": "i-red-brooch.webp"
   },
   {
    "id": "woolen-yarn-plus",
@@ -10445,7 +10445,7 @@
    ],
    "basePrice": 2100,
    "time": "6h",
-   "img": "i-woolen-yarn-plus.png"
+   "img": "i-woolen-yarn-plus.webp"
   },
   {
    "id": "suffolk-yarn-plus",
@@ -10464,7 +10464,7 @@
    ],
    "basePrice": 2625,
    "time": "6h",
-   "img": "i-suffolk-yarn-plus.png"
+   "img": "i-suffolk-yarn-plus.webp"
   },
   {
    "id": "alpaca-yarn-plus",
@@ -10483,7 +10483,7 @@
    ],
    "basePrice": 2625,
    "time": "6h",
-   "img": "i-alpaca-yarn-plus.png"
+   "img": "i-alpaca-yarn-plus.webp"
   },
   {
    "id": "brown-alpaca-yarn-plus",
@@ -10502,7 +10502,7 @@
    ],
    "basePrice": 3150,
    "time": "6h",
-   "img": "i-brown-alpaca-yarn-plus.png"
+   "img": "i-brown-alpaca-yarn-plus.webp"
   },
   {
    "id": "pickled-asparagus",
@@ -10528,7 +10528,7 @@
    ],
    "basePrice": 775,
    "time": "3h",
-   "img": "i-pickled-asparagus.png"
+   "img": "i-pickled-asparagus.webp"
   },
   {
    "id": "pickled-cabbage",
@@ -10554,7 +10554,7 @@
    ],
    "basePrice": 1074,
    "time": "3h",
-   "img": "i-pickled-cabbage.png"
+   "img": "i-pickled-cabbage.webp"
   },
   {
    "id": "pickled-cauliflower",
@@ -10580,7 +10580,7 @@
    ],
    "basePrice": 1004,
    "time": "3h",
-   "img": "i-pickled-cauliflower.png"
+   "img": "i-pickled-cauliflower.webp"
   },
   {
    "id": "pickled-carrot",
@@ -10606,7 +10606,7 @@
    ],
    "basePrice": 775,
    "time": "3h",
-   "img": "i-pickled-carrot.png"
+   "img": "i-pickled-carrot.webp"
   },
   {
    "id": "pickled-spinach",
@@ -10632,7 +10632,7 @@
    ],
    "basePrice": 748,
    "time": "3h",
-   "img": "i-pickled-spinach.png"
+   "img": "i-pickled-spinach.webp"
   },
   {
    "id": "pickled-chili-pepper",
@@ -10658,7 +10658,7 @@
    ],
    "basePrice": 484,
    "time": "3h",
-   "img": "i-pickled-chili-pepper.png"
+   "img": "i-pickled-chili-pepper.webp"
   },
   {
    "id": "pickled-bok-choy",
@@ -10684,7 +10684,7 @@
    ],
    "basePrice": 599,
    "time": "3h",
-   "img": "i-pickled-bok-choy.png"
+   "img": "i-pickled-bok-choy.webp"
   },
   {
    "id": "pickled-daikon-radish",
@@ -10710,7 +10710,7 @@
    ],
    "basePrice": 740,
    "time": "3h",
-   "img": "i-pickled-daikon-radish.png"
+   "img": "i-pickled-daikon-radish.webp"
   },
   {
    "id": "pickled-napa-cabbage",
@@ -10736,7 +10736,7 @@
    ],
    "basePrice": 845,
    "time": "3h",
-   "img": "i-pickled-napa-cabbage.png"
+   "img": "i-pickled-napa-cabbage.webp"
   },
   {
    "id": "pickled-green-onion",
@@ -10762,7 +10762,7 @@
    ],
    "basePrice": 379,
    "time": "3h",
-   "img": "i-pickled-green-onion.png"
+   "img": "i-pickled-green-onion.webp"
   },
   {
    "id": "pickled-burdock",
@@ -10788,7 +10788,7 @@
    ],
    "basePrice": 520,
    "time": "3h",
-   "img": "i-pickled-burdock.png"
+   "img": "i-pickled-burdock.webp"
   },
   {
    "id": "pickled-garlic",
@@ -10814,7 +10814,7 @@
    ],
    "basePrice": 458,
    "time": "3h",
-   "img": "i-pickled-garlic.png"
+   "img": "i-pickled-garlic.webp"
   },
   {
    "id": "pickled-sweet-potato",
@@ -10840,7 +10840,7 @@
    ],
    "basePrice": 520,
    "time": "3h",
-   "img": "i-pickled-sweet-potato.png"
+   "img": "i-pickled-sweet-potato.webp"
   },
   {
    "id": "pickled-broccoli",
@@ -10866,7 +10866,7 @@
    ],
    "basePrice": 326,
    "time": "3h",
-   "img": "i-pickled-broccoli.png"
+   "img": "i-pickled-broccoli.webp"
   },
   {
    "id": "green-tea-tin",
@@ -10885,7 +10885,7 @@
    ],
    "basePrice": 140,
    "time": "1h, 30m",
-   "img": "i-green-tea-tin.png"
+   "img": "i-green-tea-tin.webp"
   },
   {
    "id": "matcha-tea-tin",
@@ -10904,7 +10904,7 @@
    ],
    "basePrice": 280,
    "time": "1h, 30m",
-   "img": "i-matcha-tea-tin.png"
+   "img": "i-matcha-tea-tin.webp"
   },
   {
    "id": "sencha-tea-tin",
@@ -10930,7 +10930,7 @@
    ],
    "basePrice": 308,
    "time": "3h",
-   "img": "i-sencha-tea-tin.png"
+   "img": "i-sencha-tea-tin.webp"
   },
   {
    "id": "puer-tea-tin",
@@ -10949,7 +10949,7 @@
    ],
    "basePrice": 308,
    "time": "3h",
-   "img": "i-puer-tea-tin.png"
+   "img": "i-puer-tea-tin.webp"
   },
   {
    "id": "oolong-tea-tin",
@@ -10975,7 +10975,7 @@
    ],
    "basePrice": 308,
    "time": "1h, 30m",
-   "img": "i-oolong-tea-tin.png"
+   "img": "i-oolong-tea-tin.webp"
   },
   {
    "id": "black-tea-tin",
@@ -10994,7 +10994,7 @@
    ],
    "basePrice": 308,
    "time": "1h, 30m",
-   "img": "i-black-tea-tin.png"
+   "img": "i-black-tea-tin.webp"
   },
   {
    "id": "strawberry-tea-tin",
@@ -11020,7 +11020,7 @@
    ],
    "basePrice": 418,
    "time": "4h",
-   "img": "i-strawberry-tea-tin.png"
+   "img": "i-strawberry-tea-tin.webp"
   },
   {
    "id": "olive-tea-tin",
@@ -11046,7 +11046,7 @@
    ],
    "basePrice": 418,
    "time": "4h",
-   "img": "i-olive-tea-tin.png"
+   "img": "i-olive-tea-tin.webp"
   },
   {
    "id": "pineapple-tea-tin",
@@ -11072,7 +11072,7 @@
    ],
    "basePrice": 880,
    "time": "4h",
-   "img": "i-pineapple-tea-tin.png"
+   "img": "i-pineapple-tea-tin.webp"
   },
   {
    "id": "banana-tea-tin",
@@ -11098,7 +11098,7 @@
    ],
    "basePrice": 594,
    "time": "4h",
-   "img": "i-banana-tea-tin.png"
+   "img": "i-banana-tea-tin.webp"
   },
   {
    "id": "blueberry-tea-tin",
@@ -11124,7 +11124,7 @@
    ],
    "basePrice": 429,
    "time": "4h",
-   "img": "i-blueberry-tea-tin.png"
+   "img": "i-blueberry-tea-tin.webp"
   },
   {
    "id": "peach-tea-tin",
@@ -11150,7 +11150,7 @@
    ],
    "basePrice": 462,
    "time": "4h",
-   "img": "i-peach-tea-tin.png"
+   "img": "i-peach-tea-tin.webp"
   },
   {
    "id": "watermelon-tea-tin",
@@ -11176,7 +11176,7 @@
    ],
    "basePrice": 1342,
    "time": "4h",
-   "img": "i-watermelon-tea-tin.png"
+   "img": "i-watermelon-tea-tin.webp"
   },
   {
    "id": "melon-tea-tin",
@@ -11202,7 +11202,7 @@
    ],
    "basePrice": 1188,
    "time": "4h",
-   "img": "i-melon-tea-tin.png"
+   "img": "i-melon-tea-tin.webp"
   },
   {
    "id": "lemon-tea-tin",
@@ -11228,7 +11228,7 @@
    ],
    "basePrice": 451,
    "time": "4h",
-   "img": "i-lemon-tea-tin.png"
+   "img": "i-lemon-tea-tin.webp"
   },
   {
    "id": "mango-tea-tin",
@@ -11254,7 +11254,7 @@
    ],
    "basePrice": 594,
    "time": "4h",
-   "img": "i-mango-tea-tin.png"
+   "img": "i-mango-tea-tin.webp"
   },
   {
    "id": "red-grape-tea-tin",
@@ -11280,7 +11280,7 @@
    ],
    "basePrice": 539,
    "time": "4h",
-   "img": "i-red-grape-tea-tin.png"
+   "img": "i-red-grape-tea-tin.webp"
   },
   {
    "id": "orange-tea-tin",
@@ -11306,7 +11306,7 @@
    ],
    "basePrice": 458,
    "time": "4h",
-   "img": "i-orange-tea-tin.png"
+   "img": "i-orange-tea-tin.webp"
   },
   {
    "id": "cherry-tea-tin",
@@ -11332,7 +11332,7 @@
    ],
    "basePrice": 462,
    "time": "4h",
-   "img": "i-cherry-tea-tin.png"
+   "img": "i-cherry-tea-tin.webp"
   },
   {
    "id": "green-grape-tea-tin",
@@ -11358,7 +11358,7 @@
    ],
    "basePrice": 555,
    "time": "4h",
-   "img": "i-green-grape-tea-tin.png"
+   "img": "i-green-grape-tea-tin.webp"
   },
   {
    "id": "apple-tea-tin",
@@ -11384,7 +11384,7 @@
    ],
    "basePrice": 528,
    "time": "4h",
-   "img": "i-apple-tea-tin.png"
+   "img": "i-apple-tea-tin.webp"
   },
   {
    "id": "mint-tea-tin",
@@ -11410,7 +11410,7 @@
    ],
    "basePrice": 264,
    "time": "4h",
-   "img": "i-mint-tea-tin.png"
+   "img": "i-mint-tea-tin.webp"
   },
   {
    "id": "chamomile-tea-tin",
@@ -11436,7 +11436,7 @@
    ],
    "basePrice": 264,
    "time": "4h",
-   "img": "i-chamomile-tea-tin.png"
+   "img": "i-chamomile-tea-tin.webp"
   },
   {
    "id": "lavender-tea-tin",
@@ -11462,7 +11462,7 @@
    ],
    "basePrice": 264,
    "time": "4h",
-   "img": "i-lavender-tea-tin.png"
+   "img": "i-lavender-tea-tin.webp"
   },
   {
    "id": null,
@@ -11481,7 +11481,7 @@
    ],
    "basePrice": 650,
    "time": "3h",
-   "img": "w-olive-seedling.png"
+   "img": "w-olive-seedling.webp"
   },
   {
    "id": null,
@@ -11500,7 +11500,7 @@
    ],
    "basePrice": 600,
    "time": "3h",
-   "img": "w-coffee-seedling.png"
+   "img": "w-coffee-seedling.webp"
   },
   {
    "id": null,
@@ -11519,7 +11519,7 @@
    ],
    "basePrice": 800,
    "time": "3h",
-   "img": "w-avocado-seedling.png"
+   "img": "w-avocado-seedling.webp"
   },
   {
    "id": null,
@@ -11538,7 +11538,7 @@
    ],
    "basePrice": 850,
    "time": "3h",
-   "img": "w-orange-seedling.png"
+   "img": "w-orange-seedling.webp"
   },
   {
    "id": null,
@@ -11557,7 +11557,7 @@
    ],
    "basePrice": 500,
    "time": "3h",
-   "img": "w-cherry-seedling.png"
+   "img": "w-cherry-seedling.webp"
   },
   {
    "id": null,
@@ -11576,7 +11576,7 @@
    ],
    "basePrice": 600,
    "time": "3h",
-   "img": "w-banana-seedling.png"
+   "img": "w-banana-seedling.webp"
   },
   {
    "id": null,
@@ -11595,7 +11595,7 @@
    ],
    "basePrice": 860,
    "time": "3h",
-   "img": "w-peach-seedling.png"
+   "img": "w-peach-seedling.webp"
   },
   {
    "id": null,
@@ -11614,7 +11614,7 @@
    ],
    "basePrice": 650,
    "time": "3h",
-   "img": "w-almond-seedling.png"
+   "img": "w-almond-seedling.webp"
   },
   {
    "id": null,
@@ -11633,7 +11633,7 @@
    ],
    "basePrice": 740,
    "time": "3h",
-   "img": "w-lemon-seedling.png"
+   "img": "w-lemon-seedling.webp"
   },
   {
    "id": null,
@@ -11652,7 +11652,7 @@
    ],
    "basePrice": 1200,
    "time": "3h",
-   "img": "w-mango-seedling.png"
+   "img": "w-mango-seedling.webp"
   },
   {
    "id": null,
@@ -11671,7 +11671,7 @@
    ],
    "basePrice": 600,
    "time": "3h",
-   "img": "w-cacao-seedling.png"
+   "img": "w-cacao-seedling.webp"
   },
   {
    "id": null,
@@ -11690,7 +11690,7 @@
    ],
    "basePrice": 900,
    "time": "3h",
-   "img": "w-red-grape-seedling.png"
+   "img": "w-red-grape-seedling.webp"
   },
   {
    "id": null,
@@ -11709,7 +11709,7 @@
    ],
    "basePrice": 680,
    "time": "3h",
-   "img": "w-blueberry-seedling.png"
+   "img": "w-blueberry-seedling.webp"
   },
   {
    "id": null,
@@ -11728,7 +11728,7 @@
    ],
    "basePrice": 1000,
    "time": "3h",
-   "img": "w-green-grape-seedling.png"
+   "img": "w-green-grape-seedling.webp"
   },
   {
    "id": null,
@@ -11747,7 +11747,7 @@
    ],
    "basePrice": 850,
    "time": "3h",
-   "img": "w-apple-seedling.png"
+   "img": "w-apple-seedling.webp"
   },
   {
    "id": "winter-sun-stone",
@@ -11794,7 +11794,7 @@
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "i-winter-sun-stone.png"
+   "img": "i-winter-sun-stone.webp"
   },
   {
    "id": "travel-stone",
@@ -11827,7 +11827,7 @@
    ],
    "basePrice": null,
    "time": "10d",
-   "img": "i-travel-stone.png"
+   "img": "i-travel-stone.webp"
   },
   {
    "id": null,
@@ -11872,7 +11872,7 @@
    ],
    "basePrice": null,
    "time": "5d",
-   "img": "w-ultimate-hoe.png"
+   "img": "w-ultimate-hoe.webp"
   },
   {
    "id": null,
@@ -11910,7 +11910,7 @@
    ],
    "basePrice": null,
    "time": "5d",
-   "img": "w-ultimate-watering-can.png"
+   "img": "w-ultimate-watering-can.webp"
   },
   {
    "id": null,
@@ -11955,7 +11955,7 @@
    ],
    "basePrice": null,
    "time": "5d",
-   "img": "w-ultimate-sickle.png"
+   "img": "w-ultimate-sickle.webp"
   },
   {
    "id": null,
@@ -11995,7 +11995,7 @@
    ],
    "basePrice": null,
    "time": "5d",
-   "img": "w-ultimate-fishing-rod.png"
+   "img": "w-ultimate-fishing-rod.webp"
   },
   {
    "id": null,
@@ -12040,7 +12040,7 @@
    ],
    "basePrice": null,
    "time": "5d",
-   "img": "w-ultimate-hatchet.png"
+   "img": "w-ultimate-hatchet.webp"
   },
   {
    "id": "pink-brooch",
@@ -12066,7 +12066,7 @@
    ],
    "basePrice": 55776,
    "time": "5d",
-   "img": "i-pink-brooch.png"
+   "img": "i-pink-brooch.webp"
   },
   {
    "id": "sparkly-bracelet",
@@ -12092,7 +12092,7 @@
    ],
    "basePrice": 30240,
    "time": "4d, 12h",
-   "img": "i-sparkly-bracelet.png"
+   "img": "i-sparkly-bracelet.webp"
   },
   {
    "id": "spring-blend-tea-tin",
@@ -12125,7 +12125,7 @@
    ],
    "basePrice": 858,
    "time": "16h",
-   "img": "i-spring-blend-tea-tin.png"
+   "img": "i-spring-blend-tea-tin.webp"
   },
   {
    "id": "summer-blend-tea-tin",
@@ -12158,7 +12158,7 @@
    ],
    "basePrice": 858,
    "time": "16h",
-   "img": "i-summer-blend-tea-tin.png"
+   "img": "i-summer-blend-tea-tin.webp"
   },
   {
    "id": "autumn-blend-tea-tin",
@@ -12191,7 +12191,7 @@
    ],
    "basePrice": 968,
    "time": "16h",
-   "img": "i-autumn-blend-tea-tin.png"
+   "img": "i-autumn-blend-tea-tin.webp"
   },
   {
    "id": "golden-blend-tea-tin",
@@ -12231,7 +12231,7 @@
    ],
    "basePrice": 7665,
    "time": "3d, 8h",
-   "img": "i-golden-blend-tea-tin.png"
+   "img": "i-golden-blend-tea-tin.webp"
   }
  ],
  "trends": {

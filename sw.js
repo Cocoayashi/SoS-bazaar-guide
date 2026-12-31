@@ -1,8 +1,8 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v19";
+const VERSION = "v20";
 const APP = `app-${VERSION}`;
-const IMG = "img-v1";
+const IMG = "img-v2"; // change this when pictures are replaced under the same or new names, so old copies are cleared
 const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "data/critters.json", "data/goods.json", "data/titles.json", "data/ranks.json", "data/shops.json", "manifest.webmanifest",
                "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
   // every file in js/ must be listed here to work offline

@@ -110,7 +110,7 @@ def main():
         flat = None if base else P.num(P.text(P.info_table(page)[0].get("Sell Price", "")))
         goods[iid] = {
             "id": iid, "name": clean(name or P.h1(page)), "section": sec,
-            "img": images.setdefault(img, f"i-{iid}.png") if img else None,
+            "img": images.setdefault(img, f"i-{iid}.webp") if img else None,
             "facts": info["facts"] + extra.get(P.h1(page), []), "inputs": info["inputs"],
             # a last sentence like "The requirements are:" introduces a table that isn't copied
             "about": [p for p in (re.sub(r" +(?=[.,”])", "", re.sub(r"(^|(?<=[.!?]) )[^.!?]*:$", "", p)) for p in info["about"]) if p],
@@ -156,7 +156,7 @@ def main():
             img = item["img"] if item else None
             if not img and icon:
                 url = icon.group(1)
-                img = images.get(url) or images.setdefault(url, f"w-{re.sub(r'[^a-z0-9]+', '-', name.lower().replace('+', 'plus')).strip('-')}.png")
+                img = images.get(url) or images.setdefault(url, f"w-{re.sub(r'[^a-z0-9]+', '-', name.lower().replace('+', 'plus')).strip('-')}.webp")
             products.append({
                 "id": iid if item else None, "name": name, "windmill": mill, "wonderstone": "(*)" in raw,
                 "kind": product_kind(sec, name, None), "inputs": inputs, "basePrice": P.num(P.text(cells[2])),

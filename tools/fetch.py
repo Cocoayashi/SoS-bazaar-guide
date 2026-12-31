@@ -6,8 +6,10 @@ Usage: py -3.13 -I fetch.py <cache_dir> <url> [<url> ...]
        py -3.13 -I fetch.py <cache_dir> --ingredients <data.json>   (ingredient pages named in data.json)
        py -3.13 -I fetch.py <image_dir> --images <images.txt>
 Files already downloaded are skipped.
+Pictures are saved as WebP, about a fifth of the size (needs Pillow: py -3.13 -m pip install Pillow).
 """
 import hashlib
+import io
 import sys
 import time
 import urllib.request
@@ -40,6 +42,19 @@ def fetch_all(cache: Path, urls):
     return failed
 
 
+def to_webp(data: bytes, trim=False) -> bytes:
+    """The same picture at the same size, saved smaller. trim: cut off the empty (transparent) border."""
+    from PIL import Image
+    im = Image.open(io.BytesIO(data))
+    photo = im.format == "JPEG"
+    im = im.convert("RGB" if photo else "RGBA")
+    if trim and not photo:
+        im = im.crop(im.getchannel("A").getbbox())
+    small = io.BytesIO()
+    im.save(small, "WEBP", quality=80 if photo else 86, alpha_quality=95, method=6)
+    return small.getvalue()
+
+
 def fetch_images(out: Path, listfile: Path):
     """listfile lines: '<url>\t<file name>'. Saves to out/<file name>."""
     out.mkdir(parents=True, exist_ok=True)
@@ -52,7 +67,7 @@ def fetch_images(out: Path, listfile: Path):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=30) as r:
-                dest.write_bytes(r.read())
+                dest.write_bytes(to_webp(r.read(), trim=name.startswith("b-")))  # bugs are tiny inside their frames
             if i % 50 == 0:
                 print(f"[{i}/{len(rows)}] images")
         except Exception as e:  # noqa: BLE001

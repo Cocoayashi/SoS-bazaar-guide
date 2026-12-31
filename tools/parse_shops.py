@@ -132,7 +132,7 @@ def main():
             icon = re.search(r'src="([^"]+)"', name)
             slug = P.slugify(label)
             if icon:
-                images[icon[1]] = f"o-{slug}{Path(icon[1]).suffix}"
+                images[icon[1]] = f"o-{slug}.webp"
             parts = [P.text(x) for x in re.findall(r"<li[^>]*>(.*?)</li>", materials, S)] or [P.text(materials)]
             price = next((P.num(x) for x in parts if re.fullmatch(r"[\d,]+ ?g", x, re.I)), None)
             needs = [re.sub(r" x(\d+)$", r" ×\1", x) for x in parts if not re.fullmatch(r"[\d,]+ ?g", x, re.I)]
@@ -146,7 +146,7 @@ def main():
             continue
         sid = re.search(r"/shops/([a-z0-9-]+)/", cells[0])[1]
         icon = re.search(r'src="([^"]+)"', cells[0])[1]
-        images[icon] = f"s-{sid}{Path(icon).suffix}"
+        images[icon] = f"s-{sid}.webp"
         page = next(cache.glob(f"shops__{sid}_??????.html")).read_text(encoding="utf-8")
         body = re.sub(r"<(script|style)\b.*?</\1>", "", P.content(page), flags=S)
         facts = {P.text(r[0]): P.text(r[1]) for r in grid(re.search(r"<table[^>]*>(.*?)</table>", body, S)[1]) if len(r) == 2}
