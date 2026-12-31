@@ -18,6 +18,9 @@ function askedCard(id) {
     <div class="row-sub">“${esc(a.q.title)}”</div></div><span class="chev">${ICON.chevron}</span></a>`;
 }
 
+/** an ingredient with a + to put it in your storage without opening its page */
+const storeChip = id => ingChip(id).replace(/<\/a>$/, `${storeButton(id, true)}</a>`);
+
 export const recipeScreen = id => {
   const r = R.get(id);
   if (!r) return notFound();
@@ -48,12 +51,12 @@ export const recipeScreen = id => {
         <div class="learn">${(r.learn || "—").split(/\s*(?=\d+\.\s)/).map(p => `<div>${esc(p)}</div>`).join("")}</div>
       </div>
       ${trends.length ? `<div class="section-title">Trends</div><div class="chips wrap" style="margin-bottom:.3rem">${trends.map(t => trendChip(t)).join("")}</div>` : ""}
-      <div class="section-title">Ingredients</div>
+      <div class="section-title">Ingredients <span class="count">tap + if it's in your storage</span></div>
       <div class="card">
-        ${r.slots.map((s, i) => `<div class="slot"><div class="num">${i + 1}</div><div class="opts">${s.qty > 1 ? `<b>${s.qty}×</b>` : ""}${s.options.map(ingChip).join(`<span class="or">or</span>`)}</div></div>`).join("")}
+        ${r.slots.map((s, i) => `<div class="slot"><div class="num">${i + 1}</div><div class="opts">${s.qty > 1 ? `<b>${s.qty}×</b>` : ""}${s.options.map(storeChip).join(`<span class="or">or</span>`)}</div></div>`).join("")}
       </div>
       ${r.optional.length ? `<div class="section-title">Optional <span class="count">adapt recipe for better quality</span></div>
-        <div class="card"><div class="chips wrap">${r.optional.map(ingChip).join("")}</div></div>` : ""}
+        <div class="card"><div class="chips wrap">${r.optional.map(storeChip).join("")}</div></div>` : ""}
       </div><div class="col">
       <div class="section-title">Sell price by quality</div>
       ${priceCard(r)}

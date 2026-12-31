@@ -68,6 +68,7 @@ export function render(keepScroll = false) {
   });
   $("#showIng")?.addEventListener("click", () => { state.showIng = !state.showIng; save(); render(true); });
   scrollTo(0, y);
+  if (!y && screen.openAt) $(screen.openAt)?.scrollIntoView(); // the part of the page a link was about
 }
 
 /** A link always shows the page itself. Going Back to a page you searched from shows the results again. */

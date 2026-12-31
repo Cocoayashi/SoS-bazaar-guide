@@ -417,6 +417,7 @@ textarea.code {
 .outfit-head { background: var(--card-2); }
 .outfit-head .count { color: var(--muted); font-size: .85rem; font-weight: 600; white-space: nowrap; }
 /* bazaar ranks */
+[data-rank] { scroll-margin-top: calc(env(safe-area-inset-top) + 7rem); }
 .rank { margin-bottom: 1.3rem; }
 .rank-head { display: flex; align-items: center; gap: .7rem; margin: 0 .2rem .55rem; }
 .rank-head b { display: block; font-size: 1.05rem; }
@@ -445,6 +446,10 @@ details .seg { margin: .3rem 0 .6rem; }
 }
 .store-mini svg { width: 1.05rem; height: 1.05rem; }
 .store-mini.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.ing .store-mini { position: relative; width: 1.9rem; height: 1.9rem; margin: 0 -.4rem 0 .1rem; background: var(--card); }
+.ing .store-mini.on { background: var(--accent); }
+.ing .store-mini::after { content: ""; position: absolute; inset: -.4rem; } /* easier to hit with a finger */
+.ing .store-mini svg { width: .85rem; height: .85rem; }
 .cook-btn.store { border-color: var(--accent); color: var(--accent); }
 .cook-btn.store.on { background: var(--accent); color: #fff; }
 .hero-actions { flex-wrap: wrap; }

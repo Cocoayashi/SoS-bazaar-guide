@@ -10,7 +10,7 @@ An offline phone app for **Story of Seasons: Grand Bazaar** (2025 remake). It co
 - **Shops:** the 2 shops and 21 bazaar stalls: owner, hours, how to unlock them, and everything they sell.
 - **Windmill recipes:** everything the three windmills make, with ingredients, price and time. Tick off what you've crafted, with progress toward the crafting titles.
 - **Pantry** (inside the Recipes tab): look up any ingredient, like Butter +, and see every recipe that uses it.
-- **Collection:** fish, bugs, titles (the game's achievements), bazaar ranks (what each of the 99 costs and unlocks) and outfits (every color, with materials and price). Tick off what you've caught, and see when, where and in what weather to find each one. Bugs have maps, and titles show how to earn them and their rewards.
+- **Collection:** fish, bugs, titles (the game's achievements), bazaar ranks (what each of the 99 costs and unlocks, split into main story and post-game) and outfits (every color, with materials and price). Tick off what you've caught, and see when, where and in what weather to find each one. Bugs have maps, and titles show how to earn them and their rewards.
 - **Characters:** heart requests and rewards, favorite gift and color, and what each villager likes and dislikes.
 - **Search:** a bar at the very bottom of every page that looks through everything in the app. You can add ingredients to your storage from the results. Best matches come first, then things that only mention the word (recipes using an ingredient, a title's reward, a character's request).
 

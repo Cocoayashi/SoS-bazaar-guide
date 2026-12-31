@@ -1,6 +1,6 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v15";
+const VERSION = "v17";
 const APP = `app-${VERSION}`;
 const IMG = "img-v1";
 const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "data/critters.json", "data/goods.json", "data/titles.json", "data/ranks.json", "data/shops.json", "manifest.webmanifest",

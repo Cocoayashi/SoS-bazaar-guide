@@ -36,6 +36,7 @@ export const state = Object.assign({
   titles: {},          // title id -> true: earned
   outfits: {},         // outfit id -> true: collected
   outfitKind: "All",
+  rankPart: "story",   // "story" | "after"
   outfitStatus: "",    // "" | "todo" | "done"
   titleGroup: "",
   titleStatus: "",     // "" | "todo" | "done"
