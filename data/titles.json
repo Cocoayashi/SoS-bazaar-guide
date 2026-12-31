@@ -1,0 +1,1461 @@
+{
+ "scraped": "2026-12-31",
+ "titles": [
+  {
+   "id": "livelihood-fledgling-farmer",
+   "name": "Fledgling Farmer",
+   "group": "Livelihood",
+   "how": "Start a farm.",
+   "reward": "★0.5 Radish Seeds ×9"
+  },
+  {
+   "id": "livelihood-prospective-farmer",
+   "name": "Prospective Farmer",
+   "group": "Livelihood",
+   "how": "Start your second year as a farmer.",
+   "reward": "Power Berry"
+  },
+  {
+   "id": "livelihood-professional-farmer",
+   "name": "Professional Farmer",
+   "group": "Livelihood",
+   "how": "Start your fourth year as a farmer.",
+   "reward": "Power Berry"
+  },
+  {
+   "id": "livelihood-fashion-forward",
+   "name": "Fashion Forward",
+   "group": "Livelihood",
+   "how": "Change up your look from your closet at home.",
+   "reward": "★0.5 Floral Perfume"
+  },
+  {
+   "id": "livelihood-letter-opener",
+   "name": "Letter Opener",
+   "group": "Livelihood",
+   "how": "Read 50 letters.",
+   "reward": "★1 Orange Seedling"
+  },
+  {
+   "id": "livelihood-mailbox-pal",
+   "name": "Mailbox Pal",
+   "group": "Livelihood",
+   "how": "Read 100 letters.",
+   "reward": "★2 Red Grape Seedling"
+  },
+  {
+   "id": "livelihood-soaker",
+   "name": "Soaker",
+   "group": "Livelihood",
+   "how": "Take a bath at home.",
+   "reward": "★1 Lavender ×3"
+  },
+  {
+   "id": "livelihood-squeaky-clean",
+   "name": "Squeaky Clean",
+   "group": "Livelihood",
+   "how": "Take a bath at home 30 times.",
+   "reward": "★2 Rose Seeds ×9"
+  },
+  {
+   "id": "livelihood-flower-arranger",
+   "name": "Flower Arranger",
+   "group": "Livelihood",
+   "how": "Display something in your vase.",
+   "reward": "★1 Pansy Seeds ×9"
+  },
+  {
+   "id": "livelihood-florist",
+   "name": "Florist",
+   "group": "Livelihood",
+   "how": "Display something in your vase 30 times.",
+   "reward": "★2 Daisy Seeds ×9"
+  },
+  {
+   "id": "livelihood-shopper",
+   "name": "Shopper",
+   "group": "Livelihood",
+   "how": "Do business with shops 10 times.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "livelihood-shop-regular",
+   "name": "Shop Regular",
+   "group": "Livelihood",
+   "how": "Do business with shops 100 times.",
+   "reward": "Gold Medal ×3"
+  },
+  {
+   "id": "livelihood-shop-vip",
+   "name": "Shop VIP",
+   "group": "Livelihood",
+   "how": "Do business with shops 1,000 times.",
+   "reward": "Gorgeous Flower Basket"
+  },
+  {
+   "id": "livelihood-neighborly",
+   "name": "Neighborly",
+   "group": "Livelihood",
+   "how": "See 20 special events or cutscenes.",
+   "reward": "★2 Popcorn"
+  },
+  {
+   "id": "livelihood-scene-stealer",
+   "name": "Scene Stealer",
+   "group": "Livelihood",
+   "how": "See 60 special events or cutscenes.",
+   "reward": "★3 Churros"
+  },
+  {
+   "id": "livelihood-face-of-zephyr-town",
+   "name": "Face of Zephyr Town",
+   "group": "Livelihood",
+   "how": "See 120 special events or cutscenes.",
+   "reward": "★5 Pizza"
+  },
+  {
+   "id": "livelihood-equestrian",
+   "name": "Equestrian",
+   "group": "Livelihood",
+   "how": "Own a horse.",
+   "reward": "Horse Treat ×10"
+  },
+  {
+   "id": "bazaar-bazaar-rising-star",
+   "name": "Bazaar Rising Star",
+   "group": "Bazaar",
+   "how": "Earn 30,000G at the bazaar.",
+   "reward": "★1 Peridot"
+  },
+  {
+   "id": "bazaar-bazaar-headliner",
+   "name": "Bazaar Headliner",
+   "group": "Bazaar",
+   "how": "Earn 100,000G at the bazaar.",
+   "reward": "★2 Amethyst"
+  },
+  {
+   "id": "bazaar-bazaar-big-shot",
+   "name": "Bazaar Big Shot",
+   "group": "Bazaar",
+   "how": "Earn 500,000G at the bazaar.",
+   "reward": "★3 Topaz"
+  },
+  {
+   "id": "bazaar-bazaar-savior",
+   "name": "Bazaar Savior",
+   "group": "Bazaar",
+   "how": "Earn 2,000,000G at the bazaar.",
+   "reward": "★4 Emerald"
+  },
+  {
+   "id": "bazaar-bazaar-tycoon",
+   "name": "Bazaar Tycoon",
+   "group": "Bazaar",
+   "how": "Earn 10,000,000G at the bazaar.",
+   "reward": "★5 Pink Diamond"
+  },
+  {
+   "id": "bazaar-shopkeep-legend",
+   "name": "Shopkeep Legend",
+   "group": "Bazaar",
+   "how": "Earn 20,000G in a single day at the bazaar.",
+   "reward": "★1 Silver"
+  },
+  {
+   "id": "bazaar-profit-hustler",
+   "name": "Profit Hustler",
+   "group": "Bazaar",
+   "how": "Earn 100,000G in a single day at the bazaar.",
+   "reward": "★2 Gold"
+  },
+  {
+   "id": "bazaar-quick-buck",
+   "name": "Quick Buck",
+   "group": "Bazaar",
+   "how": "Earn 500,000G in a single day at the bazaar.",
+   "reward": "★3 Diamond"
+  },
+  {
+   "id": "bazaar-cheer-leader",
+   "name": "Cheer Leader",
+   "group": "Bazaar",
+   "how": "Call in the Cheer Squad at the bazaar.",
+   "reward": "★1 Cookies"
+  },
+  {
+   "id": "bazaar-cheer-captain",
+   "name": "Cheer Captain",
+   "group": "Bazaar",
+   "how": "Call in the Cheer Squad at the bazaar 30 times.",
+   "reward": "★2 Cake"
+  },
+  {
+   "id": "bazaar-cheer-squad",
+   "name": "Cheer Squad",
+   "group": "Bazaar",
+   "how": "Call in the Cheer Squad at the bazaar 100 times.",
+   "reward": "★3 Mont Blanc Cake"
+  },
+  {
+   "id": "actions-jumper",
+   "name": "Jumper",
+   "group": "Actions",
+   "how": "Jump 1,000 times.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "actions-bouncer",
+   "name": "Bouncer",
+   "group": "Actions",
+   "how": "Jump 5,000 times.",
+   "reward": "Gold Medal ×3"
+  },
+  {
+   "id": "actions-big-hops",
+   "name": "Big Hops",
+   "group": "Actions",
+   "how": "Double jump 1,000 times.",
+   "reward": "★1 Strawberry Mochi"
+  },
+  {
+   "id": "actions-acrobat",
+   "name": "Acrobat",
+   "group": "Actions",
+   "how": "Double jump 5,000 times.",
+   "reward": "★2 Strawberry Pie"
+  },
+  {
+   "id": "actions-barrel-booster",
+   "name": "Barrel Booster",
+   "group": "Actions",
+   "how": "Spring off of barrels 50 times.",
+   "reward": "★1 Fertilizer ×20"
+  },
+  {
+   "id": "tools-tiller",
+   "name": "Tiller",
+   "group": "Tools",
+   "how": "Use your hoe 200 times.",
+   "reward": "★1 Fertilizer ×20"
+  },
+  {
+   "id": "tools-plower",
+   "name": "Plower",
+   "group": "Tools",
+   "how": "Use your hoe 1,000 times.",
+   "reward": "★2 Guacamole Salad"
+  },
+  {
+   "id": "tools-waterer",
+   "name": "Waterer",
+   "group": "Tools",
+   "how": "Use your watering can 500 times.",
+   "reward": "★1 Fertilizer ×20"
+  },
+  {
+   "id": "tools-hydrator",
+   "name": "Hydrator",
+   "group": "Tools",
+   "how": "Use your watering can 2,000 times.",
+   "reward": "★2 Babaocai"
+  },
+  {
+   "id": "tools-slicer",
+   "name": "Slicer",
+   "group": "Tools",
+   "how": "Use your sickle 200 times.",
+   "reward": "Fodder Seeds ×9"
+  },
+  {
+   "id": "tools-slasher",
+   "name": "Slasher",
+   "group": "Tools",
+   "how": "Use your sickle 1,000 times.",
+   "reward": "★2 Rice Seeds ×9"
+  },
+  {
+   "id": "tools-caster",
+   "name": "Caster",
+   "group": "Tools",
+   "how": "Hook something with your fishing rod 100 times.",
+   "reward": "Medium Fish Bait ×10"
+  },
+  {
+   "id": "tools-fly-fisher",
+   "name": "Fly Fisher",
+   "group": "Tools",
+   "how": "Hook something with your fishing rod 300 times.",
+   "reward": "Large Fish Bait ×10"
+  },
+  {
+   "id": "tools-splitter",
+   "name": "Splitter",
+   "group": "Tools",
+   "how": "Use your hatchet 500 times.",
+   "reward": "★1 Silver"
+  },
+  {
+   "id": "tools-smasher",
+   "name": "Smasher",
+   "group": "Tools",
+   "how": "Use your hatchet 2,000 times.",
+   "reward": "★2 Orichalcum"
+  },
+  {
+   "id": "tools-milker",
+   "name": "Milker",
+   "group": "Tools",
+   "how": "Use your milker 50 times.",
+   "reward": "★1.5 Egg Tart"
+  },
+  {
+   "id": "tools-dairy-driver",
+   "name": "Dairy Driver",
+   "group": "Tools",
+   "how": "Use your milker 200 times.",
+   "reward": "★3 Cheesecake"
+  },
+  {
+   "id": "tools-brusher",
+   "name": "Brusher",
+   "group": "Tools",
+   "how": "Use your brush 50 times.",
+   "reward": "★1.5 Carrot Seeds ×9"
+  },
+  {
+   "id": "tools-fur-stylist",
+   "name": "Fur Stylist",
+   "group": "Tools",
+   "how": "Use your brush 200 times.",
+   "reward": "★3 Apple Seedling"
+  },
+  {
+   "id": "tools-shearer",
+   "name": "Shearer",
+   "group": "Tools",
+   "how": "Use your clippers 50 times.",
+   "reward": "★1.5 Suffolk Yarn"
+  },
+  {
+   "id": "tools-wooly-wonder",
+   "name": "Wooly Wonder",
+   "group": "Tools",
+   "how": "Use your clippers 200 times.",
+   "reward": "★3 Brown Alpaca Yarn"
+  },
+  {
+   "id": "tools-hoe-crafter",
+   "name": "Hoe Crafter",
+   "group": "Tools",
+   "how": "Upgrade your hoe.",
+   "reward": "★1 Copper"
+  },
+  {
+   "id": "tools-hoe-forger",
+   "name": "Hoe Forger",
+   "group": "Tools",
+   "how": "Upgrade your hoe 5 times.",
+   "reward": "★2 Gold"
+  },
+  {
+   "id": "tools-hoe-architect",
+   "name": "Hoe Architect",
+   "group": "Tools",
+   "how": "Upgrade your hoe 8 times.",
+   "reward": "★5 Ruby ×10"
+  },
+  {
+   "id": "tools-watering-can-crafter",
+   "name": "Watering Can Crafter",
+   "group": "Tools",
+   "how": "Upgrade your watering can.",
+   "reward": "★1 Copper"
+  },
+  {
+   "id": "tools-watering-can-forger",
+   "name": "Watering Can Forger",
+   "group": "Tools",
+   "how": "Upgrade your watering can 5 times.",
+   "reward": "★2 Gold"
+  },
+  {
+   "id": "tools-watering-can-architect",
+   "name": "Watering Can Architect",
+   "group": "Tools",
+   "how": "Upgrade your watering can 8 times.",
+   "reward": "★5 Diamond ×5"
+  },
+  {
+   "id": "tools-sickle-crafter",
+   "name": "Sickle Crafter",
+   "group": "Tools",
+   "how": "Upgrade your sickle.",
+   "reward": "★1 Copper"
+  },
+  {
+   "id": "tools-sickle-forger",
+   "name": "Sickle Forger",
+   "group": "Tools",
+   "how": "Upgrade your sickle 5 times.",
+   "reward": "★2 Gold"
+  },
+  {
+   "id": "tools-sickle-architect",
+   "name": "Sickle Architect",
+   "group": "Tools",
+   "how": "Upgrade your sickle 8 times.",
+   "reward": "★5 Emerald ×10"
+  },
+  {
+   "id": "tools-fishing-rod-crafter",
+   "name": "Fishing Rod Crafter",
+   "group": "Tools",
+   "how": "Upgrade your fishing rod.",
+   "reward": "★1 Copper"
+  },
+  {
+   "id": "tools-fishing-rod-forger",
+   "name": "Fishing Rod Forger",
+   "group": "Tools",
+   "how": "Upgrade your fishing rod 5 times.",
+   "reward": "★2 Gold"
+  },
+  {
+   "id": "tools-fishing-rod-architect",
+   "name": "Fishing Rod Architect",
+   "group": "Tools",
+   "how": "Upgrade your fishing rod 8 times.",
+   "reward": "★5 Pink Diamond ×3"
+  },
+  {
+   "id": "tools-hatchet-crafter",
+   "name": "Hatchet Crafter",
+   "group": "Tools",
+   "how": "Upgrade your hatchet.",
+   "reward": "★1 Copper"
+  },
+  {
+   "id": "tools-hatchet-forger",
+   "name": "Hatchet Forger",
+   "group": "Tools",
+   "how": "Upgrade your hatchet 3 times.",
+   "reward": "★2 Gold"
+  },
+  {
+   "id": "tools-hatchet-architect",
+   "name": "Hatchet Architect",
+   "group": "Tools",
+   "how": "Upgrade your hatchet 5 times.",
+   "reward": "Adamantite"
+  },
+  {
+   "id": "fashion-fashion-initiate",
+   "name": "Fashion Initiate",
+   "group": "Fashion",
+   "how": "Collect 10 fashion items.",
+   "reward": "★1 Woolen Yarn"
+  },
+  {
+   "id": "fashion-fashion-guide",
+   "name": "Fashion Guide",
+   "group": "Fashion",
+   "how": "Collect 20 fashion items.",
+   "reward": "★2 Alpaca Yarn ×2"
+  },
+  {
+   "id": "fashion-fashion-trendsetter",
+   "name": "Fashion Trendsetter",
+   "group": "Fashion",
+   "how": "Collect 40 fashion items.",
+   "reward": "★3 Suffolk Yarn ×3"
+  },
+  {
+   "id": "fashion-fashion-model",
+   "name": "Fashion Model",
+   "group": "Fashion",
+   "how": "Collect 60 fashion items.",
+   "reward": "★4 Brown Alpaca Yarn ×4"
+  },
+  {
+   "id": "fashion-fashion-master",
+   "name": "Fashion Master",
+   "group": "Fashion",
+   "how": "Collect 80 fashion items.",
+   "reward": "★5 Ruby ×5"
+  },
+  {
+   "id": "farming-farmer",
+   "name": "Farmer",
+   "group": "Farming",
+   "how": "Harvest 100 crops.",
+   "reward": "Farmer Signboard"
+  },
+  {
+   "id": "farming-harvester",
+   "name": "Harvester",
+   "group": "Farming",
+   "how": "Harvest 500 crops.",
+   "reward": "★2 Fertilizer ×20"
+  },
+  {
+   "id": "farming-agronomist",
+   "name": "Agronomist",
+   "group": "Farming",
+   "how": "Harvest 3,000 crops.",
+   "reward": "Sturdy Crops Cart"
+  },
+  {
+   "id": "farming-green-thumb",
+   "name": "Green Thumb",
+   "group": "Farming",
+   "how": "Harvest a rare crop.",
+   "reward": "Gold Medal"
+  },
+  {
+   "id": "farming-lucky-farmer",
+   "name": "Lucky Farmer",
+   "group": "Farming",
+   "how": "Harvest 5 types of rare crops.",
+   "reward": "Gold Medal ×5"
+  },
+  {
+   "id": "farming-miracle-farmer",
+   "name": "Miracle Farmer",
+   "group": "Farming",
+   "how": "Harvest 10 types of rare crops.",
+   "reward": "Gold Medal ×10"
+  },
+  {
+   "id": "farming-golden-farmer",
+   "name": "Golden Farmer",
+   "group": "Farming",
+   "how": "Harvest a crop of 5-star quality.",
+   "reward": "★5 Fertilizer ×20"
+  },
+  {
+   "id": "farming-prismatic-farmer",
+   "name": "Prismatic Farmer",
+   "group": "Farming",
+   "how": "Harvest a crop of 7-star quality.",
+   "reward": "Lush Fruit Tree"
+  },
+  {
+   "id": "farming-specialist-farmer",
+   "name": "Specialist Farmer",
+   "group": "Farming",
+   "how": "Fill an entire field with the same crop.",
+   "reward": "Power Berry"
+  },
+  {
+   "id": "farming-digger",
+   "name": "Digger",
+   "group": "Farming",
+   "how": "Dig up 10 items from the fields.",
+   "reward": "★1 Topaz"
+  },
+  {
+   "id": "farming-excavator",
+   "name": "Excavator",
+   "group": "Farming",
+   "how": "Dig up 100 items from the fields.",
+   "reward": "★2 Diamond"
+  },
+  {
+   "id": "ranching-rancher",
+   "name": "Rancher",
+   "group": "Ranching",
+   "how": "Get 50 animal byproducts.",
+   "reward": "Rancher Signboard"
+  },
+  {
+   "id": "ranching-friendly-rancher",
+   "name": "Friendly Rancher",
+   "group": "Ranching",
+   "how": "Get 200 animal byproducts.",
+   "reward": "Fodder ×30"
+  },
+  {
+   "id": "ranching-bountiful-rancher",
+   "name": "Bountiful Rancher",
+   "group": "Ranching",
+   "how": "Get 1,000 animal byproducts.",
+   "reward": "White Milk Can"
+  },
+  {
+   "id": "ranching-golden-rancher",
+   "name": "Golden Rancher",
+   "group": "Ranching",
+   "how": "Get an animal byproduct of 5-star quality.",
+   "reward": "Delicious Fodder Seeds ×9"
+  },
+  {
+   "id": "ranching-prismatic-rancher",
+   "name": "Prismatic Rancher",
+   "group": "Ranching",
+   "how": "Get an animal byproduct of 7-star quality.",
+   "reward": "Colorful Animal Balloons"
+  },
+  {
+   "id": "ranching-grazer",
+   "name": "Grazer",
+   "group": "Ranching",
+   "how": "Have a pet herd 50 animals out to pasture.",
+   "reward": "Delicious Fodder Seeds ×9"
+  },
+  {
+   "id": "ranching-shepherd",
+   "name": "Shepherd",
+   "group": "Ranching",
+   "how": "Have a pet herd 200 animals out to pasture.",
+   "reward": "Fast Fodder Seeds ×9"
+  },
+  {
+   "id": "ranching-pasture-pro",
+   "name": "Pasture Pro",
+   "group": "Ranching",
+   "how": "Have a pet herd 1,000 animals out to pasture.",
+   "reward": "Soothing Fodder Seeds ×9"
+  },
+  {
+   "id": "ranching-chick-magnet",
+   "name": "Chick Magnet",
+   "group": "Ranching",
+   "how": "Hold a chicken 50 times.",
+   "reward": "Chicken Feed ×30"
+  },
+  {
+   "id": "ranching-back-scratcher",
+   "name": "Back Scratcher",
+   "group": "Ranching",
+   "how": "Pet a barn animal 100 times.",
+   "reward": "Fodder ×30"
+  },
+  {
+   "id": "ranching-animal-groomer",
+   "name": "Animal Groomer",
+   "group": "Ranching",
+   "how": "Brush a barn animal 50 times.",
+   "reward": "Fodder ×30"
+  },
+  {
+   "id": "ranching-herder",
+   "name": "Herder",
+   "group": "Ranching",
+   "how": "Herd 100 barn animals with your bell.",
+   "reward": "Fodder Seeds ×9"
+  },
+  {
+   "id": "ranching-animal-whisperer",
+   "name": "Animal Whisperer",
+   "group": "Ranching",
+   "how": "Raise a barn animal’s friendship level to 10.",
+   "reward": "★3 Brown Alpaca Yarn ×3"
+  },
+  {
+   "id": "ranching-farm-veterinarian",
+   "name": "Farm Veterinarian",
+   "group": "Ranching",
+   "how": "Raise a barn animal’s happiness level to 10.",
+   "reward": "Soothing Fodder Seeds ×9"
+  },
+  {
+   "id": "ranching-caretaker",
+   "name": "Caretaker",
+   "group": "Ranching",
+   "how": "Raise a baby animal into adulthood.",
+   "reward": "Fodder Seeds ×9"
+  },
+  {
+   "id": "pets-snuggler",
+   "name": "Snuggler",
+   "group": "Pets",
+   "how": "Hold a pet 30 times.",
+   "reward": "Pet Food ×20"
+  },
+  {
+   "id": "pets-pet-sitter",
+   "name": "Pet Sitter",
+   "group": "Pets",
+   "how": "Pet a pet 50 times.",
+   "reward": "Pet Treat ×20"
+  },
+  {
+   "id": "pets-pet-groomer",
+   "name": "Pet Groomer",
+   "group": "Pets",
+   "how": "Brush your horse 30 times.",
+   "reward": "Horse Treat ×20"
+  },
+  {
+   "id": "pets-pet-pal",
+   "name": "Pet pal",
+   "group": "Pets",
+   "how": "Raise a pet’s friendship level to 10.",
+   "reward": "Pet Food ×30"
+  },
+  {
+   "id": "pets-pet-trainer",
+   "name": "Pet Trainer",
+   "group": "Pets",
+   "how": "Raise a pet’s training level to 10.",
+   "reward": "Pet Treat ×30"
+  },
+  {
+   "id": "pets-pack-leader",
+   "name": "Pack Leader",
+   "group": "Pets",
+   "how": "Own 4 dogs at once.",
+   "reward": "Pet Food ×20"
+  },
+  {
+   "id": "pets-feline-fan",
+   "name": "Feline Fan",
+   "group": "Pets",
+   "how": "Own 4 cats at once.",
+   "reward": "Pet Food ×20"
+  },
+  {
+   "id": "pets-pet-lover",
+   "name": "Pet Lover",
+   "group": "Pets",
+   "how": "Own 8 dogs and cats at once.",
+   "reward": "Pet Treat ×20"
+  },
+  {
+   "id": "foraging-forager",
+   "name": "Forager",
+   "group": "Foraging",
+   "how": "Forage 500 times.",
+   "reward": "Bronze Medal ×3"
+  },
+  {
+   "id": "foraging-trailblazer",
+   "name": "Trailblazer",
+   "group": "Foraging",
+   "how": "Forage 1,000 times.",
+   "reward": "Silver Medal ×3"
+  },
+  {
+   "id": "foraging-nature-lover",
+   "name": "Nature-Lover",
+   "group": "Foraging",
+   "how": "Forage 3,000 times.",
+   "reward": "Gold Medal ×3"
+  },
+  {
+   "id": "foraging-scavenger",
+   "name": "Scavenger",
+   "group": "Foraging",
+   "how": "Forage 100 times in a single day.",
+   "reward": "Medal ×10"
+  },
+  {
+   "id": "bug-collecting-bug-chaser",
+   "name": "Bug Chaser",
+   "group": "Bug Collecting",
+   "how": "Catch 100 bugs and critters.",
+   "reward": "★1 Chamomile Tea"
+  },
+  {
+   "id": "bug-collecting-bug-monarch",
+   "name": "Bug Monarch",
+   "group": "Bug Collecting",
+   "how": "Catch 500 bugs and critters.",
+   "reward": "Lovely Flower Display"
+  },
+  {
+   "id": "bug-collecting-bug-fanatic",
+   "name": "Bug Fanatic",
+   "group": "Bug Collecting",
+   "how": "Catch 30 bugs or critters in a single day.",
+   "reward": "Gold Medal ×3"
+  },
+  {
+   "id": "bug-collecting-bug-collector",
+   "name": "Bug Collector",
+   "group": "Bug Collecting",
+   "how": "Catch 10 different types of bugs or critters.",
+   "reward": "★2 Steamed Muffin"
+  },
+  {
+   "id": "bug-collecting-entomologist",
+   "name": "Entomologist",
+   "group": "Bug Collecting",
+   "how": "Catch 30 different types of bugs or critters.",
+   "reward": "Stylish Bug Flag"
+  },
+  {
+   "id": "fishing-angler",
+   "name": "Angler",
+   "group": "Fishing",
+   "how": "Catch something with your fishing rod 100 times.",
+   "reward": "Fish Signboard"
+  },
+  {
+   "id": "fishing-alluring-angler",
+   "name": "Alluring Angler",
+   "group": "Fishing",
+   "how": "Catch something with your fishing rod 500 times.",
+   "reward": "Large Fish Bait ×10"
+  },
+  {
+   "id": "fishing-fishing-fanatic",
+   "name": "Fishing Fanatic",
+   "group": "Fishing",
+   "how": "Catch 20 things with your fishing rod in a single day.",
+   "reward": "Fish Bait Stock ×10"
+  },
+  {
+   "id": "fishing-fish-enthusiast",
+   "name": "Fish Enthusiast",
+   "group": "Fishing",
+   "how": "Catch 10 different types of fish.",
+   "reward": "Fish Bait Stock ×20"
+  },
+  {
+   "id": "fishing-ichthyologist",
+   "name": "Ichthyologist",
+   "group": "Fishing",
+   "how": "Catch 30 different types of fish.",
+   "reward": "Light Fish Windsock"
+  },
+  {
+   "id": "fishing-guardian-angler",
+   "name": "Guardian Angler",
+   "group": "Fishing",
+   "how": "Catch a guardian fish.",
+   "reward": "Guardian Fish Bait ×3"
+  },
+  {
+   "id": "fishing-legendary-angler",
+   "name": "Legendary Angler",
+   "group": "Fishing",
+   "how": "Catch 8 types of guardian fish.",
+   "reward": "Legendary Fishing Set"
+  },
+  {
+   "id": "fishing-golden-angler",
+   "name": "Golden Angler",
+   "group": "Fishing",
+   "how": "Catch a fish of 5-star quality.",
+   "reward": "Urchin ×30"
+  },
+  {
+   "id": "fishing-big-catcher",
+   "name": "Big-Catcher",
+   "group": "Fishing",
+   "how": "Catch 3 species of fish at their maximum size.",
+   "reward": "Gold Medal ×5"
+  },
+  {
+   "id": "cooking-novice-cook",
+   "name": "Novice Cook",
+   "group": "Cooking",
+   "how": "Cook in the kitchen 50 times.",
+   "reward": "Chef Signboard"
+  },
+  {
+   "id": "cooking-head-chef",
+   "name": "Head Chef",
+   "group": "Cooking",
+   "how": "Cook in the kitchen 300 times.",
+   "reward": "Salt ×10"
+  },
+  {
+   "id": "cooking-taste-tester",
+   "name": "Taste Tester",
+   "group": "Cooking",
+   "how": "Cook 10 times in a single day.",
+   "reward": "Sugar ×10"
+  },
+  {
+   "id": "cooking-golden-spatula",
+   "name": "Golden Spatula",
+   "group": "Cooking",
+   "how": "Make a recipe of 5-star quality.",
+   "reward": "Fun Cooking Balloons"
+  },
+  {
+   "id": "cooking-prismatic-spatula",
+   "name": "Prismatic Spatula",
+   "group": "Cooking",
+   "how": "Make a recipe of 7-star quality.",
+   "reward": "Royal Cooking Utensils"
+  },
+  {
+   "id": "cooking-garden-fresh",
+   "name": "Garden Fresh",
+   "group": "Cooking",
+   "how": "Make 8 types of salads.",
+   "reward": "★5 Tomato Seeds ×10"
+  },
+  {
+   "id": "cooking-soup-savant",
+   "name": "Soup Savant",
+   "group": "Cooking",
+   "how": "Make 8 types of soups.",
+   "reward": "★5 Butter + ×10"
+  },
+  {
+   "id": "cooking-appetizer",
+   "name": "Appetizer",
+   "group": "Cooking",
+   "how": "Make 40 types of side dishes.",
+   "reward": "★5 Wheat Flour ×10"
+  },
+  {
+   "id": "cooking-feast-fiend",
+   "name": "Feast Fiend",
+   "group": "Cooking",
+   "how": "Make 40 types of main dishes.",
+   "reward": "★5 Rice Seeds ×10"
+  },
+  {
+   "id": "cooking-patissier",
+   "name": "Patissier",
+   "group": "Cooking",
+   "how": "Make 30 types of desserts.",
+   "reward": "★5 Wheat Flour ×10"
+  },
+  {
+   "id": "cooking-chef-of-all-trades",
+   "name": "Chef of all Trades",
+   "group": "Cooking",
+   "how": "Make 40 types of other recipes.",
+   "reward": "★5 Black Tea Tin ×10"
+  },
+  {
+   "id": "windmills-crimson-crafter",
+   "name": "Crimson Crafter",
+   "group": "Windmills",
+   "how": "Make 100 items at the red windmill.",
+   "reward": "★1 Moonstone"
+  },
+  {
+   "id": "windmills-crimson-artisan",
+   "name": "Crimson Artisan",
+   "group": "Windmills",
+   "how": "Make 500 items at the red windmill.",
+   "reward": "★2 Peridot"
+  },
+  {
+   "id": "windmills-azure-crafter",
+   "name": "Azure Crafter",
+   "group": "Windmills",
+   "how": "Make 100 items at the blue windmill.",
+   "reward": "★1.5 Amethyst"
+  },
+  {
+   "id": "windmills-azure-artisan",
+   "name": "Azure Artisan",
+   "group": "Windmills",
+   "how": "Make 500 items at the blue windmill.",
+   "reward": "★2.5 Emerald"
+  },
+  {
+   "id": "windmills-golden-crafter",
+   "name": "Golden Crafter",
+   "group": "Windmills",
+   "how": "Make 100 items at the yellow windmill.",
+   "reward": "★2 Ruby"
+  },
+  {
+   "id": "windmills-golden-artisan",
+   "name": "Golden Artisan",
+   "group": "Windmills",
+   "how": "Make 500 items at the yellow windmill.",
+   "reward": "★3 Diamond"
+  },
+  {
+   "id": "windmills-crimson-intern",
+   "name": "Crimson Intern",
+   "group": "Windmills",
+   "how": "Make 10 different items at the red windmill.",
+   "reward": "★1 Vinegar ×10"
+  },
+  {
+   "id": "windmills-crimson-expert",
+   "name": "Crimson Expert",
+   "group": "Windmills",
+   "how": "Make 40 different items at the red windmill.",
+   "reward": "Red Windmill Model"
+  },
+  {
+   "id": "windmills-azure-intern",
+   "name": "Azure Intern",
+   "group": "Windmills",
+   "how": "Make 10 different items at the blue windmill.",
+   "reward": "Oil ×10"
+  },
+  {
+   "id": "windmills-azure-expert",
+   "name": "Azure Expert",
+   "group": "Windmills",
+   "how": "Make 50 different items at the blue windmill.",
+   "reward": "Blue Windmill Model"
+  },
+  {
+   "id": "windmills-golden-intern",
+   "name": "Golden Intern",
+   "group": "Windmills",
+   "how": "Make 10 different items at the yellow windmill.",
+   "reward": "★2 Vinegar ×10"
+  },
+  {
+   "id": "windmills-golden-expert",
+   "name": "Golden Expert",
+   "group": "Windmills",
+   "how": "Make 60 different items at the yellow windmill.",
+   "reward": "★3 Gold ×20"
+  },
+  {
+   "id": "beekeeping-honey-lover",
+   "name": "Honey Lover",
+   "group": "Beekeeping",
+   "how": "Harvest from the beehive 30 times.",
+   "reward": "★1 Hibiscus Seeds ×9"
+  },
+  {
+   "id": "beekeeping-pollinator",
+   "name": "Pollinator",
+   "group": "Beekeeping",
+   "how": "Harvest from the beehive 100 times.",
+   "reward": "★2 Clematis Seeds ×9"
+  },
+  {
+   "id": "beekeeping-apiarist",
+   "name": "Apiarist",
+   "group": "Beekeeping",
+   "how": "Harvest from the beehive 300 times.",
+   "reward": "Invigorating Honey Balloons"
+  },
+  {
+   "id": "mushroom-cultivating-fungi-friend",
+   "name": "Fungi Friend",
+   "group": "Mushroom Cultivating",
+   "how": "Cultivate 30 mushrooms.",
+   "reward": "Forager Signboard"
+  },
+  {
+   "id": "mushroom-cultivating-mushroom-logger",
+   "name": "Mushroom Logger",
+   "group": "Mushroom Cultivating",
+   "how": "Cultivate 100 mushrooms.",
+   "reward": "★2 Porcini Spores"
+  },
+  {
+   "id": "mushroom-cultivating-mycologist",
+   "name": "Mycologist",
+   "group": "Mushroom Cultivating",
+   "how": "Harvest mushrooms 300 times.",
+   "reward": "Pop Mushroom Stand"
+  },
+  {
+   "id": "expansions-cultivator",
+   "name": "Cultivator",
+   "group": "Expansions",
+   "how": "Expand your fields 3 times.",
+   "reward": "★5 Turnip Seeds ×54"
+  },
+  {
+   "id": "expansions-fertilizer",
+   "name": "Fertilizer",
+   "group": "Expansions",
+   "how": "Increase your field quality to maximum level.",
+   "reward": "★7 Fertilizer ×99"
+  },
+  {
+   "id": "expansions-barn-raiser",
+   "name": "Barn Raiser",
+   "group": "Expansions",
+   "how": "Expand your pasture and add an extra barn.",
+   "reward": "Delicious Fodder Seeds ×9"
+  },
+  {
+   "id": "expansions-organizer",
+   "name": "Organizer",
+   "group": "Expansions",
+   "how": "Expand your storage to maximum size.",
+   "reward": "Gold Medal ×99"
+  },
+  {
+   "id": "expansions-power-hoarder",
+   "name": "Power Hoarder",
+   "group": "Expansions",
+   "how": "Power up your storage to maximum level.",
+   "reward": "★7 Cheese + ×10"
+  },
+  {
+   "id": "expansions-sound-sleeper",
+   "name": "Sound Sleeper",
+   "group": "Expansions",
+   "how": "Upgrade your bed 2 times.",
+   "reward": "★5 Warm Milk"
+  },
+  {
+   "id": "expansions-beekeeper",
+   "name": "Beekeeper",
+   "group": "Expansions",
+   "how": "Upgrade your beekeeping area 3 times.",
+   "reward": "Vibrant Flower Balloons"
+  },
+  {
+   "id": "expansions-fungal-founder",
+   "name": "Fungal Founder",
+   "group": "Expansions",
+   "how": "Expand to a total of 3 mushroom logs.",
+   "reward": "★5 Common Spores"
+  },
+  {
+   "id": "residents-helping-hand",
+   "name": "Helping Hand",
+   "group": "Residents",
+   "how": "Complete 10 requests from residents.",
+   "reward": "★1 Black Tea Tin"
+  },
+  {
+   "id": "residents-friendly-neighbor",
+   "name": "Friendly Neighbor",
+   "group": "Residents",
+   "how": "Complete 50 requests from residents.",
+   "reward": "★3 Brown Alpaca Yarn"
+  },
+  {
+   "id": "residents-good-samaritan",
+   "name": "Good Samaritan",
+   "group": "Residents",
+   "how": "Complete 100 requests from residents.",
+   "reward": "★5 Diamond"
+  },
+  {
+   "id": "residents-small-talker",
+   "name": "Small Talker",
+   "group": "Residents",
+   "how": "Talk to Zephyr Town residents 30 times.",
+   "reward": "★1 Pickled Onion"
+  },
+  {
+   "id": "residents-social-butterfly",
+   "name": "Social Butterfly",
+   "group": "Residents",
+   "how": "Talk to Zephyr Town residents 200 times.",
+   "reward": "★3 Fruit Yogurt"
+  },
+  {
+   "id": "residents-gift-giver",
+   "name": "Gift Giver",
+   "group": "Residents",
+   "how": "Give 30 presents to residents.",
+   "reward": "★1 Moonstone"
+  },
+  {
+   "id": "residents-benefactor",
+   "name": "Benefactor",
+   "group": "Residents",
+   "how": "Give 200 presents to residents.",
+   "reward": "★3 Emerald"
+  },
+  {
+   "id": "nature-sprites-generous-forager",
+   "name": "Generous Forager",
+   "group": "Nature Sprites",
+   "how": "Share 500 items with Ivy.",
+   "reward": "★3 Pudding"
+  },
+  {
+   "id": "nature-sprites-ivy-s-friend",
+   "name": "Ivy’s Friend",
+   "group": "Nature Sprites",
+   "how": "Share 2,000 items with Ivy.",
+   "reward": "★5 Walnut Cookies"
+  },
+  {
+   "id": "nature-sprites-generous-fisher",
+   "name": "Generous Fisher",
+   "group": "Nature Sprites",
+   "how": "Share 500 items with Finley.",
+   "reward": "★3 Fish Cake"
+  },
+  {
+   "id": "nature-sprites-finley-s-friend",
+   "name": "Finley’s Friend",
+   "group": "Nature Sprites",
+   "how": "Share 2,000 items with Finley.",
+   "reward": "★5 Carpaccio"
+  },
+  {
+   "id": "nature-sprites-generous-beekeeper",
+   "name": "Generous Beekeeper",
+   "group": "Nature Sprites",
+   "how": "Share 500 items with Honey.",
+   "reward": "★3 Honey Juice"
+  },
+  {
+   "id": "nature-sprites-honey-s-friend",
+   "name": "Honey’s Friend",
+   "group": "Nature Sprites",
+   "how": "Share 2,000 items with Honey.",
+   "reward": "★5 Cineraria Seeds ×9"
+  },
+  {
+   "id": "nature-sprites-generous-mushroomer",
+   "name": "Generous Mushroomer",
+   "group": "Nature Sprites",
+   "how": "Share 500 items with Webby.",
+   "reward": "★3 Fried Mushrooms"
+  },
+  {
+   "id": "nature-sprites-webby-s-friend",
+   "name": "Webby’s Friend",
+   "group": "Nature Sprites",
+   "how": "Share 2,000 items with Webby.",
+   "reward": "★5 Fried Matsutake Mushrooms"
+  },
+  {
+   "id": "nature-sprites-generous-bug-catcher",
+   "name": "Generous Bug Catcher",
+   "group": "Nature Sprites",
+   "how": "Share 500 items with Penny.",
+   "reward": "★3 Steamed Muffin"
+  },
+  {
+   "id": "nature-sprites-penny-s-friend",
+   "name": "Penny’s Friend",
+   "group": "Nature Sprites",
+   "how": "Share 2,000 items with Penny.",
+   "reward": "★5 Steamed Cake"
+  },
+  {
+   "id": "festivals-sticky-sweet",
+   "name": "Sticky Sweet",
+   "group": "Festivals",
+   "how": "Participate in Honey Day.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-toasty-warm",
+   "name": "Toasty Warm",
+   "group": "Festivals",
+   "how": "Participate in Hearth Day.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-tea-timer",
+   "name": "Tea Timer",
+   "group": "Festivals",
+   "how": "Participate in the Tea Party.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-glass-raiser",
+   "name": "Glass Raiser",
+   "group": "Festivals",
+   "how": "Participate in the Juice Festival.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-trick-or-treater",
+   "name": "Trick-or-Treater",
+   "group": "Festivals",
+   "how": "Participate in the Pumpkin Festival.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-countdown-leader",
+   "name": "Countdown Leader",
+   "group": "Festivals",
+   "how": "Participate in the New Year’s Countdown.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-culinary-challenger",
+   "name": "Culinary Challenger",
+   "group": "Festivals",
+   "how": "Participate in the Cook-Off.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-sweet-tooth",
+   "name": "Sweet Tooth",
+   "group": "Festivals",
+   "how": "Participate in the Bake-Off.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-horse-jockey",
+   "name": "Horse Jockey",
+   "group": "Festivals",
+   "how": "Participate in the Horse Derby.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-pet-owner",
+   "name": "Pet Owner",
+   "group": "Festivals",
+   "how": "Participate in the Pet Show.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-flower-child",
+   "name": "Flower Child",
+   "group": "Festivals",
+   "how": "Participate in the Flower Festival.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "festivals-stargazer",
+   "name": "Stargazer",
+   "group": "Festivals",
+   "how": "Participate in Starlight Night.",
+   "reward": "Medal ×3"
+  },
+  {
+   "id": "shows-bronze-farmer",
+   "name": "Bronze Farmer",
+   "group": "Shows",
+   "how": "Win a Crops Show at Bronze Rank.",
+   "reward": "★2 Fertilizer ×20"
+  },
+  {
+   "id": "shows-silver-farmer",
+   "name": "Silver Farmer",
+   "group": "Shows",
+   "how": "Win a Crops Show at Silver Rank.",
+   "reward": "★3 Fertilizer ×20"
+  },
+  {
+   "id": "shows-gold-farmer",
+   "name": "Gold Farmer",
+   "group": "Shows",
+   "how": "Win a Crops Show at Gold Rank.",
+   "reward": "★5 Fertilizer ×20"
+  },
+  {
+   "id": "shows-bronze-rancher",
+   "name": "Bronze Rancher",
+   "group": "Shows",
+   "how": "Win an Animal Show at Bronze Rank.",
+   "reward": "Chicken Feed ×20"
+  },
+  {
+   "id": "shows-silver-rancher",
+   "name": "Silver Rancher",
+   "group": "Shows",
+   "how": "Win an Animal Show at Silver Rank.",
+   "reward": "Fodder ×30"
+  },
+  {
+   "id": "shows-gold-rancher",
+   "name": "Gold Rancher",
+   "group": "Shows",
+   "how": "Win an Animal Show at Gold Rank.",
+   "reward": "Fast Fodder Seeds ×9"
+  },
+  {
+   "id": "minigames-summer-derby-champ",
+   "name": "Summer Derby Champ",
+   "group": "Minigames",
+   "how": "Score 11,000 points at the Summer Horse Derby.",
+   "reward": "★5 Carrot Seeds ×9"
+  },
+  {
+   "id": "minigames-winter-derby-champ",
+   "name": "Winter Derby Champ",
+   "group": "Minigames",
+   "how": "Score 10,000 points at the Winter Horse Derby.",
+   "reward": "★5 Apple Seedling"
+  },
+  {
+   "id": "minigames-top-trainer",
+   "name": "Top Trainer",
+   "group": "Minigames",
+   "how": "Score 500 points at the Pet Show.",
+   "reward": "★5 Soybean Seeds ×9"
+  },
+  {
+   "id": "marvels-bazaar-benefactor",
+   "name": "Bazaar Benefactor",
+   "group": "Marvels",
+   "how": "Earn 50,000,000G at the bazaar.",
+   "reward": "Spring Display Wagon"
+  },
+  {
+   "id": "marvels-name-brand-farmer",
+   "name": "Name-Brand Farmer",
+   "group": "Marvels",
+   "how": "Earn brands for 5 types of crops.",
+   "reward": "Holy Fruit Tree"
+  },
+  {
+   "id": "marvels-name-brand-rancher",
+   "name": "Name-Brand Rancher",
+   "group": "Marvels",
+   "how": "Earn brands for every type of animal.",
+   "reward": "Lucky Animal Balloons"
+  },
+  {
+   "id": "marvels-bug-catching-wonder",
+   "name": "Bug Catching Wonder",
+   "group": "Marvels",
+   "how": "Catch all types of bugs and critters.",
+   "reward": "Wonderful Bug Flag"
+  },
+  {
+   "id": "marvels-master-angler",
+   "name": "Master Angler",
+   "group": "Marvels",
+   "how": "Catch all types of fish.",
+   "reward": "Dazzling Fish Windsock"
+  },
+  {
+   "id": "marvels-zephyr-crafter",
+   "name": "Zephyr Crafter",
+   "group": "Marvels",
+   "how": "Craft all items at the windmills.",
+   "reward": "Yellow Windmill Model"
+  },
+  {
+   "id": "marvels-zephyr-s-top-chef",
+   "name": "Zephyr’s Top Chef",
+   "group": "Marvels",
+   "how": "Make all recipes.",
+   "reward": "Elegant Cooking Balloons"
+  },
+  {
+   "id": "marvels-peak-cultivator",
+   "name": "Peak Cultivator",
+   "group": "Marvels",
+   "how": "Harvest 100 rare honeycombs and mushrooms each.",
+   "reward": "Mellow Honey Balloons"
+  },
+  {
+   "id": "marvels-pet-show-pro",
+   "name": "Pet Show Pro",
+   "group": "Marvels",
+   "how": "Win Pet Shows with all 8 of your pets.",
+   "reward": "Pet Food ×99"
+  },
+  {
+   "id": "marvels-reigning-jockey",
+   "name": "Reigning Jockey",
+   "group": "Marvels",
+   "how": "Win Gold Rank in both Horse Derbies with the same horse.",
+   "reward": "Horse Treat ×99"
+  },
+  {
+   "id": "marvels-people-person",
+   "name": "People Person",
+   "group": "Marvels",
+   "how": "Fulfill all requests.",
+   "reward": "Glossy Flower Balloons"
+  },
+  {
+   "id": "marvels-happy-helper",
+   "name": "Happy Helper",
+   "group": "Marvels",
+   "how": "Reach level 50 with all of the Nature Sprites.",
+   "reward": "★5 Happy Fruit Platter ×10"
+  }
+ ]
+}
