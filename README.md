@@ -13,7 +13,13 @@ An offline phone app for **Story of Seasons: Grand Bazaar** (2025 remake). It co
 Price = floor(base × star multiplier × 1.3 if trending). The star multipliers are in `data/data.json` (`starMultipliers`).
 
 ## Files
-- `index.html`, `app.css`, `app.js`: the app
+- `index.html`, `app.css`: the page and its styles
+- `js/`: the app's code
+  - `main.js` starts the app; `router.js` handles tabs and page switching
+  - `screens/`: one file per screen
+  - `ui/`: pieces shared by screens (list rows, chips, buttons)
+  - `data.js` (game data), `cooking.js` (ingredient and windmill rules), `state.js` (what's saved on the device), `util.js`, `icons.js`
+  - when you add a file here, add it to the list in `sw.js` too, or it won't work offline
 - `data/data.json`: all game data. `data/validation.txt` is the last data check.
 - `data/villagers.json`: characters, requests and gift preferences. `data/villagers-validation.txt` is its last check.
 - `img/`: pictures. `icons/`: home-screen icons.

@@ -66,7 +66,7 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
   - Recipe page: ingredients with pictures, optional ingredients, prices at all 14 stars (normal and trending), effect and how to learn
   - Crops: season filter and rare-variant toggle
   - Crop and ingredient pages, trend pages, the calculator, and Credits (linked from a small footer)
-- **"Used in" is split by how strictly a recipe needs the item** (computed in `app.js`):
+- **"Used in" is split by how strictly a recipe needs the item** (computed in `js/cooking.js`):
   - **Needs it:** the only choice for a slot, apart from the item's own upgrades
   - **One of a few choices:** the row shows the alternatives
   - **Can stand in for X:** an upgrade, meaning a rare crop or a "+" item, used where X works
@@ -125,6 +125,9 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - **The picker stays still while you tap:** the list of what you have is below it, and unticked ones stay in place (faded) until you come back to the page.
 - **My storage:** a + button on every Lookup row, and "Add to my storage" on each ingredient's page, add it to the list used by What can I cook? and Tea.
 - **Season buttons** on Crops & fruit and Fish in What can I cook?, Tea and Lookup. The choice is remembered and shared between them.
+
+## Code split up 2026-12-31
+- `app.js` was split into small files in `js/`: `main.js` starts everything, each screen has its own file in `js/screens/`, shared pieces are in `js/ui/`. No build step. New files in `js/` must be added to the list in `sw.js`.
 
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).

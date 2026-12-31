@@ -1,13 +1,21 @@
 /* Offline support: app files are cached on install; pictures are cached the
    first time they're shown, and then all of them in the background. */
-const VERSION = "v3";
+const VERSION = "v4";
 const APP = `app-${VERSION}`;
 const IMG = "img-v1";
-const SHELL = ["./", "index.html", "app.css", "app.js", "data/data.json", "data/villagers.json", "manifest.webmanifest",
-               "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
+const SHELL = ["./", "index.html", "app.css", "data/data.json", "data/villagers.json", "manifest.webmanifest",
+               "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
+  // every file in js/ must be listed here to work offline
+  "js/cooking.js", "js/data.js", "js/icons.js", "js/main.js",
+  "js/router.js", "js/screens/backup.js", "js/screens/calculator.js", "js/screens/character.js",
+  "js/screens/characters.js", "js/screens/cook.js", "js/screens/credits.js", "js/screens/crop.js",
+  "js/screens/crops.js", "js/screens/fish.js", "js/screens/ingredient.js", "js/screens/ingredients.js",
+  "js/screens/recipe.js", "js/screens/recipes.js", "js/screens/trend.js", "js/screens/trends.js",
+  "js/state.js", "js/ui/parts.js", "js/ui/rows.js", "js/ui/storage-button.js",
+  "js/ui/usage-list.js", "js/util.js"];
 
 self.addEventListener("install", e => {
-  e.waitUntil(caches.open(APP).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(APP).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", e => {
@@ -47,8 +55,9 @@ self.addEventListener("fetch", e => {
       fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; })));
     return;
   }
-  // app files: use the network when online so updates show up, fall back to the cache
-  e.respondWith(fetch(e.request).then(r => {
+  // app files: ask the site for the newest copy when online (never a stale browser copy, so files always match
+  // each other), and fall back to the saved ones offline
+  e.respondWith(fetch(e.request, { cache: "no-cache" }).then(r => {
     if (r.ok) { const copy = r.clone(); caches.open(APP).then(c => c.put(e.request, copy)); }
     return r;
   }).catch(() => caches.match(e.request, { ignoreSearch: true }).then(r => r || caches.match("index.html"))));

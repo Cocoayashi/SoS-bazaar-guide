@@ -1,0 +1,100 @@
+// The game data, loaded once at the start, and simple questions about it (names, pictures, prices, search).
+import { norm } from "./util.js";
+import { state } from "./state.js";
+
+export let D, STARS, R, C, I, T, ORIGINS, FISH, SPOTS, INGS;
+export let V = new Map();       // villager id -> villager
+export let GIFTS = {};          // gift item id -> { name, group, img }
+export const ASKED = new Map(); // recipe id -> { v, q }: the villager and request that reward it
+export const BASE = new Map(); // upgraded item -> its normal version
+export const MAKES = new Map(); // raw input -> ingredients made from it
+export const fact = (it, k) => (it.facts || []).find(([key]) => key === k)?.[1];
+
+/** Where a recipe comes from, as short tags, from the wiki's "Where to Learn" text. */
+function originTags(learn) {
+  const tags = new Set();
+  for (const part of (learn || "").split(/\s*\d+\.\s+/).filter(Boolean)) {
+    const shop = part.match(/Purchase from (.+?)(?:\s*\(|$)/);
+    if (shop) tags.add(shop[1].replace(/^Cafe /, "Café ").trim());
+    else if (/request/i.test(part)) tags.add("Villager request");
+    else if (/bookshel/i.test(part)) tags.add("Bookshelf");
+    else if (/Happy Shoppe/i.test(part)) tags.add("Happy Shoppe");
+    else if (/from the start/i.test(part)) tags.add("From the start");
+    else if (/letter|mail/i.test(part)) tags.add("Letter");
+    else if (/festival|cook-off/i.test(part)) tags.add("Festival");
+    else if (/gift/i.test(part)) tags.add("Gift");
+    else tags.add("Other");
+  }
+  return [...tags];
+}
+
+export function index(data, people) {
+  D = data;
+  V = new Map(people.villagers.map(v => [v.id, v]));
+  GIFTS = people.items;
+  for (const v of V.values()) for (const q of v.requests) if (q.recipe) ASKED.set(q.recipe, { v, q });
+  STARS = Object.keys(D.starMultipliers).sort((a, b) => parseFloat(a) - parseFloat(b));
+  R = new Map(D.recipes.map(x => [x.id, x]));
+  C = new Map(D.crops.map(x => [x.id, x]));
+  I = new Map(D.ingredients.map(x => [x.id, x]));
+  T = new Map(D.trends.map(x => [x.id, x]));
+  // windmill products -> crops they come from
+  for (const c of D.crops) for (const p of c.processedInto || []) {
+    const it = p.id && I.get(p.id);
+    if (it) (it.madeFrom ||= []).push({ crop: c.id, windmill: p.windmill });
+  }
+  // raw inputs -> what they're made into (Buckwheat -> Buckwheat Flour)
+  for (const it of D.ingredients) for (const s of it.inputs || []) for (const o of s.options) {
+    if (!MAKES.has(o)) MAKES.set(o, []);
+    if (!MAKES.get(o).includes(it.id)) MAKES.get(o).push(it.id);
+  }
+  // search text for recipes
+  for (const r of D.recipes) {
+    r.origins = originTags(r.learn);
+    const ings = r.slots.flatMap(s => s.options).concat(r.optional).map(nameOf);
+    r._search = searchText([r.name, r.category, ...ings, ...r.trends.map(t => T.get(t)?.name || "")].join(" "));
+  }
+  for (const c of D.crops) c._search = norm(c.name);
+  FISH = D.ingredients.filter(i => i.isFish).sort((a, b) => a.name.localeCompare(b.name));
+  for (const f of FISH) f._search = norm([f.name, fact(f, "Category"), ...(f.spots || [])].join(" "));
+  SPOTS = [...new Set(FISH.flatMap(f => f.spots || []))].sort();
+  // upgrades: rare crop -> normal crop, "x-plus" -> "x"
+  for (const c of D.crops) if (c.kind === "rare" && c.variantOf) BASE.set(c.id, c.variantOf);
+  for (const id of [...C.keys(), ...I.keys()]) if (id.endsWith("-plus") && (C.has(id.slice(0, -5)) || I.has(id.slice(0, -5)))) BASE.set(id, id.slice(0, -5));
+  // everything recipes are made from (plus raw inputs like Buckwheat), for the ingredient lookup
+  const uses = new Map();
+  for (const r of D.recipes) for (const id of new Set([...r.slots.flatMap(s => s.options), ...r.optional])) uses.set(id, (uses.get(id) || 0) + 1);
+  INGS = [...new Set([...uses.keys(), ...MAKES.keys()])].map(id => ({
+    id, name: nameOf(id), uses: uses.get(id) || 0, kind: ingKind(id), plus: id.endsWith("-plus") || C.get(id)?.kind === "rare", _search: searchText(nameOf(id)),
+  })).sort((a, b) => a.name.localeCompare(b.name));
+  // drop saved trend ids that no longer exist
+  state.active = state.active.filter(id => T.has(id));
+  ORIGINS = [...new Set(D.recipes.flatMap(r => r.origins))].sort((a, b) =>
+    D.recipes.filter(r => r.origins.includes(b)).length - D.recipes.filter(r => r.origins.includes(a)).length);
+}
+
+/* "butter +", "butter+" and "Butter +" all mean the same item */
+export const searchText = s => norm(s).replace(/\s*\+/g, "+");
+export const words = q => searchText(q.trim()).split(/\s+/).filter(Boolean);
+export const matches = (item, ws) => ws.every(w => item._search.includes(w));
+export const ING_KINDS = ["Crops & fruit", "Milk, eggs & dairy", "Fish", "Mushrooms & foraged", "Pantry", "Dishes"];
+export const SEASONAL = ["Crops & fruit", "Fish"]; // kinds that can be narrowed down by season
+export const inSeason = id => state.ingSeason === "All" || (C.get(id) || I.get(id))?.seasons?.includes(state.ingSeason);
+
+function ingKind(id) {
+  if (C.has(id)) return "Crops & fruit";
+  if (R.has(id)) return "Dishes";
+  const it = I.get(id);
+  if (it.section === "fishing-items") return "Fish";
+  if (it.section === "animal-products" || /butter|cheese|yogurt|mayonnaise/i.test(it.name)) return "Milk, eggs & dairy";
+  if (["mushrooms", "forageables", "bee-items"].includes(it.section)) return "Mushrooms & foraged";
+  return "Pantry";
+}
+
+export const nameOf = id => (C.get(id) || I.get(id) || R.get(id) || { name: id }).name;
+export const imgOf = id => (C.get(id) || I.get(id) || R.get(id) || {}).img;
+export const hrefOf = id => C.has(id) ? `#/crop/${id}` : R.has(id) ? `#/recipe/${id}` : `#/item/${id}`;
+export const isHot = item => item.trends?.some(t => state.active.includes(t));
+export const priceAt = (base, star, hot) => base == null ? null : Math.floor(base * D.starMultipliers[star] * (hot ? D.trendBonus : 1));
+export const trendsForSeason = s => D.trends.filter(t => t.season === s || t.season === "Any");
+export const seasonLabel = s => s === "Any" ? "Any season" : s;

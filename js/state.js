@@ -1,0 +1,58 @@
+// What the app remembers on this device (saved), and what it only remembers while open (ui).
+
+const STORE_KEY = "sosgb:v1";
+
+export const state = Object.assign({
+  season: "Spring",
+  active: [],          // active trend ids
+  star: "5",           // star level used in lists
+  recipeCat: "All",
+  recipeSort: "price",
+  recipeTrend: "",     // "" | "active" | trend id
+  cropSeason: "All",
+  showRare: false,
+  calcBase: "",
+  calcStar: "5",
+  calcTrend: false,
+  cooked: {},          // recipe id -> true
+  favs: {},            // recipe id -> true
+  caught: {},          // fish id -> true
+  fishSeason: "All",
+  fishSpot: "",
+  fishSize: "",
+  fishWeather: "",
+  fishStatus: "",      // "" | "todo" | "done"
+  fishSort: "name",
+  showIng: false,      // show ingredients in recipe rows
+  recipeStatus: "",    // "" | "todo" | "done"
+  recipeOrigin: "",    // origin tag
+  ingKind: "All",
+  ingSeason: "All",    // season shown in ingredient lists (crops, fruit and fish)
+  ingSort: "name",     // "name" | "uses"
+  charKind: "All",
+  pantry: {},          // ingredient id -> true: what you have, for "What can I cook?"
+  cookTodo: false,     // only show recipes not cooked yet
+  sub: {},             // tab -> the sub-tab used last
+}, JSON.parse(localStorage.getItem(STORE_KEY) || "{}"));
+
+export const save = () => localStorage.setItem(STORE_KEY, JSON.stringify(state));
+export const ui = { recipeQuery: "", cropQuery: "", fishQuery: "", ingQuery: "", cookQuery: "", teaQuery: "", charQuery: "", shown: {}, editTrends: false, quickCheck: false, quickFish: false };
+export const isCaught = f => !!state.caught[f.id];
+
+export function setCaught(id, on) {
+  if (on) state.caught[id] = true; else delete state.caught[id];
+  save();
+}
+
+export const isCooked = r => !!state.cooked[r.id];
+export const isFav = r => !!state.favs[r.id];
+
+export function setFav(id, on) {
+  if (on) state.favs[id] = true; else delete state.favs[id];
+  save();
+}
+
+export function setCooked(id, on) {
+  if (on) state.cooked[id] = true; else delete state.cooked[id];
+  save();
+}
