@@ -104,10 +104,10 @@ export function bindSearchBar(hash, input, box, refresh) {
   };
   input.oninput = e => { ui.queries[hash] = e.target.value; ui.searchOpen = {}; update(); scrollTo(0, 0); };
   input.onkeydown = e => { if (e.key === "Enter") e.target.blur(); }; // puts the keyboard away
-  // while typing, the tabs make room and the bar sits on top of the keyboard
+  // on a touch screen the keyboard would cover the bar, so it moves to the top while typing
   const dock = input.closest(".dock");
-  input.onfocus = () => { dock.classList.add("typing"); liftDock(); };
-  input.onblur = () => { dock.classList.remove("typing"); liftDock(); };
+  input.onfocus = () => { dock.classList.toggle("typing", matchMedia("(pointer: coarse)").matches); keepOnTop(); };
+  input.onblur = () => { dock.classList.remove("typing"); keepOnTop(); };
   // the storage buttons are handled in storage-button.js
   box.addEventListener("click", e => {
     if (e.target.closest("[aria-pressed]")) ticked = true;
@@ -118,12 +118,10 @@ export function bindSearchBar(hash, input, box, refresh) {
   update();
 }
 
-/** On a phone the keyboard covers the bottom of the page, so move the bar up by as much as is covered. */
-function liftDock() {
-  const dock = document.querySelector(".dock"), view = window.visualViewport;
-  if (!dock || !view) return;
-  const covered = dock.classList.contains("typing") && view.scale === 1 ? Math.max(0, innerHeight - view.height - view.offsetTop) : 0;
-  dock.style.marginBottom = covered ? `${Math.round(covered)}px` : "";
+/** With the keyboard open, an iPhone can slide the page up under the screen's edge; this keeps the bar in view. */
+function keepOnTop() {
+  const dock = document.querySelector(".dock");
+  if (dock) dock.style.top = dock.classList.contains("typing") ? `${Math.max(0, Math.round(window.visualViewport?.offsetTop || 0))}px` : "";
 }
-window.visualViewport?.addEventListener("resize", liftDock);
-window.visualViewport?.addEventListener("scroll", liftDock);
+window.visualViewport?.addEventListener("resize", keepOnTop);
+window.visualViewport?.addEventListener("scroll", keepOnTop);

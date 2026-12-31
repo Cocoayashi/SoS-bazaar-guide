@@ -159,7 +159,7 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 
 - **More menu:** Characters became a hamburger menu with Characters, Windmill recipes (moved out of Recipes) and Shops.
 - **Shops:** a page for each of the 23, and **Outfits** in Collection: 126 colors of 30 designs with ticks and progress toward the fashion titles (in the backup too). Bazaar ranks now also list what each shop adds.
-- **Search** moved to the very bottom, under the tabs, on every page. While typing, the tabs hide and the bar follows the keyboard.
+- **Search** moved to the very bottom, under the tabs, on every page. While typing on a touch screen it moves to the top (following the iPhone keyboard was jumpy).
 
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).

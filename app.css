@@ -75,7 +75,6 @@ main { max-width: 640px; margin: 0 auto; padding: .9rem 1rem 0; }
 
 /* ----- bottom tab bar ----- */
 .tabbar { display: flex; justify-content: space-around; }
-.dock.typing .tabbar { display: none; }
 .dock {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
   padding: .35rem .5rem calc(env(safe-area-inset-bottom) + .5rem);
@@ -511,6 +510,14 @@ main, .col { container-type: inline-size; }
   .facts { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
   .detail .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+/* typing in the search bar on a touch screen: the bar takes the place of the page's title */
+.dock.typing {
+  top: 0; bottom: auto; left: 0; right: 0; width: auto; transform: none;
+  padding: calc(env(safe-area-inset-top) + .5rem) .5rem .6rem;
+  border: 0; border-bottom: 1px solid var(--line); border-radius: 0; box-shadow: none;
+}
+.dock.typing .tabbar { display: none; }
+body:has(.dock.typing) .topbar { visibility: hidden; }
 @media (hover: hover) {
   .row:hover, .chip:hover, .person:hover { background: var(--card-2); }
   .chip.on:hover { background: var(--accent); }
