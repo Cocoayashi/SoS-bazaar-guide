@@ -407,6 +407,7 @@ textarea.code {
 .mill { display: flex; align-items: baseline; font-size: .82rem; margin-top: .2rem; }
 .mill-group + .mill-group { margin-top: .9rem; }
 .mill-group .picker-label { margin-top: 0; gap: 0; }
+.mill-link { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; padding: .35rem 0; }
 .needs { font-size: .84rem; margin: .05rem 0 .1rem; }
 /* shops and outfits */
 .shop-pic, .outfit-pic { width: 64px; height: 64px; }

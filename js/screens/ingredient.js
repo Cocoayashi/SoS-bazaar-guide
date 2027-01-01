@@ -10,7 +10,7 @@ import { storeButton } from "../ui/storage-button.js";
 import { usageSections } from "../ui/usage-list.js";
 import { milledRow } from "../ui/rows.js";
 import { tapCraft } from "../ui/craft-button.js";
-import { windmillGroups } from "../ui/windmill-groups.js";
+import { windmillGroups, windmillLink } from "../ui/windmill-groups.js";
 
 const NO_RECIPES = ["special-items", "animal-food"]; // never cooked with, so there's no need to say so
 
@@ -51,7 +51,7 @@ export const itemScreen = id => {
       <div class="section-title">${it.isBug ? "How to catch it" : "How to get it"}</div>
       <div class="card how">
         ${it.about?.length ? `<div class="prose">${it.about.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : ""}
-        ${facts.length ? `<div class="facts">${facts.map(([k, v]) => `<div class="fact${v.length > 24 ? " wide" : ""}"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>`).join("")}</div>` : ""}
+        ${facts.length ? `<div class="facts">${facts.map(([k, v]) => `<div class="fact${v.length > 24 ? " wide" : ""}"><div class="k">${esc(k)}</div><div class="v">${k === "Made At" ? windmillLink(v) : esc(v)}</div></div>`).join("")}</div>` : ""}
         ${it.spots?.length ? `<div class="facts" style="margin-top:.6rem"><div class="fact wide"><div class="k">Fishing spot${it.spots.length > 1 ? "s" : ""}</div><div class="v">${it.spots.map(esc).join(", ")}</div></div></div>` : ""}
         ${!it.about?.length && !facts.length ? `<div class="empty">The wiki doesn't say.</div>` : ""}
       </div>

@@ -162,6 +162,8 @@ An offline phone app (PWA) for **Story of Seasons: Grand Bazaar** (2025 remake):
 - **Search** moved to the very bottom, under the tabs, on every page. While typing on a touch screen it moves to the top (following the iPhone keyboard was jumpy).
 - **Special items and animal food** (wonderstones, jewels, sun stones, Power Berry, fodder seeds) have pages, with what they do and which shops sell them.
 
+- **Windmill names are links** (2027-01-01) on item and crop pages: tapping "Blue Windmill" opens Windmill recipes showing everything that windmill makes, with old filters cleared. "Any Windmill" opens all three.
+
 ## Next
 - Phase 6: you publish the repo with GitHub Desktop, turn on Pages, and add the app to your iPhone (steps in `README.md`).
 
